@@ -84,56 +84,84 @@ def make_detail(a):
     return sync_detail(path, a)
 
 
-# --- main page: parse SNAPSHOT first and check it parses fully ---
+# --- main page: SNAPSHOT is a JSON array assigned in docs/index.html ---
 idx_path = os.path.join(ROOT, "docs/index.html")
 idx = open(idx_path, encoding="utf-8").read()
-entry_re = re.compile(r'\{name:"([^"]*)",tag:"([^"]*)",desc:"([^"]*)",pkg:"([^"]*)",versionName:"([^"]*)",size:(\d+)\}')
-entries = []
-for m in entry_re.finditer(idx):
-    name, tag, desc, pkg, ver, size = m.groups()
-    entries.append({"name": name, "tag": tag, "desc": desc, "pkg": pkg, "versionName": ver, "size": int(size)})
+m = re.search(r'\bSNAPSHOT\s*=\s*\[', idx)
+if not m:
+    pos = idx.find("SNAPSHOT")
+    print("SNAPSHOT context:", repr(idx[pos - 100:pos + 400]) if pos >= 0 else "no SNAPSHOT text in file")
+    raise SystemExit("SNAPSHOT declaration not found in docs/index.html")
+start = m.end() - 1
+depth = 0
+i = start
+in_str = False
+esc = False
+while i < len(idx):
+    c = idx[i]
+    if in_str:
+        if esc:
+            esc = False
+        elif c == "\\":
+            esc = True
+        elif c == '"':
+            in_str = False
+    else:
+        if c == '"':
+            in_str = True
+        elif c == '[':
+            depth += 1
+        elif c == ']':
+            depth -= 1
+            if depth == 0:
+                break
+    i += 1
+arr_text = idx[start:i + 1]
+try:
+    entries = json.loads(arr_text)
+except Exception as exc:
+    print("SNAPSHOT array could not be parsed as JSON:", exc)
+    print("array starts:", repr(arr_text[:600]))
+    raise
 print("snapshot entries:", len(entries))
-if len(entries) != 63:
-    start = idx.find("const SNAPSHOT=[")
-    print("SNAPSHOT block starts:", repr(idx[start:start + 600]))
-    raise SystemExit("unexpected snapshot count %d" % len(entries))
+print("snapshot entry keys:", sorted(entries[0].keys()) if entries else [])
+print("snapshot first entry:", entries[0].get("name"), entries[0].get("pkg"))
 FIX_PKG = {"HasuBoard": "hasu.os.keyboard", "HasuPhone": "hasu.os.call", "HasuCam": "com.hasucam.camera"}
-have = {e["pkg"] for e in entries}
+have = {e.get("pkg") for e in entries}
 for e in entries:
-    if e["name"] in FIX_PKG:
+    if e.get("name") in FIX_PKG:
         e["pkg"] = FIX_PKG[e["name"]]
-    if e["pkg"] in by_pkg:
+    if e.get("pkg") in by_pkg:
         a = by_pkg[e["pkg"]]
         e["versionName"] = fmt_ver(a["versionName"])
         e["size"] = int(a["size"])
 new_entries = []
+key_order = ["name", "pkg", "tag", "desc", "versionName", "size"]
 for a in APPS:
     if a["pkg"] not in have:
-        new_entries.append({"name": a["name"], "tag": a["tag"], "desc": a["desc"], "pkg": a["pkg"], "versionName": fmt_ver(a["versionName"]), "size": int(a["size"])})
+        vals = {"name": a["name"], "pkg": a["pkg"], "tag": a["tag"], "desc": a["desc"], "versionName": fmt_ver(a["versionName"]), "size": int(a["size"])}
+        new_entries.append({k: vals[k] for k in key_order})
         print("new card:", a["name"], a["pkg"], fmt_ver(a["versionName"]), fmt_size(a["size"]))
 entries.extend(new_entries)
 total = len(entries)
-lines = []
-for e in entries:
-    lines.append('  {name:' + json.dumps(e["name"], ensure_ascii=False) + ',tag:' + json.dumps(e["tag"], ensure_ascii=False) + ',desc:' + json.dumps(e["desc"], ensure_ascii=False) + ',pkg:' + json.dumps(e["pkg"], ensure_ascii=False) + ',versionName:' + json.dumps(e["versionName"], ensure_ascii=False) + ',size:' + str(e["size"]) + '},')
-new_snap = "const SNAPSHOT=[\n" + "\n".join(lines) + "\n];"
-idx, n = re.subn(r'const SNAPSHOT=\[.*?\];', lambda m: new_snap, idx, count=1, flags=re.S)
-print("snapshot replaced:", n)
-assert n == 1
+new_arr = json.dumps(entries, ensure_ascii=False, separators=(", ", ": "))
+idx = idx[:start] + new_arr + idx[i + 1:]
+print("snapshot replaced, total apps:", total)
 # counts
-idx = idx.replace("All apps (63)", "All apps (%d)" % total)
-idx = idx.replace("63 apps", "%d apps" % total)
-# Get HasuStore button (hero) and the store card download button: email request, never an APK link
+idx, n_all = re.subn(r'All apps \(\d+\)', "All apps (%d)" % total, idx, count=1)
+print("all-apps count replacements:", n_all)
+idx, n_63 = re.subn(r'\b63 apps\b', "%d apps" % total, idx)
+print("63-apps replacements:", n_63)
+idx, n_stat = re.subn(r'(<b id="statApps">)\d+(</b>)', lambda m: m.group(1) + str(total) + m.group(2), idx, count=1)
+print("statApps replacements:", n_stat)
+# Get HasuStore hero button only: email request, never an APK link
 store_mailto = mailto_for("HasuStore", "hasu.os.store")
-n1 = idx.count('href="#store"')
-idx = idx.replace('href="#store"', 'href="' + store_mailto + '"')
+idx, n1 = re.subn(r'(<a class="btn" href=")#store(">[^<]*Get HasuStore</a>)', lambda m: m.group(1) + store_mailto + m.group(2), idx, count=1)
 print("get-hasustore links fixed:", n1)
-idx, n2 = re.subn(r'(<a class="btn" href=")#(">[^<]*Download HasuStore</a>)', lambda m: m.group(1) + store_mailto + m.group(2), idx, count=1)
-print("store download links fixed:", n2)
+print("store download button present:", bool(re.search(r'Download HasuStore</a>', idx)))
 open(idx_path, "w", encoding="utf-8").write(idx)
-print("total apps:", total)
 for e in entries:
-    if e["name"] in FIX_PKG:
+    if e.get("name") in FIX_PKG:
         print("fixed link:", e["name"], e["pkg"])
 
 # --- detail pages ---
