@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updated": "2026-12-11T16:39:00+06:00",
+  "version": 85,
+  "updated": "2026-12-11T16:44:02+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1789,6 +1789,20 @@
         "dots"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261211-83",
+      "name": "Tower Time",
+      "layout": "stacked_time",
+      "accent": "#50FF8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "battery",
+        "seconds"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -2251,6 +2265,15 @@
           "rings": 2
         },
         "id": "anim-20261211-09"
+      },
+      {
+        "name": "Fade In 15",
+        "kind": "fade",
+        "target": "clock",
+        "params": {
+          "duration_ms": 600
+        },
+        "id": "anim-20261211-10"
       }
     ],
     "effects": [
