@@ -1,6 +1,6 @@
 {
-  "version": 33,
-  "updated": "2026-12-11T11:59:26+06:00",
+  "version": 34,
+  "updated": "2026-12-11T12:05:12+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -980,6 +980,29 @@
       "params": {
         "calendar": true
       }
+    },
+    {
+      "id": "screen-20261211-32",
+      "name": "Four Tiles",
+      "layout": "complication_grid",
+      "accent": "#78C8FF",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "steps",
+        "battery",
+        "music"
+      ],
+      "params": {
+        "tiles": [
+          "weather",
+          "battery",
+          "music",
+          "steps"
+        ]
+      }
     }
   ],
   "sections": {
@@ -1728,6 +1751,15 @@
         "tick_style": "normal",
         "tick_color": "#5AC8FF",
         "id": "face-20261211-02"
+      },
+      {
+        "name": "Halo Face",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "halo",
+        "tick_style": "normal",
+        "tick_color": "#BE8CFF",
+        "id": "face-20261211-03"
       }
     ]
   }
