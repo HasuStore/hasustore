@@ -1,6 +1,6 @@
 {
-  "version": 183,
-  "updated": "2026-12-12T01:19:12+06:00",
+  "version": 184,
+  "updated": "2026-12-12T01:24:38+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -3365,6 +3365,30 @@
       "params": {
         "calendar": true
       }
+    },
+    {
+      "id": "screen-20261212-18",
+      "name": "Tile Board 7",
+      "layout": "complication_grid",
+      "accent": "#78C8FF",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "steps",
+        "battery",
+        "alarm",
+        "dots"
+      ],
+      "params": {
+        "tiles": [
+          "weather",
+          "steps",
+          "battery",
+          "alarm"
+        ]
+      }
     }
   ],
   "sections": {
@@ -5638,6 +5662,15 @@
           "tint": "#78C8FF"
         },
         "id": "live-20261212-01"
+      },
+      {
+        "name": "Fireflies calm",
+        "kind": "fireflies",
+        "params": {
+          "speed": 0.6,
+          "tint": "#FFD60A"
+        },
+        "id": "live-20261212-02"
       }
     ],
     "widgets": [
