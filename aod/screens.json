@@ -1,6 +1,6 @@
 {
-  "version": 44,
-  "updated": "2026-12-11T13:13:58+06:00",
+  "version": 45,
+  "updated": "2026-12-11T13:19:04+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1162,6 +1162,21 @@
         "weather"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261211-43",
+      "name": "Retro Flip",
+      "layout": "flip_clock",
+      "accent": "#50FF8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "alarm",
+        "dots"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -1473,6 +1488,15 @@
           "period_ms": 1000
         },
         "id": "anim-20261211-04"
+      },
+      {
+        "name": "Breathing Glow 10",
+        "kind": "breathe",
+        "target": "clock",
+        "params": {
+          "period_ms": 3000
+        },
+        "id": "anim-20261211-05"
       }
     ],
     "effects": [
