@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": "2026-12-11T08:25:00+06:00",
+  "version": 3,
+  "updated": "2026-12-11T08:44:44+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -497,6 +497,464 @@
           "alarm"
         ]
       }
+    },
+    {
+      "id": "screen-20261211-01",
+      "name": "Orbit Dial",
+      "layout": "analog_rings",
+      "accent": "#34C77B",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "battery_ring",
+        "steps",
+        "dots"
+      ],
+      "params": {
+        "rings": [
+          "steps",
+          "battery"
+        ]
+      }
     }
-  ]
+  ],
+  "sections": {
+    "fonts": [
+      {
+        "id": "font-seed-01",
+        "name": "Sans Bold",
+        "family": "sans-bold",
+        "weight": 700,
+        "sample": "08:01"
+      },
+      {
+        "id": "font-seed-02",
+        "name": "Sans Regular",
+        "family": "sans-regular",
+        "weight": 400,
+        "sample": "08:01"
+      },
+      {
+        "id": "font-seed-03",
+        "name": "Sans Light",
+        "family": "sans-light",
+        "weight": 300,
+        "sample": "08:01"
+      },
+      {
+        "id": "font-seed-04",
+        "name": "Serif Elegant",
+        "family": "serif",
+        "weight": 400,
+        "sample": "08:01"
+      },
+      {
+        "id": "font-seed-05",
+        "name": "Mono Terminal",
+        "family": "mono",
+        "weight": 400,
+        "sample": "08:01"
+      },
+      {
+        "id": "font-seed-06",
+        "name": "Rounded Soft",
+        "family": "rounded",
+        "weight": 400,
+        "sample": "08:01"
+      }
+    ],
+    "clock_designs": [
+      {
+        "id": "clock-seed-01",
+        "name": "Aurora Digital",
+        "layout": "digital_glow",
+        "accent": "#0A84FF",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather",
+          "battery",
+          "dots"
+        ],
+        "params": {
+          "glow": true
+        }
+      },
+      {
+        "id": "clock-seed-02",
+        "name": "Quiet Minimal",
+        "layout": "digital_minimal",
+        "accent": "#FFFFFF",
+        "font": "regular",
+        "time_size": "small",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {}
+      },
+      {
+        "id": "clock-seed-03",
+        "name": "Ring Steps",
+        "layout": "analog_rings",
+        "accent": "#F5A623",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ]
+        }
+      },
+      {
+        "id": "clock-seed-04",
+        "name": "Word Time",
+        "layout": "word_clock",
+        "accent": "#FFFFFF",
+        "font": "serif",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "battery"
+        ],
+        "params": {}
+      }
+    ],
+    "animations": [
+      {
+        "id": "anim-seed-01",
+        "name": "Sweeping Second",
+        "kind": "sweep",
+        "target": "second_hand",
+        "params": {
+          "period_ms": 1000
+        }
+      },
+      {
+        "id": "anim-seed-02",
+        "name": "Breathing Glow",
+        "kind": "breathe",
+        "target": "clock",
+        "params": {
+          "period_ms": 3000
+        }
+      },
+      {
+        "id": "anim-seed-03",
+        "name": "Pulse Rings",
+        "kind": "pulse",
+        "target": "fingerprint",
+        "params": {
+          "rings": 3
+        }
+      },
+      {
+        "id": "anim-seed-04",
+        "name": "Scan Beam",
+        "kind": "scan",
+        "target": "fingerprint",
+        "params": {
+          "speed": "slow"
+        }
+      },
+      {
+        "id": "anim-seed-05",
+        "name": "Spring Bounce",
+        "kind": "spring",
+        "target": "all",
+        "params": {
+          "stiffness": "medium"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "id": "effect-seed-01",
+        "name": "Soft Glow",
+        "kind": "glow",
+        "params": {
+          "radius": 24
+        }
+      },
+      {
+        "id": "effect-seed-02",
+        "name": "Frosted Glass",
+        "kind": "glass",
+        "params": {
+          "radius": 24
+        }
+      },
+      {
+        "id": "effect-seed-03",
+        "name": "Sunset Gradient",
+        "kind": "gradient",
+        "params": {
+          "colors": [
+            "#FFAA3C",
+            "#FF5A8C",
+            "#9648DC"
+          ]
+        }
+      },
+      {
+        "id": "effect-seed-04",
+        "name": "Neon Outline",
+        "kind": "neon",
+        "params": {
+          "radius": 2
+        }
+      },
+      {
+        "id": "effect-seed-05",
+        "name": "Soft Shadow",
+        "kind": "shadow",
+        "params": {
+          "radius": 16
+        }
+      }
+    ],
+    "designs": [
+      {
+        "id": "lock-seed-01",
+        "name": "Top Clock Sunset",
+        "layout": "lock_top_clock",
+        "accent": "#FFAA3C",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {
+          "wallpaper": "sunset"
+        }
+      },
+      {
+        "id": "lock-seed-02",
+        "name": "Minimal Night",
+        "layout": "lock_minimal",
+        "accent": "#FFFFFF",
+        "font": "regular",
+        "time_size": "medium",
+        "elements": [
+          "date"
+        ],
+        "params": {
+          "wallpaper": "night"
+        }
+      },
+      {
+        "id": "lock-seed-03",
+        "name": "Glass Panel Ocean",
+        "layout": "lock_glass_panel",
+        "accent": "#5AC8FA",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather",
+          "battery"
+        ],
+        "params": {
+          "wallpaper": "ocean"
+        }
+      },
+      {
+        "id": "lock-seed-04",
+        "name": "Bottom Clock Forest",
+        "layout": "lock_bottom_clock",
+        "accent": "#34C77B",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather"
+        ],
+        "params": {
+          "wallpaper": "forest"
+        }
+      },
+      {
+        "id": "lock-seed-05",
+        "name": "Split Abstract",
+        "layout": "lock_split",
+        "accent": "#A855F7",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {
+          "wallpaper": "abstract"
+        }
+      },
+      {
+        "id": "lock-seed-06",
+        "name": "Wallpaper Hero Minimal",
+        "layout": "lock_hero",
+        "accent": "#FFFFFF",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather",
+          "battery"
+        ],
+        "params": {
+          "wallpaper": "minimal"
+        }
+      }
+    ],
+    "fingerprints": [
+      {
+        "id": "fp-seed-01",
+        "name": "Real Fingerprint",
+        "style": "real",
+        "params": {}
+      },
+      {
+        "id": "fp-seed-02",
+        "name": "Real Scan",
+        "style": "real_scan",
+        "params": {
+          "scan": true
+        }
+      },
+      {
+        "id": "fp-seed-03",
+        "name": "Circle Print",
+        "style": "circle_print",
+        "params": {}
+      },
+      {
+        "id": "fp-seed-04",
+        "name": "Circle Pulse",
+        "style": "circle_pulse",
+        "params": {
+          "rings": 3
+        }
+      },
+      {
+        "id": "fp-seed-05",
+        "name": "Plain Circle",
+        "style": "plain_circle",
+        "params": {}
+      },
+      {
+        "id": "fp-seed-06",
+        "name": "Plain Ripple",
+        "style": "plain_ripple",
+        "params": {
+          "rings": 2
+        }
+      },
+      {
+        "id": "fp-seed-07",
+        "name": "Fluid Fingerprint",
+        "style": "fluid_fingerprint",
+        "params": {
+          "glow": true
+        }
+      },
+      {
+        "id": "fp-seed-08",
+        "name": "Fluid Sphere",
+        "style": "fluid_sphere",
+        "params": {
+          "glow": true
+        }
+      },
+      {
+        "id": "fp-seed-09",
+        "name": "Fluid Halo",
+        "style": "fluid_halo",
+        "params": {
+          "glow": true
+        }
+      }
+    ],
+    "wallpapers": [
+      {
+        "id": "wall-seed-01",
+        "name": "Sunset Depth",
+        "kind": "sunset",
+        "colors": [
+          "#FFAA3C",
+          "#FF5A8C"
+        ],
+        "depth": true,
+        "params": {
+          "subject": "person"
+        }
+      },
+      {
+        "id": "wall-seed-02",
+        "name": "Night Depth",
+        "kind": "night",
+        "colors": [
+          "#0A1030",
+          "#1B1440"
+        ],
+        "depth": true,
+        "params": {
+          "subject": "person",
+          "stars": true
+        }
+      },
+      {
+        "id": "wall-seed-03",
+        "name": "Ocean Glass",
+        "kind": "ocean",
+        "colors": [
+          "#0078A0",
+          "#00285A"
+        ],
+        "depth": false,
+        "params": {}
+      },
+      {
+        "id": "wall-seed-04",
+        "name": "Forest Calm",
+        "kind": "forest",
+        "colors": [
+          "#0A3C23",
+          "#04140C"
+        ],
+        "depth": false,
+        "params": {}
+      },
+      {
+        "id": "wall-seed-05",
+        "name": "Abstract Bloom",
+        "kind": "abstract",
+        "colors": [
+          "#A855F7",
+          "#0A84FF",
+          "#FF5A8C"
+        ],
+        "depth": false,
+        "params": {}
+      },
+      {
+        "id": "wall-seed-06",
+        "name": "Minimal Dark",
+        "kind": "minimal",
+        "colors": [
+          "#0C0C10",
+          "#1E1E28"
+        ],
+        "depth": false,
+        "params": {}
+      }
+    ]
+  }
 }
