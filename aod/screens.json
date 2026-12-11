@@ -1,6 +1,6 @@
 {
-  "version": 100,
-  "updated": "2026-12-11T17:59:16+06:00",
+  "version": 101,
+  "updated": "2026-12-11T18:04:07+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -2054,6 +2054,26 @@
       "params": {
         "glow": true
       }
+    },
+    {
+      "id": "screen-20261211-99",
+      "name": "Candy Fade 5",
+      "layout": "digital_gradient",
+      "accent": "#5AC8FA",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "battery",
+        "dots"
+      ],
+      "params": {
+        "gradient": [
+          "#5AC8FA",
+          "#0A84FF",
+          "#A855F7"
+        ]
+      }
     }
   ],
   "sections": {
@@ -2580,6 +2600,15 @@
           "duration_ms": 400
         },
         "id": "anim-20261211-11"
+      },
+      {
+        "name": "Sweeping Second 17",
+        "kind": "sweep",
+        "target": "second_hand",
+        "params": {
+          "period_ms": 1000
+        },
+        "id": "anim-20261211-12"
       }
     ],
     "effects": [
