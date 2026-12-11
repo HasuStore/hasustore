@@ -1,6 +1,6 @@
 {
-  "version": 60,
-  "updated": "2026-12-11T14:34:39+06:00",
+  "version": 61,
+  "updated": "2026-12-11T14:41:21+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1411,6 +1411,23 @@
           "steps"
         ]
       }
+    },
+    {
+      "id": "screen-20261211-59",
+      "name": "Trail Dial",
+      "layout": "analog_steps",
+      "accent": "#5AC8FA",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "steps",
+        "battery",
+        "dots"
+      ],
+      "params": {
+        "ring": "battery"
+      }
     }
   ],
   "sections": {
@@ -1781,6 +1798,15 @@
           "rings": 3
         },
         "id": "anim-20261211-06"
+      },
+      {
+        "name": "Scan Beam 12",
+        "kind": "scan",
+        "target": "fingerprint",
+        "params": {
+          "speed": "slow"
+        },
+        "id": "anim-20261211-07"
       }
     ],
     "effects": [
