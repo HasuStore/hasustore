@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "updated": "2026-12-11T12:21:29+06:00",
+  "version": 37,
+  "updated": "2026-12-11T12:24:05+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1032,6 +1032,21 @@
         "sunrise_sunset"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261211-35",
+      "name": "Weekday",
+      "layout": "day_hero",
+      "accent": "#F5A623",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "day_name",
+        "date",
+        "weather",
+        "battery"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -1308,6 +1323,15 @@
           "duration_ms": 400
         },
         "id": "anim-20261211-03"
+      },
+      {
+        "name": "Sweeping Second 9",
+        "kind": "sweep",
+        "target": "second_hand",
+        "params": {
+          "period_ms": 1000
+        },
+        "id": "anim-20261211-04"
       }
     ],
     "effects": [
