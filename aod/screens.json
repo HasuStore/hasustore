@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated": "2026-12-11T11:30:35+06:00",
+  "version": 28,
+  "updated": "2026-12-11T11:34:05+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -879,6 +879,25 @@
         "battery"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261211-26",
+      "name": "Globe Time",
+      "layout": "world_clock",
+      "accent": "#FF5A8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "world_times"
+      ],
+      "params": {
+        "cities": [
+          "Dubai",
+          "London",
+          "Sydney"
+        ]
+      }
     }
   ],
   "sections": {
@@ -1044,6 +1063,23 @@
         ],
         "params": {},
         "id": "clock-20261211-02"
+      },
+      {
+        "name": "Aurora Digital 7",
+        "layout": "digital_glow",
+        "accent": "#0A84FF",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather",
+          "battery",
+          "dots"
+        ],
+        "params": {
+          "glow": true
+        },
+        "id": "clock-20261211-03"
       }
     ],
     "animations": [
