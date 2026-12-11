@@ -1,6 +1,6 @@
 {
-  "version": 43,
-  "updated": "2026-12-11T13:09:03+06:00",
+  "version": 44,
+  "updated": "2026-12-11T13:13:58+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1148,6 +1148,20 @@
       "params": {
         "variant": "mono"
       }
+    },
+    {
+      "id": "screen-20261211-42",
+      "name": "LED Wall",
+      "layout": "dot_matrix",
+      "accent": "#78C8FF",
+      "font": "mono",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "dots",
+        "weather"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -1357,6 +1371,25 @@
         ],
         "params": {},
         "id": "clock-20261211-04"
+      },
+      {
+        "name": "Ring Steps 9",
+        "layout": "analog_rings",
+        "accent": "#F5A623",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ]
+        },
+        "id": "clock-20261211-05"
       }
     ],
     "animations": [
