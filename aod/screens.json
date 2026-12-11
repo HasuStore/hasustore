@@ -1,6 +1,6 @@
 {
-  "version": 211,
-  "updated": "2026-12-12T03:39:05+06:00",
+  "version": 212,
+  "updated": "2026-12-12T03:44:03+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -3804,6 +3804,22 @@
       "params": {
         "ring": "steps"
       }
+    },
+    {
+      "id": "screen-20261212-46",
+      "name": "Full Charge 8",
+      "layout": "battery_hero",
+      "accent": "#F5A623",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "battery_ring",
+        "dots"
+      ],
+      "params": {
+        "ring": "battery"
+      }
     }
   ],
   "sections": {
@@ -4409,6 +4425,25 @@
         ],
         "params": {},
         "id": "clock-20261212-03"
+      },
+      {
+        "name": "Ring Steps 27",
+        "layout": "analog_rings",
+        "accent": "#F5A623",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ]
+        },
+        "id": "clock-20261212-04"
       }
     ],
     "animations": [
