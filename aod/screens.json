@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updated": "2026-12-11T09:07:10+06:00",
+  "version": 8,
+  "updated": "2026-12-11T09:14:27+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -577,6 +577,20 @@
         "dots"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261211-06",
+      "name": "Ground Time",
+      "layout": "digital_bottom",
+      "accent": "#FF5A8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "dots",
+        "battery"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -754,6 +768,15 @@
         "params": {
           "stiffness": "medium"
         }
+      },
+      {
+        "name": "Ripple Touch",
+        "kind": "ripple",
+        "target": "fingerprint",
+        "params": {
+          "rings": 2
+        },
+        "id": "anim-20261211-01"
       }
     ],
     "effects": [
