@@ -1,6 +1,6 @@
 {
-  "version": 91,
-  "updated": "2026-12-11T17:14:09+06:00",
+  "version": 92,
+  "updated": "2026-12-11T17:19:18+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -1905,6 +1905,22 @@
       "params": {
         "ring": "steps"
       }
+    },
+    {
+      "id": "screen-20261211-90",
+      "name": "Power Ring",
+      "layout": "battery_hero",
+      "accent": "#F5A623",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "battery_ring"
+      ],
+      "params": {
+        "ring": "battery"
+      }
     }
   ],
   "sections": {
@@ -2246,6 +2262,25 @@
         ],
         "params": {},
         "id": "clock-20261211-10"
+      },
+      {
+        "name": "Ring Steps 15",
+        "layout": "analog_rings",
+        "accent": "#F5A623",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ]
+        },
+        "id": "clock-20261211-11"
       }
     ],
     "animations": [
