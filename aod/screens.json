@@ -1,6 +1,6 @@
 {
-  "version": 378,
-  "updated": "2026-12-12T18:46:10+06:00",
+  "version": 379,
+  "updated": "2026-12-12T18:53:20+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -6463,6 +6463,20 @@
         "battery"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261212-213",
+      "name": "Lunar 14",
+      "layout": "moon_phase",
+      "accent": "#78C8FF",
+      "font": "serif",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "moon"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -8146,6 +8160,24 @@
         "params": {
           "radius": 24,
           "opacity": 0.9
+        }
+      },
+      {
+        "id": "font-20261212-91",
+        "name": "Mono Terminal 117",
+        "family": "mono",
+        "weight": 400,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#34C77B",
+        "color2": "#50FF8C",
+        "shape": "outline_circle",
+        "font": "bold",
+        "glyph": "f034",
+        "style": "minimal",
+        "params": {
+          "radius": 28,
+          "opacity": 0.95
         }
       }
     ],
@@ -10530,6 +10562,29 @@
         "shape": "outline_circle",
         "glyph": "f254",
         "style": "soft"
+      },
+      {
+        "id": "clock-20261212-91",
+        "name": "Moon Night 114",
+        "layout": "moon_phase",
+        "accent": "#FF5A8C",
+        "font": "serif",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "moon",
+          "battery"
+        ],
+        "params": {
+          "radius": 32,
+          "opacity": 1.0
+        },
+        "category": "clock",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "glass_disc",
+        "glyph": "f2f2",
+        "style": "gradient"
       }
     ],
     "animations": [
@@ -12278,6 +12333,24 @@
         "font": "condensed",
         "glyph": "f008",
         "style": "soft"
+      },
+      {
+        "id": "anim-20261212-91",
+        "name": "Scan Beam 116",
+        "kind": "scan",
+        "target": "fingerprint",
+        "params": {
+          "speed": "slow",
+          "radius": 24,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "blob",
+        "font": "elegant",
+        "glyph": "f04b",
+        "style": "gradient"
       }
     ],
     "effects": [
@@ -13995,6 +14068,22 @@
         "font": "serif",
         "glyph": "f185",
         "style": "glass"
+      },
+      {
+        "id": "effect-20261212-91",
+        "name": "Soft Shadow 117",
+        "kind": "shadow",
+        "params": {
+          "radius": 16,
+          "opacity": 0.85
+        },
+        "category": "effect",
+        "color": "#A855F7",
+        "color2": "#5AC8FA",
+        "shape": "circle",
+        "font": "mono",
+        "glyph": "f0d0",
+        "style": "neon"
       }
     ],
     "designs": [
@@ -16403,6 +16492,29 @@
         "shape": "rounded_rect",
         "glyph": "f03e",
         "style": "glass"
+      },
+      {
+        "id": "lock-20261212-92",
+        "name": "Bottom Clock Forest 118",
+        "layout": "lock_bottom_clock",
+        "accent": "#FF6B35",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather"
+        ],
+        "params": {
+          "wallpaper": "forest",
+          "radius": 28,
+          "opacity": 0.85
+        },
+        "category": "lock_template",
+        "color": "#FF6B35",
+        "color2": "#FF5A8C",
+        "shape": "arc",
+        "glyph": "f023",
+        "style": "neon"
       }
     ],
     "fingerprints": [
@@ -17969,6 +18081,22 @@
         "shape": "blob",
         "font": "bold",
         "glyph": "f023"
+      },
+      {
+        "id": "fp-20261212-91",
+        "name": "Liquid Glass 124",
+        "style": "liquid",
+        "params": {
+          "glow": true,
+          "radius": 28,
+          "opacity": 0.95
+        },
+        "category": "fingerprint",
+        "color": "#34C77B",
+        "color2": "#50FF8C",
+        "shape": "outline_circle",
+        "font": "regular",
+        "glyph": "f3ed"
       }
     ],
     "wallpapers": [
@@ -20116,6 +20244,27 @@
         "font": "regular",
         "glyph": "f53f",
         "style": "transparent"
+      },
+      {
+        "id": "wall-20261212-91",
+        "name": "Ocean Glass 117",
+        "kind": "ocean",
+        "colors": [
+          "#2EC4B6",
+          "#34C77B"
+        ],
+        "depth": false,
+        "params": {
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "wallpaper",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "rounded_rect",
+        "font": "light",
+        "glyph": "f186",
+        "style": "glass"
       }
     ],
     "face_unlock": [
@@ -21959,6 +22108,26 @@
           "radius": 32,
           "opacity": 0.9
         }
+      },
+      {
+        "id": "face-20261212-91",
+        "name": "Circled Tick 109",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "none",
+        "tick_style": "circled",
+        "tick_color": "#34C77B",
+        "category": "face",
+        "color": "#34C77B",
+        "color2": "#50FF8C",
+        "shape": "diamond",
+        "font": "bold",
+        "glyph": "f11a",
+        "style": "soft",
+        "params": {
+          "radius": 12,
+          "opacity": 0.95
+        }
       }
     ],
     "symbols": [
@@ -23217,6 +23386,21 @@
         "params": {
           "radius": 16,
           "opacity": 0.9
+        }
+      },
+      {
+        "id": "symbol-20261212-91",
+        "name": "Fire symbol 92",
+        "glyph": "f06d",
+        "color": "#34C77B",
+        "category": "symbol",
+        "color2": "#50FF8C",
+        "shape": "pill",
+        "font": "regular",
+        "style": "transparent",
+        "params": {
+          "radius": 20,
+          "opacity": 0.95
         }
       }
     ],
@@ -24750,6 +24934,24 @@
         "font": "mono",
         "glyph": "f001",
         "style": "gradient"
+      },
+      {
+        "id": "live-20261212-91",
+        "name": "Butterflies fast 92",
+        "kind": "butterflies",
+        "params": {
+          "speed": 1.4,
+          "tint": "#A855F7",
+          "radius": 28,
+          "opacity": 0.85
+        },
+        "category": "animation",
+        "color": "#A855F7",
+        "color2": "#5AC8FA",
+        "shape": "arc",
+        "font": "rounded",
+        "glyph": "f004",
+        "style": "minimal"
       }
     ],
     "widgets": [
@@ -26100,6 +26302,22 @@
         "shape": "pill",
         "font": "light",
         "glyph": "f247"
+      },
+      {
+        "id": "widget-20261212-91",
+        "name": "Weather transparent 92",
+        "kind": "weather",
+        "style": "transparent",
+        "params": {
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "widget",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "rounded_rect",
+        "font": "serif",
+        "glyph": "f009"
       }
     ],
     "buttons": [
@@ -27383,6 +27601,21 @@
         "font": "bold",
         "glyph": "f058",
         "style": "outline"
+      },
+      {
+        "id": "button-20261212-91",
+        "name": "Green round button 92",
+        "color": "#50F0B4",
+        "params": {
+          "radius": 999,
+          "opacity": 0.95
+        },
+        "category": "button",
+        "color2": "#2EC4B6",
+        "shape": "outline_circle",
+        "font": "regular",
+        "glyph": "f111",
+        "style": "soft"
       }
     ],
     "dates": [
@@ -28886,6 +29119,25 @@
         "shape": "circle",
         "font": "light",
         "glyph": "f073"
+      },
+      {
+        "id": "date-20261212-80",
+        "name": "Outline Date 80",
+        "style": "outline",
+        "params": {
+          "format": "EEE, d MMM",
+          "show_weekday": true,
+          "show_year": false,
+          "align": "center",
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "date",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "squircle",
+        "font": "serif",
+        "glyph": "f133"
       }
     ],
     "batteries": [
@@ -30310,6 +30562,24 @@
         "shape": "circle",
         "font": "light",
         "glyph": "f240"
+      },
+      {
+        "id": "battery-20261212-80",
+        "name": "Outline Battery 80",
+        "style": "outline",
+        "params": {
+          "show_percent": true,
+          "ring_width": 2,
+          "show_bolt": false,
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "battery",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "squircle",
+        "font": "serif",
+        "glyph": "f241"
       }
     ],
     "backgrounds": [
@@ -31734,6 +32004,24 @@
         "shape": "circle",
         "font": "light",
         "glyph": "f03e"
+      },
+      {
+        "id": "background-20261212-80",
+        "name": "Sunset Wash 80",
+        "style": "sunset",
+        "params": {
+          "angle": 270,
+          "stars": false,
+          "blur": 20,
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "background",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "squircle",
+        "font": "serif",
+        "glyph": "f53f"
       }
     ]
   }
