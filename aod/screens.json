@@ -1,6 +1,6 @@
 {
-  "version": 723,
-  "updated": "2026-12-14T03:57:24+06:00",
+  "version": 724,
+  "updated": "2026-12-14T04:03:56+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -11933,6 +11933,30 @@
       "params": {
         "calendar": true
       }
+    },
+    {
+      "id": "screen-20261214-45",
+      "name": "Tile Board 25",
+      "layout": "complication_grid",
+      "accent": "#78C8FF",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "steps",
+        "battery",
+        "alarm",
+        "dots"
+      ],
+      "params": {
+        "tiles": [
+          "weather",
+          "steps",
+          "battery",
+          "alarm"
+        ]
+      }
     }
   ],
   "sections": {
@@ -19826,6 +19850,24 @@
         "params": {
           "radius": 16,
           "opacity": 0.9
+        }
+      },
+      {
+        "id": "font-20261214-45",
+        "name": "Rounded Soft 462",
+        "family": "rounded",
+        "weight": 400,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#FFD60A",
+        "color2": "#FFAA3C",
+        "shape": "pill",
+        "font": "elegant",
+        "glyph": "f034",
+        "style": "transparent",
+        "params": {
+          "radius": 20,
+          "opacity": 0.95
         }
       }
     ],
@@ -30374,6 +30416,33 @@
         "shape": "ring",
         "glyph": "f252",
         "style": "outline"
+      },
+      {
+        "id": "clock-20261214-45",
+        "name": "Ring Steps 459",
+        "layout": "analog_rings",
+        "accent": "#FFD60A",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ],
+          "radius": 12,
+          "opacity": 0.95
+        },
+        "category": "clock",
+        "color": "#FFD60A",
+        "color2": "#FFAA3C",
+        "shape": "diamond",
+        "glyph": "f254",
+        "style": "soft"
       }
     ],
     "animations": [
@@ -38332,6 +38401,24 @@
         "font": "rounded",
         "glyph": "f008",
         "style": "liquid"
+      },
+      {
+        "id": "anim-20261214-45",
+        "name": "Spring Bounce 461",
+        "kind": "spring",
+        "target": "all",
+        "params": {
+          "stiffness": "medium",
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "squircle",
+        "font": "condensed",
+        "glyph": "f04b",
+        "style": "clear"
       }
     ],
     "effects": [
@@ -46064,6 +46151,22 @@
         "font": "condensed",
         "glyph": "f005",
         "style": "outline"
+      },
+      {
+        "id": "effect-20261214-45",
+        "name": "Blur Backdrop 462",
+        "kind": "blur",
+        "params": {
+          "radius": 18,
+          "opacity": 0.95
+        },
+        "category": "effect",
+        "color": "#F040FB",
+        "color2": "#A855F7",
+        "shape": "outline_circle",
+        "font": "elegant",
+        "glyph": "f186",
+        "style": "soft"
       }
     ],
     "designs": [
@@ -56465,6 +56568,29 @@
         "shape": "blob",
         "glyph": "f3c1",
         "style": "bold"
+      },
+      {
+        "id": "lock-20261214-45",
+        "name": "Top Clock Sunset 463",
+        "layout": "lock_top_clock",
+        "accent": "#BE8CFF",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {
+          "wallpaper": "sunset",
+          "radius": 32,
+          "opacity": 1.0
+        },
+        "category": "lock_template",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "glass_disc",
+        "glyph": "f03e",
+        "style": "glass"
       }
     ],
     "fingerprints": [
@@ -63512,6 +63638,21 @@
         "shape": "arc",
         "font": "rounded",
         "glyph": "f577"
+      },
+      {
+        "id": "fp-20261214-45",
+        "name": "Real Scan 469",
+        "style": "real_scan",
+        "params": {
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "fingerprint",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "ring",
+        "font": "condensed",
+        "glyph": "f023"
       }
     ],
     "wallpapers": [
@@ -73075,6 +73216,27 @@
         "font": "mono",
         "glyph": "f03e",
         "style": "minimal"
+      },
+      {
+        "id": "wall-20261214-45",
+        "name": "Minimal Dark 462",
+        "kind": "minimal",
+        "colors": [
+          "#5AC8FA",
+          "#A855F7"
+        ],
+        "depth": false,
+        "params": {
+          "radius": 24,
+          "opacity": 0.9
+        },
+        "category": "wallpaper",
+        "color": "#5AC8FA",
+        "color2": "#A855F7",
+        "shape": "blob",
+        "font": "rounded",
+        "glyph": "f1fc",
+        "style": "bold"
       }
     ],
     "face_unlock": [
@@ -81818,6 +81980,26 @@
           "radius": 12,
           "opacity": 0.85
         }
+      },
+      {
+        "id": "face-20261214-45",
+        "name": "Scan Face 454",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "scan",
+        "tick_style": "normal",
+        "tick_color": "#F5A623",
+        "category": "face",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "squircle",
+        "font": "rounded",
+        "glyph": "f007",
+        "style": "gradient",
+        "params": {
+          "radius": 16,
+          "opacity": 0.9
+        }
       }
     ],
     "symbols": [
@@ -88251,6 +88433,21 @@
         "params": {
           "radius": 24,
           "opacity": 1.0
+        }
+      },
+      {
+        "id": "symbol-20261214-45",
+        "name": "Bolt symbol 437",
+        "glyph": "f0e7",
+        "color": "#FF6B35",
+        "category": "symbol",
+        "color2": "#FF5A8C",
+        "shape": "arc",
+        "font": "mono",
+        "style": "neon",
+        "params": {
+          "radius": 28,
+          "opacity": 0.85
         }
       }
     ],
@@ -95994,6 +96191,24 @@
         "font": "regular",
         "glyph": "f005",
         "style": "neon"
+      },
+      {
+        "id": "live-20261214-45",
+        "name": "Planet orbit 437",
+        "kind": "planet",
+        "params": {
+          "speed": 1.1,
+          "tint": "#30D158",
+          "radius": 32,
+          "opacity": 1.0
+        },
+        "category": "animation",
+        "color": "#30D158",
+        "color2": "#FFD60A",
+        "shape": "glass_disc",
+        "font": "light",
+        "glyph": "f001",
+        "style": "outline"
       }
     ],
     "widgets": [
@@ -102864,6 +103079,22 @@
         "shape": "diamond",
         "font": "regular",
         "glyph": "f247"
+      },
+      {
+        "id": "widget-20261214-45",
+        "name": "Steps Clear Glass 437",
+        "kind": "steps",
+        "style": "clear",
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "widget",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f009"
       }
     ],
     "buttons": [
@@ -109322,6 +109553,21 @@
         "font": "serif",
         "glyph": "f192",
         "style": "clear"
+      },
+      {
+        "id": "button-20261214-45",
+        "name": "Orange squircle button 437",
+        "color": "#FFAA50",
+        "params": {
+          "radius": 18,
+          "opacity": 0.85
+        },
+        "category": "button",
+        "color2": "#FFD60A",
+        "shape": "arc",
+        "font": "mono",
+        "glyph": "f055",
+        "style": "transparent"
       }
     ],
     "dates": [
@@ -117380,6 +117626,25 @@
         "shape": "pill",
         "font": "rounded",
         "glyph": "f783"
+      },
+      {
+        "id": "date-20261214-45",
+        "name": "Mono Grid 425",
+        "style": "mono_grid",
+        "params": {
+          "format": "yyyy-MM-dd EEE",
+          "show_weekday": true,
+          "show_year": true,
+          "align": "center",
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "date",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "condensed",
+        "glyph": "f274"
       }
     ],
     "batteries": [
@@ -125014,6 +125279,24 @@
         "shape": "pill",
         "font": "rounded",
         "glyph": "f242"
+      },
+      {
+        "id": "battery-20261214-45",
+        "name": "Battery Arc 425",
+        "style": "arc",
+        "params": {
+          "show_percent": true,
+          "ring_width": 8,
+          "show_bolt": false,
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "battery",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "condensed",
+        "glyph": "f0e7"
       }
     ],
     "backgrounds": [
@@ -132648,6 +132931,24 @@
         "shape": "pill",
         "font": "rounded",
         "glyph": "f1fc"
+      },
+      {
+        "id": "background-20261214-45",
+        "name": "Glass Blobs 425",
+        "style": "blobs",
+        "params": {
+          "angle": 180,
+          "stars": false,
+          "blur": 28,
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "background",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "condensed",
+        "glyph": "f0c2"
       }
     ]
   }
