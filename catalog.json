@@ -1842,48 +1842,23 @@
    "module": true
   },
   {
-   "pkg": "hasu.os.phone",
-   "name": "Phone",
-   "tag": "Phone screen module",
-   "desc": "LSPosed module that gives Samsung Phone a full glass phone design — Favourites, Recents, Contacts, Keypad, Voicemail and the call screen, every call still handled by Samsung itself.",
-   "code": 4,
-   "versionName": "1.03",
-   "size": 115561,
-   "url": "https://raw.githubusercontent.com/HasuStore/hasustore/main/apk/hasu.os.phone.apk",
-   "changes": "Real fixes found by a deep audit: settings switches now truly save (the root write was failing silently), English is the default again, the call screen answers with clear Decline/Answer buttons and a proper message icon, mute and speaker show their real state, the call timer no longer dies after using the escape button, search no longer leaks between tabs, the last tab is remembered, contacts can be added with +, the alphabet index only shows real letters, deleting a recent call asks first, contact info can copy and share the number, voicemail can be called, and settings gained Appearance (System/Light/Dark), Software Update and Send diagnostic.",
-   "ts": 1797269472,
-   "etag": "7b46a55831f7eb4f7b7d6b294953565bfac623be5163b27cde8bd807f98d2a45",
-   "icon": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/icons/hasu.os.phone.png",
+   "pkg": "hasu.os.module",
+   "name": "HOs Module",
+   "tag": "One module for every app",
+   "desc": "One LSPosed module app for everything — Phone and Emoji live inside it as sections, each with its own switch. The glass UI sits over the real app and never takes you to another app. More apps will be added inside this one module.",
+   "code": 1,
+   "versionName": "1.00",
+   "size": 119657,
+   "url": "https://raw.githubusercontent.com/HasuStore/hasustore/main/apk/hasu.os.module.apk",
+   "changes": "HOs Module 1.00 — one module app instead of many. Phone (glass phone over Samsung Phone, all 1.03 fixes) and Emoji (system emoji in every app) are inside as sections with their own switches, plus Software Update with auto download and install, Permissions, Guide, About and Send diagnostic. Tonight's separate clone modules are removed; the rest will be rebuilt inside this one. After installing, enable HOs Module in LSPosed, tick its scope, and disable the old Phone and Emoji modules so nothing injects twice.",
+   "ts": 1797271807,
+   "etag": "cd6881bc2539214bfe05578e31fa12da51ff6f408f060a71abdde02d40d4e6b8",
+   "icon": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/icons/hasu.os.module.png",
    "screenshots": [
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.phone-1.png",
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.phone-2.png",
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.phone-3.png"
+    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.module-1.png"
    ],
-   "video": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/videos/hasu.os.phone.mp4",
-   "versionCode": 4,
-   "cat": "Modules",
-   "module": true
-  },
-  {
-   "pkg": "hasu.os.emoji",
-   "name": "Emoji",
-   "tag": "Emoji module for all apps",
-   "desc": "LSPosed module that makes every app show emoji in your phone system emoji style — Facebook, Messenger, Instagram, WhatsApp, Telegram, TikTok and more, reactions included. One module for all apps; tick them in LSPosed scope.",
-   "code": 12,
-   "versionName": "1.11",
-   "size": 86874,
-   "url": "https://raw.githubusercontent.com/HasuStore/hasustore/main/apk/hasu.os.emoji.apk",
-   "changes": "Emoji 1.11 — final self-audit: the Use system emoji switch choice is now saved the instant you tap it (before the root write even starts) and is re-applied to the module on boot as well as every time Emoji opens, so it cannot flip back; the Permissions card no longer repeats its section title, the preview row drops the like emoji, and the update button keeps its Checking/Downloading state when you leave and return mid-update. Page order stays Preview, Status, Software Update, Guide, Permissions, Diagnostic, About.",
-   "ts": 1797268219,
-   "etag": "6f513cf4adfb4e4b3a589663fd1895ea8a1768b38d6ebfad1b8e9f2e7e1a1715",
-   "icon": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/icons/hasu.os.emoji.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.emoji-1.png",
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.emoji-2.png",
-    "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/screenshots/hasu.os.emoji-3.png"
-   ],
-   "video": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/videos/hasu.os.emoji.mp4",
-   "versionCode": 12,
+   "video": "https://raw.githubusercontent.com/HasuStore/hasustore/main/store/videos/hasu.os.module.mp4",
+   "versionCode": 1,
    "cat": "Modules",
    "module": true
   }
