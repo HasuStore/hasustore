@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797272308,
+ "updatedAt": 1797272656,
  "modules": [
   {
    "id": "kernelsu",
@@ -25020,6 +25020,117 @@
    "requirements": "LSPosed, ColorOS 16 / Android 16",
    "social": {
     "github": "https://github.com/AYwlilwYA/What-Color-OS",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "statusbar-force-close",
+   "name": "StatusBarForceClose",
+   "shortName": "StatusBarForceClose",
+   "category": "Status Bar / Gestures",
+   "type": "LSPosed",
+   "purpose_bn": "Status bar-এ double tap করে সামনের app force close করা",
+   "purpose_en": "Force-close the foreground app by double-tapping the status bar",
+   "desc_bn": "LSPosed module যা status bar-এ double tap করলেই বর্তমান app-টা force close করে দেয় — আটকে যাওয়া বা ঝামেলা করা app দ্রুত বন্ধ করতে কাজে লাগে, Settings-এ গিয়ে Force stop খুঁজতে হয় না।",
+   "desc_en": "An LSPosed module that force-closes the current app when you double-tap the status bar — handy for quickly killing a stuck or misbehaving app without digging into Settings for Force stop.",
+   "tutorial_bn": [
+    "Download Link থেকে StatusBarForceClose-0.3.0.apk download করে install করো।",
+    "LSPosed/Vector manager-এ module-টা enable করো।",
+    "Scope-এ System UI (module যা চায়) select করো।",
+    "SystemUI force-stop করো অথবা ফোন reboot করো।",
+    "কোনো app খুলে status bar-এ double tap করে দেখো app বন্ধ হয় কি না; ভুল করে লেগে গেলে module disable করে দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install StatusBarForceClose-0.3.0.apk from the Download Link.",
+    "Enable the module in LSPosed/Vector manager.",
+    "Select System UI (as the module requests) in its scope.",
+    "Force-stop SystemUI or reboot the phone.",
+    "Open an app and double-tap the status bar to check it closes; disable the module if you trigger it by accident."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.wayne.statusbarforceclose",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.wayne.statusbarforceclose/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wayne",
+   "requirements": "LSPosed / Vector, SystemUI scope",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.wayne.statusbarforceclose",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "fakesim-statusbar",
+   "name": "FakeSIM",
+   "shortName": "FakeSIM",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "আসল service ছাড়াই status bar-এ SIM/network icon দেখানো",
+   "purpose_en": "Show SIM/network icons in the status bar without real service",
+   "desc_bn": "LSPosed module যা আসল mobile service না থাকলেও status bar-এ SIM/network icon দেখায় — Wi-Fi-only বা SIM ছাড়া ফোনে status bar-এর খালি জায়গা ভরতে, কিংবা screenshot-এ স্বাভাবিক network icon রাখতে কাজে লাগে। Android 15+ এর জন্য আলাদা build আছে, তোমার version অনুযায়ী ঠিকটা নাও।",
+   "desc_en": "An LSPosed module that shows SIM/network icons in the status bar even without real mobile service — useful on Wi-Fi-only or SIM-less phones to fill the empty status-bar space, or to keep normal network icons in screenshots. A separate Android 15+ build is offered; pick the one matching your version.",
+   "tutorial_bn": [
+    "Download Link থেকে তোমার Android অনুযায়ী FakeSIM 2.0 APK (Android 15+ হলে android.15+ build) download করে install করো।",
+    "LSPosed/Vector manager-এ module-টা enable করো।",
+    "Scope-এ System UI (module যা চায়) select করো।",
+    "SystemUI force-stop করো অথবা ফোন reboot করো।",
+    "Status bar-এ SIM icon দেখাচ্ছে কি না দেখো; আসল SIM থাকলে দ্বৈত icon এলে module disable করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the FakeSIM 2.0 APK for your Android version (the android.15+ build on Android 15+) from the Download Link.",
+    "Enable the module in LSPosed/Vector manager.",
+    "Select System UI (as the module requests) in its scope.",
+    "Force-stop SystemUI or reboot the phone.",
+    "Check the SIM icon appears in the status bar; disable the module if you get duplicate icons with a real SIM."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.statusbarmod.hook",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.statusbarmod.hook/releases",
+   "downloadLabel": "Download Link",
+   "developer": "statusbarmod",
+   "requirements": "LSPosed / Vector, SystemUI scope",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.statusbarmod.hook",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "bootanimation-tree-ab",
+   "name": "Bootanimation Tree (A/B)",
+   "shortName": "Bootanimation Tree (A/B)",
+   "category": "Boot Animation",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "A/B device-এ নিজের পছন্দের boot animation বসানো",
+   "purpose_en": "Install your own boot animation on A/B devices",
+   "desc_bn": "Magisk/KernelSU boot animation module-এর zip — ভেতরে system/media/bootanimation.zip-এ নিজের custom boot animation বসিয়ে flash করলেই ফোন চালু হওয়ার সময় সেটাই দেখাবে। Tree design-এর নমুনা animation দেওয়া আছে, চাইলে নিজেরটা দিয়ে বদলে নেওয়া যায়। Flash-এর আগে অবশ্যই backup রাখো।",
+   "desc_en": "A Magisk/KernelSU boot-animation module zip — put your own custom animation at system/media/bootanimation.zip inside it and flash, and the phone shows it at boot. A tree-design sample animation is included and can be replaced with your own. Always keep a backup before flashing.",
+   "tutorial_bn": [
+    "Download Link থেকে boot.animation.tree.for.all.devices.zip download করো।",
+    "চাইলে zip-এর ভেতরে system/media/bootanimation.zip নিজের animation দিয়ে বদলে নাও।",
+    "Magisk/KernelSU manager-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো — নতুন boot animation দেখাবে।",
+    "সমস্যা হলে module disable/remove করে আবার reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download boot.animation.tree.for.all.devices.zip from the Download Link.",
+    "Optionally replace system/media/bootanimation.zip inside the zip with your own animation.",
+    "Install the zip from the Modules tab of Magisk/KernelSU manager.",
+    "Reboot the phone — the new boot animation will show.",
+    "Disable/remove the module and reboot again if anything goes wrong."
+   ],
+   "image": "https://opengraph.githubassets.com/1/whitedevil0420/Bootanimation_tree-for-A-B-devices",
+   "downloadUrl": "https://github.com/whitedevil0420/Bootanimation_tree-for-A-B-devices/releases",
+   "downloadLabel": "Download Link",
+   "developer": "whitedevil0420",
+   "requirements": "Magisk / KernelSU / APatch, A/B device",
+   "social": {
+    "github": "https://github.com/whitedevil0420/Bootanimation_tree-for-A-B-devices",
     "telegram": "",
     "website": "",
     "x": "",
