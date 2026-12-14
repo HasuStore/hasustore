@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797246416,
+ "updatedAt": 1797246595,
  "modules": [
   {
    "id": "kernelsu",
@@ -16435,6 +16435,111 @@
     "Enable the module in Vector/LSPosed Manager and select System Framework (android/system) in its scope.",
     "Reboot the phone (or soft reboot) so the hook loads into system_server.",
     "Open the companion app, check it shows the hook active, then try the gestures on its test pad."
+   ]
+  },
+  {
+   "id": "homeup-next",
+   "name": "HomeUp Next",
+   "shortName": "HomeUp Next",
+   "category": "One UI",
+   "type": "Vector",
+   "purpose_bn": "Samsung One UI home screen-এ unlock/app-open animation, page effect ও task changer style",
+   "purpose_en": "Unlock and app-open animations, page effects and task changer styles for the Samsung One UI home screen",
+   "desc_bn": "Samsung One UI home screen-এর জন্য developer-এর সব home module একসঙ্গে এক Xposed app-এ — একটাই Vector entry ও একটাই settings app। Unlock-এ iPhone-ধাঁচে icon উড়ে আসা, app খোলার সময় চারপাশের icon সরে গিয়ে wallpaper blur হওয়া, page swipe-এ Cylinder-এর 62টি Lua effect (cube, stairs, spin, wave ইত্যাদি), ফোন ঝাঁকালে icon খুলে পড়ে gravity-তে নড়াচড়া করা (Gravitation), আর recent apps-এর জন্য 12টি বাড়তি task changer style। প্রতিটা feature-এর নিজস্ব settings screen, live preview ও on/off switch আছে। Galaxy S26 Ultra / One UI 9.5-এর জন্য তৈরি, Vector (LSPosed-এর উত্তরসূরি) লাগে — অন্য One UI version-এ চলবে কিনা নিশ্চিত নয়। Samsung বা Good Lock-এর Home Up-এর সঙ্গে সম্পর্কিত নয়।",
+   "desc_en": "All of the developer's One UI home screen modules in one Xposed app, with one Vector entry and one settings app. It brings iPhone-style icons flying in on unlock, icons around the tapped app flying outward with a blurred wallpaper as the app opens, Cylinder's 62 Lua page effects (cube, stairs, spin, wave and more) on home screen swipes, Gravitation (shake the phone and icons come loose and fall with tilt gravity), and twelve extra task changer styles for recent apps. Each feature has its own settings screen, live preview and on/off switch. Built for the Galaxy S26 Ultra on One UI 9.5 with Vector (the LSPosed successor), so other One UI versions are not guaranteed. Not affiliated with Samsung or Good Lock's Home Up.",
+   "image": "https://opengraph.githubassets.com/1/markvoronin354/oneui-homeup-next",
+   "downloadUrl": "https://github.com/markvoronin354/oneui-homeup-next/releases",
+   "downloadLabel": "Download Link",
+   "developer": "markvoronin354",
+   "requirements": "Root + Vector (LSPosed successor), Xposed API 82; built for Galaxy S26 Ultra, One UI 9.5",
+   "social": {
+    "github": "https://github.com/markvoronin354/oneui-homeup-next",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HomeUp-Next.apk download করে install করো। আগে আলাদা module (iOS Unlock Animation, App Open Animation, Cylinder ইত্যাদি) থাকলে সেগুলো uninstall করে নাও।",
+    "Vector/LSPosed Manager-এ HomeUp Next enable করে scope-এ One UI Home বেছে নাও।",
+    "ফোন reboot দাও, অথবা One UI Home force-stop করে আবার চালু করো।",
+    "HomeUp Next app খুলে প্রতিটা feature-এর switch চালু করে নিজের মতো style, speed ও effect সাজাও — live preview দেখে নিতে পারবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest HomeUp-Next.apk from the Download Link. If you used the separate modules (iOS Unlock Animation, App Open Animation, Cylinder and so on), uninstall those first.",
+    "Enable HomeUp Next in Vector/LSPosed Manager and select One UI Home in its scope.",
+    "Reboot the phone, or force-stop One UI Home and let it restart.",
+    "Open the HomeUp Next app, turn on each feature's switch and set your style, speed and effects — you can check the live preview first."
+   ]
+  },
+  {
+   "id": "sfmoji",
+   "name": "SFmoji",
+   "shortName": "SFmoji",
+   "category": "Fonts",
+   "type": "Magisk",
+   "purpose_bn": "Apple SF Pro ও SF Arabic font-সহ iOS emoji পুরো সিস্টেমে",
+   "purpose_en": "Apple SF Pro and SF Arabic fonts with iOS emoji across the whole system",
+   "desc_bn": "Apple-এর SF Pro ও SF Arabic font-এর ওপর ভিত্তি করে তৈরি Magisk module, সঙ্গে iOS 16.4-এর emoji — পুরো ফোনের লেখা iPhone-এর মতো দেখাবে, English ও Arabic দুটোতেই। Developer module-টি তাঁর নিজের Telegram channel থেকে দেন, GitHub-এ release নেই। Magisk/KernelSU/APatch যেকোনো root manager-এ flash করা যায়।",
+   "desc_en": "A Magisk module based on Apple's SF Pro and SF Arabic fonts with emoji from iOS 16.4, so text across the whole phone looks like an iPhone in both English and Arabic. The developer distributes it through his own Telegram channel; there is no GitHub release. It can be flashed in Magisk, KernelSU or APatch.",
+   "image": "https://opengraph.githubassets.com/1/IslamAlorabI/SFmoji",
+   "downloadUrl": "https://t.me/Shadow6by8",
+   "downloadLabel": "Download Link",
+   "developer": "IslamAlorabI",
+   "requirements": "Root (Magisk/KernelSU/APatch)",
+   "social": {
+    "github": "https://github.com/IslamAlorabI/SFmoji",
+    "telegram": "https://t.me/Shadow6by8",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link (developer-এর Telegram channel) থেকে সর্বশেষ SFmoji module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি বেছে flash করো।",
+    "ফোন reboot দাও।",
+    "Reboot-এর পর পুরো সিস্টেমে SF Pro font ও iOS emoji দেখতে পাবে। আগের font-এ ফিরতে module-টি disable/remove করে reboot দিলেই হবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest SFmoji module ZIP from the Download Link (the developer's Telegram channel).",
+    "In your root manager (Magisk/KernelSU/APatch), go to the Modules tab, choose Install from storage and flash the ZIP.",
+    "Reboot the phone.",
+    "After reboot the SF Pro font and iOS emoji apply system-wide. To go back, disable or remove the module and reboot."
+   ]
+  },
+  {
+   "id": "gsmoji",
+   "name": "GSmoji",
+   "shortName": "GSmoji",
+   "category": "Fonts",
+   "type": "Magisk",
+   "purpose_bn": "Google Sans ও SF Arabic font-সহ iOS emoji পুরো সিস্টেমে",
+   "purpose_en": "Google Sans and SF Arabic fonts with iOS emoji across the whole system",
+   "desc_bn": "Google Sans font ও Apple SF Arabic font-এর ওপর ভিত্তি করে তৈরি Magisk module, সঙ্গে iOS emoji (channel-এর নতুন update-এ iOS 17.4 emoji) — English লেখা Pixel-এর Google Sans-এ, Arabic লেখা SF Arabic-এ, আর emoji iPhone-এর মতো। Developer module-টি তাঁর নিজের Telegram channel থেকে দেন, GitHub-এ release নেই। Magisk/KernelSU/APatch যেকোনো root manager-এ flash করা যায়।",
+   "desc_en": "A Magisk module based on the Google Sans font and Apple's SF Arabic font with iOS emoji (the newer channel update includes iOS 17.4 emoji) — English text in Pixel-style Google Sans, Arabic in SF Arabic, and iPhone-style emoji. The developer distributes it through his own Telegram channel; there is no GitHub release. It can be flashed in Magisk, KernelSU or APatch.",
+   "image": "https://opengraph.githubassets.com/1/IslamAlorabI/GSmoji",
+   "downloadUrl": "https://t.me/Shadow6by8",
+   "downloadLabel": "Download Link",
+   "developer": "IslamAlorabI",
+   "requirements": "Root (Magisk/KernelSU/APatch)",
+   "social": {
+    "github": "https://github.com/IslamAlorabI/GSmoji",
+    "telegram": "https://t.me/Shadow6by8",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link (developer-এর Telegram channel) থেকে সর্বশেষ GSmoji module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি বেছে flash করো।",
+    "ফোন reboot দাও।",
+    "Reboot-এর পর পুরো সিস্টেমে Google Sans font ও iOS emoji দেখতে পাবে। আগের font-এ ফিরতে module-টি disable/remove করে reboot দিলেই হবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest GSmoji module ZIP from the Download Link (the developer's Telegram channel).",
+    "In your root manager (Magisk/KernelSU/APatch), go to the Modules tab, choose Install from storage and flash the ZIP.",
+    "Reboot the phone.",
+    "After reboot the Google Sans font and iOS emoji apply system-wide. To go back, disable or remove the module and reboot."
    ]
   }
  ]
