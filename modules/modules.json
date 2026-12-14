@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797223920,
+ "updatedAt": 1797224238,
  "modules": [
   {
    "id": "kernelsu",
@@ -4539,6 +4539,154 @@
     "Choose Install from storage, select the ZIP and let it finish installing.",
     "Reboot so the module becomes active.",
     "After reboot, confirm the gesture bar is hidden and back/home gestures still work."
+   ]
+  },
+  {
+   "id": "sound-tweaks",
+   "name": "Sound Tweaks",
+   "shortName": "Sound Tweaks",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "সিস্টেম সাউন্ড নিজের মতো বদলানো",
+   "purpose_en": "Replace Android system sounds",
+   "desc_bn": "Keyboard, touch, screenshot, lock/unlock, charging আর dock-এর মতো Android সিস্টেম সাউন্ড নিজের পছন্দের সাউন্ড দিয়ে বদলানো যায়। Touch, lock screen আর charging সাউন্ডের system switch-ও এখান থেকে নিয়ন্ত্রণ করা যায়।",
+   "desc_en": "Replace Android system sounds — keyboard, touch, screenshot, lock/unlock, charging and dock — with your own sounds, and control the system switches for touch, lock screen and charging sounds.",
+   "image": "https://opengraph.githubassets.com/1/MrRaita/Sound-Tweaks",
+   "downloadUrl": "https://github.com/MrRaita/Sound-Tweaks/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MrRaita",
+   "requirements": "LSPosed/Vector (libxposed API 101), Android 9+, root (KernelSU/Magisk/APatch)",
+   "social": {
+    "github": "https://github.com/MrRaita",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ System Framework আর System UI select করো।",
+    "Reboot দাও (বা SystemUI restart করো), তারপর module-এর app খোলো।",
+    "App-এর ভেতরে প্রতিটা সাউন্ডের জন্য নিজের ফাইল বেছে দাও; One UI/HyperOS-এ কিছু সাউন্ড ফাইল নাও মিলতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select System Framework and System UI in the module scope.",
+    "Reboot (or restart SystemUI), then open the module app.",
+    "Pick your own file for each sound inside the app; on One UI/HyperOS some sound files may not be detected."
+   ]
+  },
+  {
+   "id": "status-bar-hider",
+   "name": "Status Bar Hider",
+   "shortName": "SB Hider",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "অ্যাপ অনুযায়ী স্ট্যাটাস বার লুকানো",
+   "purpose_en": "Hide the status bar per app",
+   "desc_bn": "নির্দিষ্ট অ্যাপে স্ট্যাটাস বার লুকিয়ে পুরো স্ক্রিন ব্যবহার করা যায়, যা OLED স্ক্রিনে burn-in কমাতেও সাহায্য করে।",
+   "desc_en": "Hide the status bar in chosen apps for a fuller screen, which also helps reduce OLED burn-in.",
+   "image": "https://opengraph.githubassets.com/1/ibralyam/statusbar-hider",
+   "downloadUrl": "https://github.com/ibralyam/statusbar-hider/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ibralyam",
+   "requirements": "LSPosed/Xposed, Android 8.1–17",
+   "social": {
+    "github": "https://github.com/ibralyam",
+    "telegram": "https://t.me/ibralyam",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ যেসব অ্যাপে স্ট্যাটাস বার লুকাতে চাও সেগুলো select করো।",
+    "Reboot দাও (বা SystemUI restart করো), তারপর module-এর app খোলো।",
+    "App খুলে কোন অ্যাপে বার লুকাবে তা বেছে দাও, তারপর সেই অ্যাপ আবার খুলে যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select the apps where you want the status bar hidden in the module scope.",
+    "Reboot (or restart SystemUI), then open the module app.",
+    "Choose which apps should hide the bar in the app, then reopen those apps to check."
+   ]
+  },
+  {
+   "id": "lost-xposed",
+   "name": "Lost Xposed",
+   "shortName": "Lost",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "স্ট্যাটাস বার ক্লক ও নোটিফিকেশন নিয়ম",
+   "purpose_en": "Status bar clock and notification rules",
+   "desc_bn": "নিজের মতো সাজানো যায় এমন স্ট্যাটাস বার ক্লক, অ্যাপ অনুযায়ী display সেটিং আর নোটিফিকেশনের নিয়ম — Android যেসব সেটিং নিজের কাছে লুকিয়ে রাখে সেগুলোই এখানে পাওয়া যায়।",
+   "desc_en": "A status bar clock you compose yourself, per-app display settings and notification rules — the settings Android keeps to itself.",
+   "image": "https://opengraph.githubassets.com/1/uraniam9/lost-xposed",
+   "downloadUrl": "https://github.com/uraniam9/lost-xposed/releases",
+   "downloadLabel": "Download Link",
+   "developer": "uraniam9",
+   "requirements": "LSPosed (rooted device)",
+   "social": {
+    "github": "https://github.com/uraniam9",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ System UI আর Android System (framework) select করো।",
+    "Reboot দাও (বা SystemUI restart করো), তারপর module-এর app খোলো।",
+    "App থেকে ক্লকের format সাজাও আর অ্যাপ অনুযায়ী display ও নোটিফিকেশনের নিয়ম ঠিক করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select System UI and Android System (framework) in the module scope.",
+    "Reboot (or restart SystemUI), then open the module app.",
+    "Compose the clock format in the app and set per-app display and notification rules."
+   ]
+  },
+  {
+   "id": "coloros-live-lyrics-bridge",
+   "name": "ColorOS Live Lyrics Bridge",
+   "shortName": "Lyrics Bridge",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS লক স্ক্রিনে গানের লিরিক্স",
+   "purpose_en": "Lyrics on the ColorOS lock screen",
+   "desc_bn": "সমর্থিত মিউজিক অ্যাপের গানের লিরিক্স ColorOS/OPlus-এর নিজস্ব লক স্ক্রিন ও AOD লিরিক্স পেজে পৌঁছে দেয় — word-by-word highlight, অনুবাদ আর চেহারা সাজানোর অপশনসহ, ভাসমান overlay ছাড়াই।",
+   "desc_en": "Brings lyrics from supported music apps to the native ColorOS/OPlus lock-screen and AOD lyric page, with word-by-word highlighting, translations and appearance controls — no floating overlay.",
+   "image": "https://opengraph.githubassets.com/1/Andrea-lyz/ColorOS-Live-Lyrics-Bridge",
+   "downloadUrl": "https://github.com/Andrea-lyz/ColorOS-Live-Lyrics-Bridge/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Andrea-lyz",
+   "requirements": "Root, LSPosed (libxposed API 102), ColorOS/OPlus with native lock-screen lyrics",
+   "social": {
+    "github": "https://github.com/Andrea-lyz",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ System (system) আর System UI select করো।",
+    "Reboot দাও (বা SystemUI restart করো), তারপর module-এর app খোলো।",
+    "App-এর setup checklist শেষ করে পছন্দের মিউজিক অ্যাপের Provider চালু করো, তারপর গান চালিয়ে লক স্ক্রিনে লিরিক্স দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select System (system) and System UI in the module scope.",
+    "Reboot (or restart SystemUI), then open the module app.",
+    "Finish the in-app setup checklist, enable the Provider for your music app, then play a song and check the lock-screen lyrics."
    ]
   }
  ]
