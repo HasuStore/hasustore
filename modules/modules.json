@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797244089,
+ "updatedAt": 1797244491,
  "modules": [
   {
    "id": "kernelsu",
@@ -15606,6 +15606,82 @@
     "Add, replace or delete icons to build your own icon pack.",
     "Export as a module ZIP to change system icons, or as an icon pack APK for your launcher.",
     "Install the exported module ZIP from the Modules tab of Magisk/KernelSU Manager and reboot the phone."
+   ]
+  },
+  {
+   "id": "fontcraft",
+   "name": "FontCraft",
+   "shortName": "FontCraft",
+   "category": "Fonts & Emoji",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "WebUI থেকে পছন্দের font ও emoji pack পুরো সিস্টেমে বসানো",
+   "purpose_en": "Install your chosen font and emoji packs system-wide from a WebUI",
+   "desc_bn": "Magisk/KernelSU/APatch module যা root manager-এর ভেতরের local WebUI দিয়ে font ও emoji library browse করে .ttf font/emoji pack systemless ভাবে পুরো ফোনে বসাতে দেয় — আলাদা app লাগে না। নিজের storage থেকে offline-এ local .ttf file-ও flash করা যায়, Hybrid Build Queue দিয়ে font ও emoji একসাথে বসানো যায়, custom mirror/repository যোগ করা যায়, আর custom emoji ভেঙে দেওয়া Google Play Services font override পরিষ্কার করার GMS Font Cleaner-ও আছে। আগের font-এ ফিরতে module disable/uninstall করে reboot দিলেই হবে।",
+   "desc_en": "A Magisk/KernelSU/APatch module with a local WebUI inside your root manager to browse font and emoji libraries and inject .ttf font/emoji packs systemlessly across the whole phone — no extra app needed. Flash local .ttf files from storage completely offline, queue a font and an emoji pack together with the Hybrid Build Queue, add custom mirrors/repositories, and use the built-in GMS Font Cleaner to remove Google Play Services font overrides that break custom emojis. Disable or uninstall the module and reboot to restore the stock font.",
+   "image": "https://opengraph.githubassets.com/1/RipperHybrid/FontCraft",
+   "downloadUrl": "https://github.com/RipperHybrid/FontCraft/releases",
+   "downloadLabel": "Download Link",
+   "developer": "RipperHybrid (AshBorn)",
+   "requirements": "Root (Magisk/KernelSU/APatch); internet for the remote font/emoji library (local files work offline)",
+   "social": {
+    "github": "https://github.com/RipperHybrid/FontCraft",
+    "telegram": "",
+    "website": "https://fontcraft.pages.dev/",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ FontCraft module ZIP download করো।",
+    "Magisk/KernelSU/APatch Manager-এর Modules tab থেকে ZIP install করে ফোন reboot দাও।",
+    "Root manager-এ FontCraft module-এর WebUI খোলো।",
+    "Library থেকে পছন্দের font ও emoji pack বেছে নাও, অথবা Storage থেকে নিজের .ttf file বেছে offline-এ বসাও।",
+    "Apply/flash শেষ হলে reboot দাও; emoji না দেখালে module-এর Action script থেকে Clean GMS Fonts চালাও।",
+    "আগের font-এ ফিরতে module disable বা uninstall করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest FontCraft module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of Magisk/KernelSU/APatch Manager and reboot the phone.",
+    "Open the FontCraft WebUI from the module in your root manager.",
+    "Pick a font and emoji pack from the library, or choose your own .ttf file from Storage to flash offline.",
+    "Reboot after applying; if emojis do not show, run Clean GMS Fonts from the module Action script.",
+    "Disable or uninstall the module and reboot to restore the default system font."
+   ]
+  },
+  {
+   "id": "fontloader",
+   "name": "FontLoader",
+   "shortName": "FontLoader",
+   "category": "Fonts & Emoji",
+   "type": "Zygisk",
+   "purpose_bn": "Custom font module ব্যবহারে app crash হওয়া ঠেকানো",
+   "purpose_en": "Stop apps crashing when a custom font module is installed",
+   "desc_bn": "JingMatrix-এর Zygisk module যা Magisk font module-এর একটা পরিচিত সমস্যা ঠিক করে: Android 12 থেকে font দরকারের সময় load হয়, আর DenyList-এ থাকা app module-এর font file access করতে না পেরে crash করতে পারে। FontLoader app-এর font আগেভাগে preload করে দেয়, ফলে custom font/emoji module বসানো থাকলেও app ঠিকমতো চলে। FontCraft-এর মতো font module-এর সঙ্গে জুটি হিসেবে বিশেষ কাজের, বিশেষ করে Zygisk Next ব্যবহারকারীদের জন্য।",
+   "desc_en": "A Zygisk module by JingMatrix that fixes a known problem with Magisk font modules: since Android 12 fonts load on demand, and apps on the DenyList may lose access to a module's font files and crash. FontLoader preloads the fonts before access is lost, so apps keep working with custom font/emoji modules installed. It pairs well with font modules such as FontCraft, especially for Zygisk Next users.",
+   "image": "https://opengraph.githubassets.com/1/JingMatrix/FontLoader",
+   "downloadUrl": "https://github.com/JingMatrix/FontLoader/releases",
+   "downloadLabel": "Download Link",
+   "developer": "JingMatrix",
+   "requirements": "Root with Zygisk (Magisk/KernelSU + Zygisk Next), Android 12+ font modules",
+   "social": {
+    "github": "https://github.com/JingMatrix/FontLoader",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ FontLoader module ZIP download করো।",
+    "Magisk/KernelSU Manager-এর Modules tab থেকে ZIP install করো (Zygisk চালু থাকতে হবে)।",
+    "Install শেষ হলে ফোন reboot দাও।",
+    "যেসব app-এ custom font ব্যবহার করতে চাও, সেগুলো DenyList থেকে সরিয়ে দাও।",
+    "App খুলে দেখো custom font ঠিকমতো দেখাচ্ছে কিনা এবং crash হচ্ছে কিনা।"
+   ],
+   "tutorial_en": [
+    "Download the latest FontLoader module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of Magisk/KernelSU Manager (Zygisk must be enabled).",
+    "Reboot the phone after installation.",
+    "Remove the apps you want custom fonts in from the DenyList.",
+    "Open those apps and check the custom font renders without crashes."
    ]
   }
  ]
