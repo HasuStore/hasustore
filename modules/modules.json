@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797221540,
+ "updatedAt": 1797221812,
  "modules": [
   {
    "id": "kernelsu",
@@ -2868,6 +2868,154 @@
    "requirements": "Magisk + Zygisk, LSPosed, Android 12–16 (stock/Pixel)",
    "social": {
     "github": "https://github.com/zazaulola",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "duo-status-bar",
+   "name": "Duo Status Bar",
+   "shortName": "Duo Status Bar",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Status bar-এর battery, Wi-Fi ও signal icon এক clean animated indicator-এ বদলে দেওয়া",
+   "purpose_en": "Replace battery, Wi-Fi and signal icons with one clean animated status-bar indicator",
+   "desc_bn": "LSPosed module যা status bar-এর battery, Wi-Fi আর mobile signal icon লুকিয়ে তার জায়গায় একটা পরিষ্কার animated indicator আঁকে — system file বদলায় না। Optional iOS-style status bar mode-ও আছে, stacked dual SIM, 5G placement আর per-icon size/offset sliderসহ। Samsung One UI-সহ অনেক UI-তে support করে।",
+   "desc_en": "An LSPosed module that hides the battery, Wi-Fi and mobile signal icons and draws one clean animated indicator instead, without modifying system files. An optional iOS-style status bar mode adds stacked dual SIM, 5G placement and per-icon size/offset sliders. Supports Samsung One UI and many other UIs.",
+   "tutorial_bn": [
+    "Download Link থেকে Duo Status Bar-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed app খুলে Modules থেকে Duo Status Bar enable করো।",
+    "Scope হিসেবে System UI tick করো।",
+    "System UI restart করো অথবা ফোন reboot করো।",
+    "Duo Status Bar app খুলে main switch on করো — এর আগে কিছুই বদলাবে না; size/offset আর iOS-style mode নিজের মতো সাজিয়ে নাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Duo Status Bar APK from the Download Link.",
+    "Open LSPosed, go to Modules and enable Duo Status Bar.",
+    "Tick System UI in the module's scope.",
+    "Restart System UI, or reboot the phone.",
+    "Open the Duo Status Bar app and turn the main switch on — nothing changes before that; then adjust size/offset and the iOS-style mode to taste."
+   ],
+   "image": "https://opengraph.githubassets.com/1/kvmy666/duoStatusBar",
+   "downloadUrl": "https://github.com/kvmy666/duoStatusBar/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kvmy666",
+   "requirements": "Root, LSPosed, Android 13+",
+   "social": {
+    "github": "https://github.com/kvmy666",
+    "telegram": "",
+    "website": "https://abdulkarim.dev",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "status-bar-lyric",
+   "name": "Status Bar Lyric",
+   "shortName": "Status Bar Lyric",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Status bar-এ গানের live synced lyrics দেখানো",
+   "purpose_en": "Live synced song lyrics in the status bar",
+   "desc_bn": "LSPosed/Vector module যা যেকোনো music player-এর গানের synced lyrics status bar-এ live দেখায় — word-by-word karaoke highlighting আর marquee scrollingসহ, আলাদা companion app ছাড়াই। গান pause হলে বা Quick Settings খুললে clock আবার ফিরে আসে।",
+   "desc_en": "An LSPosed/Vector module that shows live synced lyrics from any music player in the status bar, with word-by-word karaoke highlighting and marquee scrolling, and no companion app. The clock returns automatically on pause or when Quick Settings expands.",
+   "tutorial_bn": [
+    "Download Link থেকে Status Bar Lyric-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector app খুলে Modules থেকে Status Bar Lyric enable করো।",
+    "Scope হিসেবে System UI (com.android.systemui) tick করা আছে কিনা দেখে নাও।",
+    "ফোন reboot করো।",
+    "যেকোনো music player-এ গান চালাও — lyrics status bar-এ দেখাবে; module-এর settings থেকে karaoke/marquee style, width আর রং ঠিক করে নাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Status Bar Lyric APK from the Download Link.",
+    "Open LSPosed/Vector, go to Modules and enable Status Bar Lyric.",
+    "Make sure System UI (com.android.systemui) is ticked in its scope.",
+    "Reboot the phone.",
+    "Play a song in any music player — lyrics appear in the status bar; adjust karaoke/marquee style, width and colour in the module settings."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.afrizz19.statusbarlyric",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.afrizz19.statusbarlyric/releases",
+   "downloadLabel": "Download Link",
+   "developer": "afrizz19",
+   "requirements": "Root, LSPosed/Vector, Android 11+",
+   "social": {
+    "github": "https://github.com/afrizz19",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "nolockqs",
+   "name": "NoLockQS",
+   "shortName": "NoLockQS",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Lock screen-এ Quick Settings আর power menu লুকিয়ে রাখা",
+   "purpose_en": "Hide Quick Settings and the power menu on the lock screen",
+   "desc_bn": "Vector module যা ফোন locked থাকলে Quick Settings tiles আর power menu বন্ধ রাখে, যাতে চুরি/হারানো ফোন অন্য কেউ সহজে off বা airplane mode করতে না পারে। Block করা চেষ্টা আর ভুল unlock-এর alert ও history-ও দেখায়। Pixel / near-stock AOSP SystemUI-এর জন্য।",
+   "desc_en": "A Vector module that blocks Quick Settings tiles and the power menu while the phone is locked, so a stolen or lost phone cannot easily be switched off or put in airplane mode. It also alerts on blocked attempts and failed unlocks, with history. For Pixel / near-stock AOSP SystemUI.",
+   "tutorial_bn": [
+    "Download Link থেকে NoLockQS-এর সর্বশেষ APK download করে install করো।",
+    "Vector app খুলে NoLockQS enable করো।",
+    "Scope হিসেবে System UI আর System Framework দুটোই tick করো।",
+    "ফোন reboot করো — app-এ Module active দেখালে protection চালু।",
+    "Notification permission allow করো, যাতে blocked চেষ্টার alert unlock-এর পর পেতে পারো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest NoLockQS APK from the Download Link.",
+    "Open Vector and enable NoLockQS.",
+    "Tick both System UI and System Framework in its scope.",
+    "Reboot — protection is on when the app shows Module active.",
+    "Allow notifications so blocked-attempt alerts can reach you after you unlock."
+   ],
+   "image": "https://opengraph.githubassets.com/1/2B-4G10/NoLockQS",
+   "downloadUrl": "https://github.com/2B-4G10/NoLockQS/releases",
+   "downloadLabel": "Download Link",
+   "developer": "2B-4G10",
+   "requirements": "Root, Vector 2.2+, Android 15+ (Pixel / AOSP SystemUI)",
+   "social": {
+    "github": "https://github.com/2B-4G10",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "samsung-dex-standalone",
+   "name": "Samsung DeX Standalone Mode",
+   "shortName": "DeX Standalone",
+   "category": "Samsung",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Samsung DeX standalone mode চালু করা",
+   "purpose_en": "Enable Samsung DeX standalone mode",
+   "desc_bn": "Magisk/KernelSU module যা floating_feature.xml patch করে Samsung DeX standalone mode systemlessly চালু করে — DeX আগে থেকেই আছে এমন Samsung ফোনে। One UI 8-এর আগের version-গুলোর জন্য; One UI 8-এ কাজ করে না বলে জানানো হয়েছে।",
+   "desc_en": "A Magisk/KernelSU module that systemlessly enables Samsung DeX standalone mode by patching floating_feature.xml, on Samsung phones that already have DeX. For One UI versions before 8; reported not to work on One UI 8.",
+   "tutorial_bn": [
+    "Download Link থেকে module-এর সর্বশেষ zip download করো।",
+    "Magisk বা KernelSU app খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে download করা zip select করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "DeX standalone mode চালু হয়েছে কিনা Settings থেকে দেখে নাও; একই floating_feature.xml বদলায় এমন অন্য module থাকলে conflict হতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download the latest module zip from the Download Link.",
+    "Open Magisk or KernelSU and go to the Modules tab.",
+    "Tap Install from storage and select the downloaded zip.",
+    "Reboot when installation finishes.",
+    "Check in Settings that DeX standalone mode is enabled; another module modifying the same floating_feature.xml can conflict."
+   ],
+   "image": "https://opengraph.githubassets.com/1/supermarsx/magisk-samsung-dex-standalone-mode",
+   "downloadUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases",
+   "downloadLabel": "Download Link",
+   "developer": "supermarsx",
+   "requirements": "Samsung One UI (before 8) with DeX, Magisk or KernelSU",
+   "social": {
+    "github": "https://github.com/supermarsx",
     "telegram": "",
     "website": "",
     "x": "",
