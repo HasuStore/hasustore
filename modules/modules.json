@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797277731,
+ "updatedAt": 1797278130,
  "modules": [
   {
    "id": "kernelsu",
@@ -26268,6 +26268,43 @@
    "requirements": "LSPosed, Samsung One UI with FlipFonts",
    "social": {
     "github": "https://github.com/Xposed-Modules-Repo/com.htetz.monopatch",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "keep-hyperos-gestures",
+   "name": "Keep HyperOS Gestures",
+   "shortName": "Keep HyperOS Gestures",
+   "category": "Gestures / Navigation",
+   "type": "Magisk/KernelSU/APatch",
+   "purpose_bn": "HyperOS CN ROM-এ reboot-এর পর full-screen gesture নিজে থেকে 3-button হয়ে যাওয়া বন্ধ করা",
+   "purpose_en": "Stop HyperOS CN ROMs reverting full-screen gestures to 3-button navigation after reboot",
+   "desc_bn": "HyperOS China (CN) ROM চালালে অনেক ফোনে প্রতিবার reboot-এর পর full-screen navigation gesture নিজে থেকে 3-button mode-এ ফিরে যায়, কারণ gesture persistence CN launcher-এর সঙ্গে বাঁধা। এই হালকা systemless module boot শেষ হলেই automatically full-screen gesture আবার চালু করে দেয় — /product partition-এ হাত না দিয়ে, launcher bootloop-এর ঝুঁকি ছাড়াই।",
+   "desc_en": "On HyperOS China (CN) ROMs many phones revert full-screen navigation gestures back to 3-button mode after every reboot, because gesture persistence is bound to the CN launcher. This lightweight systemless module automatically restores full-screen gestures once boot completes, without modifying /product or risking a launcher bootloop.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ fix_gestures_cnrom.zip download করো।",
+    "Magisk, KernelSU বা APatch manager-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "Settings-এ full-screen gesture navigation চালু আছে কিনা দেখে নাও।",
+    "আবার reboot করে পরীক্ষা করো — gesture navigation নিজে থেকেই থেকে যাওয়ার কথা, 3-button-এ ফেরার কথা নয়।"
+   ],
+   "tutorial_en": [
+    "Download the latest fix_gestures_cnrom.zip from the Download Link.",
+    "Install the zip from the Modules tab of Magisk, KernelSU or APatch.",
+    "Reboot the phone.",
+    "Check in Settings that full-screen gesture navigation is enabled.",
+    "Reboot again to verify — gesture navigation should now persist instead of reverting to 3-button mode."
+   ],
+   "image": "https://opengraph.githubassets.com/1/huzaifriyaz01-lab/Keep-HyperOS-Gestures.",
+   "downloadUrl": "https://github.com/huzaifriyaz01-lab/Keep-HyperOS-Gestures./releases",
+   "downloadLabel": "Download Link",
+   "developer": "huzaifriyaz01-lab",
+   "requirements": "Magisk/KernelSU/APatch, HyperOS CN ROM (tested HyperOS 3 CN)",
+   "social": {
+    "github": "https://github.com/huzaifriyaz01-lab/Keep-HyperOS-Gestures.",
     "telegram": "",
     "website": "",
     "x": "",
