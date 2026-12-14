@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797244711,
+ "updatedAt": 1797245064,
  "modules": [
   {
    "id": "kernelsu",
@@ -15721,6 +15721,154 @@
     "Configure the tile mode (Toggle/One-Shot/Cycle), name, icon and scripts.",
     "Tap Pin QS to add the tile (Android 13+), or add it from the Quick Settings edit drawer.",
     "Long-press the tile in Quick Settings anytime to edit its name, icon or scripts."
+   ]
+  },
+  {
+   "id": "tcqt",
+   "name": "TCQT",
+   "shortName": "TCQT",
+   "category": "Per-App Customization",
+   "type": "LSPosed / Zygisk",
+   "purpose_bn": "QQ / TIM-এর জন্য message anti-recallসহ বহুমুখী customization module",
+   "purpose_en": "Multi-function QQ / TIM module with message anti-recall and more",
+   "desc_bn": "LSPosed ও Zygisk দুটোই সমর্থন করা QQ / TIM (NT architecture) এর বহুমুখী module, যার মূল কাজ message recall ঠেকানোসহ নানা বাড়তি সুবিধা যোগ করা। LSPosed মোডে Android 8.1–17, আর Zygisk মোডে কোনো Xposed framework ছাড়াই Magisk (Zygisk চালু), KernelSU বা APatch (ZygiskNext) দিয়ে সরাসরি QQ/TIM প্রসেসে inject করা যায় — Zygisk মোড শুধু arm64-v8a ও Android 13–17-এর জন্য।",
+   "desc_en": "A multi-function module for QQ / TIM (NT architecture) supporting both LSPosed and Zygisk, centred on message anti-recall plus many extra features. LSPosed mode covers Android 8.1-17, while Zygisk mode injects directly into the QQ/TIM process via Magisk (Zygisk enabled), KernelSU or APatch (ZygiskNext) with no Xposed framework needed — Zygisk mode is arm64-v8a and Android 13-17 only.",
+   "image": "https://opengraph.githubassets.com/1/callng/TCQT",
+   "downloadUrl": "https://github.com/callng/TCQT/releases",
+   "downloadLabel": "Download Link",
+   "developer": "callng",
+   "requirements": "QQ / TIM (NT); LSPosed on Android 8.1-17, or Zygisk (Magisk/KernelSU/APatch) on arm64 Android 13-17",
+   "social": {
+    "github": "https://github.com/callng/TCQT",
+    "telegram": "https://telegram.me/astcqt",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ TCQT APK download করে install করো (Zygisk মোড চাইলে TCQT-zygisk zip-টাও নাও)।",
+    "LSPosed মোডে: LSPosed-এ TCQT enable করে scope-এ QQ / TIM বেছে নাও।",
+    "Zygisk মোডে: root manager-এর Modules tab থেকে TCQT-zygisk zip install করো, Xposed framework লাগবে না।",
+    "ফোন reboot দাও, তারপর QQ / TIM খুলে module-এর settings থেকে পছন্দের feature চালু করো।",
+    "কোনো feature কাজ না করলে QQ/TIM-এর version module-এর সমর্থিত তালিকায় আছে কিনা যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest TCQT APK from the Download Link (also grab the TCQT-zygisk zip for Zygisk mode).",
+    "LSPosed mode: enable TCQT in LSPosed and select QQ / TIM in its scope.",
+    "Zygisk mode: install the TCQT-zygisk zip from your root manager's Modules tab — no Xposed framework needed.",
+    "Reboot the phone, then open QQ / TIM and turn on the features you want in the module settings.",
+    "If a feature does not work, check that your QQ/TIM version is on the module's supported list."
+   ]
+  },
+  {
+   "id": "miui14-boot-animation",
+   "name": "MIUI 14 Boot Animation",
+   "shortName": "MIUI 14 Boot Animation",
+   "category": "Boot Animation",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "HyperOS 3-এর boot animation বদলে classic MIUI 14 style করা",
+   "purpose_en": "Replace the HyperOS 3 boot animation with the classic MIUI 14 style",
+   "desc_bn": "Magisk/KernelSU module যা HyperOS 3-এর boot animation বদলে classic MIUI 14 style-এর animation বসায় (1080×2340, 30 fps, REDMI K30 Pro Zoom Edition থেকে নেওয়া)। Magic Mount দিয়ে bootanimation.zip overlay করে, /system partition-এর আসল ফাইল বদলায় না, আর একাধিক সম্ভাব্য path-এ bind mount fallback আছে। Tablet-এর জন্য developer-এর আলাদা pad সংস্করণও আছে।",
+   "desc_en": "A Magisk/KernelSU module that replaces the HyperOS 3 boot animation with the classic MIUI 14 style animation (1080x2340, 30 fps, taken from the REDMI K30 Pro Zoom Edition). It overlays bootanimation.zip via Magic Mount without modifying the real /system files, with bind-mount fallbacks for several possible paths. The developer also publishes a separate pad version for tablets.",
+   "image": "https://opengraph.githubassets.com/1/ZenoRasta/MIUI14-bootanimate-module",
+   "downloadUrl": "https://github.com/ZenoRasta/MIUI14-bootanimate-module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ZenoRasta",
+   "requirements": "Magisk v20.4+ or KernelSU; HyperOS 3 (or a ROM using the same bootanimation.zip paths)",
+   "social": {
+    "github": "https://github.com/ZenoRasta/MIUI14-bootanimate-module",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MIUI14-bootanimate-module zip download করো।",
+    "Magisk বা KernelSU app খুলে Modules tab-এ যাও।",
+    "Install from storage বেছে zip ফাইলটি install করো।",
+    "ফোন reboot দাও — boot-এর সময় MIUI 14 style animation দেখা যাবে।",
+    "আগের animation ফেরাতে module-টি disable বা remove করে আবার reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest MIUI14-bootanimate-module zip from the Download Link.",
+    "Open the Magisk or KernelSU app and go to the Modules tab.",
+    "Choose Install from storage and install the zip file.",
+    "Reboot the phone — the MIUI 14 style animation should play at boot.",
+    "To restore the original animation, disable or remove the module and reboot again."
+   ]
+  },
+  {
+   "id": "proxytether",
+   "name": "ProxyTether",
+   "shortName": "ProxyTether",
+   "category": "Network & Hotspot",
+   "type": "LSPosed",
+   "purpose_bn": "ফোনের proxy/tunnel network hotspot-এর device-গুলোতে share করা",
+   "purpose_en": "Share the phone's proxy/tunnel network with hotspot clients",
+   "desc_bn": "LSPosed module যা ফোনে চলমান proxy (system tunnel) network-কে personal hotspot-এর অন্য device-গুলোতে share করে — Android নিজে থেকে এই network hotspot-এ দেয় না। Settings-এর personal hotspot পেজে native style-এর 'share proxy network' switch আর control centre-এ hotspot tile যোগ করে। এটি নিজে কোনো proxy client নয়, কোনো node/protocol/subscription নেই; upstream-কে Android-এর চেনা system tunnel হতে হবে, শুধু HTTP/SOCKS port দেওয়া app-এ কাজ করবে না। OriginOS-এ পরীক্ষিত।",
+   "desc_en": "An LSPosed module that shares the phone's active proxy (system tunnel) network with devices connected to its personal hotspot — something Android does not do by itself. It adds a native-style 'share proxy network' switch on the personal hotspot settings page and a hotspot tile in the control centre. It is not a proxy client and bundles no nodes, protocols or subscriptions; the upstream must be a system tunnel Android recognises, so apps exposing only an HTTP/SOCKS port will not work. Tested on OriginOS.",
+   "image": "https://opengraph.githubassets.com/1/ykl03/ProxyTether",
+   "downloadUrl": "https://github.com/ykl03/ProxyTether/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ykl03",
+   "requirements": "Root + LSPosed; tested on OriginOS; an active system-tunnel proxy app",
+   "social": {
+    "github": "https://github.com/ykl03/ProxyTether",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ProxyTether APK download করে install করো।",
+    "LSPosed-এ ProxyTether enable করে scope-এ Settings বেছে নাও (System UI scope ঐচ্ছিক, tile-এর জন্য)।",
+    "ফোন reboot দাও, তারপর ProxyTether app খুলে root permission দাও।",
+    "আগে তোমার proxy/tunnel app চালু করে system tunnel সক্রিয় করো।",
+    "Settings → Personal hotspot-এ গিয়ে share proxy network switch চালু করো, অথবা control centre tile ব্যবহার করো।",
+    "Hotspot-এ অন্য device connect করে যাচাই করো traffic proxy দিয়েই যাচ্ছে কিনা।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest ProxyTether APK from the Download Link.",
+    "Enable ProxyTether in LSPosed and select Settings in its scope (System UI scope is optional, for the tile).",
+    "Reboot the phone, then open ProxyTether and grant root permission.",
+    "Start your proxy/tunnel app first so the system tunnel is active.",
+    "Go to Settings, Personal hotspot and turn on the share proxy network switch, or use the control centre tile.",
+    "Connect another device to the hotspot and confirm its traffic goes through the proxy."
+   ]
+  },
+  {
+   "id": "quick-wireless-adb",
+   "name": "QuickWadb",
+   "shortName": "QuickWadb",
+   "category": "Quick Settings",
+   "type": "LSPosed",
+   "purpose_bn": "Wireless debugging QS tile-এর confirmation dialog সরানো",
+   "purpose_en": "Remove the confirmation dialog from the Wireless debugging QS tile",
+   "desc_bn": "ছোট্ট Xposed/LSPosed module যা Wireless debugging Quick Settings tile চাপলে আসা 'Allow wireless debugging on this network?' confirmation dialog সরিয়ে দেয় — tile চাপলেই wireless debugging সরাসরি চালু হয়। কোনো UI, settings বা launcher icon নেই: install, enable, reboot — এতটুকুই। Dialog-টি মূলত নতুন AOSP-based build-এ (Android 17 QPR2 beta থেকে দেখা গেছে) আসে; পুরোনো build-এ dialog না থাকলে module-টির দরকার নেই।",
+   "desc_en": "A tiny Xposed/LSPosed module that removes the 'Allow wireless debugging on this network?' confirmation dialog from the Wireless debugging Quick Settings tile, so tapping the tile turns wireless debugging on right away. No UI, no settings and no launcher icon: install, enable, reboot. The dialog appears on newer AOSP-based builds (seen from the Android 17 QPR2 beta); on older builds without the dialog you do not need this module.",
+   "image": "https://opengraph.githubassets.com/1/13732348243521734/Quick-Wireless-ADB",
+   "downloadUrl": "https://github.com/13732348243521734/Quick-Wireless-ADB/releases",
+   "downloadLabel": "Download Link",
+   "developer": "13732348243521734",
+   "requirements": "LSPosed/Vector; newer AOSP-based builds where the Wireless debugging tile shows a confirmation dialog",
+   "social": {
+    "github": "https://github.com/13732348243521734/Quick-Wireless-ADB",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে QuickWadb APK download করে install করো।",
+    "LSPosed-এ QuickWadb module enable করে scope-এ Settings বেছে নাও।",
+    "ফোন reboot দাও।",
+    "Quick Settings-এ Wireless debugging tile চাপো — dialog ছাড়াই সরাসরি চালু হওয়ার কথা।"
+   ],
+   "tutorial_en": [
+    "Download and install the QuickWadb APK from the Download Link.",
+    "Enable the QuickWadb module in LSPosed and select Settings in its scope.",
+    "Reboot the phone.",
+    "Tap the Wireless debugging tile in Quick Settings — it should turn on directly with no dialog."
    ]
   }
  ]
