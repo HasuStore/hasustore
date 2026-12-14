@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797283112,
+  "updatedAt": 1797283392,
   "modules": [
     {
       "id": "kernelsu",
@@ -28882,6 +28882,181 @@
         "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
         "Reboot the phone once installation finishes.",
         "Open the module WebUI, sign in with your API token and join your ZeroTier network to test it."
+      ]
+    },
+    {
+      "id": "netproxy-magisk",
+      "name": "NetProxy",
+      "shortName": "NetProxy",
+      "category": "Network",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "sing-box core দিয়ে পুরো ফোনে system-level transparent proxy চালানো",
+      "purpose_en": "Run a system-level transparent proxy on the whole phone with the sing-box core",
+      "desc_bn": "Magisk/KernelSU/APatch module — sing-box core-ভিত্তিক system-level transparent proxy; এক tap-এ চালু/বন্ধ, node ও subscription, per-app proxy, eBPF/TUN mode আর hotspot network sharing support করে। নিজের proxy node/subscription লাগবে।",
+      "desc_en": "A Magisk/KernelSU/APatch module that runs a system-level transparent proxy based on the sing-box core, with one-tap start/stop, nodes and subscriptions, per-app proxying, eBPF/TUN modes and shared-network support. You need your own proxy node or subscription.",
+      "image": "https://opengraph.githubassets.com/1/Fanju6/NetProxy-Magisk",
+      "downloadUrl": "https://github.com/Fanju6/NetProxy-Magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Fanju6",
+      "requirements": "Magisk / KernelSU / APatch, own proxy node/subscription",
+      "social": {
+        "github": "https://github.com/Fanju6/NetProxy-Magisk",
+        "telegram": "https://t.me/NetProxy_Magisk",
+        "website": "https://www.netproxy.store/",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ NetProxy module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Module manager app খুলে নিজের node/subscription যোগ করে proxy চালু করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest NetProxy module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Open the module manager, add your node or subscription, start the proxy and test it."
+      ]
+    },
+    {
+      "id": "meta-magic-mount-rs",
+      "name": "Magic Mount Metamodule",
+      "shortName": "Magic Mount Metamodule",
+      "category": "System Tweaks",
+      "type": "KernelSU / APatch",
+      "purpose_bn": "KernelSU/APatch-এ Magic Mount পদ্ধতিতে systemless mount দেওয়া",
+      "purpose_en": "Provide Magic Mount systemless mounting on KernelSU/APatch",
+      "desc_bn": "KernelSU/APatch metamodule — Magic Mount পদ্ধতির Rust implementation, MKSU-ভিত্তিক; যেসব module-এর system file mount দরকার সেগুলোকে systemlessভাবে mount করার ভিত্তি হিসেবে কাজ করে। সাধারণ module নয়, অন্য module-এর জন্য metamodule।",
+      "desc_en": "A KernelSU/APatch metamodule: a Rust implementation of Magic Mount based on MKSU that provides the systemless mounting layer other modules rely on to mount system files. It is a metamodule for other modules, not a regular tweak module.",
+      "image": "https://opengraph.githubassets.com/1/Tools-cx-app/meta-magic_mount-rs",
+      "downloadUrl": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Tools-cx-app",
+      "requirements": "KernelSU / APatch (metamodule)",
+      "social": {
+        "github": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Magic Mount Metamodule module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Reboot-এর পর KernelSU/APatch-এ metamodule active আছে কিনা দেখে নির্ভরশীল module install করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Magic Mount Metamodule module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "After rebooting, check the metamodule is active in KernelSU/APatch, then install a module that depends on it and test."
+      ]
+    },
+    {
+      "id": "auriya",
+      "name": "Auriya",
+      "shortName": "Auriya",
+      "category": "Performance",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Game অনুযায়ী FPS, refresh rate ও performance profile tune করা",
+      "purpose_en": "Tune per-game FPS, refresh rate and performance profiles",
+      "desc_bn": "Experimental performance module (Android 13+) — system daemon দিয়ে runtime tuning, প্রতি game-এর জন্য target FPS/refresh rate profile ও auto Do Not Disturb, FPS/তাপ/battery telemetry, manager app ও floating HUD overlay থাকে। Experimental বলে release অনুযায়ী আচরণ বদলাতে পারে।",
+      "desc_en": "An experimental performance module for Android 13+ with a system daemon for runtime tuning, per-game target FPS and refresh-rate profiles with automated Do Not Disturb, FPS/temperature/battery telemetry, a manager app and a floating HUD overlay. Being experimental, behaviour may change between releases.",
+      "image": "https://opengraph.githubassets.com/1/pavelc4/auriya",
+      "downloadUrl": "https://github.com/pavelc4/auriya/releases",
+      "downloadLabel": "Download Link",
+      "developer": "pavelc4",
+      "requirements": "Magisk / KernelSU / APatch, Android 13+",
+      "social": {
+        "github": "https://github.com/pavelc4/auriya",
+        "telegram": "",
+        "website": "https://auriya.pages.dev",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Auriya module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Manager app খুলে game profile সেট করে game চালিয়ে HUD-এ FPS/তাপ পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Auriya module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Open the manager app, set a game profile, launch the game and check FPS and temperature on the HUD."
+      ]
+    },
+    {
+      "id": "oneplus8t-dualband-hotspot",
+      "name": "OnePlus 8T Dual-Band Hotspot",
+      "shortName": "OnePlus 8T Dual-Band Hotspot",
+      "category": "Network",
+      "type": "KernelSU",
+      "purpose_bn": "OnePlus 8T-তে 2.4+5 GHz dual-band hotspot ও router portal চালু করা",
+      "purpose_en": "Enable 2.4+5 GHz dual-band hotspot and a router portal on the OnePlus 8T",
+      "desc_bn": "KernelSU module — শুধু OnePlus 8T (kebab)-এর Lunaris AOSP (Android 16)-এর জন্য; সত্যিকারের dual-band concurrent hotspot (2.4+5 GHz), LAN router portal, boot-এ auto-hotspot আর 5 GHz anti-drop fix দেয়। অন্য ফোন/ROM-এ install করো না।",
+      "desc_en": "A KernelSU module for the OnePlus 8T (kebab) on Lunaris AOSP (Android 16) only, enabling true dual-band concurrent hotspot (2.4+5 GHz), a LAN router portal, auto-hotspot on boot and a 5 GHz anti-drop fix. Do not install it on other phones or ROMs.",
+      "image": "https://opengraph.githubassets.com/1/rahulhingve/oneplus8t-dualband-hotspot-wifi",
+      "downloadUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi/releases",
+      "downloadLabel": "Download Link",
+      "developer": "rahulhingve",
+      "requirements": "KernelSU, OnePlus 8T (kebab), Lunaris AOSP Android 16",
+      "social": {
+        "github": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OnePlus 8T Dual-Band Hotspot module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Hotspot চালু করে অন্য device থেকে 2.4 ও 5 GHz দুটো band-এই connect করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest OnePlus 8T Dual-Band Hotspot module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Turn on the hotspot and connect from another device on both the 2.4 and 5 GHz bands to test it."
+      ]
+    },
+    {
+      "id": "ace6t-camera-fix",
+      "name": "Ace 6T Camera Fix (AxionOS)",
+      "shortName": "Ace 6T Camera Fix (AxionOS)",
+      "category": "Camera",
+      "type": "ReSukiSU / KernelSU / Magisk / APatch",
+      "purpose_bn": "AxionOS-এ OnePlus Ace 6T-র সব camera সমস্যা ঠিক করা",
+      "purpose_en": "Fix all camera issues on the OnePlus Ace 6T running AxionOS",
+      "desc_bn": "Systemless module — শুধু চীনা OnePlus Ace 6T (PLR110)-তে AxionOS বা OnePlus 15R-ভিত্তিক AOSP ROM চালালে; সামনে-পেছনের সব lens-এর camera সমস্যা (0.6x ultrawide distortion, shutter freeze ইত্যাদি) মূল কারণ থেকে ঠিক করে। অন্য ফোনে install করো না।",
+      "desc_en": "A systemless module for the Chinese OnePlus Ace 6T (PLR110) running AxionOS or other OnePlus 15R-based AOSP ROMs, fixing front and rear camera issues on all lenses (0.6x ultrawide distortion, shutter freeze and more) at the root cause. Do not install it on other phones.",
+      "image": "https://opengraph.githubassets.com/1/intertiexd/ace6t-axionos-fix",
+      "downloadUrl": "https://github.com/intertiexd/ace6t-axionos-fix/releases",
+      "downloadLabel": "Download Link",
+      "developer": "intertiexd",
+      "requirements": "ReSukiSU / KernelSU / Magisk / APatch, OnePlus Ace 6T (PLR110) on AxionOS",
+      "social": {
+        "github": "https://github.com/intertiexd/ace6t-axionos-fix",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Ace 6T Camera Fix (AxionOS) module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Camera app খুলে প্রতিটি lens (0.6x, 1x, 2x ও front) দিয়ে ছবি তুলে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Ace 6T Camera Fix (AxionOS) module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Open the camera and take test shots with every lens (0.6x, 1x, 2x and front)."
       ]
     }
   ]
