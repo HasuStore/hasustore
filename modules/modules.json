@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797247979,
+ "updatedAt": 1797248274,
  "modules": [
   {
    "id": "kernelsu",
@@ -17188,6 +17188,80 @@
     "Choose 'sender' on the phone and 'receiver' on the tablet — or leave it on auto if detection is correct.",
     "Set the floating window and refresh rate to taste, then tap 'Save and restart Mi Share Desktop'.",
     "Reconnect Mi Share Desktop and test dragging, resizing and collapsing the window; if anything breaks, disable the module and restart the service."
+   ]
+  },
+  {
+   "id": "hyperos-lab",
+   "name": "HyperOS Lab",
+   "shortName": "HyperOS Lab",
+   "category": "Full Customization",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ iPhone-ধাঁচের home screen, gesture, lockscreen আর widget এক module-এই আনা",
+   "purpose_en": "Bring iPhone-style home screen, gestures, lockscreen and widgets to HyperOS in one module",
+   "desc_bn": "আটটি HyperOS module একটিমাত্র LSPosed APK-তে জুড়ে দেওয়া হয়েছে, সব feature শুরুতে বন্ধ থাকে — যেটা চাও শুধু সেটাই চালু করো। Home screen-এ iPhone-ধাঁচের App Library ও glass dock, System UI-তে iPhone-ধাঁচের gesture indicator, lock screen-এ charging capsule ও power menu-তে blur, iPhone-ধাঁচের Xiaomi Settings, Gallery Memories photo widget, আর Contacts & Calls, Security ও File Manager-এ পরীক্ষামূলক glass panel। ROM ও app অনুযায়ী মিল বদলাতে পারে, তাই একটা একটা করে feature চালু করে পরীক্ষা করাই ভালো। Android 13+ ও LSPosed API 102 লাগবে।",
+   "desc_en": "Eight HyperOS modules combined into one LSPosed APK, with every feature off by default — enable only what you want. It brings an iPhone-style App Library and glass dock to the home screen, an iPhone-style gesture indicator, lock-screen charging capsule and power-menu blur in System UI, iPhone-style Xiaomi Settings, a Gallery Memories photo widget, and experimental glass panels in Contacts & Calls, Security and File Manager. ROM and app compatibility varies, so enable features one at a time and test. Requires Android 13+ and LSPosed API 102.",
+   "image": "https://opengraph.githubassets.com/1/mchipta/HyperOS-Lab-Android",
+   "downloadUrl": "https://github.com/mchipta/HyperOS-Lab-Android/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed (API 102); Android 13+; HyperOS",
+   "social": {
+    "github": "https://github.com/mchipta/HyperOS-Lab-Android",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperOS Lab APK download করে install করো।",
+    "LSPosed Manager-এ HyperOS Lab enable করে শুধু যেসব feature ব্যবহার করবে সেগুলোর scope বেছে নাও।",
+    "একই কাজের আলাদা standalone module থাকলে সেগুলো LSPosed-এ disable করো, যাতে দুটো একসাথে না লাগে।",
+    "Module-এর Parameters-এ একটা feature চালু করে তার বিবরণে বলা app-টি restart করো — প্রতিবার পুরো ফোন reboot লাগে না।",
+    "Feature ঠিকমতো চললে পরেরটা চালু করো; সমস্যা হলে সেই feature বন্ধ করে app restart দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperOS Lab APK from the Download Link and install it.",
+    "Enable HyperOS Lab in LSPosed Manager and select only the scopes required by the features you use.",
+    "Disable any overlapping standalone modules in LSPosed so two modules do not fight over the same thing.",
+    "In Parameters, enable one feature and restart the app shown in its description — a full reboot is not needed for every change.",
+    "Once that feature works, enable the next one; if anything breaks, turn that feature off and restart the app."
+   ]
+  },
+  {
+   "id": "hyperlauncher",
+   "name": "HyperLauncher",
+   "shortName": "HyperLauncher",
+   "category": "Gestures / Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ third-party launcher ব্যবহার করেও full-screen gesture ও stock animation রাখা",
+   "purpose_en": "Keep HyperOS full-screen gestures and stock animations with any third-party launcher",
+   "desc_bn": "HyperOS-এ default launcher বদলালেই সাধারণত gesture navigation বন্ধ হয়ে যায়। এই LSPosed module gesture চালু রাখে আর system launcher (MiuiHome)-কে পেছনে gesture ও recents-এর host হিসেবে বাঁচিয়ে রাখে, অথচ তোমার নিজের launcher-ই home screen থাকে। App খোলা-বন্ধে MiuiHome-এর নিজস্ব icon-to-window animation তোমার launcher-এর icon লক্ষ্য করে চলে, folder-এর ভেতরের app folder-এই গুটিয়ে যায়, home থেকে টানলে সরাসরি recents আসে, landscape-এও চলে, আর restart-এর পরও নিজে নিজে ঠিক হয়ে যায়। Smart Launcher ও Lawnchair-এ পরীক্ষা করা। HyperOS 3 (Android 16) ও আধুনিক libxposed API 101+ লাগবে; developer মাত্র একটি ডিভাইসে পরীক্ষা করেছেন, তাই সাবধানে ব্যবহার করো।",
+   "desc_en": "On HyperOS, switching the default launcher away from the system one normally turns gesture navigation off. This LSPosed module keeps gestures on and keeps the system launcher (MiuiHome) alive in the background as the gesture and recents host, while your own launcher stays the home screen. Opening and closing apps uses MiuiHome's own icon-to-window animation aimed at your launcher's icons, apps inside a folder close into the folder, dragging up from home goes straight into recents, landscape works, and it recovers by itself after restarts. Tested with Smart Launcher and Lawnchair. Requires HyperOS 3 (Android 16) and modern libxposed API 101+; the developer tested on one device only, so use with care.",
+   "image": "https://opengraph.githubassets.com/1/drake-lol/HyperLauncher",
+   "downloadUrl": "https://github.com/drake-lol/HyperLauncher/releases",
+   "downloadLabel": "Download Link",
+   "developer": "drake-lol",
+   "requirements": "Root + LSPosed/libxposed API 101+; HyperOS 3 (Android 16); third-party launcher as default home",
+   "social": {
+    "github": "https://github.com/drake-lol/HyperLauncher",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperLauncher APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ com.miui.home (system launcher) আর তোমার নিজের launcher দুটোই tick করো।",
+    "তোমার launcher-টিকে default home app হিসেবে বেছে নাও।",
+    "HyperLauncher app খুলে setup screen-এর নির্দেশ মানো — কোনো item ব্যর্থ দেখালে সেখানকার button দিয়ে ঠিক করো; root চাইলে root manager-এ অনুমতি দাও।",
+    "Gesture navigation চালু করে home, recents, quick-switch ও back gesture পরীক্ষা করো; সমস্যা হলে module disable করে launcher restart দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperLauncher APK from the Download Link and install it.",
+    "Enable the module in LSPosed Manager and tick both com.miui.home (the system launcher) and your own launcher in its scope.",
+    "Set your launcher as the default home app.",
+    "Open the HyperLauncher app and follow its setup screen — fix any failing item with the button it offers, and grant superuser access in your root manager if asked.",
+    "Turn on gesture navigation and test home, recents, quick-switch and back gestures; if anything breaks, disable the module and restart the launchers."
    ]
   }
  ]
