@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797288236,
+  "updatedAt": 1797288555,
   "modules": [
     {
       "id": "kernelsu",
@@ -31039,6 +31039,80 @@
         "Tap Install from storage, select the zip and install it.",
         "Disable any other emoji module so they do not conflict.",
         "Reboot the phone — the new iOS-style emojis will show everywhere."
+      ]
+    },
+    {
+      "id": "tikprofilebanner",
+      "name": "TikProfileBanner",
+      "shortName": "Tik Banner",
+      "category": "Per-App Customization",
+      "type": "LSPosed",
+      "purpose_bn": "TikTok প্রোফাইলে লুকানো Add background (banner) বাটন চালু করা",
+      "purpose_en": "Enable TikTok's hidden profile banner (Add background) button",
+      "desc_bn": "ছোট LSPosed module — TikTok-এর profile banner feature চালু করে দেয়। TikTok সাধারণত allow-list-এর বাইরের অ্যাকাউন্টে Add background বাটন লুকিয়ে রাখে; এই module সেই check তুলে দেয়, ফলে বাটনটা দেখা যায়। কোনো app icon বা settings screen নেই। Developer-এর মতে TikTok 47.1.3-এ পরীক্ষিত, অন্য version-এ কাজ নাও করতে পারে।",
+      "desc_en": "A small LSPosed module that turns on TikTok's profile banner feature. TikTok hides the Add background button unless your account is on their allow list; this module lifts that check so the button shows up. No app icon and no settings screen. Tested by the developer on TikTok 47.1.3; other versions may not work.",
+      "image": "https://opengraph.githubassets.com/1/vanquzie/TikProfileBanner",
+      "downloadUrl": "https://github.com/vanquzie/TikProfileBanner/releases",
+      "downloadLabel": "Download Link",
+      "developer": "vanquzie",
+      "requirements": "LSPosed (API 102+), TikTok 47.1.3, root (KernelSU / Magisk / APatch)",
+      "social": {
+        "github": "https://github.com/vanquzie/TikProfileBanner",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে TikProfileBanner.apk download করো।",
+        "APK-টা install করো।",
+        "LSPosed app খুলে TikProfileBanner enable করো এবং scope-এ TikTok tick দাও।",
+        "TikTok force stop করে আবার খোলো।",
+        "প্রোফাইলে Add background বাটন দেখা যাবে — সেখান থেকে banner বসাও।"
+      ],
+      "tutorial_en": [
+        "Download TikProfileBanner.apk from the Download Link.",
+        "Install the APK.",
+        "Open LSPosed, enable TikProfileBanner and tick TikTok in its scope.",
+        "Force stop TikTok and open it again.",
+        "The Add background button will show on your profile — set your banner from there."
+      ]
+    },
+    {
+      "id": "krizygisk",
+      "name": "KriZygisk",
+      "shortName": "KriZygisk",
+      "category": "Zygisk",
+      "type": "Zygisk",
+      "purpose_bn": "সব root manager-এর জন্য হালকা Zygisk implementation",
+      "purpose_en": "A lightweight Zygisk implementation for any root manager",
+      "desc_bn": "হালকা Zygisk — Zygisk API v5 এবং Zygisk Next API v4 দুটোই support করে, মাত্র প্রায় 573 KB। KernelSU ও তার fork, APatch এবং Magisk — সব root manager-এ চলে। Per-module crash protection, boot-loop guard আর ভেতরে WebUI আছে; idle থাকলে চুপচাপ থাকে। অন্য Zygisk (Zygisk Next / NeoZygisk ইত্যাদি) একসঙ্গে রাখা যাবে না।",
+      "desc_en": "A lightweight Zygisk supporting both the Zygisk API v5 and Zygisk Next API v4, at only about 573 KB installed. It runs on KernelSU and its forks, APatch and Magisk. It includes per-module crash protection, a boot-loop guard and a built-in WebUI, and stays quiet when idle. Do not run it together with another Zygisk implementation.",
+      "image": "https://opengraph.githubassets.com/1/krilikd-factory/KriZygisk",
+      "downloadUrl": "https://github.com/krilikd-factory/KriZygisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "krilikd-factory",
+      "requirements": "KernelSU / APatch / Magisk, root, arm64",
+      "social": {
+        "github": "https://github.com/krilikd-factory/KriZygisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ KriZygisk release zip download করো।",
+        "অন্য কোনো Zygisk module (Zygisk Next / NeoZygisk) থাকলে আগে সেটা remove করো।",
+        "Root manager app খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করে install করো।",
+        "ফোন reboot করো — তারপর LSPosed-এর মতো Zygisk-নির্ভর module চলবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest KriZygisk release zip from the Download Link.",
+        "Remove any other Zygisk module (Zygisk Next / NeoZygisk) first.",
+        "Open your root manager app and go to the Modules tab.",
+        "Tap Install from storage, select the zip and install it.",
+        "Reboot the phone — Zygisk-dependent modules such as LSPosed will then work."
       ]
     }
   ]
