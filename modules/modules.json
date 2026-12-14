@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797290362,
+  "updatedAt": 1797290694,
   "modules": [
     {
       "id": "kernelsu",
@@ -31421,6 +31421,43 @@
         "Reboot the phone.",
         "Open OriginHooks and turn on the Island, notification and interface tweaks you want.",
         "If a tweak does not apply, force-stop the affected app and reopen it; if it still fails, leave that tweak off."
+      ]
+    },
+    {
+      "id": "reelsblock",
+      "name": "ReelsBlock",
+      "shortName": "ReelsBlock",
+      "category": "Per-App Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Shorts/Reels-এর অন্তহীন swipe বন্ধ করে একটা ভিডিওতেই থামা",
+      "purpose_en": "Stop endless Shorts/Reels swiping and stay on the one video you opened",
+      "desc_bn": "Root করা ফোনের জন্য Xposed/LSPosed module — YouTube Shorts, YouTube Music Samples, Instagram Reels ও Facebook Reels-এ খোলা ভিডিওটা স্বাভাবিকভাবে চলবে, কিন্তু swipe করে পরের ভিডিওতে যাওয়া যাবে না; player থেকে বের হলেই আবার স্বাভাবিক। Tap, like, comment ও playback ঠিক থাকে, search/home feed/long video-তে কোনো প্রভাব নেই। Chromium browser (Chrome, Brave, Edge ইত্যাদি), 1DM ও Firefox-এ Shorts/Reels link খুললে blocked page দেখায়। কোনো launcher icon বা settings নেই — সবসময় on থাকে, scope module নিজেই ঠিক করে দেয়।",
+      "desc_en": "An Xposed/LSPosed module for rooted phones that stops endless vertical scrolling in short videos: YouTube Shorts, YouTube Music Samples, Instagram Reels and Facebook Reels. The video you open plays normally, but swiping to the next one does nothing until you leave the player. Taps, likes, comments and playback keep working, and search, home feed and long videos are untouched. In Chromium browsers (Chrome, Brave, Edge and more), 1DM and Firefox, Shorts/Reels links show a plain blocked page instead. Headless by design — no launcher icon, no settings, always on, with a fixed scope declared by the module itself.",
+      "image": "https://opengraph.githubassets.com/1/sfsakhawat999/ReelsBlock",
+      "downloadUrl": "https://github.com/sfsakhawat999/ReelsBlock/releases",
+      "downloadLabel": "Download Link",
+      "developer": "sfsakhawat999",
+      "requirements": "Rooted Android (Magisk/KernelSU) with LSPosed-compatible framework supporting modern libxposed API 101+ (tested with Vector 2.2 on Android 16), minSdk 27",
+      "social": {
+        "github": "https://github.com/sfsakhawat999/ReelsBlock",
+        "telegram": "",
+        "website": "https://modules.lsposed.org/module/io.github.sfsakhawat999.reelsblock",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ ReelsBlock APK download করে install করো।",
+        "LSPosed/Vector Manager-এ Modules-এ গিয়ে ReelsBlock enable করো।",
+        "Scope নিজে থেকেই ঠিক করা থাকে — YouTube, YouTube Music, Instagram, Facebook, browserগুলো auto যোগ হয়ে যাবে, হাতে select করতে হয় না।",
+        "YouTube, Instagram, Facebook ও browser force-stop করো, অথবা ফোন reboot করো।",
+        "এবার Shorts/Reels খুললে ভিডিও চলবে কিন্তু swipe করে পরেরটায় যাওয়া যাবে না; বন্ধ করতে চাইলে manager থেকে module disable করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest ReelsBlock APK from the Download Link.",
+        "Enable ReelsBlock in your LSPosed/Vector manager under Modules.",
+        "The scope is fixed by the module — YouTube, YouTube Music, Instagram, Facebook and the browsers are added automatically, no manual selection needed.",
+        "Force-stop YouTube, Instagram, Facebook and your browser, or reboot the phone.",
+        "Shorts/Reels now play but swiping to the next video does nothing; disable the module in the manager to turn it off."
       ]
     }
   ]
