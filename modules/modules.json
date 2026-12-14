@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797267539,
+ "updatedAt": 1797267767,
  "modules": [
   {
    "id": "kernelsu",
@@ -23595,6 +23595,43 @@
     "Reboot the phone.",
     "For Bluetooth, set the phone volume to maximum and adjust volume on the Bluetooth device itself, as the developer instructs.",
     "For Hi-Res playback, use a player that supports direct_pcm output such as HiBy, UAPP or Neutron."
+   ]
+  },
+  {
+   "id": "nothingkit",
+   "name": "NothingKit",
+   "shortName": "NothingKit",
+   "category": "Full Customization",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Nothing OS 5.x-এর lockscreen, Quick Settings, navigation আর home screen নিজের মতো সাজানো",
+   "purpose_en": "Customise the lock screen, Quick Settings, navigation and home screen on Nothing OS 5.x",
+   "desc_bn": "Nothing ফোনের জন্য Xposed module যা lockscreen (media player spacing, shortcut margin, gesture handle লুকানো, wake/sleep animation), notification ও Quick Settings (frosted/blurred shade, brightness slider, AOSP QS), home screen/recents আর navigation gesture (AOSP-width handle, back gesture) নিজের মতো বদলাতে দেয়। প্রতিটি feature-এর আলাদা switch আছে। Developer Nothing Phone (3), Nothing OS 5.0 (Android 17)-এ পরীক্ষা করেছেন।",
+   "desc_en": "An Xposed module for Nothing phones that customises the lock screen (media player spacing, shortcut margins, hiding the gesture handle, wake/sleep animations), notifications and Quick Settings (frosted/blurred shade, brightness slider, AOSP QS), the home screen/recents and navigation gestures (AOSP-width handle, back gesture). Every feature has its own switch. The developer built and tested it on the Nothing Phone (3) with Nothing OS 5.0 (Android 17).",
+   "image": "https://opengraph.githubassets.com/1/kev1nweng/NothingKit",
+   "downloadUrl": "https://github.com/kev1nweng/NothingKit/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kev1nweng",
+   "requirements": "Nothing phone on Nothing OS 5.x, root with Zygisk (KernelSU or Magisk), Vector or LSPosed 2 with libxposed API 101+",
+   "social": {
+    "github": "https://github.com/kev1nweng/NothingKit",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ NothingKit APK download করে install করো।",
+    "Vector/LSPosed খুলে module enable করো আর SystemUI ও Nothing Launcher scope-এ select করো।",
+    "ফোন reboot করো, অথবা সংশ্লিষ্ট app force-stop করে আবার খোলো।",
+    "NothingKit app খুলে lockscreen, Quick Settings, navigation-এর feature গুলো একে একে on/off করে সাজাও।",
+    "কোনো feature কাজ না করলে আগে scope ঠিক আছে কি না দেখো; এটি মূলত Nothing OS 5.x-এর জন্যই তৈরি।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest NothingKit APK from the Download Link.",
+    "Open Vector/LSPosed, enable the module and select SystemUI and Nothing Launcher in its scope.",
+    "Reboot the phone, or force-stop and reopen the affected apps.",
+    "Open the NothingKit app and switch the lock screen, Quick Settings and navigation features on or off to taste.",
+    "If a feature does not work, first check the scope is correct; it is made mainly for Nothing OS 5.x."
    ]
   }
  ]
