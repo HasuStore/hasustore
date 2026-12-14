@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797267767,
+ "updatedAt": 1797268040,
  "modules": [
   {
    "id": "kernelsu",
@@ -23632,6 +23632,43 @@
     "Reboot the phone, or force-stop and reopen the affected apps.",
     "Open the NothingKit app and switch the lock screen, Quick Settings and navigation features on or off to taste.",
     "If a feature does not work, first check the scope is correct; it is made mainly for Nothing OS 5.x."
+   ]
+  },
+  {
+   "id": "hide-statusbar-rro",
+   "name": "Hide Status Bar RRO",
+   "shortName": "Hide Status Bar",
+   "category": "Status Bar",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Status bar পুরোপুরি লুকিয়ে full-screen পরিষ্কার লুক পাওয়া",
+   "purpose_en": "Hide the status bar completely for a clean full-screen look",
+   "desc_bn": "Magisk module যা RRO overlay দিয়ে systemlessly status bar লুকিয়ে দেয় — কোনো background service, accessibility service বা আলাদা app লাগে না। LineageOS 21 (Android 14)-এ পরীক্ষিত। দুটি variant আছে: v1.0-এ height 0dp (swipe-down দিয়ে Quick Settings আর খুলবে না), v1.1-এ 1dp যাতে swipe gesture থাকে। অন্য device-এ ফল ভিন্ন হতে পারে।",
+   "desc_en": "A Magisk module that hides the status bar systemlessly via an RRO overlay — no background service, accessibility service or extra app needed. Tested on LineageOS 21 (Android 14). Two variants: v1.0 sets the height to 0dp (swipe-down for Quick Settings stops working), v1.1 uses 1dp so the swipe gesture still works. Results may differ on other devices.",
+   "image": "https://opengraph.githubassets.com/1/Perpetuum96/lineage21-hide-statusbar-rro",
+   "downloadUrl": "https://github.com/Perpetuum96/lineage21-hide-statusbar-rro/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Perpetuum96",
+   "requirements": "Magisk (or compatible root manager), LineageOS 21 / Android 14 tested",
+   "social": {
+    "github": "https://github.com/Perpetuum96/lineage21-hide-statusbar-rro",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে variant বেছে নাও — swipe gesture রাখতে চাইলে v1.1 (1px) zip, পুরোপুরি লুকাতে v1.0 (0px) zip download করো।",
+    "Magisk/KernelSU-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো — status bar লুকিয়ে যাবে।",
+    "0px variant নিলে Quick Settings খুলতে আলাদা gesture app/module লাগবে, developer আগেই সতর্ক করেছেন।",
+    "ফিরিয়ে আনতে চাইলে module disable/remove করে reboot করলেই status bar ফিরে আসবে।"
+   ],
+   "tutorial_en": [
+    "Pick a variant from the Download Link — the v1.1 (1px) zip to keep the swipe gesture, or v1.0 (0px) to hide it fully.",
+    "Install the zip from the Modules tab in Magisk/KernelSU.",
+    "Reboot the phone — the status bar will be hidden.",
+    "With the 0px variant you will need a separate gesture app/module to open Quick Settings, as the developer warns.",
+    "To undo it, disable or remove the module and reboot; the status bar returns."
    ]
   }
  ]
