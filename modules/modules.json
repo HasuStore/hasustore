@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797218451,
+  "updatedAt": 1797218584,
   "modules": [
     {
       "id": "kernelsu",
@@ -927,6 +927,111 @@
         "Open the app, grant root and set up the power menu shortcut.",
         "Arrange tiles/shortcuts and save.",
         "Press the power button to test the new menu."
+      ]
+    },
+    {
+      "id": "zygisk-detach",
+      "name": "Zygisk-Detach",
+      "shortName": "Zygisk-Detach",
+      "category": "Play Store",
+      "type": "Zygisk",
+      "purpose_bn": "Play Store update থেকে app আলাদা রাখা",
+      "purpose_en": "Detach apps from Play Store updates",
+      "desc_bn": "Zygisk মডিউল — পছন্দের app-গুলোকে Play Store থেকে detach করে রাখে, যাতে সেগুলো auto-update না হয় বা update list-এ না দেখায়। Binder hook করে কাজ করে।",
+      "desc_en": "Zygisk module that detaches chosen apps from the Play Store, so they do not auto-update or show in the update list. It works by hooking binder.",
+      "image": "https://opengraph.githubassets.com/1/j-hc/zygisk-detach",
+      "downloadUrl": "https://github.com/j-hc/zygisk-detach/releases",
+      "downloadLabel": "Download Link",
+      "developer": "j-hc",
+      "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
+      "social": {
+        "github": "https://github.com/j-hc",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "Module-এর config/ detach list-এ যে app update আটকাতে চাও তার package name যোগ করো।",
+        "Play Store খুলে দেখো app-টা update list থেকে সরে গেছে কিনা।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Install it from your root manager's Modules tab and reboot.",
+        "Add the package names you want to keep from updating to the module's detach list/config.",
+        "Open the Play Store and check the app no longer appears in the update list."
+      ]
+    },
+    {
+      "id": "busybox-ndk",
+      "name": "BusyBox for Android NDK",
+      "shortName": "BusyBox NDK",
+      "category": "System Tools",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "BusyBox command-line tools",
+      "purpose_en": "BusyBox command-line tools",
+      "desc_bn": "Android-এর জন্য BusyBox — ls, grep, tar-সহ শত শত Unix command-line tool systemlessভাবে যোগ করে। অনেক root app/module ঠিকমতো চলতে BusyBox লাগে।",
+      "desc_en": "BusyBox for Android — adds hundreds of Unix command-line tools such as ls, grep and tar systemlessly. Many root apps and modules need BusyBox to work properly.",
+      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Repo/busybox-ndk",
+      "downloadUrl": "https://github.com/Magisk-Modules-Repo/busybox-ndk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "osm0sis",
+      "requirements": "Magisk / KernelSU / APatch module",
+      "social": {
+        "github": "https://github.com/Magisk-Modules-Repo",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে BusyBox installer zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "Terminal app-এ busybox লিখে দেখো command চলছে কিনা।",
+        "যে root app/module-এর BusyBox দরকার ছিল, সেটা এখন আবার চালিয়ে দেখো।"
+      ],
+      "tutorial_en": [
+        "Download the BusyBox installer zip from the Download Link.",
+        "Install it from your root manager's Modules tab and reboot.",
+        "Run busybox in a terminal app to confirm the commands work.",
+        "Retry the root app/module that needed BusyBox."
+      ]
+    },
+    {
+      "id": "teesimulator",
+      "name": "TEESimulator",
+      "shortName": "TEESimulator",
+      "category": "Play Integrity",
+      "type": "Zygisk",
+      "purpose_bn": "Key attestation simulation",
+      "purpose_en": "Key attestation simulation",
+      "desc_bn": "Android hardware-backed key pair আর key attestation-এর software simulation করে — Tricky Store-এর মতো integrity setup-এর বিকল্প/সঙ্গী হিসেবে ব্যবহৃত হয়। নিজের keybox লাগতে পারে।",
+      "desc_en": "Software simulation of Android hardware-backed key pairs with key attestation — used as an alternative/companion in integrity setups like Tricky Store. Your own keybox may be required.",
+      "image": "https://opengraph.githubassets.com/1/JingMatrix/TEESimulator",
+      "downloadUrl": "https://github.com/JingMatrix/TEESimulator/releases",
+      "downloadLabel": "Download Link",
+      "developer": "JingMatrix",
+      "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
+      "social": {
+        "github": "https://github.com/JingMatrix",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে Release zip download করো (Debug নয়)।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "Module-এর নির্দেশ অনুযায়ী keybox/target app config সাজাও।",
+        "Integrity checker app দিয়ে verdict test করো; কাজ না করলে Tricky Store-এর সঙ্গে একসাথে চালিও না।"
+      ],
+      "tutorial_en": [
+        "Download the Release zip from the Download Link (not Debug).",
+        "Install it from your root manager's Modules tab and reboot.",
+        "Set up the keybox/target-app config as the module instructs.",
+        "Test the verdict with an integrity checker app; do not run it together with Tricky Store if it conflicts."
       ]
     }
   ]
