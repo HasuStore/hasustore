@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797288555,
+  "updatedAt": 1797288862,
   "modules": [
     {
       "id": "kernelsu",
@@ -31113,6 +31113,43 @@
         "Open your root manager app and go to the Modules tab.",
         "Tap Install from storage, select the zip and install it.",
         "Reboot the phone — Zygisk-dependent modules such as LSPosed will then work."
+      ]
+    },
+    {
+      "id": "force-skiavk",
+      "name": "Force skiavk",
+      "shortName": "Force skiavk",
+      "category": "Display / Graphics",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "Android UI OpenGL ES-এর বদলে Vulkan দিয়ে আঁকা",
+      "purpose_en": "Draw the Android UI with Vulkan instead of OpenGL ES",
+      "desc_bn": "KernelSU / Magisk module — boot-এর সময় debug.hwui.renderer=skiavk সেট করে, ফলে System UI-সহ সব অ্যাপ Skia-র Vulkan backend দিয়ে আঁকে। GPU-র OpenGL ES driver-এর বাগে animation ভাঙা, flicker বা artifact দেখা গেলে এতে সেগুলো চলে যেতে পারে; যেমন Galaxy S20 FE-তে fingerprint animation ভাঙা দেখাত, এই module-এ ঠিক হয়েছে। এটা workaround, নিশ্চিত fix নয় — device, ROM ও driver-এর ওপর নির্ভর করে। GPU-তে Vulkan driver না থাকলে installer নিজেই বাতিল করে দেয়।",
+      "desc_en": "A KernelSU / Magisk module that sets debug.hwui.renderer=skiavk at boot, so all apps, System UI included, render through Skia's Vulkan backend. If a buggy GPU OpenGL ES driver causes garbled animations, flickering or artifacts, switching renderer can make them disappear — for example a garbled in-display fingerprint animation on a Galaxy S20 FE. It is a workaround, not a guaranteed fix, and depends on the device, ROM and driver. The installer cancels if the GPU has no Vulkan driver.",
+      "image": "https://opengraph.githubassets.com/1/Silvertax/force-skiavk",
+      "downloadUrl": "https://github.com/Silvertax/force-skiavk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Silvertax",
+      "requirements": "KernelSU (or fork) / Magisk, root, GPU with a Vulkan driver",
+      "social": {
+        "github": "https://github.com/Silvertax/force-skiavk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ force-skiavk zip download করো।",
+        "KernelSU / Magisk app খুলে Modules tab-এ যাও।",
+        "Install চেপে zip select করে install করো — Vulkan driver না থাকলে installer বাতিল করে দেবে।",
+        "ফোন reboot করো।",
+        "কিছু খারাপ দেখালে বা অ্যাপ crash করলে module remove করে আবার reboot করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest force-skiavk zip from the Download Link.",
+        "Open KernelSU / Magisk and go to the Modules tab.",
+        "Tap Install, select the zip and install it — the installer cancels if there is no Vulkan driver.",
+        "Reboot the phone.",
+        "If something looks worse or apps crash, remove the module and reboot again."
       ]
     }
   ]
