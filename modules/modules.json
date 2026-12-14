@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797270185,
+ "updatedAt": 1797270468,
  "modules": [
   {
    "id": "kernelsu",
@@ -24368,6 +24368,80 @@
    "requirements": "Android 13+; optional LSPosed/Vector (libxposed API 102) with SystemUI scope",
    "social": {
     "github": "https://github.com/Xposed-Modules-Repo/io.github.wumisc.safewalk",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "galaxyhz",
+   "name": "GalaxyHz",
+   "shortName": "GalaxyHz",
+   "category": "Display / Refresh Rate",
+   "type": "Magisk",
+   "purpose_bn": "Samsung Galaxy-তে AOSP ROM-এ 120/96/60 Hz refresh rate জোর করে চালু রাখা",
+   "purpose_en": "Force 120/96/60 Hz refresh rates on Samsung Galaxy phones running AOSP ROMs",
+   "desc_bn": "Root app + Magisk module যা AOSP-based ROM (Evolution X, LineageOS, crDroid ইত্যাদি) চালানো Samsung Galaxy-তে panel-এর সব mode — 120/96/60 Hz, এমনকি লুকানো 100/104/110/112 Hz HS clock — জোর করে চালু করে। Panel mode runtime-এ device থেকেই খুঁজে নেয়, QS tile ও widget আছে, resolution (FHD+/WQHD+) বদলানো, anti-flicker lock আর AOD toggle-ও আছে। Galaxy S20 পরিবারে verified; One UI-তে দরকার নেই, কারণ সেখানে native refresh-rate service আছেই।",
+   "desc_en": "A root app + Magisk module that forces every panel mode — 120/96/60 Hz, even hidden 100/104/110/112 Hz HS clocks — on Samsung Galaxy phones running AOSP-based ROMs (Evolution X, LineageOS, crDroid and similar). Panel modes are discovered at runtime from the device itself; there is a QS tile and widgets, resolution (FHD+/WQHD+) switching, an anti-flicker lock and an AOD toggle. Verified on the Galaxy S20 family; not needed on One UI, which manages rates natively.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ GalaxyHz APK আর Magisk module zip (force_120hz_x1s.zip) download করো।",
+    "APK install করে root permission দাও; Magisk app-এর Modules tab থেকে zip-টা flash করো।",
+    "ফোন reboot করো।",
+    "GalaxyHz app খুলে পছন্দের refresh rate (120/96/60 Hz) select করো, চাইলে QS tile/widget যোগ করো।",
+    "Rate বদলানোর পর sparkle/static এলে screen একবার sleep করে wake করো — panel re-initialize হয়ে ঠিক হয়ে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest GalaxyHz APK and the Magisk module zip (force_120hz_x1s.zip) from the Download Link.",
+    "Install the APK and grant root; flash the zip from the Magisk app's Modules tab.",
+    "Reboot the phone.",
+    "Open GalaxyHz and pick your refresh rate (120/96/60 Hz); add the QS tile/widgets if you like.",
+    "If sparkle/static appears after a rate change, sleep and wake the phone once — the panel re-initializes and it clears."
+   ],
+   "image": "https://opengraph.githubassets.com/1/cameleonnbss/GalaxyHz",
+   "downloadUrl": "https://github.com/cameleonnbss/GalaxyHz/releases",
+   "downloadLabel": "Download Link",
+   "developer": "cameleonnbss",
+   "requirements": "Root (Magisk), Samsung Galaxy with panel_drv sysfs, AOSP-based ROM (not One UI)",
+   "social": {
+    "github": "https://github.com/cameleonnbss/GalaxyHz",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "glasslayer-coloros-fix",
+   "name": "GlassLayer ColorOS Fix",
+   "shortName": "GlassLayer Fix",
+   "category": "ColorOS Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS 16-এ GlassLayer-এর notification glass effect ঠিকমতো দেখানো",
+   "purpose_en": "Make GlassLayer's notification glass effect show properly on ColorOS 16",
+   "desc_bn": "LSPosed companion module (scope: System UI) যা ColorOS 16-এ GlassLayer-এর notification glass দেখতে দেয় — ColorOS নিজের blur drawable stock row background-এর উপর এঁকে দেয় বলে glass ঢাকা পড়ে; এই module stock-drawable path জোর করে চালু করে, group header/mask/custom card background-সহ সব ColorOS notification layer সরায়, আর volume panel-কেও plain rounded background দেয় যাতে GlassLayer সেটাকে glass করতে পারে। GlassLayer module আগে থেকে থাকা লাগবে।",
+   "desc_en": "An LSPosed companion module (System UI scope) that lets GlassLayer's notification glass show on ColorOS 16 — ColorOS paints its own blur drawable over the stock row background GlassLayer edits, hiding the glass; this module forces the stock-drawable path, removes every ColorOS notification layer (group header/mask, custom card background and more), and gives the volume panel a plain rounded background so GlassLayer can glass it. Requires the GlassLayer module itself.",
+   "tutorial_bn": [
+    "আগে GlassLayer module install ও enable করা আছে নিশ্চিত করো।",
+    "Download Link থেকে সর্বশেষ GlassLayer ColorOS Fix APK download করে install করো।",
+    "LSPosed খুলে module enable করো এবং scope-এ শুধু System UI select করো।",
+    "ফোন reboot করো, অথবা System UI restart করো।",
+    "Notification shade খুলে GlassLayer-এর glass effect এখন দেখা যাচ্ছে কি না test করো।"
+   ],
+   "tutorial_en": [
+    "Make sure the GlassLayer module itself is installed and enabled first.",
+    "Download and install the latest GlassLayer ColorOS Fix APK from the Download Link.",
+    "Open LSPosed, enable the module and select only System UI in its scope.",
+    "Reboot the phone, or restart System UI.",
+    "Open the notification shade and check that GlassLayer's glass effect now shows."
+   ],
+   "image": "https://opengraph.githubassets.com/1/3abo0d/GlassLayer-ColorOS-Fix",
+   "downloadUrl": "https://github.com/3abo0d/GlassLayer-ColorOS-Fix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "3abo0d",
+   "requirements": "LSPosed, ColorOS 16, GlassLayer module, scope: System UI",
+   "social": {
+    "github": "https://github.com/3abo0d/GlassLayer-ColorOS-Fix",
     "telegram": "",
     "website": "",
     "x": "",
