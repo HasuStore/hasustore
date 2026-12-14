@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797291236,
+  "updatedAt": 1797291607,
   "modules": [
     {
       "id": "kernelsu",
@@ -31559,6 +31559,43 @@
       "requirements": "Magisk 23.0+",
       "social": {
         "github": "https://github.com/bsdayo/magisk-module-jbmonofont",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "themecompat-settings",
+      "name": "ThemeCompat Settings",
+      "shortName": "ThemeCompat",
+      "category": "HyperOS / Theme Customization",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS 3-এ .mtz theme-এর wallpaper/card transparency ঠিকমতো দেখানো",
+      "purpose_en": "Make .mtz themes show wallpaper and translucent cards properly on HyperOS 3",
+      "desc_bn": "muy2573-এর HyperOS 3-এর জন্য LSPosed/libxposed theme-compatibility module — .mtz theme static patch করে window background alias/fallback ঠিক করে, আর runtime hook দিয়ে system app-গুলোর (Settings, Calendar, SMS, Contacts, File Manager ইত্যাদি) উপর চাপানো solid host/card fill সরিয়ে card transparency একরকম করে, যাতে theme-এর wallpaper/canvas ঠিকমতো দেখা যায়। App-এর ভিতরে per-app audit page-এ কোন app-এ কী hook হচ্ছে দেখা যায়। Redmi K70 Ultra / HyperOS 3-এ verified। Static patch-এ root/LSPosed লাগে না; runtime অংশে LSPosed লাগে।",
+      "desc_en": "An LSPosed/libxposed theme-compatibility module by muy2573 for HyperOS 3 — it statically patches .mtz themes to fix window-background aliases and fallbacks, and uses runtime hooks to clear the solid host/card fills system apps (Settings, Calendar, SMS, Contacts, File Manager and more) paint over the theme canvas, unifying card transparency so the theme wallpaper shows through properly. An in-app audit page lists what is hooked per app. Verified on Redmi K70 Ultra / HyperOS 3. Static patching needs no root or LSPosed; the runtime part needs LSPosed.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ themecompat APK download করে install করো।",
+        "App খুলে নিজের .mtz theme ফাইলটা সিলেক্ট করে patched theme generate করো, তারপর সেই patched theme-টা apply করো।",
+        "LSPosed-এ module enable করে app-এর ভিতরের তালিকা অনুযায়ী target system app-গুলো scope-এ দাও।",
+        "ফোন reboot করো, তারপর app-এর Hook page-এ master switch আর per-app switch নিজে on করো।",
+        "Theme বদলালে নতুন theme-ও একইভাবে patch করে apply করতে হবে; সমস্যা হলে switch off করে reboot দিলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest themecompat APK from the Download Link.",
+        "Open the app, select your .mtz theme file, generate the patched theme, then apply that patched theme.",
+        "Enable the module in LSPosed and scope the target system apps listed inside the app.",
+        "Reboot the phone, then turn on the master switch and per-app switches yourself on the app's Hook page.",
+        "When you change themes, patch and apply the new theme the same way; turn the switches off and reboot to revert if anything looks wrong."
+      ],
+      "image": "https://opengraph.githubassets.com/1/muy2573/themecompat-settings",
+      "downloadUrl": "https://github.com/muy2573/themecompat-settings/releases",
+      "downloadLabel": "Download Link",
+      "developer": "muy2573",
+      "requirements": "HyperOS 3, LSPosed/libxposed for runtime hooks (static .mtz patch needs no root)",
+      "social": {
+        "github": "https://github.com/muy2573/themecompat-settings",
         "telegram": "",
         "website": "",
         "x": "",
