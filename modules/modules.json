@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797283392,
+  "updatedAt": 1797283711,
   "modules": [
     {
       "id": "kernelsu",
@@ -29057,6 +29057,185 @@
         "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
         "Reboot the phone once installation finishes.",
         "Open the camera and take test shots with every lens (0.6x, 1x, 2x and front)."
+      ]
+    },
+    {
+      "id": "miui-dock-tweak",
+      "name": "MiuiDockTweak",
+      "shortName": "MiuiDockTweak",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "MIUI/HyperOS launcher-এর dock ও page indicator সাজানো",
+      "purpose_en": "Tidy the MIUI/HyperOS launcher dock and page indicator",
+      "desc_bn": "LSPosed module — Xiaomi-র MIUI/HyperOS system launcher-এর page indicator লুকায়, dock-কে একদম নিচে বসায় আর home screen-এর icon row পূর্ণ করে (default 7 row)। শুধু MIUI/HyperOS launcher-এর জন্য।",
+      "desc_en": "An LSPosed module for Xiaomi's MIUI/HyperOS system launcher that hides the page indicator, docks the hotseat to the bottom and fills out the home-screen icon rows (7 rows by default). For the MIUI/HyperOS launcher only.",
+      "image": "https://opengraph.githubassets.com/1/klcb2010/MiuiDockTweak",
+      "downloadUrl": "https://github.com/klcb2010/MiuiDockTweak/releases",
+      "downloadLabel": "Download Link",
+      "developer": "klcb2010",
+      "requirements": "LSPosed / Vector, MIUI/HyperOS launcher",
+      "social": {
+        "github": "https://github.com/klcb2010/MiuiDockTweak",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ MiuiDockTweak APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ শুধু System Launcher (com.miui.home) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module app খুলে parameter সেট করে 'Restart launcher' দিয়ে home screen পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest MiuiDockTweak APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select only the System Launcher (com.miui.home) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module app, set the parameters, tap Restart launcher and check the home screen."
+      ]
+    },
+    {
+      "id": "oritweaks",
+      "name": "OriTweaks",
+      "shortName": "OriTweaks",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "vivo OriginOS-এ drawer, island, game ও camera tweak আনা",
+      "purpose_en": "Add drawer, island, game and camera tweaks to vivo OriginOS",
+      "desc_bn": "LSPosed/libxposed module — vivo OriginOS-এর জন্য: recents থেকে ফিরলে দ্রুত app drawer, বেশি app-এ Origin Island music player, যেকোনো game-এ super resolution ও frame interpolation, আর third-party camera app-এ 50 MP capture। OriginOS-নির্দিষ্ট class hook করে, নিজের ঝুঁকিতে ব্যবহার করো।",
+      "desc_en": "An LSPosed/libxposed module for vivo OriginOS: a snappier app drawer after leaving recents, the Origin Island music player for more apps, game super resolution and frame interpolation for any game, and 50 MP capture in third-party camera apps. It hooks OriginOS-specific classes, so use it at your own risk.",
+      "image": "https://opengraph.githubassets.com/1/kailashrs/OriTweaks",
+      "downloadUrl": "https://github.com/kailashrs/OriTweaks/releases",
+      "downloadLabel": "Download Link",
+      "developer": "kailashrs",
+      "requirements": "LSPosed / Vector (libxposed API 102), vivo OriginOS",
+      "social": {
+        "github": "https://github.com/kailashrs/OriTweaks",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OriTweaks APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ সংশ্লিষ্ট OriginOS app-গুলো select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "প্রতিটি tweak চালু করে drawer, island, game ও camera-তে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest OriTweaks APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the relevant OriginOS apps in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Enable each tweak and test it in the drawer, island, a game and the camera."
+      ]
+    },
+    {
+      "id": "hyperos-assistant-switcher",
+      "name": "HyperOS Assistant Switcher",
+      "shortName": "HyperOS Assistant Switcher",
+      "category": "Customization",
+      "type": "Magisk / SukiSU",
+      "purpose_bn": "HyperOS-এ power button long-press-এ default assistant চালু করা",
+      "purpose_en": "Make the HyperOS power-button long-press open the default assistant",
+      "desc_bn": "Magisk/SukiSU module — Xiaomi HyperOS-এ power button long-press করলে Super Xiao AI-এর বদলে Android-এর system default digital assistant চালু করে; module-এর action button দিয়ে এক tap-এ বদলানো যায়। শুধু HyperOS-এর জন্য।",
+      "desc_en": "A Magisk/SukiSU module for Xiaomi HyperOS that makes a power-button long-press open Android's system default digital assistant instead of Super Xiao AI, switchable in one tap from the module action button. For HyperOS only.",
+      "image": "https://opengraph.githubassets.com/1/Systina12/HyperOS-Assistant-Switcher",
+      "downloadUrl": "https://github.com/Systina12/HyperOS-Assistant-Switcher/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Systina12",
+      "requirements": "Magisk / SukiSU, Xiaomi HyperOS",
+      "social": {
+        "github": "https://github.com/Systina12/HyperOS-Assistant-Switcher",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ HyperOS Assistant Switcher module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Module-এর action button চেপে power button long-press করে assistant বদলেছে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest HyperOS Assistant Switcher module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Tap the module action button, then long-press the power button to check the assistant has changed."
+      ]
+    },
+    {
+      "id": "notifdump",
+      "name": "Notification History Dump",
+      "shortName": "Notification History Dump",
+      "category": "System Tweaks",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "সব notification-এর পুরো history সংরক্ষণ ও খোঁজা",
+      "purpose_en": "Keep and search a full history of every notification",
+      "desc_bn": "Magisk/KernelSU/APatch module (একই ZIP তিনটিতেই চলে) — ফোনে আসা প্রতিটি notification-এর পুরো history রাখে: কখন এলো, কোন app, title, পুরো text ও chat message, আর কখন কেন সরানো হলো। Built-in WebUI বা terminal থেকে search, sort ও export করা যায়।",
+      "desc_en": "A Magisk/KernelSU/APatch module (one ZIP for all three) that keeps a full history of every notification: when it arrived, which app sent it, the title, full text and chat messages, and when and why it was removed. Browse, search, sort and export it from the built-in WebUI or terminal.",
+      "image": "https://opengraph.githubassets.com/1/yourbestregard/notifdump",
+      "downloadUrl": "https://github.com/yourbestregard/notifdump/releases",
+      "downloadLabel": "Download Link",
+      "developer": "yourbestregard",
+      "requirements": "Magisk / KernelSU / APatch",
+      "social": {
+        "github": "https://github.com/yourbestregard/notifdump",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Notification History Dump module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Module WebUI খুলে notification history search করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Notification History Dump module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "Open the module WebUI and search the notification history to test it."
+      ]
+    },
+    {
+      "id": "voiddoze",
+      "name": "VoidDoze",
+      "shortName": "VoidDoze",
+      "category": "Battery",
+      "type": "KernelSU Next / Magisk / APatch",
+      "purpose_bn": "Play services-কেও Doze optimization-এর আওতায় আনা",
+      "purpose_en": "Bring Play services under Doze battery optimisation",
+      "desc_bn": "হালকা, reversible Doze tuning module — Google Play services ও Play Store-এর Doze allowlist ছাড় সরিয়ে সেগুলোকেও battery optimization-এর আওতায় আনে এবং একটি যাচাই করা light-idle timer প্রয়োগ করে; সব পরিবর্তন boot-এর সময় একবারই প্রয়োগ হয়, কোনো daemon চলে না।",
+      "desc_en": "A lightweight, reversible Doze tuning module that removes the Doze allowlist exemption for Google Play services and the Play Store so they are battery-optimised too, and applies one verified light-idle timer. All changes are applied once at boot; no daemon runs.",
+      "image": "https://opengraph.githubassets.com/1/ditzabcd/VoidDoze",
+      "downloadUrl": "https://github.com/ditzabcd/VoidDoze/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ditzabcd",
+      "requirements": "Magisk / KernelSU / APatch",
+      "social": {
+        "github": "https://github.com/ditzabcd/VoidDoze",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ VoidDoze module ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP-টি select করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Reboot-এর পর battery settings-এ Play services optimized আছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Download the latest VoidDoze module ZIP from the Download Link.",
+        "In the KernelSU/Magisk Manager Modules tab, choose Install from storage and select the ZIP.",
+        "Reboot the phone once installation finishes.",
+        "After rebooting, check Play services shows as optimised in battery settings."
       ]
     }
   ]
