@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797218876,
+  "updatedAt": 1797219177,
   "modules": [
     {
       "id": "kernelsu",
@@ -1206,6 +1206,191 @@
         "Reboot (or force-stop the target app).",
         "Set up dark mode, gestures and screenshot tools in Pixel Suite; restart SystemUI if needed."
       ]
+    },
+    {
+      "id": "darq",
+      "name": "DarQ",
+      "shortName": "DarQ",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "প্রতি অ্যাপে Force Dark",
+      "purpose_en": "Per-app force dark",
+      "desc_bn": "যেসব অ্যাপে নিজের Dark Mode নেই, সেগুলোতেও আলাদা করে Force Dark চালু করা যায় — প্রতি অ্যাপ বেছে বেছে। Android 10+ এর জন্য LSPosed/Xposed মডিউল।",
+      "desc_en": "Force dark mode per-app for apps that have no dark theme of their own, selectable app by app. LSPosed/Xposed module for Android 10+.",
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ DarQ enable করো।",
+        "Scope-এ যেসব অ্যাপে Force Dark চাও সেগুলো select করো।",
+        "ওই অ্যাপগুলো force-stop করে আবার খোলো (দরকার হলে reboot দাও)।",
+        "DarQ app থেকে প্রতি অ্যাপের dark option on/off করে সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable DarQ in the Modules list.",
+        "Select the apps you want force-dark in scope.",
+        "Force-stop and reopen those apps (reboot if needed).",
+        "Toggle the per-app dark option inside DarQ."
+      ],
+      "image": "https://opengraph.githubassets.com/1/KieronQuinn/DarQ",
+      "downloadUrl": "https://github.com/KieronQuinn/DarQ/releases",
+      "downloadLabel": "Download Link",
+      "developer": "KieronQuinn",
+      "requirements": "LSPosed, Android 10+",
+      "social": {
+        "github": "https://github.com/KieronQuinn",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "revanced-magisk-module",
+      "name": "ReVanced Magisk Module",
+      "shortName": "ReVanced Module",
+      "category": "Customization",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "ReVanced YouTube/Music মডিউল",
+      "purpose_en": "ReVanced YouTube/Music module",
+      "desc_bn": "ReVanced-patched YouTube, YouTube Music ইত্যাদি root মডিউল হিসেবে install করে — বিজ্ঞাপন ছাড়া, background playসহ। প্রতিদিন auto-update হয়।",
+      "desc_en": "Installs ReVanced-patched YouTube, YouTube Music and more as a root module — ad-free with background play. Updated daily.",
+      "tutorial_bn": [
+        "Download Link থেকে তোমার চাওয়া অ্যাপের module zip download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে zip select করে flash করো।",
+        "Reboot দাও।",
+        "YouTube/Music খুলে ReVanced setting সাজাও; Play Store-এ ওই অ্যাপের auto-update বন্ধ রাখো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip for the app you want from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Tap Install from storage and flash the zip.",
+        "Reboot.",
+        "Open YouTube/Music and set up ReVanced; turn off Play Store auto-update for that app."
+      ],
+      "image": "https://opengraph.githubassets.com/1/j-hc/revanced-magisk-module",
+      "downloadUrl": "https://github.com/j-hc/revanced-magisk-module/releases",
+      "downloadLabel": "Download Link",
+      "developer": "j-hc",
+      "requirements": "Magisk / KernelSU / APatch (root)",
+      "social": {
+        "github": "https://github.com/j-hc",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "acc",
+      "name": "Advanced Charging Controller (ACC)",
+      "shortName": "ACC",
+      "category": "Battery",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "ব্যাটারি চার্জ নিয়ন্ত্রণ",
+      "purpose_en": "Battery charging control",
+      "desc_bn": "চার্জ কত % এ থামবে, কত % এ আবার শুরু হবে, তাপমাত্রা সীমা — সব নিয়ন্ত্রণ করে ব্যাটারির আয়ু বাড়ায়।",
+      "desc_en": "Controls charging limits, resume levels and temperature caps to extend battery lifespan.",
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে zip flash করো।",
+        "Reboot দাও।",
+        "Terminal/root app দিয়ে acc command চালিয়ে charge limit (যেমন 80%) সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Flash the zip via Install from storage.",
+        "Reboot.",
+        "Run the acc command in a terminal/root app to set your charge limit (e.g. 80%)."
+      ],
+      "image": "https://opengraph.githubassets.com/1/VR-25/acc",
+      "downloadUrl": "https://github.com/VR-25/acc/releases",
+      "downloadLabel": "Download Link",
+      "developer": "VR-25",
+      "requirements": "Magisk / KernelSU / APatch (root)",
+      "social": {
+        "github": "https://github.com/VR-25",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "universal-gms-doze",
+      "name": "Universal GMS Doze",
+      "shortName": "GMS Doze",
+      "category": "Battery",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "Play Services ব্যাটারি সাশ্রয়",
+      "purpose_en": "Play Services battery saving",
+      "desc_bn": "Google Play Services-কে battery optimization-এর আওতায় এনে অকারণ ব্যাটারি খরচ কমায়।",
+      "desc_en": "Puts Google Play services under battery optimization to cut idle battery drain.",
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে zip flash করো।",
+        "Reboot দাও।",
+        "Settings > Battery-তে Google Play Services optimized দেখাচ্ছে কিনা যাচাই করো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Flash the zip via Install from storage.",
+        "Reboot.",
+        "Check in Settings > Battery that Google Play Services shows as optimized."
+      ],
+      "image": "https://opengraph.githubassets.com/1/gloeyisk/universal-gms-doze",
+      "downloadUrl": "https://github.com/gloeyisk/universal-gms-doze/releases",
+      "downloadLabel": "Download Link",
+      "developer": "gloeyisk",
+      "requirements": "Magisk / KernelSU / APatch (root)",
+      "social": {
+        "github": "https://github.com/gloeyisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "luckytool",
+      "name": "LuckyTool",
+      "shortName": "LuckyTool",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "ColorOS/OxygenOS কাস্টমাইজেশন",
+      "purpose_en": "ColorOS/OxygenOS customization",
+      "desc_bn": "OPPO/OnePlus/realme (ColorOS/OxygenOS) ফোনের জন্য status bar, lockscreen, system UIসহ অনেক কাস্টমাইজেশন LSPosed মডিউল।",
+      "desc_en": "LSPosed customization for OPPO/OnePlus/realme (ColorOS/OxygenOS): status bar, lockscreen, system UI and more.",
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ LuckyTool enable করো।",
+        "Scope-এ SystemUI আর Android System (framework) select করো।",
+        "Reboot দাও।",
+        "LuckyTool app থেকে status bar, lockscreen আর system setting সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable LuckyTool in the Modules list.",
+        "Select SystemUI and Android System (framework) in scope.",
+        "Reboot.",
+        "Set up status bar, lockscreen and system options inside LuckyTool."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.luckyzyx.luckytool",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.luckyzyx.luckytool/releases",
+      "downloadLabel": "Download Link",
+      "developer": "luckyzyx",
+      "requirements": "LSPosed, ColorOS/OxygenOS (OPPO/OnePlus/realme)",
+      "social": {
+        "github": "https://github.com/luckyzyx",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
