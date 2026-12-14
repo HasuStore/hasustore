@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797273495,
+ "updatedAt": 1797273822,
  "modules": [
   {
    "id": "kernelsu",
@@ -25341,6 +25341,80 @@
    "requirements": "LSPosed / Vector",
    "social": {
     "github": "https://github.com/loliri/PowerStatusBar",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "xposed-data-usage",
+   "name": "Xposed DataUsage",
+   "shortName": "DataUsage",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "স্ট্যাটাস বারে চলতি cycle-এর data usage দেখানো",
+   "purpose_en": "Show the current cycle's data usage in the status bar",
+   "desc_bn": "Xposed/LSPosed module যা স্ট্যাটাস বারে তোমার চলতি billing cycle-এ কত data ব্যবহার হয়েছে তা দেখায় — settings খুলে না দেখেই চোখের সামনে হিসাব থাকে। পুরনো module, নতুন Android-এ কাজ নাও করতে পারে।",
+   "desc_en": "An Xposed/LSPosed module that shows how much data you have used in the current billing cycle right in the status bar — no need to open Settings to check. It is an older module and may not work on newer Android versions.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ app-release.apk download করো।",
+    "APK install করে LSPosed/Vector-এ module enable করো।",
+    "Scope-এ SystemUI সিলেক্ট করো।",
+    "ফোন reboot করো — স্ট্যাটাস বারে data usage দেখা যাবে।",
+    "App খুলে cycle-এর শুরুর তারিখ ও limit নিজের plan অনুযায়ী বসাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest app-release.apk from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector.",
+    "Select SystemUI in the module scope.",
+    "Reboot the phone — data usage will appear in the status bar.",
+    "Open the app and set the cycle start date and limit to match your plan."
+   ],
+   "image": "https://opengraph.githubassets.com/1/francoiscampbell/Xposed-DataUsage",
+   "downloadUrl": "https://github.com/francoiscampbell/Xposed-DataUsage/releases",
+   "downloadLabel": "Download Link",
+   "developer": "francoiscampbell",
+   "requirements": "LSPosed / Xposed",
+   "social": {
+    "github": "https://github.com/francoiscampbell/Xposed-DataUsage",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "coloros-bootanimation-template",
+   "name": "ColorOS BootAnimation Template",
+   "shortName": "BootAnim Template",
+   "category": "Boot Animation",
+   "type": "Magisk",
+   "purpose_bn": "ColorOS/Realme/OxygenOS-এ নিজের boot animation বসানোর template module",
+   "purpose_en": "Template module to install your own boot animation on ColorOS/Realme/OxygenOS",
+   "desc_bn": "Magisk template module ColorOS, Realme আর OxygenOS ফোনের জন্য — template zip-এর ভেতরে নিজের bootanimation ফাইল বসিয়ে flash করলেই ফোন চালু হওয়ার animation বদলে যায় systemless ভাবে।",
+   "desc_en": "A Magisk template module for ColorOS, Realme and OxygenOS phones — put your own bootanimation file inside the template zip and flash it to change the power-on animation systemlessly.",
+   "tutorial_bn": [
+    "Download Link থেকে template zip download করো।",
+    "Zip খুলে ভেতরের bootanimation ফাইল নিজের তৈরি bootanimation.zip দিয়ে বদলাও।",
+    "আবার zip করে root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে install করো।",
+    "ফোন reboot করো — নতুন boot animation দেখা যাবে।",
+    "আগের animation-এ ফিরতে module disable/remove করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the template zip from the Download Link.",
+    "Open the zip and replace the bootanimation file inside with your own bootanimation.zip.",
+    "Re-zip it and install from the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+    "Reboot the phone — the new boot animation will show.",
+    "To go back, disable/remove the module and reboot again."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Kartrexofficial/Coloros-BootAnimation-Template-Module",
+   "downloadUrl": "https://github.com/Kartrexofficial/Coloros-BootAnimation-Template-Module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Kartrexofficial",
+   "requirements": "Magisk / KernelSU / APatch, ColorOS / Realme / OxygenOS",
+   "social": {
+    "github": "https://github.com/Kartrexofficial/Coloros-BootAnimation-Template-Module",
     "telegram": "",
     "website": "",
     "x": "",
