@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797225118,
+  "updatedAt": 1797225435,
   "modules": [
     {
       "id": "kernelsu",
@@ -5349,6 +5349,154 @@
       "requirements": "LSPosed/Vector, Android 16 AOSP",
       "social": {
         "github": "https://github.com/faisal3338",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "noto-emoji-current",
+      "name": "Noto Color Emoji (Current)",
+      "shortName": "Noto Emoji",
+      "category": "Fonts",
+      "type": "Magisk",
+      "purpose_bn": "সবসময় সর্বশেষ Google Noto emoji",
+      "purpose_en": "Always the latest Google Noto emoji",
+      "desc_bn": "System-এর পুরোনো NotoColorEmoji font-এর জায়গায় Google-এর সর্বশেষ Noto Color Emoji বসায়, ফলে ROM পুরোনো হলেও নতুন Unicode emoji ঠিকভাবে দেখা যায়। Developer-এর GitHub Action প্রতিদিন upstream check করে নতুন build এলে release দেয়।",
+      "desc_en": "Replaces the system NotoColorEmoji font with Google's current Noto Color Emoji build, so newer Unicode emoji render correctly even on an older ROM. A daily GitHub Action publishes a new release whenever Google updates the font.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ NotoColorEmoji zip download করো।",
+        "Magisk/KernelSU manager-এর Modules tab থেকে zip-টি install/flash করো।",
+        "Install শেষ হলে reboot দাও।",
+        "Emoji keyboard বা chat-এ নতুন emoji দেখা যাচ্ছে কিনা পরীক্ষা করো।",
+        "সমস্যা হলে module disable/remove করে reboot দিলেই আগের emoji ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest NotoColorEmoji zip from the Download Link.",
+        "Install/flash the zip from the Modules tab in Magisk/KernelSU Manager.",
+        "Reboot when installation finishes.",
+        "Check the emoji keyboard or a chat to confirm the new emoji render.",
+        "If anything looks wrong, disable/remove the module and reboot to restore the old emoji."
+      ],
+      "image": "https://opengraph.githubassets.com/1/ethanm6/noto-emoji-magisk",
+      "downloadUrl": "https://github.com/ethanm6/noto-emoji-magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ethanm6",
+      "requirements": "Magisk (KernelSU/APatch module install)",
+      "social": {
+        "github": "https://github.com/ethanm6",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "liveboot-enhanced",
+      "name": "LiveBoot Enhanced",
+      "shortName": "LiveBoot+",
+      "category": "Boot Animation",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "Boot screen-এ custom লেখা, ছবি ও progress bar",
+      "purpose_en": "Custom text, images and progress bars on the boot screen",
+      "desc_bn": "LiveBoot-এর boot logcat/dmesg display-এর ওপর scriptable message engine যোগ করে — রঙিন custom লেখা, image background, animated progress bar আর layout সাজানো যায়। KernelSU, KernelSU Next ও Magisk-এ চলে।",
+      "desc_en": "Builds on LiveBoot's boot-time logcat/dmesg display with a scriptable message engine: coloured custom text, image backgrounds, animated progress bars and layout control. Works with KernelSU, KernelSU Next and Magisk.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ LiveBoot Enhanced zip download করো।",
+        "KernelSU/Magisk manager-এর Modules tab থেকে zip-টি install করো।",
+        "Reboot দিয়ে boot screen-এ LiveBoot display আসে কিনা দেখো।",
+        "Module-এর WebUI/config থেকে নিজের message, রঙ আর progress bar সাজাও।",
+        "আগের অবস্থায় ফিরতে module disable/remove করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest LiveBoot Enhanced zip from the Download Link.",
+        "Install the zip from the Modules tab in KernelSU/Magisk Manager.",
+        "Reboot and check the LiveBoot display appears on the boot screen.",
+        "Use the module WebUI/config to set your message, colours and progress bar.",
+        "Disable/remove the module and reboot to return to the stock boot screen."
+      ],
+      "image": "https://opengraph.githubassets.com/1/idklelpigeon/Liveboot-Enhanced",
+      "downloadUrl": "https://github.com/idklelpigeon/Liveboot-Enhanced/releases",
+      "downloadLabel": "Download Link",
+      "developer": "idklelpigeon",
+      "requirements": "KernelSU / KernelSU Next / Magisk",
+      "social": {
+        "github": "https://github.com/idklelpigeon",
+        "telegram": "https://t.me/livebootplus",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "miui-back-gesture-width",
+      "name": "MIUI Back Gesture Width",
+      "shortName": "Gesture Width",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "MIUI/HyperOS back gesture-এর প্রস্থ ও sensitivity বদলানো",
+      "purpose_en": "Adjust MIUI/HyperOS back gesture width and sensitivity",
+      "desc_bn": "MIUI/HyperOS launcher-এর side back gesture-এর edge trigger width, swipe distance আর flick sensitivity নিজের মতো সাজানো যায়, ফলে bezel-এর একদম কিনারায় আঙুল না নিয়েও সহজে back করা যায়।",
+      "desc_en": "Customises the side back gesture in the MIUI/HyperOS launcher: edge trigger width, swipe distance and flick sensitivity, so going back no longer needs a fingertip right on the bezel edge.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ MiuiGestureWidth APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+        "Scope-এ MIUI/HyperOS Launcher (com.miui.home) select করো।",
+        "Launcher force-stop করো বা reboot দাও।",
+        "Module-এর setting থেকে gesture width ও sensitivity সাজিয়ে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest MiuiGestureWidth APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select the MIUI/HyperOS Launcher (com.miui.home) in scope.",
+        "Force-stop the launcher or reboot.",
+        "Adjust gesture width and sensitivity in the module settings and test."
+      ],
+      "image": "https://opengraph.githubassets.com/1/sksalapur/MIUI-Back-Gesture-Width",
+      "downloadUrl": "https://github.com/sksalapur/MIUI-Back-Gesture-Width/releases",
+      "downloadLabel": "Download Link",
+      "developer": "sksalapur",
+      "requirements": "LSPosed, MIUI 13/14 or HyperOS",
+      "social": {
+        "github": "https://github.com/sksalapur",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "open-fonts",
+      "name": "Open Fonts",
+      "shortName": "Open Fonts",
+      "category": "Fonts",
+      "type": "Magisk",
+      "purpose_bn": "System font ও emoji font বদলানো",
+      "purpose_en": "Replace system and emoji fonts",
+      "desc_bn": "Magisk দিয়ে system-এর মূল Roboto font বদলে Noto Sans, OpenSans, Roboto Flex-সহ পছন্দের font বসানো যায়, সঙ্গে Twemoji emoji font-ও থাকে। Android 10+ ও Magisk 20.4+ লাগে।",
+      "desc_en": "Replaces the main Roboto system font through Magisk with choices such as Noto Sans, OpenSans and Roboto Flex, with Twemoji as the emoji font. Needs Android 10+ and Magisk 20.4+.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ open-fonts zip download করো।",
+        "Magisk manager-এর Modules tab থেকে zip-টি install/flash করো।",
+        "Install-এর সময় volume key দিয়ে পছন্দের font select করো (module যেভাবে জিজ্ঞেস করে)।",
+        "Reboot দাও, তারপর পুরো system-এ নতুন font দেখা যাচ্ছে কিনা পরীক্ষা করো।",
+        "আগের font ফেরাতে module remove করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest open-fonts zip from the Download Link.",
+        "Install/flash the zip from the Modules tab in Magisk Manager.",
+        "Choose your preferred font with the volume keys during install, as the module prompts.",
+        "Reboot and check the new font is applied system-wide.",
+        "Remove the module and reboot to restore the stock font."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/open_fonts",
+      "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/open_fonts/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Magisk-Modules-Alt-Repo",
+      "requirements": "Magisk 20.4+, Android 10+",
+      "social": {
+        "github": "https://github.com/Magisk-Modules-Alt-Repo",
         "telegram": "",
         "website": "",
         "x": "",
