@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797245334,
+ "updatedAt": 1797245602,
  "modules": [
   {
    "id": "kernelsu",
@@ -15978,6 +15978,148 @@
     "Enable the module in LSPosed and scope it to com.oplus.screenshot.",
     "Reboot the phone.",
     "Take a screenshot, edit and save it — only the edited image should remain in the gallery."
+   ]
+  },
+  {
+   "id": "modern-moto",
+   "name": "Modern Moto",
+   "shortName": "Modern Moto",
+   "category": "Control Centre",
+   "type": "Vector",
+   "purpose_bn": "Motorola-র আধুনিক control centre-কে নতুন করে সাজানো",
+   "purpose_en": "Reorganise Motorola's modern control centre",
+   "desc_bn": "Vector module যা Motorola-র আধুনিক control centre নতুনভাবে সাজায়: পাশাপাশি দুটি vertical বার দিয়ে brightness ও volume, sound/vibration/silent selector, Wi-Fi, hotspot, mobile data ও music control একই panel-এ। Quick Settings access-গুলো Motorola-র নিজের editor দিয়েই সাজানো যায়, icon-এর নিচে নাম দেখায়। Live SystemUI diagnostics-ও আছে। Motorola Edge 60 Fusion (Android 17, Vector 2.2)-এ পরীক্ষিত; অন্য Motorola মডেলে modern panel থাকলে experimental হিসেবে চলতে পারে।",
+   "desc_en": "A Vector module that reorganises Motorola's modern control centre: two vertical bars for brightness and volume, a sound/vibration/silent selector, and Wi-Fi, hotspot, mobile data and music controls on the same panel. Quick Settings tiles are still arranged with Motorola's own editor, with names shown under the circular icons. It also includes live SystemUI diagnostics. Tested on a Motorola Edge 60 Fusion (Android 17, Vector 2.2); other Motorola models with the modern panel are experimental.",
+   "image": "https://opengraph.githubassets.com/1/juanitogit/Modern-Moto",
+   "downloadUrl": "https://github.com/juanitogit/Modern-Moto/releases",
+   "downloadLabel": "Download Link",
+   "developer": "juanitogit",
+   "requirements": "Root + Vector; Android 14+; Motorola with the modern control centre",
+   "social": {
+    "github": "https://github.com/juanitogit/Modern-Moto",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Modern Moto APK download করে install করো।",
+    "Vector/LSPosed manager-এ Modern Moto enable করে scope-এ System UI বেছে নাও।",
+    "ফোন reboot দাও।",
+    "Control centre নামিয়ে vertical brightness/volume বার ও নতুন panel দেখো।",
+    "Tile সাজাতে panel-এর edit option থেকে Motorola editor-এ access drag করে বদলাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Modern Moto APK from the Download Link.",
+    "Enable Modern Moto in your Vector/LSPosed manager and select System UI in its scope.",
+    "Reboot the phone.",
+    "Pull down the control centre to see the vertical brightness/volume bars and the new panel.",
+    "Use the panel's edit option to drag tiles around in Motorola's editor."
+   ]
+  },
+  {
+   "id": "screenshot-flash-disabler",
+   "name": "Screenshot Flash Disabler",
+   "shortName": "Screenshot Flash Disabler",
+   "category": "Screenshot",
+   "type": "LSPosed",
+   "purpose_bn": "Screenshot নেওয়ার সময় সাদা flash effect বন্ধ করা",
+   "purpose_en": "Disable the white flash effect when taking a screenshot",
+   "desc_bn": "ছোট LSPosed/Xposed module যা screenshot নেওয়ার মুহূর্তে SystemUI যে সাদা flash দেখায়, সেটা পুরোপুরি লুকিয়ে রাখে। Module SystemUI-র flash overlay view-কে hidden ও transparent রাখে, ফলে screenshot নীরবে ও flash ছাড়াই ওঠে। Android 14 বা তার পরে কাজ করে।",
+   "desc_en": "A small LSPosed/Xposed module that suppresses the white flash SystemUI shows the moment a screenshot is captured. It keeps the SystemUI flash overlay view hidden and fully transparent, so screenshots are taken silently with no flash. Works on Android 14 and later.",
+   "image": "https://opengraph.githubassets.com/1/xhamon1/Screenshot-Flash-Disabler",
+   "downloadUrl": "https://github.com/xhamon1/Screenshot-Flash-Disabler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "xhamon1",
+   "requirements": "Root + LSPosed (Zygisk or legacy); Android 14+",
+   "social": {
+    "github": "https://github.com/xhamon1/Screenshot-Flash-Disabler",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Screenshot Flash Disabler APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ System UI বেছে নাও।",
+    "ফোন reboot দাও।",
+    "Screenshot নাও — সাদা flash আর দেখা যাবে না।"
+   ],
+   "tutorial_en": [
+    "Download and install the Screenshot Flash Disabler APK from the Download Link.",
+    "Open LSPosed Manager, enable the module and select System UI in its scope.",
+    "Reboot the phone.",
+    "Take a screenshot — the white flash should no longer appear."
+   ]
+  },
+  {
+   "id": "bubblefix",
+   "name": "BubbleFix",
+   "shortName": "BubbleFix",
+   "category": "Chat Bubbles",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ chat bubble avatar-এর সাদা frame ঠিক করা",
+   "purpose_en": "Fix the white frame around chat bubble avatars on HyperOS",
+   "desc_bn": "কিছু HyperOS ফোনে chat bubble-এ contact-এর ছবি পুরো bubble না ভরে ছোট হয়ে সাদা বৃত্তের মাঝখানে দেখায়। BubbleFix LSPosed/Vector module SystemUI-র ভেতরে সেই avatar তৈরির একটি setting বদলে দেয়, ফলে ছবি stock Android-এর মতো পুরো bubble ভরে গোল crop হয়ে দেখায়। কোনো system APK বদলায় না; module disable করলেই আগের অবস্থা ফিরে আসে। POCO HyperOS 3 (Android 17)-এ তৈরি ও পরীক্ষিত।",
+   "desc_en": "On some HyperOS phones, a chat bubble shows the contact photo shrunken inside a white circle instead of filling the bubble. BubbleFix is an LSPosed/Vector module that flips one avatar-building setting inside SystemUI so the photo is drawn full-bleed and circle-cropped, like on stock Android. It modifies no system APK; disabling the module instantly restores stock behaviour. Built and tested on a POCO running HyperOS 3 (Android 17).",
+   "image": "https://opengraph.githubassets.com/1/h3n1x0s/BubbleFix",
+   "downloadUrl": "https://github.com/h3n1x0s/BubbleFix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "h3n1x0s",
+   "requirements": "Root + LSPosed/Vector; HyperOS device with chat bubbles",
+   "social": {
+    "github": "https://github.com/h3n1x0s/BubbleFix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে BubbleFix APK download করে install করো।",
+    "LSPosed/Vector-এ BubbleFix enable করে scope-এ System UI বেছে নাও।",
+    "ফোন reboot দাও।",
+    "কোনো chat bubble খুলে দেখো — contact ছবি এখন পুরো bubble ভরে দেখাবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the BubbleFix APK from the Download Link.",
+    "Enable BubbleFix in LSPosed/Vector and select System UI in its scope.",
+    "Reboot the phone.",
+    "Open a chat bubble — the contact photo should now fill the whole bubble."
+   ]
+  },
+  {
+   "id": "zalox",
+   "name": "ZaloX",
+   "shortName": "ZaloX",
+   "category": "Per-App Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Zalo-তে anti-seen, anti-recall ও screenshot সুবিধা",
+   "purpose_en": "Anti-seen, anti-recall and screenshot options for Zalo",
+   "desc_bn": "Zalo messaging app-এর জন্য LSPosed privacy module: anti-seen (seen receipt আটকানো), anti-recall (মুছে ফেলা message দেখা), ghost mode, anti-typing, screenshot bypass (FLAG_SECURE সরানো) ও copy bypass। প্রতিটি feature আলাদা switch দিয়ে module-এর নিজের settings screen থেকে চালু-বন্ধ করা যায়। বর্তমান version Zalo 26.09.01-এর জন্য তৈরি; Zalo update হলে কিছু hook কাজ নাও করতে পারে।",
+   "desc_en": "An LSPosed privacy module for the Zalo messaging app: anti-seen (suppress read receipts), anti-recall (keep recalled messages), ghost mode, anti-typing, screenshot bypass (strips FLAG_SECURE) and copy bypass. Each feature has its own switch in the module's settings screen. The current build targets Zalo 26.09.01; some hooks may stop working after a Zalo update.",
+   "image": "https://opengraph.githubassets.com/1/longkrichamp-sketch/ZaloX",
+   "downloadUrl": "https://github.com/longkrichamp-sketch/ZaloX/releases",
+   "downloadLabel": "Download Link",
+   "developer": "longkrichamp-sketch",
+   "requirements": "Root (Magisk) + LSPosed; Android 9+; Zalo 26.09.01",
+   "social": {
+    "github": "https://github.com/longkrichamp-sketch/ZaloX",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ZaloX APK download করে install করো।",
+    "LSPosed-এ ZaloX enable করে scope-এ Zalo বেছে নাও।",
+    "Zalo force-stop করে আবার খোলো, অথবা ফোন reboot দাও।",
+    "ZaloX app খুলে যেসব feature চাও শুধু সেগুলো চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest ZaloX APK from the Download Link.",
+    "Enable ZaloX in LSPosed and select Zalo as its scope.",
+    "Force-stop and reopen Zalo, or reboot the device.",
+    "Open the ZaloX app and enable only the features you want."
    ]
   }
  ]
