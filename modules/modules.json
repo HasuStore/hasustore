@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797292174,
+  "updatedAt": 1797292491,
   "modules": [
     {
       "id": "kernelsu",
@@ -31707,6 +31707,191 @@
       "requirements": "Magisk / KernelSU / SukiSU / APatch",
       "social": {
         "github": "https://github.com/ayss2188/porsche-font",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "typefx",
+      "name": "TypeFx",
+      "shortName": "TypeFx",
+      "category": "Customization / Keyboard",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "লেখার ঘরে টাইপিং অ্যানিমেশন, ghost trail আর smooth caret যোগ করা",
+      "purpose_en": "Add typing animations, a ghost trail and a smooth caret to text fields",
+      "desc_bn": "UrboiiJeyem-এর LSPosed module — যেকোনো app-এর লেখার ঘরে টাইপ করার সময় অক্ষর ওঠার অ্যানিমেশন, পেছনে ghost trail, মুছলে particle effect (বিন্দু, চৌকো বা spark; text, accent বা rainbow রঙে) আর মসৃণভাবে সরে যাওয়া caret যোগ করে। অ্যানিমেশনের সময়, আকার, bounce সব বদলানো যায়, live preview ও তৈরি preset আছে, নিজের preset save/load-ও করা যায়, আর master switch দিয়ে একবারে বন্ধ করা যায়।",
+      "desc_en": "An LSPosed module by UrboiiJeyem that adds a typing animation, a ghost trail, deletion particles (dots, squares or sparks in text, accent or rainbow colours) and a smooth-moving caret to text fields in your apps. Duration, size, drop, opacity and bounce are adjustable, with a live preview, built-in presets, save/load of your own presets and a master on/off switch.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ TypeFx APK download করে install করো।",
+        "LSPosed-এ Modules → TypeFx enable করে যেসব app-এ effect চাও সেগুলো scope-এ টিক দাও।",
+        "ওই app-গুলো একবার force-stop করো।",
+        "TypeFx app খুলে preset বেছে নাও বা নিজের মতো animation, trail আর particle সাজাও — এরপর settings live-ই প্রয়োগ হবে।",
+        "বন্ধ করতে module-এর master switch off করো, বা LSPosed-এ disable করে app force-stop দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest TypeFx APK from the Download Link.",
+        "In LSPosed, enable TypeFx under Modules and tick the apps you want the effect in.",
+        "Force-stop those apps once.",
+        "Open the TypeFx app, pick a preset or tune the animation, trail and particles — settings then apply live.",
+        "Use the master switch to turn it off, or disable it in LSPosed and force-stop the apps."
+      ],
+      "image": "https://opengraph.githubassets.com/1/UrboiiJeyem/TypeFx",
+      "downloadUrl": "https://github.com/UrboiiJeyem/TypeFx/releases",
+      "downloadLabel": "Download Link",
+      "developer": "UrboiiJeyem",
+      "requirements": "Android 9+ · Root + LSPosed (modern libxposed API)",
+      "social": {
+        "github": "https://github.com/UrboiiJeyem/TypeFx",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "miuihome-static-icons",
+      "name": "MiuiHomeStaticIcons",
+      "shortName": "MiuiHome Static Icons",
+      "category": "Icons / Launcher",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "HyperOS launcher-এর icon হালকা করে RAM ব্যবহার কমানো",
+      "purpose_en": "Lighten HyperOS launcher icons to cut its RAM use",
+      "desc_bn": "DiEr-TouShou-এর আধুনিক libxposed (API 101/102) module — HyperOS-এর system launcher (com.miui.home)-এর LayerAdaptiveIconDrawable-এর dynamic layer cache বন্ধ করে সাধারণ adaptive icon-কে একটিমাত্র static BitmapDrawable-এ রূপ দেয় আর অতিবড় icon-এর আকার সীমিত রাখে, ফলে launcher-এর স্থায়ী memory ব্যবহার অনেক কমে। কোনো network বা permission লাগে না। v1.0.2 থেকে package name বদলেছে, পুরনো version থাকলে আগে uninstall করে নতুন করে enable করতে হবে।",
+      "desc_en": "A modern libxposed (API 101/102) module by DiEr-TouShou that disables the LayerAdaptiveIconDrawable dynamic layer cache in the HyperOS system launcher (com.miui.home), flattening normal adaptive icons to a single static BitmapDrawable and capping oversized icons, which greatly lowers the launcher's resident memory use. No network access or permissions. The package name changed in v1.0.2, so uninstall older versions first and re-enable it.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ MiuiHomeStaticIcons APK download করে install করো (পুরনো version থাকলে আগে uninstall করো)।",
+        "আধুনিক LSPosed (libxposed API 101+) -এ module enable করে scope-এ HyperOS launcher (com.miui.home) টিক দাও।",
+        "Launcher force-stop করো বা ফোন reboot দাও।",
+        "Home screen-এর icon আগের মতোই দেখাবে, কিন্তু launcher কম RAM খাবে।",
+        "বন্ধ করতে LSPosed-এ disable করে launcher force-stop/reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest MiuiHomeStaticIcons APK from the Download Link (uninstall any older version first).",
+        "Enable it in a modern LSPosed (libxposed API 101+) and tick the HyperOS launcher (com.miui.home) in its scope.",
+        "Force-stop the launcher or reboot the phone.",
+        "Home-screen icons look the same while the launcher uses less RAM.",
+        "Disable it in LSPosed and force-stop the launcher or reboot to undo."
+      ],
+      "image": "https://opengraph.githubassets.com/1/DiEr-TouShou/MiuiHomeStaticIcons",
+      "downloadUrl": "https://github.com/DiEr-TouShou/MiuiHomeStaticIcons/releases",
+      "downloadLabel": "Download Link",
+      "developer": "DiEr-TouShou",
+      "requirements": "HyperOS (com.miui.home) · LSPosed with libxposed API 101+",
+      "social": {
+        "github": "https://github.com/DiEr-TouShou/MiuiHomeStaticIcons",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "blank-pass",
+      "name": "Blank Pass",
+      "shortName": "Blank Pass",
+      "category": "Privacy / Per-App",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "প্রতিটি app-এর জন্য আলাদা ভার্চুয়াল device পরিচয় দেওয়া",
+      "purpose_en": "Give each app its own virtual device identity",
+      "desc_bn": "Mizukami-Pro-এর আধুনিক LSPosed/LibXposed privacy module — শুধু তুমি বেছে দেওয়া scope app-গুলোর ভিতরে কাজ করে, প্রতিটি app-এর জন্য স্থির ও নিজের মধ্যে সামঞ্জস্যপূর্ণ ভার্চুয়াল device পরিচয় তৈরি করে রাখে। Android ID, UUID, UDID/IMEI, OAID, মডেল, system version আর device fingerprint-এ ওই app ভার্চুয়াল মানই দেখে; মডেল/system জুটি তৈরি template থেকে আসে আর পরিচয় একবার তৈরি হলে প্রতিদিন বদলায় না। প্রতিটি app-এর পরিচয় আলাদা, একটার সঙ্গে আরেকটা মেলানো যায় না।",
+      "desc_en": "A modern LSPosed/LibXposed privacy module by Mizukami-Pro that works only inside the scope apps you choose, generating and keeping a stable, internally consistent virtual device identity per app. Those apps see virtual values for Android ID, UUID, UDID/IMEI, OAID, model, system version and device fingerprint; model/system pairs come from built-in templates and the identity stays fixed once created. Each app's identity is separate and unlinkable to the others.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ BlankPass APK download করে install করো।",
+        "LSPosed-এ module enable করে যেসব app-কে আলাদা পরিচয় দিতে চাও শুধু সেগুলো scope-এ টিক দাও।",
+        "ওই app-গুলো force-stop করো বা ফোন reboot দাও।",
+        "Blank Pass app খুলে প্রতিটি app-এর ভার্চুয়াল পরিচয় দেখো ও দরকারমতো নতুন করে তৈরি করো।",
+        "কোনো app-কে আসল পরিচয়ে ফেরাতে scope থেকে টিক তুলে app force-stop দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest BlankPass APK from the Download Link.",
+        "Enable it in LSPosed and tick only the apps you want to give a separate identity.",
+        "Force-stop those apps or reboot the phone.",
+        "Open the Blank Pass app to view each app's virtual identity and regenerate it when needed.",
+        "Untick an app in the scope and force-stop it to return it to the real identity."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Mizukami-Pro/BlankPass",
+      "downloadUrl": "https://github.com/Mizukami-Pro/BlankPass/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Mizukami-Pro",
+      "requirements": "LSPosed / LibXposed (API 102)",
+      "social": {
+        "github": "https://github.com/Mizukami-Pro/BlankPass",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "xiaomi-usb-10gbps",
+      "name": "Xiaomi USB 10Gbps Unlocker",
+      "shortName": "USB 10Gbps Unlock",
+      "category": "Device Tweaks",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Qualcomm Xiaomi/Redmi ফোনে USB 3.2 Gen 2 (10Gbps) গতি চালু করা",
+      "purpose_en": "Unlock USB 3.2 Gen 2 (10Gbps) speed on Qualcomm Xiaomi/Redmi phones",
+      "desc_bn": "dahetaoa-এর module — Qualcomm platform-এর Xiaomi ও Redmi ফোনে কারখানা থেকে সীমিত রাখা USB 3.2 Gen 2 (10Gbps) গতি খুলে দেয়। Flash ও boot-এর সময় device tree নিজে যাচাই করে dwc3 controller, 10Gbps PHY আর repeater chip ঠিক আছে কিনা; যেসব মডেলে আগে থেকেই চালু, শুধু USB 2.0, বা hardware-এ সম্ভব নয়, সেগুলো নিরাপদে বাদ যায়। Kernel অনুযায়ী module ফোনেই তৈরি হয় বলে OTA-র পর আবার মানিয়ে নেয়, boot-এ সমস্যা হলে পরের boot-এ নিজে বন্ধ হয়ে যায়, আর root manager থেকে Action দিয়ে hot-uninstall করা যায়।",
+      "desc_en": "A module by dahetaoa that unlocks the factory-limited USB 3.2 Gen 2 (10Gbps) speed on Qualcomm-platform Xiaomi and Redmi phones. At flash and boot it checks the device tree for the dwc3 controller, 10Gbps PHY and repeater chip, and safely skips models that already have it, are USB 2.0 only, or lack the hardware. It builds its kernel module on-device so it re-adapts after OTAs, auto-disables on the next boot if booting fails, and can be hot-uninstalled via the root manager's Action button.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ zip download করো (Qualcomm Xiaomi/Redmi ফোনের জন্য)।",
+        "Root manager (Magisk/KernelSU/APatch)-এ Modules → Install from storage থেকে zip install করো।",
+        "ফোন reboot করো — module নিজে hardware যাচাই করে উপযুক্ত হলে 10Gbps চালু করবে, না হলে বাদ যাবে।",
+        "USB 3.2 Gen 2 cable ও device দিয়ে file transfer-এর গতি পরীক্ষা করো।",
+        "বন্ধ করতে module disable/remove করে reboot দাও, বা Action দিয়ে hot-uninstall করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest zip from the Download Link (for Qualcomm Xiaomi/Redmi phones).",
+        "Install the zip via Modules → Install from storage in your root manager (Magisk/KernelSU/APatch).",
+        "Reboot — the module checks the hardware itself and enables 10Gbps only if supported, otherwise it skips safely.",
+        "Test transfer speed with a USB 3.2 Gen 2 cable and device.",
+        "Disable or remove the module and reboot to undo, or hot-uninstall via its Action button."
+      ],
+      "image": "https://opengraph.githubassets.com/1/dahetaoa/xiaomi-usb-10gbps",
+      "downloadUrl": "https://github.com/dahetaoa/xiaomi-usb-10gbps/releases",
+      "downloadLabel": "Download Link",
+      "developer": "dahetaoa",
+      "requirements": "Qualcomm Xiaomi/Redmi · Magisk / KernelSU (incl. SukiSU Ultra, KernelSU-Next) / APatch",
+      "social": {
+        "github": "https://github.com/dahetaoa/xiaomi-usb-10gbps",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "tetherncm",
+      "name": "TetherNcm",
+      "shortName": "TetherNcm",
+      "category": "Device Tweaks / HyperOS",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "HyperOS-এ USB tethering-এর protocol RNDIS/NCM বেছে নেওয়া",
+      "purpose_en": "Choose the USB tethering protocol (RNDIS/NCM) on HyperOS",
+      "desc_bn": "wxxsfxyzm-এর LSPosed module — Xiaomi HyperOS Settings-এর Personal hotspot পেজে USB tethering protocol বেছে নেওয়ার menu যোগ করে, MIUIX dropdown দিয়ে RNDIS আর NCM-এর মধ্যে বদলানো যায় (NCM অনেক computer-এ দ্রুত ও স্থির সংযোগ দেয়)। Tethering চালু থাকলে menu বন্ধ থাকে, তাই আগে tethering বন্ধ করে protocol বদলাতে হয়। Xiaomi 17 Pro Max, Android 17-এ পরীক্ষিত; অন্য device/version পরীক্ষিত নয়।",
+      "desc_en": "An LSPosed module by wxxsfxyzm that adds a USB tethering protocol menu to the Personal hotspot page in Xiaomi HyperOS Settings, letting you switch between RNDIS and NCM from a native MIUIX dropdown (NCM gives a faster, steadier link with many computers). The menu is disabled while tethering is active, so turn tethering off before switching. Tested on a Xiaomi 17 Pro Max on Android 17; other devices and versions are untested.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ TetherNcm APK download করে install করো।",
+        "LSPosed (libxposed API 102)-এ module enable করে scope-এ HyperOS Settings টিক দাও।",
+        "Settings app force-stop করো বা ফোন reboot দাও।",
+        "Settings → Personal hotspot-এ গিয়ে USB tethering বন্ধ অবস্থায় protocol menu থেকে RNDIS বা NCM বেছে নাও, তারপর tethering চালু করো।",
+        "বন্ধ করতে LSPosed-এ disable করে Settings force-stop দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest TetherNcm APK from the Download Link.",
+        "Enable it in LSPosed (libxposed API 102) and tick HyperOS Settings in its scope.",
+        "Force-stop the Settings app or reboot the phone.",
+        "In Settings → Personal hotspot, with USB tethering off, pick RNDIS or NCM from the protocol menu, then turn tethering on.",
+        "Disable it in LSPosed and force-stop Settings to undo."
+      ],
+      "image": "https://opengraph.githubassets.com/1/wxxsfxyzm/TetherNCM",
+      "downloadUrl": "https://github.com/wxxsfxyzm/TetherNCM/releases",
+      "downloadLabel": "Download Link",
+      "developer": "wxxsfxyzm",
+      "requirements": "Xiaomi HyperOS · Android 15+ · LSPosed with libxposed API 102",
+      "social": {
+        "github": "https://github.com/wxxsfxyzm/TetherNCM",
         "telegram": "",
         "website": "",
         "x": "",
