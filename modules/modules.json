@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797270468,
+ "updatedAt": 1797270790,
  "modules": [
   {
    "id": "kernelsu",
@@ -24442,6 +24442,117 @@
    "requirements": "LSPosed, ColorOS 16, GlassLayer module, scope: System UI",
    "social": {
     "github": "https://github.com/3abo0d/GlassLayer-ColorOS-Fix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "k103-fontmanager",
+   "name": "K103 FontManager",
+   "shortName": "K103 Fonts",
+   "category": "Fonts",
+   "type": "Magisk",
+   "purpose_bn": "Boyue Likebook K103 e-reader-এ নিজের font system font হিসেবে চালানো",
+   "purpose_en": "Use your own fonts as the system font on the Boyue Likebook K103 e-reader",
+   "desc_bn": "Boyue Likebook K103 (Android 8.1, arm64, Magisk root)-এর জন্য systemless font বদলানোর module + controller app। /sdcard/Fonts-এ রাখা ttf/otf/ttc font আসল preview দেখে এক tap-এ system font করা যায় — শুধু Chinese, অথবা Chinese + পশ্চিমা অক্ষর/সংখ্যা (Roboto পরিবার) দুই ধাপে। Runtime bind mount-এ সঙ্গে সঙ্গে কাজ করে, reboot-এর পর Magisk magic mount দায়িত্ব নেয়, /system partition-এ কিছু লেখা হয় না এবং আসল fonts.xml auto-backup থাকে বলে পুরোপুরি restore করা যায়।",
+   "desc_en": "A systemless font-replacement module + controller app for the Boyue Likebook K103 (Android 8.1, arm64, Magisk root). Fonts (ttf/otf/ttc) placed in /sdcard/Fonts can be previewed for real and activated as the system font in one tap — Chinese only, or Chinese plus Western letters/digits (the Roboto family). A runtime bind mount applies it instantly, Magisk magic mount takes over after reboot, nothing is written to /system, and the original fonts.xml is auto-backed up for a clean restore.",
+   "tutorial_bn": [
+    "Download Link থেকে K103-FontManager module zip আর controller APK download করো।",
+    "Magisk app-এর Modules tab থেকে zip-টা flash করে ফোন reboot করো।",
+    "Controller APK install করে Magisk-এ root permission দাও।",
+    "পছন্দের ttf/otf/ttc font /sdcard/Fonts/ folder-এ রাখো।",
+    "Controller app-এ font preview দেখে শুধু Chinese অথবা Chinese + পশ্চিমা ধাপ select করে activate করো; দরকার হলে app থেকেই আসল font restore করো।"
+   ],
+   "tutorial_en": [
+    "Download the K103-FontManager module zip and the controller APK from the Download Link.",
+    "Flash the zip from the Magisk app's Modules tab and reboot.",
+    "Install the controller APK and grant it root in Magisk.",
+    "Put your ttf/otf/ttc fonts into the /sdcard/Fonts/ folder.",
+    "Preview a font in the controller app, pick Chinese-only or Chinese + Western, and activate; restore the original font from the app any time."
+   ],
+   "image": "https://opengraph.githubassets.com/1/momocat210/K103_FontManager",
+   "downloadUrl": "https://github.com/momocat210/K103_FontManager/releases",
+   "downloadLabel": "Download Link",
+   "developer": "momocat210",
+   "requirements": "Magisk root, Boyue Likebook K103, Android 8.1 arm64",
+   "social": {
+    "github": "https://github.com/momocat210/K103_FontManager",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "samsung-sysapp-allowlist",
+   "name": "Samsung SysApp Allowlist",
+   "shortName": "SysApp Allowlist",
+   "category": "Samsung One UI Tweaks",
+   "type": "Magisk",
+   "purpose_bn": "Samsung One UI-তে systemize করা app-কে সত্যিকারের system app বানানো",
+   "purpose_en": "Make systemized apps actually count as system apps on Samsung One UI",
+   "desc_bn": "Magisk module যা Samsung One UI-তে systemize করা app-গুলোকে auto Samsung-এর system-app allowlist-এ যোগ করে। One UI-তে /system/priv-app বা /system/app-এ APK mount করলেও Samsung-এর package manager-এর allowed-system-preload তালিকায় package না থাকলে boot scan-এ সেটা বাদ পড়ে যায় — file আছে কিন্তু app system app হয় না। এই module boot-এর সময় চালু থাকা সব Magisk module scan করে system/app, priv-app (product/system_ext/vendor-সহ) APK-গুলোর package বের করে /system/etc/sysconfig-এ allowlist XML বানিয়ে দেয়।",
+   "desc_en": "A Magisk module that automatically adds systemized apps to Samsung One UI's system-app allowlist. On One UI, even when an APK is mounted into /system/priv-app or /system/app, Samsung's package manager skips it at boot scan if the package is not in its allowed-system-preload list — the file is there but the app never becomes a system app. At boot this module scans every enabled Magisk module, reads the package names of APKs under system/app and priv-app (including product/system_ext/vendor), and generates the allowlist XML in /system/etc/sysconfig.",
+   "tutorial_bn": [
+    "Download Link থেকে samsung-sysapp-allowlist zip download করো।",
+    "Magisk app-এর Modules tab থেকে zip-টা flash করো।",
+    "যে app systemize করতে চাও সেটার module-ও চালু আছে নিশ্চিত করে ফোন reboot করো।",
+    "Reboot-এর পর app-টা system app হিসেবে দেখাচ্ছে কি না Settings → Apps-এ check করো।",
+    "নতুন systemized app যোগ করলে আবার reboot দিলেই allowlist নতুন করে তৈরি হবে।"
+   ],
+   "tutorial_en": [
+    "Download the samsung-sysapp-allowlist zip from the Download Link.",
+    "Flash the zip from the Magisk app's Modules tab.",
+    "Make sure the module that systemizes your app is also enabled, then reboot.",
+    "After reboot, check in Settings → Apps that the app now shows as a system app.",
+    "When you add another systemized app, reboot once and the allowlist is regenerated."
+   ],
+   "image": "https://opengraph.githubassets.com/1/dragon100826gg/samsung-sysapp-allowlist",
+   "downloadUrl": "https://github.com/dragon100826gg/samsung-sysapp-allowlist/releases",
+   "downloadLabel": "Download Link",
+   "developer": "dragon100826gg",
+   "requirements": "Magisk, Samsung One UI, a systemizer module for the target app",
+   "social": {
+    "github": "https://github.com/dragon100826gg/samsung-sysapp-allowlist",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "wifi-sim-switch",
+   "name": "WiFi SIM Switch",
+   "shortName": "WiFi SIM",
+   "category": "SIM / Network Automation",
+   "type": "KernelSU",
+   "purpose_bn": "WiFi-তে থাকলে এক SIM setup, WiFi ছাড়লে আরেক setup auto চালু করা",
+   "purpose_en": "Automatically switch dual-SIM setups between on-WiFi and off-WiFi",
+   "desc_bn": "KernelSU module যা dual-SIM ফোনে WiFi-তে থাকা অবস্থায় এক setup আর WiFi-এর বাইরে আরেক setup auto চালু করে — কোন SIM on/off থাকবে, network type, data/calls/SMS কোন SIM-এ যাবে, এমনকি per-SIM data block পর্যন্ত। সবকিছু KernelSU manager-এর ভেতর module WebUI থেকে configure করা যায়, theme-সহ। Xiaomi 17 Ultra-তে xiaomi.eu HyperOS 3 + KernelSU Next-এ তৈরি ও tested; KernelSU/KernelSU Next/APatch-এ WebUI-সহ সব কাজ করে।",
+   "desc_en": "A KernelSU module that gives your two SIMs one setup while you are on WiFi and another when you are not — which SIMs are on/off, network type, which SIM handles data/calls/SMS, and even per-SIM data blocking. Everything is configured from the module's WebUI inside the KernelSU manager, with themes. Built and tested on the Xiaomi 17 Ultra running xiaomi.eu HyperOS 3 with KernelSU Next; on KernelSU/KernelSU Next/APatch everything works, including the WebUI.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ wifisimoff zip download করো।",
+    "KernelSU (বা KernelSU Next/APatch) manager-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "Manager-এ module-এর WebUI খুলে WiFi profile আর WiFi-ছাড়া profile — SIM on/off, data/calls/SMS SIM, network type — সাজাও।",
+    "WiFi connect/disconnect করে setup auto বদলাচ্ছে কি না test করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest wifisimoff zip from the Download Link.",
+    "Install the zip from the Modules tab of KernelSU (or KernelSU Next/APatch) manager.",
+    "Reboot the phone.",
+    "Open the module's WebUI in the manager and set up the on-WiFi and off-WiFi profiles — SIM on/off, data/calls/SMS SIM, network type.",
+    "Connect and disconnect WiFi to test that the setup switches automatically."
+   ],
+   "image": "https://opengraph.githubassets.com/1/utalpt/wifi-sim-switch",
+   "downloadUrl": "https://github.com/utalpt/wifi-sim-switch/releases",
+   "downloadLabel": "Download Link",
+   "developer": "utalpt",
+   "requirements": "KernelSU / KernelSU Next / APatch, dual-SIM phone (tested: Xiaomi 17 Ultra, HyperOS 3)",
+   "social": {
+    "github": "https://github.com/utalpt/wifi-sim-switch",
     "telegram": "",
     "website": "",
     "x": "",
