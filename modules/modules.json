@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797245602,
+ "updatedAt": 1797246040,
  "modules": [
   {
    "id": "kernelsu",
@@ -16120,6 +16120,181 @@
     "Enable ZaloX in LSPosed and select Zalo as its scope.",
     "Force-stop and reopen Zalo, or reboot the device.",
     "Open the ZaloX app and enable only the features you want."
+   ]
+  },
+  {
+   "id": "statnav-burnin",
+   "name": "StatNav BurnIn",
+   "shortName": "StatNav BurnIn",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "OLED burn-in থেকে বাঁচাতে status ও navigation bar সামান্য সরানো",
+   "purpose_en": "Shift the status and navigation bars slightly to prevent OLED burn-in",
+   "desc_bn": "AOSP-based ROM-এর জন্য LSPosed module যেখানে status/navigation bar burn-in protection নেই। প্রতি মিনিটে status bar ও navigation bar-কে খুব সামান্য (প্রায় 0.7px থেকে 3px) সরিয়ে দেয়, যাতে একই icon একই জায়গায় জ্বলে OLED burn-in না হয়। চোখে প্রায় বোঝাই যায় না, আর view সরে গেলে position reset হয়ে যায়। Android 8.1 থেকে 16 পর্যন্ত পরীক্ষিত।",
+   "desc_en": "An LSPosed module for AOSP-based ROMs that lack status bar or navigation bar burn-in protection. Every minute it shifts the status bar and navigation bar by a tiny amount (about 0.7px to 3px) so the same icons do not burn into the OLED panel. The shift is barely visible, and the position resets when the view detaches. Tested from Android 8.1 up to Android 16.",
+   "image": "https://opengraph.githubassets.com/1/MentallyOverwhelmed/statnavshift-lsposed",
+   "downloadUrl": "https://github.com/MentallyOverwhelmed/statnavshift-lsposed/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MentallyOverwhelmed",
+   "requirements": "Root + LSPosed; Android 8.1-16; AOSP-based ROM",
+   "social": {
+    "github": "https://github.com/MentallyOverwhelmed/statnavshift-lsposed",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ StatNav BurnIn APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ System UI বেছে নাও (কিছু ROM-এ System Framework-ও লাগতে পারে)।",
+    "ফোন reboot দাও, অথবা SystemUI restart করো।",
+    "এরপর থেকে status ও navigation bar নিজে নিজেই সামান্য সরে burn-in আটকাবে — আলাদা করে কিছু করতে হবে না।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest StatNav BurnIn APK from the Download Link.",
+    "Enable the module in LSPosed Manager and select System UI in its scope (some ROMs may also need System Framework).",
+    "Reboot the phone, or restart SystemUI.",
+    "From then on the status and navigation bars shift slightly on their own to prevent burn-in — nothing else to do."
+   ]
+  },
+  {
+   "id": "tg-liquid-glass",
+   "name": "TG Liquid Glass",
+   "shortName": "TG Liquid Glass",
+   "category": "Per-App Theme",
+   "type": "LSPosed",
+   "purpose_bn": "Telegram-এ iOS-ধাঁচের liquid glass interface আনা",
+   "purpose_en": "Bring an iOS-style liquid glass interface to Telegram",
+   "desc_bn": "Google Play Telegram-এর জন্য LSPosed module যা APK না বদলে runtime-এ liquid glass interface যোগ করে: মূল screen-এ কাচের মতো bottom bar যা পেছনের content blur/refract করে, chat screen-এর glass অংশের স্বচ্ছতা ও blur নিয়ন্ত্রণ, আর Telegram-এর নিজের settings-এর ভেতরেই native-ধাঁচের module settings page। Telegram-এর নিজের navigation, icon ও theme system অক্ষত থাকে। Telegram 12.9.0–12.10.1-এ পুরোপুরি পরীক্ষিত; 12.10.2/12.10.3-এ শুধু bottom bar ও settings entry কাজ করে।",
+   "desc_en": "An LSPosed module for the Google Play version of Telegram that adds a liquid glass interface at runtime without modifying or re-signing the APK: a glass bottom bar on the main screen that blurs and refracts the content behind it, adjustable transparency and blur for the chat screen's glass elements, and a native-style module settings page inside Telegram's own settings. Telegram's own navigation, icons and theme system stay intact. Fully tested on Telegram 12.9.0-12.10.1; on 12.10.2/12.10.3 only the bottom bar and settings entry work.",
+   "image": "https://opengraph.githubassets.com/1/YuanhaoBei/TG-Liquid-Glass",
+   "downloadUrl": "https://github.com/YuanhaoBei/TG-Liquid-Glass/releases",
+   "downloadLabel": "Download Link",
+   "developer": "YuanhaoBei",
+   "requirements": "Root + LSPosed (API 82+); Android 13+; Google Play Telegram",
+   "social": {
+    "github": "https://github.com/YuanhaoBei/TG-Liquid-Glass",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে TG Liquid Glass APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ শুধু Telegram বেছে নাও।",
+    "Telegram force-stop করে আবার খোলো।",
+    "Telegram-এর Settings-এ গিয়ে module-এর settings page থেকে bottom bar-এর আকার, অবস্থান ও glass blur নিজের মতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the TG Liquid Glass APK from the Download Link.",
+    "Enable the module in LSPosed Manager and select only Telegram in its scope.",
+    "Force-stop Telegram and open it again.",
+    "Open Telegram Settings and use the module's settings page to adjust the bottom bar size, position and glass blur."
+   ]
+  },
+  {
+   "id": "telegram-tweaks",
+   "name": "Telegram Tweaks",
+   "shortName": "Telegram Tweaks",
+   "category": "Per-App Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Telegram-এ anti-delete, edit history ও ghost mode",
+   "purpose_en": "Anti-delete, edit history and ghost mode for Telegram",
+   "desc_bn": "Official Telegram app-এর জন্য LSPosed module: অন্য কেউ message মুছে ফেললেও তা chat-এ থেকে যায় (anti-delete), edit করা message-এর আগের সব version দেখা যায়, ghost mode-এ seen/typing লুকানো যায়, protected chat-এর content copy/save করা যায়, view-once media থেকে যায়, secret chat-সহ সব জায়গায় screenshot নেওয়া যায় এবং sponsored ad লুকানো যায়। Message-এর সময়ে second-ও দেখায়। প্রতিটি feature-এর আলাদা switch আছে এবং switch বদলালেই সঙ্গে সঙ্গে কাজ করে। Android 10+, LSPosed API 101+ লাগে; Telegram 13.4.6-এ পরীক্ষিত।",
+   "desc_en": "An LSPosed module for the official Telegram app: messages other people delete stay in the chat (anti-delete), every earlier version of an edited message can be viewed, ghost mode hides seen and typing status, protected chat content can be copied and saved, view-once media is kept, screenshots work everywhere including secret chats, and sponsored ads are hidden. Message times can also show seconds. Each feature has its own switch and switches take effect immediately. Needs Android 10+ and LSPosed API 101+; tested on Telegram 13.4.6.",
+   "image": "https://opengraph.githubassets.com/1/bardelyne/TelegramTweaks",
+   "downloadUrl": "https://github.com/bardelyne/TelegramTweaks/releases",
+   "downloadLabel": "Download Link",
+   "developer": "bardelyne",
+   "requirements": "Root + LSPosed (API 101+); Android 10+ (arm64); official Telegram",
+   "social": {
+    "github": "https://github.com/bardelyne/TelegramTweaks",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Telegram Tweaks APK download করে install করো।",
+    "LSPosed Manager-এ Telegram Tweaks enable করো — Telegram scope-এ আগেই দেওয়া থাকে।",
+    "Telegram force-stop করে আবার খোলো।",
+    "Telegram Tweaks app খুলে Status দেখো module active কিনা, তারপর যেসব feature চাও সেগুলোর switch চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the Telegram Tweaks APK from the Download Link.",
+    "Enable Telegram Tweaks in LSPosed Manager — Telegram is already in its scope.",
+    "Force-stop Telegram and open it again.",
+    "Open the Telegram Tweaks app, check the Status section shows the module active, then turn on the features you want."
+   ]
+  },
+  {
+   "id": "per-app-volume",
+   "name": "Per-App Volume",
+   "shortName": "Per-App Volume",
+   "category": "Sound",
+   "type": "LSPosed",
+   "purpose_bn": "প্রতিটি app-এর volume আলাদা করে নিয়ন্ত্রণ করা",
+   "purpose_en": "Control each app's volume separately",
+   "desc_bn": "Native per-app volume mixer LSPosed module: প্রতিটি app বা game-এর volume আলাদাভাবে বাড়ানো-কমানো ও mute করা যায়, Accessibility service ছাড়াই এবং app-এর ভেতরে hook না করেই — তাই anti-cheat-এর জন্যও নিরাপদ। Interface Material 3 / Material You রঙ মেনে চলে। AOSP-based ROM-এ কাজ করার কথা, যেসব stock ROM-এ এই feature নেই সেখানেও চলতে পারে। Android 10–15-এর জন্য।",
+   "desc_en": "A native per-app volume mixer LSPosed module: raise, lower or mute the volume of each app or game separately, with no Accessibility service and no hooks inside app processes, so it is safe for anti-cheats. The interface follows Material 3 / Material You colours. It should work on AOSP-based ROMs and may also work on stock ROMs that lack this feature. For Android 10-15.",
+   "image": "https://opengraph.githubassets.com/1/Goktugdisli/PerAppVolume",
+   "downloadUrl": "https://github.com/Goktugdisli/PerAppVolume/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Goktugdisli",
+   "requirements": "Root + LSPosed/Vector; Android 10-15",
+   "social": {
+    "github": "https://github.com/Goktugdisli/PerAppVolume",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে PerAppVolume APK download করে install করো।",
+    "LSPosed/Vector Manager-এ Per-App Volume enable করে scope-এ System Framework ও System UI দুটোই বেছে নাও।",
+    "ফোন একবার reboot দাও যাতে module hook লোড হয়।",
+    "Per-App Volume app খুলে প্রতিটি app-এর volume আলাদা করে সাজাও বা mute করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the PerAppVolume APK from the Download Link.",
+    "Enable Per-App Volume in LSPosed/Vector Manager and select both System Framework and System UI in its scope.",
+    "Reboot once so the module hooks load.",
+    "Open the Per-App Volume app and set or mute each app's volume separately."
+   ]
+  },
+  {
+   "id": "no-absolute-volume",
+   "name": "No Absolute Volume",
+   "shortName": "No Absolute Volume",
+   "category": "Sound",
+   "type": "Vector",
+   "purpose_bn": "Bluetooth headphone-এর volume ফোন থেকে আলাদা রাখা",
+   "purpose_en": "Keep Bluetooth headphone volume independent from the phone",
+   "desc_bn": "Xposed/Vector module যা Bluetooth absolute volume (AVRCP volume sync) বন্ধ করে দেয় — Android 17-এ Developer options থেকে এই toggle সরিয়ে দেওয়ার পর এটাই তার বিকল্প। ফলে ফোনের media volume আর headphone-এর নিজের volume আবার আলাদা থাকে। যেসব headphone ফোনের full volume-এও আস্তে শোনায়, volume step খুব মোটা বা লাফায়, কিংবা sync-এ সমস্যা করে — তাদের জন্য কাজের। System partition বদলায় না; module disable করে reboot দিলেই আগের অবস্থা ফিরে আসে। Android 11+ (min SDK 30), Pixel-এ Android 17-এ পরীক্ষিত।",
+   "desc_en": "An Xposed/Vector module that disables Bluetooth absolute volume (AVRCP volume sync) — the replacement for the Developer options toggle removed in Android 17. The phone's media volume and the headphones' own volume become independent again. Helpful for headphones that sound too quiet at full phone volume, have coarse or jumpy volume steps, or misbehave with volume sync. It modifies nothing on the system partition; disabling the module and rebooting restores stock behaviour. Android 11+ (min SDK 30), tested on a Pixel running Android 17.",
+   "image": "https://opengraph.githubassets.com/1/catemiko/NoAbsVol",
+   "downloadUrl": "https://github.com/catemiko/NoAbsVol/releases",
+   "downloadLabel": "Download Link",
+   "developer": "catemiko",
+   "requirements": "Root (Magisk/KernelSU + Zygisk) + Vector/LSPosed; Android 11+",
+   "social": {
+    "github": "https://github.com/catemiko/NoAbsVol",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে NoAbsVol APK download করে install করো।",
+    "Vector/LSPosed-এ No Absolute Volume enable করে scope-এ Bluetooth app বেছে নাও (Show system apps চালু করতে হতে পারে)।",
+    "ফোন reboot দাও।",
+    "Headphone আবার connect করো — volume তবু sync হলে headphone forget করে নতুন করে pair করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the NoAbsVol APK from the Download Link.",
+    "Enable No Absolute Volume in Vector/LSPosed and select the Bluetooth app in its scope (you may need Show system apps).",
+    "Reboot the phone.",
+    "Reconnect your headphones — if volumes still sync, forget the headphones and pair them again."
    ]
   }
  ]
