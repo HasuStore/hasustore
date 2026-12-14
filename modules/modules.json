@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797257561,
+  "updatedAt": 1797257923,
   "modules": [
     {
       "id": "kernelsu",
@@ -20672,6 +20672,43 @@
         "Select the Xiaomi Theme Store in the scope.",
         "Reboot the phone (or force-stop the target app).",
         "Open ThemeKeep, grant Root and initialise, then apply a local theme in the Theme Store and tap Refresh back in ThemeKeep."
+      ]
+    },
+    {
+      "id": "compact-banner-coloros",
+      "name": "Compact Banner (ColorOS)",
+      "shortName": "Compact Banner (ColorOS)",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "ColorOS-এ সব স্ক্রিনে ছোট এক-লাইনের notification banner",
+      "purpose_en": "Use ColorOS's slim one-line notification banner on every screen",
+      "desc_bn": "ColorOS 17-এর নিজের 'সরল banner' শুধু fullscreen app-এ (ভিডিও/গেম) কাজ করে; এই module সেটিকে সব জায়গায় চালু করে — home, chat বা feed যেখানেই থাকো notification বড় কার্ডের বদলে ছোট এক লাইনের banner হয়ে আসে। Call/alarm-এর মতো full-screen notification আগের মতোই থাকে। অন্য ROM/version-এ class না মিললে module নিজে থেকেই নিষ্ক্রিয় থাকে।",
+      "desc_en": "ColorOS 17's built-in simple banner only appears over fullscreen apps (video/games); this module makes it apply everywhere, so notifications arrive as a slim one-line banner instead of a big card on the home screen, in chats or feeds. Full-screen notifications like calls and alarms stay untouched. On other ROMs/versions it simply does nothing if the classes are absent.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.freesol916.compactbanner",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.freesol916.compactbanner/releases",
+      "downloadLabel": "Download Link",
+      "developer": "freesol916",
+      "requirements": "Root + LSPosed (libxposed API 102), ColorOS 17 / Android 17",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.freesol916.compactbanner",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Compact Banner (ColorOS) APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ SystemUI (com.android.systemui) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "SystemUI restart বা ফোন reboot করে একটি notification পাঠিয়ে দেখো ছোট banner আসে কিনা।"
+      ],
+      "tutorial_en": [
+        "Download the latest Compact Banner (ColorOS) APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select SystemUI (com.android.systemui) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Restart SystemUI or reboot, then trigger a notification to check the slim banner appears."
       ]
     }
   ]
