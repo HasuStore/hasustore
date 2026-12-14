@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797276502,
+ "updatedAt": 1797276985,
  "modules": [
   {
    "id": "kernelsu",
@@ -26081,6 +26081,80 @@
    "requirements": "Magisk/KernelSU, Samsung Galaxy M35 5G (m35x) only, Android 17 / One UI 9",
    "social": {
     "github": "https://github.com/TheBizarreAbhishek/M35x-Camera-Pro",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "fadecraft",
+   "name": "FadeCraft",
+   "shortName": "FadeCraft",
+   "category": "Lockscreen / Power Menu",
+   "type": "LSPosed",
+   "purpose_bn": "Power button চেপে screen off করার সময় animation effect",
+   "purpose_en": "Screen-off animation effects when pressing the power button",
+   "desc_bn": "LSPosed module যা power button চেপে screen off করার শেষ মুহূর্তটা animation দিয়ে সাজায় — বর্তমান screen-এর ছবি নিয়ে সেটাকে টুকরো, pixel, ছাই বা কণায় ভেঙে তারপর system-কে ঘুম পাড়ায়। ৮টি effect আছে: cracked screen, pixel dissolve, blinds, CRT off, ash rise, sand blow, strip fall ও dust collapse; particle size ও duration নিজের মতো adjust করা যায়, settings-এ preview-ও দেখা যায়।",
+   "desc_en": "An LSPosed module that animates the moment the screen turns off with the power button: it captures the current screen and breaks it into shards, pixels, ash or particles before letting the system sleep. There are 8 effects — cracked screen, pixel dissolve, blinds, CRT shutdown, rising ash, blowing sand, falling strips and dust collapse — with adjustable particle size and duration, plus a preview in settings.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ FadeCraft APK download করে install করো।",
+    "LSPosed Manager-এ module enable করো।",
+    "Scope-এ System Framework (android), System UI ও Settings — তিনটাই tick দাও।",
+    "পুরো ফোন reboot করো (শুধু scope restart-এ হবে না, core logic system_server-এ থাকে)।",
+    "FadeCraft app খুলে পছন্দের effect বেছে preview দেখে নাও, তারপর power button চেপে test করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest FadeCraft APK from the Download Link.",
+    "Enable the module in LSPosed Manager.",
+    "Tick all three scopes: System Framework (android), System UI and Settings.",
+    "Reboot the whole phone (restarting scopes alone is not enough, as the core logic lives in system_server).",
+    "Open FadeCraft, pick an effect and check the preview, then test with the power button."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.lubenjian88.fadecraft",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.lubenjian88.fadecraft/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lubenjian88",
+   "requirements": "Root (Magisk/KernelSU/APatch) + LSPosed",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.lubenjian88.fadecraft",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "pixel-sound-expert",
+   "name": "Pixel Sound Expert",
+   "shortName": "Pixel Sound Expert",
+   "category": "Sound / Customization",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Pixel-এ camera shutter ও screenshot sound বন্ধ করা",
+   "purpose_en": "Silence camera shutter and screenshot sounds on Pixel",
+   "desc_bn": "Google Pixel-এর জন্য Magisk/KernelSU/APatch module যা camera shutter ও screenshot-এর sound বন্ধ করে, আর headphone-এর 'high volume' warning ও তার automatic volume কমানোও বন্ধ করে। Systemless — module সরিয়ে reboot করলেই stock আচরণ ফিরে আসে। Pixel 10a, Android 17-এ verified। কিছু দেশে shutter sound বন্ধ করা বেআইনি — যেখানে বৈধ সেখানেই ব্যবহার করো।",
+   "desc_en": "A Magisk/KernelSU/APatch module for Google Pixel that silences the camera shutter and screenshot sound and disables the headphone high-volume warning and its automatic volume lowering. It is systemless: remove the module and reboot to restore stock behaviour. Verified on Pixel 10a, Android 17. Silencing the shutter is illegal in some countries — use only where lawful.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ pixel-sound-expert zip download করো।",
+    "Root manager (Magisk/KernelSU/APatch) app-এর Modules tab-এ যাও।",
+    "Install from storage থেকে zip-টা select করে install করো।",
+    "ফোন reboot করো।",
+    "Camera ও screenshot নিয়ে sound বন্ধ হয়েছে কি না check করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest pixel-sound-expert zip from the Download Link.",
+    "Open the Modules tab in your root manager (Magisk/KernelSU/APatch) app.",
+    "Choose Install from storage and select the zip.",
+    "Reboot the phone.",
+    "Take a photo and a screenshot to check the sounds are silenced."
+   ],
+   "image": "https://opengraph.githubassets.com/1/HritwikSinghal/pixel-sound-expert",
+   "downloadUrl": "https://github.com/HritwikSinghal/pixel-sound-expert/releases",
+   "downloadLabel": "Download Link",
+   "developer": "HritwikSinghal",
+   "requirements": "Magisk 20.4+ / KernelSU / APatch, Google Pixel",
+   "social": {
+    "github": "https://github.com/HritwikSinghal/pixel-sound-expert",
     "telegram": "",
     "website": "",
     "x": "",
