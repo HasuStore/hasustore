@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797220183,
+ "updatedAt": 1797220539,
  "modules": [
   {
    "id": "kernelsu",
@@ -1942,6 +1942,154 @@
    "social": {
     "github": "https://github.com/Magisk-Modules-Alt-Repo",
     "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "ambient-music-mod",
+   "name": "Ambient Music Mod",
+   "shortName": "Ambient Music",
+   "category": "Customization",
+   "type": "Root / Shizuku",
+   "purpose_bn": "Pixel-এর Now Playing ফিচার অন্য ফোনে",
+   "purpose_en": "Pixel Now Playing on other phones",
+   "desc_bn": "আশেপাশে বাজতে থাকা গান নিজে নিজে চিনে lockscreen-এ দেখায় — Pixel ফোনের Now Playing ফিচারটা অন্য Android ফোনে আনে। গান চেনার কাজটা ফোনের ভিতরেই হয়, history-ও থাকে। Android 12+ হলে Shizuku দিয়ে root ছাড়াই চলে, root থাকলে Sui দিয়েও হয়।",
+   "desc_en": "Recognises music playing around you and shows it on the lock screen — brings the Pixel Now Playing feature to other Android phones. Recognition happens on-device and keeps a history. On Android 12+ it works without root via Shizuku, or with root via Sui.",
+   "tutorial_bn": [
+    "Download Link থেকে Ambient Music Mod-এর latest APK download করে install করো।",
+    "Android 12+ হলে আগে Shizuku install করে wireless debugging দিয়ে start করো; root থাকলে Sui module ব্যবহার করতে পারো।",
+    "App খুলে setup শুরু করো, Shizuku/root permission দাও — দরকারি Now Playing component app নিজেই download করে install করবে।",
+    "Microphone permission দাও আর battery optimization থেকে app-টাকে বাদ দাও, না হলে গান চেনা বন্ধ হয়ে যেতে পারে।",
+    "Lockscreen-এ গানের নাম দেখতে চাইলে app-এর lock screen অপশন চালু করে accessibility permission দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest Ambient Music Mod APK from the Download Link and install it.",
+    "On Android 12+, install Shizuku first and start it via wireless debugging; with root you can use the Sui module instead.",
+    "Open the app, start setup and grant Shizuku/root access — the app downloads and installs the needed Now Playing component itself.",
+    "Grant microphone permission and exclude the app from battery optimization, otherwise recognition may stop.",
+    "For song names on the lock screen, enable the lock screen option in the app and grant accessibility access."
+   ],
+   "image": "https://opengraph.githubassets.com/1/KieronQuinn/AmbientMusicMod",
+   "downloadUrl": "https://github.com/KieronQuinn/AmbientMusicMod/releases",
+   "downloadLabel": "Download Link",
+   "developer": "KieronQuinn",
+   "requirements": "Android 9+ (11+ recommended), Shizuku on Android 12+ or Sui/root",
+   "social": {
+    "github": "https://github.com/KieronQuinn",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "thanox",
+   "name": "Thanox",
+   "shortName": "Thanox",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "অ্যাপ freeze, permission আর background নিয়ন্ত্রণ",
+   "purpose_en": "Freeze apps, control permissions and background",
+   "desc_bn": "কোন অ্যাপ background-এ চলবে, কোনটা freeze থাকবে, কার কী permission থাকবে — সব এক জায়গা থেকে কড়াভাবে নিয়ন্ত্রণ করা যায়। অ্যাপের চালু হওয়া আটকানো, wake lock, notification আর privacy নিয়ন্ত্রণের অনেক অপশন আছে। পুরো ক্ষমতা পেতে LSPosed-এ module হিসেবে চালু করতে হয়।",
+   "desc_en": "Strictly control which apps run in the background, which stay frozen, and what permissions each app gets — all in one place. Options cover blocking app starts, wake locks, notifications and privacy controls. Full power needs it enabled as an LSPosed module.",
+   "tutorial_bn": [
+    "Download Link থেকে Thanox-এর latest APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list থেকে Thanox enable করো।",
+    "Scope-এ System Framework (android) select করো, তারপর ফোন reboot দাও।",
+    "Reboot-এর পর Thanox খুলে দেখো module active দেখাচ্ছে কিনা।",
+    "এবার app অনুযায়ী freeze, background, permission আর notification নিয়ম সাজিয়ে নাও — system app নিয়ে সাবধানে, ভুল নিয়মে ফোনের কাজ আটকে যেতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download the latest Thanox APK from the Download Link and install it.",
+    "Open LSPosed/Vector Manager and enable Thanox in the Modules list.",
+    "Select System Framework (android) in its scope, then reboot the phone.",
+    "After reboot, open Thanox and check the module shows as active.",
+    "Set freeze, background, permission and notification rules per app — be careful with system apps, a wrong rule can break phone functions."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Tornaco/Thanox",
+   "downloadUrl": "https://github.com/Tornaco/Thanox/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Tornaco",
+   "requirements": "LSPosed/Vector (full features), Android 8+",
+   "social": {
+    "github": "https://github.com/Tornaco",
+    "telegram": "",
+    "website": "https://tornaco.github.io/Thanox-Docs/",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "integrity-box",
+   "name": "Integrity Box",
+   "shortName": "Integrity Box",
+   "category": "Play Integrity",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Play Integrity আর keybox এক জায়গায় manage",
+   "purpose_en": "Manage Play Integrity and keybox in one place",
+   "desc_bn": "Root করা ফোনে Play Integrity, keybox আর device profile সামলানোর toolkit — WebUI থেকে target app, profile আর repair অপশন ঠিক করা যায়, আলাদা আলাদা config file ঘাঁটতে হয় না। অন্য integrity module-এর সাথে conflict হতে পারে, তাই একই কাজের module একসাথে রেখো না।",
+   "desc_en": "A toolkit for managing Play Integrity, keybox and device profile on a rooted phone — set target apps, profiles and repair options from its WebUI instead of editing config files by hand. It can conflict with other integrity modules, so do not stack modules doing the same job.",
+   "tutorial_bn": [
+    "আগে Zygisk চালু রাখো (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk) আর একই কাজের অন্য integrity module থাকলে সরিয়ে দাও।",
+    "Download Link থেকে Integrity Box-এর latest ZIP download করো।",
+    "Root manager-এর Modules tab থেকে Install from storage দিয়ে ZIPটা install করো।",
+    "Fresh install হলে reboot না দিয়ে আগে module-এর WebUI খুলে setup/profile ঠিক করে নাও (Magisk হলে WebUI-এর জন্য KsuWebUIStandalone লাগতে পারে)।",
+    "তারপর reboot দাও, WebUI থেকে target app ঠিক করে Play Integrity checker দিয়ে ফলাফল যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Have Zygisk active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk) and remove other integrity modules doing the same job.",
+    "Download the latest Integrity Box ZIP from the Download Link.",
+    "Install the ZIP from your root manager's Modules tab via Install from storage.",
+    "On a fresh install, do not reboot yet — open the module WebUI first and set up the profile (on Magisk you may need KsuWebUIStandalone for the WebUI).",
+    "Then reboot, set target apps in the WebUI and verify the result with a Play Integrity checker."
+   ],
+   "image": "https://opengraph.githubassets.com/1/MeowDump/Integrity-Box",
+   "downloadUrl": "https://github.com/MeowDump/Integrity-Box/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MeowDump",
+   "requirements": "Magisk / KernelSU, Zygisk",
+   "social": {
+    "github": "https://github.com/MeowDump",
+    "telegram": "",
+    "website": "https://meowblog.github.io/Articles/#play-integrity",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "tricky-addon",
+   "name": "Tricky Addon",
+   "shortName": "Tricky Addon",
+   "category": "Play Integrity",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "Tricky Store-এর target list WebUI দিয়ে সাজানো",
+   "purpose_en": "Configure Tricky Store targets via WebUI",
+   "desc_bn": "Tricky Store-এর target.txt হাতে edit না করে সুন্দর WebUI দিয়ে কোন কোন অ্যাপ target হবে তা select করা, keybox বসানো আর list update করা যায়। Tricky Store ব্যবহারকারীদের জন্য সঙ্গী module।",
+   "desc_en": "A companion module for Tricky Store users: pick target apps, set the keybox and update the target list from a clean WebUI instead of editing target.txt by hand.",
+   "tutorial_bn": [
+    "আগে Tricky Store module install থাকতে হবে।",
+    "Download Link থেকে Tricky Addon-এর latest ZIP download করো।",
+    "Root manager-এর Modules tab থেকে Install from storage দিয়ে ZIPটা install করে reboot দাও।",
+    "Module-এর WebUI খুলো (KernelSU-তে সরাসরি, Magisk হলে KsuWebUIStandalone দিয়ে)।",
+    "WebUI থেকে target app select করো, দরকার হলে keybox বসাও, তারপর save করে target app force-stop বা reboot দিয়ে যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Tricky Store module must already be installed.",
+    "Download the latest Tricky Addon ZIP from the Download Link.",
+    "Install the ZIP from your root manager's Modules tab via Install from storage and reboot.",
+    "Open the module WebUI (directly on KernelSU, via KsuWebUIStandalone on Magisk).",
+    "Select target apps in the WebUI, set a keybox if needed, save, then force-stop the target app or reboot to verify."
+   ],
+   "image": "https://opengraph.githubassets.com/1/KOWX712/Tricky-Addon-Update-Target-List",
+   "downloadUrl": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases",
+   "downloadLabel": "Download Link",
+   "developer": "KOWX712",
+   "requirements": "Tricky Store, KernelSU / Magisk WebUI",
+   "social": {
+    "github": "https://github.com/KOWX712",
+    "telegram": "https://t.me/kowchannel",
     "website": "",
     "x": "",
     "youtube": ""
