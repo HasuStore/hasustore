@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797271106,
+ "updatedAt": 1797271363,
  "modules": [
   {
    "id": "kernelsu",
@@ -24627,6 +24627,111 @@
    "requirements": "LSPosed or Vector (Zygisk), Android 10+",
    "social": {
     "github": "https://github.com/Vladivostok1017/PointPic",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "iosduo-statusbar",
+   "name": "iOS Duo StatusBar",
+   "shortName": "iOS Duo StatusBar",
+   "category": "Status Bar / One UI",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung One UI status bar-কে iPhone Dynamic Island ধাঁচের তিন-এক আইকনে বদলে দেওয়া",
+   "purpose_en": "Turn the Samsung One UI status bar into an iPhone Dynamic Island-style three-in-one icon",
+   "desc_bn": "LSPosed module যা One UI status bar-এর battery, WiFi আর signal আইকনকে একটাই গোল component-এ মিলিয়ে দেয়: battery arc + charge সংখ্যা, WiFi fan, 4-dot signal আর 5G/4G লেখা। আসল battery/signal/WiFi আইকন পুরোপুরি লুকিয়ে থাকে, notification shade নামালেও জায়গা নড়ে না বা আইকন ঝলকায় না। Developer-এর closed-source project — শুধু নিজের ফোনে ব্যক্তিগত ব্যবহারের জন্য, repackage বা বাণিজ্যিক ব্যবহার নিষেধ।",
+   "desc_en": "An LSPosed module that merges the One UI status bar battery, WiFi and signal icons into one round component: battery arc with percentage, WiFi fan, 4-dot signal and 5G/4G text. The native battery/signal/WiFi icons stay fully hidden and nothing shifts or flashes when you pull the shade down. The developer's closed-source project — personal use on your own phone only, no repackaging or commercial use.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ IOSDuo APK download করে install করো।",
+    "LSPosed manager-এ module enable করে scope-এ System UI (com.android.systemui) select করো।",
+    "ফোন reboot করো।",
+    "Module-এর settings app খুলে রং/আকার নিজের মতো সাজাও; সমস্যা হলে module disable করে reboot দিলেই আগের status bar ফিরবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest IOSDuo APK from the Download Link and install it.",
+    "Enable the module in LSPosed and select System UI (com.android.systemui) as scope.",
+    "Reboot the phone.",
+    "Open the module's settings app to adjust colour/size; disable the module and reboot to restore the stock status bar."
+   ],
+   "image": "https://opengraph.githubassets.com/1/CjSalute/Android-iPhone-Duo-StatusBar",
+   "downloadUrl": "https://github.com/CjSalute/Android-iPhone-Duo-StatusBar/releases",
+   "downloadLabel": "Download Link",
+   "developer": "追风少年 (CjSalute)",
+   "requirements": "LSPosed, Samsung One UI",
+   "social": {
+    "github": "https://github.com/CjSalute/Android-iPhone-Duo-StatusBar",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "07-fonts-emojis",
+   "name": "07 Fonts / Emojis",
+   "shortName": "07 Fonts / Emojis",
+   "category": "Fonts / Emoji",
+   "type": "Magisk",
+   "purpose_bn": "Magisk module দিয়ে font ও iOS emoji লাগানো",
+   "purpose_en": "Install fonts and iOS emoji with Magisk modules",
+   "desc_bn": "Rooted ফোনের জন্য Magisk font/emoji module-এর set: release-এ তিনটা আলাদা zip আছে — GS font, iOS 15 emoji আর SF Arabic font। যেটা চাও শুধু সেটাই flash করলেই হবে, বাকিগুলো লাগবে না।",
+   "desc_en": "A set of Magisk font/emoji modules for rooted phones: the release has three separate zips — GS font, iOS 15 emoji and SF Arabic font. Flash only the one you want; the others are optional.",
+   "tutorial_bn": [
+    "Download Link থেকে পছন্দের zip (font বা iOS emoji) download করো।",
+    "Magisk/KernelSU manager-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "Font/emoji বদলেছে কি না keyboard ও settings-এ দেখো; পছন্দ না হলে module সরিয়ে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the zip you want (font or iOS emoji) from the Download Link.",
+    "Install it from the Modules tab of Magisk/KernelSU manager.",
+    "Reboot the phone.",
+    "Check the keyboard/settings for the new font/emoji; remove the module and reboot to undo."
+   ],
+   "image": "https://opengraph.githubassets.com/1/MohaKShin/07-Fonts-Emojis",
+   "downloadUrl": "https://github.com/MohaKShin/07-Fonts-Emojis/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MohaKShin",
+   "requirements": "Magisk / KernelSU (rooted Android)",
+   "social": {
+    "github": "https://github.com/MohaKShin/07-Fonts-Emojis",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "tcl-flip2-bootanimation",
+   "name": "TCL Flip 2 Boot Animation",
+   "shortName": "TCL Flip 2 Boot Animation",
+   "category": "Boot Animation",
+   "type": "Magisk",
+   "purpose_bn": "TCL Flip 2-এর carrier boot animation সরিয়ে আসল TCL animation ফেরানো",
+   "purpose_en": "Replace the carrier boot animation on the TCL Flip 2 with the stock TCL one",
+   "desc_bn": "Reversible Magisk module যা rooted TCL 4058L / TCL Flip 2-এর US Cellular startup animation বদলে unbranded TCL animation লাগায় (TCL 4058G থেকে নেওয়া)। শুধু /product/media/bootanimation.zip overlay করে — logo partition, shutdown animation বা launcher ছোঁয় না। শুধু এই মডেলের জন্যই, অন্য ফোনে flash কোরো না।",
+   "desc_en": "A reversible Magisk module that replaces the US Cellular startup animation on the rooted TCL 4058L / TCL Flip 2 with the stock unbranded TCL animation (captured from a TCL 4058G). It only overlays /product/media/bootanimation.zip — it does not touch the logo partition, shutdown animation or launcher. Only for this model; do not flash on other phones.",
+   "tutorial_bn": [
+    "নিশ্চিত হও ফোনটা TCL 4058L / TCL Flip 2 এবং rooted।",
+    "Download Link থেকে module zip download করো।",
+    "Magisk manager-এর Modules tab থেকে zip install করো।",
+    "ফোন reboot করে নতুন boot animation দেখো; module সরিয়ে reboot দিলেই carrier animation ফিরবে।"
+   ],
+   "tutorial_en": [
+    "Make sure the phone is a rooted TCL 4058L / TCL Flip 2.",
+    "Download the module zip from the Download Link.",
+    "Install it from the Modules tab of Magisk manager.",
+    "Reboot and watch the new boot animation; remove the module and reboot to restore the carrier one."
+   ],
+   "image": "https://opengraph.githubassets.com/1/jameswagar/TCL-Flip-2-Restore-Stock-Boot-Animation",
+   "downloadUrl": "https://github.com/jameswagar/TCL-Flip-2-Restore-Stock-Boot-Animation/releases",
+   "downloadLabel": "Download Link",
+   "developer": "jameswagar",
+   "requirements": "Magisk, TCL 4058L / Flip 2 only",
+   "social": {
+    "github": "https://github.com/jameswagar/TCL-Flip-2-Restore-Stock-Boot-Animation",
     "telegram": "",
     "website": "",
     "x": "",
