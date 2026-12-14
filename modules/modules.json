@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797261771,
+  "updatedAt": 1797262051,
   "modules": [
     {
       "id": "kernelsu",
@@ -22004,6 +22004,43 @@
         "Select System UI in the scope.",
         "Reboot the phone (or force-stop the target app).",
         "Check the Dynamic Island and clipboard preview no longer appear; disable the module and reboot to restore."
+      ]
+    },
+    {
+      "id": "random-bootanimation",
+      "name": "Random Bootanimation Module",
+      "shortName": "Random Bootanimation Module",
+      "category": "Boot Animation / Customization",
+      "type": "KernelSU",
+      "purpose_bn": "প্রতিবার reboot-এ এলোমেলো boot animation বেছে নেওয়া",
+      "purpose_en": "Pick a random boot animation on every reboot",
+      "desc_bn": "KernelSU Next module যেটা প্রতিবার reboot-এ তোমার library থেকে এলোমেলোভাবে একটি boot animation বেছে নেয়। ৮টি animation bundled আছে, library /data/adb/bootanimations-এ থাকে বলে module update/OTA-র পরেও টিকে থাকে, আর KernelSU Next Manager-এর WebUI দিয়ে animation import, enable/disable ও remove করা যায়।",
+      "desc_en": "A KernelSU Next module that picks a random boot animation from your library on every reboot. Eight animations are bundled, the library lives in /data/adb/bootanimations so it survives module updates and OTAs, and the WebUI in KernelSU Next Manager lets you import, enable/disable and remove animations.",
+      "image": "https://opengraph.githubassets.com/1/rube200/RandomBootanimationModule",
+      "downloadUrl": "https://github.com/rube200/RandomBootanimationModule/releases",
+      "downloadLabel": "Download Link",
+      "developer": "rube200",
+      "requirements": "KernelSU Next + KernelSU Next Manager, stock bootanimation.zip on ROM",
+      "social": {
+        "github": "https://github.com/rube200/RandomBootanimationModule",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Random Bootanimation Module ZIP download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage থেকে ZIP select করে flash করো।",
+        "ফোন reboot করো।",
+        "KernelSU Next Manager-এ Modules থেকে module-এর WebUI খুলে পছন্দের animation enable/import করো; পরের reboot থেকে random selection কাজ করবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest Random Bootanimation Module ZIP from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Choose Install from storage and flash the ZIP.",
+        "Reboot the phone.",
+        "Open the module WebUI from Modules in KernelSU Next Manager to enable or import animations; random selection applies from the next reboot."
       ]
     }
   ]
