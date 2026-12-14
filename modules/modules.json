@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797256650,
+  "updatedAt": 1797256934,
   "modules": [
     {
       "id": "kernelsu",
@@ -20487,6 +20487,80 @@
         "Choose Install from storage and flash the ZIP.",
         "Reboot the phone.",
         "After rebooting, check Settings and apps show the new Sarasa font; if anything looks wrong, disable the module in Magisk and reboot to restore the old font."
+      ]
+    },
+    {
+      "id": "pixclassicstatusbar",
+      "name": "PixClassicStatusBar",
+      "shortName": "PixClassicStatusBar",
+      "category": "Status Bar",
+      "type": "LSPosed",
+      "purpose_bn": "নতুন Pixel SystemUI-তে পুরোনো classic status bar icon ফিরিয়ে আনা",
+      "purpose_en": "Restore classic Pixel status bar icons on newer SystemUI builds",
+      "desc_bn": "LSPosed module যা SystemUI APK বদল না করেই নতুন Pixel SystemUI-তে classic status bar ফিরিয়ে আনে: পুরোনো portrait battery icon (চাইলে percentage সহ), পাঁচ ধাপের Wi-Fi ও mobile signal icon, dual-SIM-এর আলাদা indicator, classic icon order ও আসল size/spacing। OLED burn-in কমাতে status bar-এর অবস্থান মাঝে মাঝে সামান্য সরায়।",
+      "desc_en": "An LSPosed module that restores the classic Pixel status bar on newer SystemUI builds without replacing the SystemUI APK: classic portrait battery with optional percentage, five-level Wi-Fi and cellular signal icons, separate dual-SIM indicators, classic icon ordering and original sizing/spacing, plus small periodic position shifts to reduce OLED burn-in.",
+      "image": "https://opengraph.githubassets.com/1/fusiondrive/PixClassicStatusBar",
+      "downloadUrl": "https://github.com/fusiondrive/PixClassicStatusBar/releases",
+      "downloadLabel": "Download Link",
+      "developer": "fusiondrive",
+      "requirements": "Android 16 QPR1+ Pixel SystemUI, Magisk/KernelSU + LSPosed, scope: com.android.systemui",
+      "social": {
+        "github": "https://github.com/fusiondrive/PixClassicStatusBar",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ PixClassicStatusBar APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ SystemUI (com.android.systemui) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Reboot-এর পর status bar-এ classic battery/signal icon দেখা যাচ্ছে কি না check করো; আগের অবস্থায় ফিরতে module disable করে SystemUI restart করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest PixClassicStatusBar APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select SystemUI (com.android.systemui) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "After rebooting, check the status bar shows the classic battery/signal icons; disable the module and restart SystemUI to restore the stock look."
+      ]
+    },
+    {
+      "id": "vpnicon-green",
+      "name": "VpnIconGreen",
+      "shortName": "VpnIconGreen",
+      "category": "Status Bar",
+      "type": "LSPosed",
+      "purpose_bn": "VPN চালু থাকলে status bar-এর WiFi/signal icon সবুজ করে VPN অবস্থা বোঝা",
+      "purpose_en": "Turn status bar WiFi/signal icons green while a VPN is connected",
+      "desc_bn": "LSPosed module যা VPN connect থাকলে status bar-এর WiFi icon (WiFi না থাকলে mobile signal icon) সবুজ করে দেয়, VPN বন্ধ হলেই icon আগের রঙে ফিরে যায়। প্রতি ৩ সেকেন্ডে অবস্থা check করে, শুধু SystemUI hook করে, কোনো background service চালায় না।",
+      "desc_en": "An LSPosed module that turns the status bar WiFi icon green while a VPN is connected (the mobile signal icon when WiFi is off) and restores the original colour when the VPN disconnects. It re-checks every 3 seconds, hooks only SystemUI and runs no background service.",
+      "image": "https://opengraph.githubassets.com/1/Yuan98724/VpnIconGreen",
+      "downloadUrl": "https://github.com/Yuan98724/VpnIconGreen/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Yuan98724",
+      "requirements": "Android 8.0+, root + LSPosed, scope: com.android.systemui",
+      "social": {
+        "github": "https://github.com/Yuan98724/VpnIconGreen",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ VpnIconGreen APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ SystemUI (com.android.systemui) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "VPN connect করে দেখো WiFi/signal icon সবুজ হয়েছে কি না, VPN বন্ধ করলে icon আগের রঙে ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest VpnIconGreen APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select SystemUI (com.android.systemui) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Connect a VPN and check the WiFi/signal icon turns green; disconnecting restores the original colour."
       ]
     }
   ]
