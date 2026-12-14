@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797269588,
+ "updatedAt": 1797269922,
  "modules": [
   {
    "id": "kernelsu",
@@ -24225,6 +24225,43 @@
     "Reboot the phone, or force-stop and reopen the app.",
     "Then configure it your way in the module app."
    ]
+  },
+  {
+   "id": "vpntether",
+   "name": "VpnTether",
+   "shortName": "VpnTether",
+   "category": "Network / Hotspot",
+   "type": "LSPosed",
+   "purpose_bn": "হটস্পটে কানেক্ট করা ডিভাইসগুলোকে ফোনের VPN দিয়ে ইন্টারনেট দেওয়া",
+   "purpose_en": "Share the phone's VPN connection with hotspot clients",
+   "desc_bn": "LSPosed module যা ফোনের hotspot-এ কানেক্ট করা ডিভাইসগুলোকে ফোনে চলা VPN দিয়েই ইন্টারনেটে পাঠায় (সাধারণ hotspot VPN bypass করে)। Settings-এর Personal hotspot-এ native-style \"Share VPN network\" switch আর control center-এ QS tile যোগ করে; নিজে কোনো VPN client নয়, যেকোনো standard VPN app-এর সঙ্গেই কাজ করে। Developer-এর verified setup: iQOO Neo11, OriginOS 7 — অন্য ফোনে কাজ নাও করতে পারে।",
+   "desc_en": "An LSPosed module that routes devices connected to the phone's hotspot through the phone's active VPN (a normal hotspot bypasses the VPN). It adds a native-style \"Share VPN network\" switch in Personal hotspot settings and a Quick Settings tile; it is not a VPN client itself and works with any standard VPN app. Developer-verified on iQOO Neo11 / OriginOS 7 — it may not work on other phones.",
+   "tutorial_bn": [
+    "Download Link থেকে VpnTether-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে VpnTether module-টা enable করো।",
+    "Scope-এ module যা চায় (System UI / Settings) সিলেক্ট করো, আর app-কে root permission দাও।",
+    "ফোন reboot করো।",
+    "তারপর Settings → Personal hotspot-এ \"Share VPN network\" switch চালু করো, অথবা control center-এর QS tile ব্যবহার করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the VpnTether APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable the VpnTether module.",
+    "Select the scope the module asks for (System UI / Settings) and grant the app root permission.",
+    "Reboot the phone.",
+    "Then turn on the \"Share VPN network\" switch in Settings → Personal hotspot, or use its Quick Settings tile."
+   ],
+   "image": "https://opengraph.githubassets.com/1/ykl03/VpnTether",
+   "downloadUrl": "https://github.com/ykl03/VpnTether/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ykl03",
+   "requirements": "LSPosed + root; verified on iQOO Neo11 / OriginOS 7 (Android 17)",
+   "social": {
+    "github": "https://github.com/ykl03/VpnTether",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
   }
  ]
 }
