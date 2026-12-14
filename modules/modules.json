@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797249153,
+ "updatedAt": 1797249476,
  "modules": [
   {
    "id": "kernelsu",
@@ -17447,6 +17447,80 @@
     "Reboot the phone when installation finishes.",
     "The Nintendont Switch boot animation will play on reboot.",
     "To restore the stock animation, disable or uninstall the module in Magisk and reboot."
+   ]
+  },
+  {
+   "id": "unisim",
+   "name": "UniSIM",
+   "shortName": "UniSIM",
+   "category": "Status Bar / Control Center",
+   "type": "LSPosed",
+   "purpose_bn": "সব Android ফোনের system card/control center-এ চীনা carrier-এর আসল data বাকি ও balance দেখানো",
+   "purpose_en": "Show the real remaining data and phone balance of Chinese carriers in the system card / control centre on any Android phone",
+   "desc_bn": "LSPosed / Vector module যা HyperSIM, ColorSIM, OriginSIM ও HarmonySIM-এর একীভূত উত্তরসূরি — এখন সব Android ফোনে কাজ করে। China Mobile, China Telecom, China Unicom ও China Broadnet-এর operator app থেকে পড়া আসল data বাকি (সাধারণ + নির্দিষ্ট/প্রাদেশিক) ও টাকার balance system card ও control center-এ বসায়, শুধু ব্যবহৃত পরিমাণ নয়, এবং system-এর হিসাব অনুযায়ী নিজে নিজে কমতে থাকে। Dual SIM-এ প্রতিটি SIM আলাদাভাবে চেনে, তাই secondary SIM-এর সংখ্যা primary-তে মেশে না।",
+   "desc_en": "An LSPosed / Vector module that unifies HyperSIM, ColorSIM, OriginSIM and HarmonySIM into one build for all Android phones. It reads the real remaining data (general plus directed/provincial) and money balance for China Mobile, China Telecom, China Unicom and China Broadnet from the carrier app and puts them into the system card and control centre, not just the used amount, deducting automatically with system usage. Dual-SIM setups are identified per SIM, so the secondary SIM's numbers never mix into the primary.",
+   "image": "https://opengraph.githubassets.com/1/Epiphany311/UniSIM",
+   "downloadUrl": "https://github.com/Epiphany311/UniSIM/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Epiphany311",
+   "requirements": "Root + LSPosed / Vector; Android 10+; Chinese carrier app (China Mobile / Telecom / Unicom / Broadnet)",
+   "social": {
+    "github": "https://github.com/Epiphany311/UniSIM",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ UniSIM APK download করে সরাসরি install করো (KernelSU zip-ও আছে, তবে APK-ই সহজ)।",
+    "LSPosed / Vector manager-এ Modules থেকে UniSIM enable করে scope-এ phone manager / system card app-টা tick দাও।",
+    "ওই app-টা force-stop করো যাতে scope কার্যকর হয়।",
+    "UniSIM-এর accessibility service চালু করো, তারপর carrier app খুলে balance/data বাকি দেখার page-এ গিয়ে একবার পড়া trigger করো।",
+    "Control center / system card খুললেই আসল data বাকি ও balance দেখা যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest UniSIM APK from the Download Link and install it directly (a KernelSU zip is also provided, but the APK is simpler).",
+    "In LSPosed / Vector manager, enable UniSIM under Modules and tick the phone manager / system card app in its scope.",
+    "Force-stop that app so the scope takes effect.",
+    "Turn on UniSIM's accessibility service, then open your carrier app's balance/data page once to trigger a reading.",
+    "Open the control centre / system card and the real remaining data and balance will show."
+   ]
+  },
+  {
+   "id": "gestural-navbar-accent-color",
+   "name": "Gestural Navbar Accent Color",
+   "shortName": "Navbar Accent",
+   "category": "Navigation Bar",
+   "type": "Magisk",
+   "purpose_bn": "Gesture navigation bar-এর indicator-কে Settings-এ বেছে নেওয়া accent colour-এ রাঙানো",
+   "purpose_en": "Make the gesture navigation bar indicator take the accent colour chosen in Settings",
+   "desc_bn": "AOSP, CAF ও LineageOS-ভিত্তিক ROM-এর জন্য Magisk module যা gesture navigation bar-এর ছোট indicator bar-টাকে Main Settings-এ বেছে নেওয়া style-এর accent colour দিয়ে রাঙায়। ফলে navbar indicator সবসময় সাদা/ধূসর না থেকে ফোনের theme accent-এর সঙ্গে মিলে যায় — ছোট কিন্তু চোখে পড়ার মতো navbar customization।",
+   "desc_en": "A Magisk module for AOSP, CAF and LineageOS-based ROMs that colours the small gesture navigation bar indicator with the accent colour of the style chosen in Main Settings. Instead of staying plain white/grey, the navbar indicator matches your phone's theme accent - a small but noticeable navbar customization.",
+   "image": "https://opengraph.githubassets.com/1/PycmShoma/GesturalNavbarAccentColor",
+   "downloadUrl": "https://github.com/PycmShoma/GesturalNavbarAccentColor/releases",
+   "downloadLabel": "Download Link",
+   "developer": "PycmShoma",
+   "requirements": "Root: Magisk; AOSP / CAF / LineageOS-based ROM with gesture navigation",
+   "social": {
+    "github": "https://github.com/PycmShoma/GesturalNavbarAccentColor",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে AOSP-LOS_GesturalNavbarAccentColor zip file download করো।",
+    "Magisk manager-এর Modules tab থেকে local install দিয়ে zip file-টা install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Settings-এ পছন্দের style/accent colour বেছে নিলেই gesture navbar indicator সেই রঙে দেখা যাবে।",
+    "আগের অবস্থা ফেরত চাইলে Magisk-এ module disable বা uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the AOSP-LOS_GesturalNavbarAccentColor zip from the Download Link.",
+    "Install the zip locally from the Modules tab of Magisk manager.",
+    "Reboot the phone when installation finishes.",
+    "Pick your preferred style/accent colour in Settings and the gesture navbar indicator will take that colour.",
+    "To restore the stock look, disable or uninstall the module in Magisk and reboot."
    ]
   }
  ]
