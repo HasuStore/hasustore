@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797267171,
+ "updatedAt": 1797267539,
  "modules": [
   {
    "id": "kernelsu",
@@ -23484,6 +23484,117 @@
     "Reboot the phone.",
     "Open an app whose notifications you disabled — the 'enable notifications' banner should be gone.",
     "To undo it, disable the module in LSPosed and reboot; everything returns to normal."
+   ]
+  },
+  {
+   "id": "forceappsettings",
+   "name": "ForceAppSettings",
+   "shortName": "ForceAppSettings",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "বেছে নেওয়া app-এর জন্য আলাদা ভাষা আর dark/light mode জোর করে চালু করা",
+   "purpose_en": "Force a chosen language and dark/light mode for selected apps",
+   "desc_bn": "LSPosed module যা বেছে নেওয়া app-এর জন্য নির্দিষ্ট locale (ভাষা), display mode (system অনুযায়ী / জোর করে dark / জোর করে light) আর launch mode সেট করে দেয়। শুধু select করা app-গুলোতেই কাজ করে; কোনো app নিজের implementation-এর কারণে পুরোপুরি নাও মানতে পারে।",
+   "desc_en": "An LSPosed module that forces a specified locale, display mode (follow system / force dark / force light) and launch mode for selected apps. It only applies to the apps you select, and some apps may not fully follow it because of their own implementation.",
+   "image": "https://opengraph.githubassets.com/1/UrbanAqua/ForceAppSettings",
+   "downloadUrl": "https://github.com/UrbanAqua/ForceAppSettings/releases",
+   "downloadLabel": "Download Link",
+   "developer": "UrbanAqua",
+   "requirements": "Android 12+ (API 31+), LSPosed API 102+, rooted device",
+   "social": {
+    "github": "https://github.com/UrbanAqua/ForceAppSettings",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ForceAppSettings APK download করে install করো।",
+    "LSPosed খুলে module enable করো আর যেসব app-এ setting প্রয়োগ করতে চাও সেগুলো scope-এ select করো।",
+    "ForceAppSettings app খুলে প্রতিটি app-এর জন্য ভাষা (locale) আর dark/light mode সাজাও।",
+    "ওই app force-stop করে আবার খোলো, দরকার হলে ফোন reboot করো — তাহলেই নতুন setting কার্যকর হবে।",
+    "Launch mode option-টা সাবধানে ব্যবহার করো; developer বলেছেন এটি Android 16-এই পরীক্ষিত।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest ForceAppSettings APK from the Download Link.",
+    "Open LSPosed, enable the module and select the apps you want to apply settings to in its scope.",
+    "Open the ForceAppSettings app and set the language (locale) and dark/light mode for each app.",
+    "Force-stop and reopen that app, or reboot the phone if needed, for the new settings to apply.",
+    "Use the launch mode option carefully; the developer says it was only tested on Android 16."
+   ]
+  },
+  {
+   "id": "auto-samplerate-changer",
+   "name": "Auto Samplerate Changer",
+   "shortName": "Auto Samplerate",
+   "category": "Sound / Audio",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "USB DAC-এ প্রতিটি গানের নিজের sample rate-এই বাজানো, resample ছাড়া",
+   "purpose_en": "Play USB DAC audio at each track's own sample rate without resampling",
+   "desc_bn": "Root module যা USB DAC দিয়ে গান বাজালে সবকিছু একটা fixed rate-এ resample না করে প্রতিটি track-এর নিজের sample rate-এ বাজায়, চাইলে bit-perfect-ও হয়। Rate বদলের সময় player সামান্য pause করতে পারে, আর WebUI ও terminal tool দিয়ে দেখা যায় Android আসলে কী করছে। Developer নিজেই বলেছেন এটি beta/hobby project — সব device-এ পরীক্ষিত নয়।",
+   "desc_en": "A root module that makes Android play music through a USB DAC at each track's own sample rate instead of resampling everything to one fixed rate, with optional bit-perfect output. It can briefly pause the player while the rate changes and includes a WebUI and terminal tools to see what Android is really doing. The developer notes it is a beta hobby project, not tested on every device.",
+   "image": "https://opengraph.githubassets.com/1/ArupEn1/Auto-Samplerate-Changer-Android",
+   "downloadUrl": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ArupEn1",
+   "requirements": "Rooted phone/tablet with external USB DAC, Magisk / KernelSU / APatch",
+   "social": {
+    "github": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ release-এর .zip ফাইলটা download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "USB DAC লাগিয়ে গান বাজাও — module নিজে থেকেই track-এর sample rate অনুসরণ করবে।",
+    "WebUI খুলে দেখো আসল sample rate ঠিকমতো বদলাচ্ছে কি না; সমস্যা হলে developer-এর 'before you install' নোট পড়ো।"
+   ],
+   "tutorial_en": [
+    "Download the .zip file from the latest release at the Download Link.",
+    "Install the zip from the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+    "Reboot the phone.",
+    "Connect your USB DAC and play music — the module follows each track's sample rate automatically.",
+    "Open the WebUI to check the real sample rate is switching correctly; read the developer's 'before you install' notes if anything misbehaves."
+   ]
+  },
+  {
+   "id": "bluetooth-volume-boost",
+   "name": "Bluetooth Volume Boost",
+   "shortName": "BT Volume Boost",
+   "category": "Sound / Audio",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "Bluetooth volume unlock আর Hi-Res audio support চালু করা",
+   "purpose_en": "Unlock Bluetooth volume and enable Hi-Res audio support",
+   "desc_bn": "KernelSU/Magisk module যা Bluetooth volume unlock করে — 150-step fine volume control, absolute volume বন্ধ (ফোন আর BT device-এর volume আলাদা), safe media volume warning bypass। সাথে speaker 48kHz native, wired/Bluetooth-এ Hi-Res (LDAC/LHDC-সহ) audio path optimize করে। Developer-এর পরীক্ষা মূলত RedMagic 8 Pro / Snapdragon 8 Gen 2-তে, তাই অন্য ফোনে ফল ভিন্ন হতে পারে।",
+   "desc_en": "A KernelSU/Magisk module that unlocks Bluetooth volume with 150-step fine volume control, disables absolute volume so phone and Bluetooth device volumes are independent, and bypasses the safe media volume warning. It also optimizes audio paths: 48kHz native speaker output and Hi-Res over wired and Bluetooth (including LDAC/LHDC). The developer mainly tested on the RedMagic 8 Pro / Snapdragon 8 Gen 2, so results may differ on other phones.",
+   "image": "https://opengraph.githubassets.com/1/mq0227/BluetoothVolumeBoost",
+   "downloadUrl": "https://github.com/mq0227/BluetoothVolumeBoost/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mq0227",
+   "requirements": "Android 10+, KernelSU or Magisk",
+   "social": {
+    "github": "https://github.com/mq0227/BluetoothVolumeBoost",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ BluetoothVolumeBoost zip download করো।",
+    "KernelSU বা Magisk-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "Bluetooth ব্যবহারে ফোনের volume সর্বোচ্চ রেখে BT device থেকেই volume কম-বেশি করো, যেমনটা developer বলেছেন।",
+    "Hi-Res শুনতে চাইলে direct_pcm support করে এমন player (HiBy, UAPP, Neutron) ব্যবহার করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest BluetoothVolumeBoost zip from the Download Link.",
+    "Install the zip from the Modules tab in KernelSU or Magisk.",
+    "Reboot the phone.",
+    "For Bluetooth, set the phone volume to maximum and adjust volume on the Bluetooth device itself, as the developer instructs.",
+    "For Hi-Res playback, use a player that supports direct_pcm output such as HiBy, UAPP or Neutron."
    ]
   }
  ]
