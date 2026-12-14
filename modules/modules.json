@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797257298,
+  "updatedAt": 1797257561,
   "modules": [
     {
       "id": "kernelsu",
@@ -20598,6 +20598,80 @@
         "Select Nothing Launcher in the scope.",
         "Reboot the phone (or force-stop the target app).",
         "Force-stop and reopen the launcher, then set the blur and transition style to taste in the module app."
+      ]
+    },
+    {
+      "id": "force-dark-mode",
+      "name": "Force Dark Mode",
+      "shortName": "Force Dark Mode",
+      "category": "Theme Customization",
+      "type": "LSPosed",
+      "purpose_bn": "পছন্দের app-গুলোতে জোর করে dark mode চালু করা",
+      "purpose_en": "Force dark rendering in the apps you choose",
+      "desc_bn": "LSPosed module যা scope-এ দেওয়া app-গুলোতে dark theme support না থাকলেও জোর করে dark rendering চালু করে। App-এর নিজের theme বা view-এর force-dark নিষেধও এটি উপেক্ষা করে, তাই light-only app-ও dark দেখায়। One UI 8.5-সহ বিভিন্ন ROM-এ hook নাম ধরে মেলানো হয় বলে ROM ভেদে ভাঙার ঝুঁকি কম।",
+      "desc_en": "An LSPosed module that forces dark rendering in the apps you scope it to, even when those apps have no dark theme. It overrides both the app theme's and individual views' force-dark vetoes, so light-only apps render dark. Hooks are matched by name, reducing breakage across ROMs including One UI 8.5.",
+      "image": "https://opengraph.githubassets.com/1/rushiranpise/force-dark-mode",
+      "downloadUrl": "https://github.com/rushiranpise/force-dark-mode/releases",
+      "downloadLabel": "Download Link",
+      "developer": "rushiranpise",
+      "requirements": "Root + LSPosed / Vector, Android 7.0+",
+      "social": {
+        "github": "https://github.com/rushiranpise/force-dark-mode",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Force Dark Mode APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ যেসব app-এ dark mode চাও সেগুলো select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Scope দেওয়া app force-stop করে আবার খুললেই dark rendering দেখা যাবে; কোনো app-এ রঙ অদ্ভুত লাগলে scope থেকে বাদ দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest Force Dark Mode APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the apps you want dark in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Force-stop and reopen a scoped app to see dark rendering; remove any app from scope if its colours look wrong."
+      ]
+    },
+    {
+      "id": "themekeep",
+      "name": "ThemeKeep",
+      "shortName": "ThemeKeep",
+      "category": "Theme Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Xiaomi HyperOS-এ local theme system check-এর পরও ধরে রাখা",
+      "purpose_en": "Keep local themes on Xiaomi HyperOS from reverting to default",
+      "desc_bn": "Xiaomi ফোনের জন্য Xposed module — local theme বা শুধু icon/clock mix-match করে apply করলে system check-এর পর সেটি default style-এ ফিরে যাওয়া ঠেকায়। Component file-এর content দিয়ে চেনে, multi-user আলাদা record রাখে এবং log/overview থেকে অবস্থা দেখা যায়। শুধু HyperOS 4-এর জন্য; MIUI বা অন্য HyperOS version-এ চলবে না।",
+      "desc_en": "An Xposed module for Xiaomi phones that stops an applied local theme, or mixed icon/clock components, from reverting to the default style after a system check. Components are identified by file content, records are kept per user, and status is visible in the overview and logs. HyperOS 4 only; it does not support MIUI or other HyperOS versions.",
+      "image": "https://opengraph.githubassets.com/1/Clhikari/ThemeKeep",
+      "downloadUrl": "https://github.com/Clhikari/ThemeKeep/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Clhikari",
+      "requirements": "Root (KernelSU/Magisk) + Xposed framework (libxposed API 102), Xiaomi HyperOS 4",
+      "social": {
+        "github": "https://github.com/Clhikari/ThemeKeep",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ ThemeKeep APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ Xiaomi Theme Store (system-এর নিজের theme app) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "ThemeKeep খুলে Root permission দিয়ে initialize করো, তারপর Theme Store থেকে local theme apply করে ThemeKeep-এ ফিরে Refresh দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest ThemeKeep APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the Xiaomi Theme Store in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open ThemeKeep, grant Root and initialise, then apply a local theme in the Theme Store and tap Refresh back in ThemeKeep."
       ]
     }
   ]
