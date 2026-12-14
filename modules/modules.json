@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797276210,
+ "updatedAt": 1797276502,
  "modules": [
   {
    "id": "kernelsu",
@@ -25970,6 +25970,117 @@
    "requirements": "LSPosed, root; tested Pixel 10 / Android 17 / Magisk",
    "social": {
     "github": "https://github.com/nikolaos-messerschmidt/Whatsapp-System-Emojis",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "oneplus-no-red-one",
+   "name": "OnePlus No Red One",
+   "shortName": "OnePlus No Red One",
+   "category": "Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "OnePlus-এর ঘড়িতে লাল রঙের '1' অঙ্ক বন্ধ করা",
+   "purpose_en": "Stop OnePlus clocks from showing red '1' digits",
+   "desc_bn": "Xposed module যা OnePlus-এর lockscreen, Always-On Display ও status bar ঘড়িতে লাল রঙে দেখানো '1' অঙ্কগুলো স্বাভাবিক রঙে ফিরিয়ে আনে। OxygenOS 11 থেকে 15 পর্যন্ত support করে। আলাদা OnePlus clock widget-এর লাল '1' এতে ঠিক হয় না।",
+   "desc_en": "An Xposed module that stops OnePlus from colouring the '1' digits red on the lockscreen, Always-On Display and status bar clocks, returning them to the normal colour. Supports OxygenOS 11 to 15. It does not fix the separate OnePlus clock widget's red '1'.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ app-release.apk download করো।",
+    "APK install করো।",
+    "LSPosed Manager-এ module enable করো এবং System UI scope দাও।",
+    "ফোন reboot করো।",
+    "Lockscreen ও AOD ঘড়িতে লাল '1' আর দেখাচ্ছে কি না check করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest app-release.apk from the Download Link.",
+    "Install the APK.",
+    "Enable the module in LSPosed Manager and give it the System UI scope.",
+    "Reboot the phone.",
+    "Check the lockscreen and AOD clocks no longer show red '1' digits."
+   ],
+   "image": "https://opengraph.githubassets.com/1/zehuanli/Oneplus-No-Red-One",
+   "downloadUrl": "https://github.com/zehuanli/Oneplus-No-Red-One/releases",
+   "downloadLabel": "Download Link",
+   "developer": "zehuanli",
+   "requirements": "LSPosed/Xposed, OnePlus OxygenOS 11-15",
+   "social": {
+    "github": "https://github.com/zehuanli/Oneplus-No-Red-One",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "fucking-stop",
+   "name": "Fucking Stop",
+   "shortName": "Fucking Stop",
+   "category": "Icons & Themes",
+   "type": "LSPosed",
+   "purpose_bn": "Duolingo-র মতো app-কে launcher icon বদলাতে না দেওয়া",
+   "purpose_en": "Stop apps like Duolingo from changing their launcher icon",
+   "desc_bn": "Xposed module যা app-গুলোকে hidden alternative launcher entry enable/disable করে icon বদলানো থেকে আটকায় — icon সবসময় default-টাই থাকে। কোন app কখন icon বদলাতে চেয়েছে তার log app খুললেই দেখা যায়। Widget-এ কোনো প্রভাব পড়ে না; scope-এ থাকা app-এর নিজের icon setting-ও কাজ করবে না।",
+   "desc_en": "An Xposed module that blocks apps from changing their launcher icon by enabling and disabling hidden alternative launcher entries, so the icon stays the default one. It keeps a log of every blocked attempt, visible by opening the app. Widgets are not affected, and a scoped app's own icon setting will not work either.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "Vector/LSPosed Manager-এ module enable করো।",
+    "যেসব app-এর icon একই রাখতে চাও সেগুলো module-এর scope-এ যোগ করো (Duolingo default সাজেস্ট করা থাকে)।",
+    "ওই app-গুলো restart করো।",
+    "Launcher-এ icon default-টাই থাকছে কি না দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in the Vector/LSPosed manager.",
+    "Add the apps whose icon should stay the same to the module's scope (Duolingo is suggested by default).",
+    "Restart those apps.",
+    "Check the launcher icon stays the default one."
+   ],
+   "image": "https://opengraph.githubassets.com/1/littleme02/fucking-stop",
+   "downloadUrl": "https://github.com/littleme02/fucking-stop/releases",
+   "downloadLabel": "Download Link",
+   "developer": "littleme02",
+   "requirements": "Root (Magisk/KernelSU) + Zygisk, LSPosed/Vector 2.2 tested, Android 16 tested",
+   "social": {
+    "github": "https://github.com/littleme02/fucking-stop",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "m35x-camera-pro",
+   "name": "M35x Camera Pro",
+   "shortName": "M35x Camera Pro",
+   "category": "Camera",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Samsung Galaxy M35 5G-তে 4K60 video ও VDIS চালু করা",
+   "purpose_en": "Enable 4K60 video and VDIS on the Samsung Galaxy M35 5G",
+   "desc_bn": "Samsung Galaxy M35 5G (m35x)-এর জন্য systemless Magisk/KernelSU module যা 4K 60fps video recording, VDIS stabilization, Auto-Reframing ও Camera Pro feature চালু করে, সঙ্গে 4K60 hardware media playback (H.264, HEVC, VP9)। শুধু এই মডেলের জন্য — অন্য ফোনে বসিও না।",
+   "desc_en": "A systemless Magisk/KernelSU module for the Samsung Galaxy M35 5G (m35x) that enables 4K 60fps video recording, VDIS stabilization, Auto-Reframing and Camera Pro features, plus 4K60 hardware media playback (H.264, HEVC, VP9). For this model only — do not install it on other phones.",
+   "tutorial_bn": [
+    "নিশ্চিত হও ফোনটা Samsung Galaxy M35 5G (m35x) — অন্য মডেলে এই module বসিও না।",
+    "Download Link থেকে সর্বশেষ M35x-Camera-Pro zip download করো।",
+    "Magisk/KernelSU app-এর Modules tab থেকে zip-টা install করো।",
+    "ফোন reboot করো।",
+    "Camera app-এ 4K60 video option ও VDIS এসেছে কি না check করো।"
+   ],
+   "tutorial_en": [
+    "Make sure the phone is a Samsung Galaxy M35 5G (m35x) — do not install this module on other models.",
+    "Download the latest M35x-Camera-Pro zip from the Download Link.",
+    "Install the zip from the Modules tab of the Magisk/KernelSU app.",
+    "Reboot the phone.",
+    "Check the Camera app now offers 4K60 video and VDIS."
+   ],
+   "image": "https://opengraph.githubassets.com/1/TheBizarreAbhishek/M35x-Camera-Pro",
+   "downloadUrl": "https://github.com/TheBizarreAbhishek/M35x-Camera-Pro/releases",
+   "downloadLabel": "Download Link",
+   "developer": "TheBizarreAbhishek",
+   "requirements": "Magisk/KernelSU, Samsung Galaxy M35 5G (m35x) only, Android 17 / One UI 9",
+   "social": {
+    "github": "https://github.com/TheBizarreAbhishek/M35x-Camera-Pro",
     "telegram": "",
     "website": "",
     "x": "",
