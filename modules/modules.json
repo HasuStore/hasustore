@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797248834,
+ "updatedAt": 1797249153,
  "modules": [
   {
    "id": "kernelsu",
@@ -17336,6 +17336,117 @@
     "Reboot the phone.",
     "Open Modules → QS & Buried Toggles → WebUI in your root manager and flip the toggles you need; use the tile manager section to add Quick Settings tiles.",
     "To keep a setting after reboot, tap the BOOT button next to that toggle; otherwise nothing is forced on at boot."
+   ]
+  },
+  {
+   "id": "miui14-boot-animation-pad",
+   "name": "MIUI 14 Boot Animation (Pad)",
+   "shortName": "MIUI14 Boot Pad",
+   "category": "Boot Animation",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "HyperOS 3 ট্যাবলেটের boot animation বদলে classic MIUI 14 style করা, চার orientation-এই",
+   "purpose_en": "Replace the HyperOS 3 tablet boot animation with the classic MIUI 14 style in all four orientations",
+   "desc_bn": "Magisk / KernelSU module (ট্যাবলেট সংস্করণ) যা HyperOS 3-এর boot animation বদলে REDMI K30 Pro Zoom Edition থেকে নেওয়া classic MIUI 14 animation বসায়। Magic Mount দিয়ে bootanimation01~04.zip systemless-ভাবে override করে, /system partition-এর আসল file বদলায় না। ট্যাবলেটের চার দিকের orientation (0°, 90°, 180°, 270°) অনুযায়ী আলাদা resource আছে এবং একাধিক media path-এ fallback bind mount করে। ফোনের জন্য একই developer-এর আলাদা phone version আছে।",
+   "desc_en": "A Magisk / KernelSU module (tablet edition) that replaces the HyperOS 3 boot animation with the classic MIUI 14 animation taken from the REDMI K30 Pro Zoom Edition. It systemlessly overrides bootanimation01-04.zip via Magic Mount without modifying the physical /system partition, ships separate assets for all four tablet orientations (0, 90, 180 and 270 degrees), and bind-mounts fallbacks for alternate media paths. The same developer publishes a separate phone version.",
+   "image": "https://opengraph.githubassets.com/1/ZenoRasta/MIUI14-bootanimate-module-pad",
+   "downloadUrl": "https://github.com/ZenoRasta/MIUI14-bootanimate-module-pad/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ZenoRasta",
+   "requirements": "Root: Magisk v20.4+ / KernelSU; HyperOS 3 tablet using bootanimation01-04.zip",
+   "social": {
+    "github": "https://github.com/ZenoRasta/MIUI14-bootanimate-module-pad",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Release-এর zip file download করো (source code zip নয়)।",
+    "Magisk বা KernelSU manager-এর Modules tab থেকে local install দিয়ে zip file-টা install করো।",
+    "Install শেষ হলে ট্যাবলেট reboot করো।",
+    "Reboot-এর সময় MIUI 14 style boot animation দেখা যাবে; ট্যাবলেট যেদিকেই ঘোরানো থাকুক, orientation অনুযায়ী animation আসবে।",
+    "আগের animation ফেরত চাইলে root manager-এ module disable বা uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Release zip from the Download Link (not the source-code zip).",
+    "Install the zip locally from the Modules tab of Magisk or KernelSU manager.",
+    "Reboot the tablet when installation finishes.",
+    "The MIUI 14 style boot animation will play on reboot, matched to the tablet's orientation.",
+    "To restore the stock animation, disable or uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "muse-chat-background",
+   "name": "Muse Chat Background",
+   "shortName": "Muse Background",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Muse Android app-এর chat background-এ নিজের পছন্দের ছবি বসানো",
+   "purpose_en": "Set your own picture as the chat background in the Muse Android app",
+   "desc_bn": "LSPosed module যা Muse Android app-এর (com.facebook.aura) chat background-এ যেকোনো ছবি বসায় — app-এ শুধু theme colour বদলানো যায়, ছবির background দেওয়া যায় না। Chat bubble, avatar আর input bar ছবির উপরেই থাকে, আর background chat ছাড়াও অন্য page-গুলোতেও দেখা যায়। ছবি বেছে crop করে display area ঠিক করা যায়। Developer-এর মতে Muse update হলে obfuscated class name বদলে module কাজ নাও করতে পারে, আর GIF শুধু প্রথম frame দেখায়।",
+   "desc_en": "An LSPosed module that puts any picture behind the Muse Android app (com.facebook.aura), which only offers theme colours and no image background. Chat bubbles, avatars and the input bar stay above the picture, and the background also shows on pages beyond chat. You pick an image and crop the display area. Per the developer, a Muse update may break it because it hooks obfuscated class names, and GIFs show only their first frame.",
+   "image": "https://opengraph.githubassets.com/1/wang1559458306/muse-chat-background",
+   "downloadUrl": "https://github.com/wang1559458306/muse-chat-background/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wang1559458306",
+   "requirements": "Root + LSPosed (tested: KernelSU + LSPosed, Android 15, Muse app)",
+   "social": {
+    "github": "https://github.com/wang1559458306/muse-chat-background",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MuseBgReplacer APK download করে install করো।",
+    "KernelSU manager-এর Superuser অংশে গিয়ে Muse background app-টাকে root permission দাও।",
+    "LSPosed manager-এ Modules থেকে module enable করে scope-এ Muse app (com.facebook.aura) tick দাও।",
+    "Module app খুলে একটা ছবি বেছে crop frame টেনে display area ঠিক করে Done চাপো।",
+    "Muse app force-stop করে আবার খুললেই chat background-এ ছবিটা দেখা যাবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest MuseBgReplacer APK from the Download Link.",
+    "In KernelSU manager's Superuser section, grant root permission to the Muse background app.",
+    "In LSPosed manager, enable the module under Modules and tick the Muse app (com.facebook.aura) in its scope.",
+    "Open the module app, pick a picture, drag the crop frame to set the display area and tap Done.",
+    "Force-stop Muse and reopen it; the picture will appear as the chat background."
+   ]
+  },
+  {
+   "id": "nintendont-switch-boot-animation",
+   "name": "Nintendont Switch Boot Animation",
+   "shortName": "Nintendont Boot",
+   "category": "Boot Animation",
+   "type": "Magisk",
+   "purpose_bn": "ফোনের boot animation হিসেবে মজার Nintendont Switch style animation বসানো",
+   "purpose_en": "Use a playful Nintendont Switch style animation as your phone's boot animation",
+   "desc_bn": "Magisk module যা ফোন চালু হওয়ার সময় Nintendo Switch-এর boot screen-এর parody 'Nintendont Switch' animation দেখায়। Developer XDA-তে module-টা প্রকাশ করেছেন; ছবির credit GBAtemp-এর binkinator-কে দেওয়া হয়েছে। Boot animation পছন্দ করা যাদের শখ, তাদের জন্য হালকা মজার একটা customization।",
+   "desc_en": "A Magisk module that plays a 'Nintendont Switch' parody of the Nintendo Switch boot screen when your phone starts. The developer published it on XDA, with image credit to binkinator on GBAtemp. A light, fun customization for boot-animation fans.",
+   "image": "https://opengraph.githubassets.com/1/onepointfive-REAL/NintendontSwitchBootAnimationMagiskModule",
+   "downloadUrl": "https://github.com/onepointfive-REAL/NintendontSwitchBootAnimationMagiskModule/releases",
+   "downloadLabel": "Download Link",
+   "developer": "onepointfive-REAL",
+   "requirements": "Root: Magisk",
+   "social": {
+    "github": "https://github.com/onepointfive-REAL/NintendontSwitchBootAnimationMagiskModule",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে nintendontbootanimation zip file download করো।",
+    "Magisk manager-এর Modules tab থেকে local install দিয়ে zip file-টা install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Reboot-এর সময় Nintendont Switch boot animation দেখা যাবে।",
+    "আগের animation ফেরত চাইলে Magisk-এ module disable বা uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the nintendontbootanimation zip from the Download Link.",
+    "Install the zip locally from the Modules tab of Magisk manager.",
+    "Reboot the phone when installation finishes.",
+    "The Nintendont Switch boot animation will play on reboot.",
+    "To restore the stock animation, disable or uninstall the module in Magisk and reboot."
    ]
   }
  ]
