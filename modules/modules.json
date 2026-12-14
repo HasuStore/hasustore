@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797255147,
+  "updatedAt": 1797255463,
   "modules": [
     {
       "id": "kernelsu",
@@ -20152,6 +20152,117 @@
         "Choose Install from storage and flash the ZIP.",
         "Reboot the phone.",
         "Check Settings for the Galaxy AI features; per the developer it needs Magisk v29.0 with Zygisk, and flashing the same ZIP again then rebooting gives best results."
+      ]
+    },
+    {
+      "id": "galaxy-memory-diet",
+      "name": "Galaxy Memory Diet",
+      "shortName": "Memory Diet",
+      "category": "Samsung One UI",
+      "type": "KernelSU",
+      "purpose_bn": "Samsung Galaxy-তে feature না কমিয়ে RAM ও ZRAM tuning করা",
+      "purpose_en": "Tune RAM and ZRAM on Samsung Galaxy without losing features",
+      "desc_bn": "KernelSU module ও Material 3 manager app যা Samsung Galaxy-তে ZRAM compression algorithm (lz4/zstd/lzo-rle) নিরাপদে বদলায়, RAM Plus-এর VLU সুরক্ষা রাখে, VM tuning (swappiness, cache pressure), background cached process limit ও slab reclaim দেয়। Manager app থেকেই module install/update হয়, সাধারণত reboot বা manual ZIP লাগে না।",
+      "desc_en": "A KernelSU module with a Material 3 manager app for Samsung Galaxy that safely switches the ZRAM compression algorithm (lz4/zstd/lzo-rle) while protecting Samsung's VLU/RAM Plus, and adds VM tuning (swappiness, cache pressure), a background cached-process limit and one-tap slab reclaim. The manager app installs/updates the module itself; normally no reboot or manual ZIP flash is needed.",
+      "image": "https://opengraph.githubassets.com/1/OneUI-Mods/galaxy-memory-diet",
+      "downloadUrl": "https://github.com/OneUI-Mods/galaxy-memory-diet/releases",
+      "downloadLabel": "Download Link",
+      "developer": "OneUI-Mods",
+      "requirements": "Samsung Galaxy / One UI, Android 17 (API 37)+, KernelSU (APatch/Magisk installer also detected)",
+      "social": {
+        "github": "https://github.com/OneUI-Mods/galaxy-memory-diet",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ manager APK download করে install করো।",
+        "App খুলে root permission দাও।",
+        "Status card-এ 'Install built-in module' tap করো — app নিজে KernelSU/APatch/Magisk installer detect করে module বসিয়ে সঙ্গে সঙ্গে setting apply করবে।",
+        "App-এর ভেতর থেকে ZRAM algorithm, swappiness ইত্যাদি নিজের মতো বদলাও; সাধারণত reboot লাগে না।",
+        "Update এলে app নিজে module update করে; ব্যর্থ হলে 'Update module' থেকে আবার চেষ্টা করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest manager APK from the Download Link.",
+        "Open the app and grant root permission.",
+        "Tap 'Install built-in module' on the status card — the app detects the KernelSU/APatch/Magisk installer, installs the module and applies settings immediately.",
+        "Adjust the ZRAM algorithm, swappiness and other options inside the app; normally no reboot is needed.",
+        "The app auto-updates the module when a newer one is bundled; if that fails, retry with 'Update module'."
+      ]
+    },
+    {
+      "id": "galaxy-game-diet",
+      "name": "Galaxy Game Diet",
+      "shortName": "Game Diet",
+      "category": "Gaming",
+      "type": "KernelSU",
+      "purpose_bn": "Samsung Galaxy-তে game চলার সময়ই auto performance tuning, শেষে আগের setting ফিরে আসা",
+      "purpose_en": "Auto performance tuning only while gaming on Samsung Galaxy, restoring settings afterwards",
+      "desc_bn": "KernelSU module ও Kotlin Material 3 manager app যা game নিজে detect করে শুধু game চলার সময় CPU thermal/latency focus, main thread priority boost, stutter-রোধী VM/I/O profile আর নিরাপদ memory freeing apply করে — game বন্ধ হলে আগের সব setting সম্পূর্ণ ফিরিয়ে দেয়। Game-এর ভেতরে কোনো পরিবর্তন করে না।",
+      "desc_en": "A KernelSU module with a Kotlin Material 3 manager app that auto-detects games and, only while a game runs, applies CPU thermal/latency focus, main-thread priority boost, an anti-stutter VM/I/O profile and safe memory freeing — then fully restores the previous settings when the game ends. It does not modify the game itself.",
+      "image": "https://opengraph.githubassets.com/1/OneUI-Mods/galaxy-game-diet",
+      "downloadUrl": "https://github.com/OneUI-Mods/galaxy-game-diet/releases",
+      "downloadLabel": "Download Link",
+      "developer": "OneUI-Mods",
+      "requirements": "Samsung Galaxy / One UI, Android 17 (API 37)+, KernelSU",
+      "social": {
+        "github": "https://github.com/OneUI-Mods/galaxy-game-diet",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ ZIP ও manager APK download করো।",
+        "Manager APK install করে root permission দাও, অথবা KernelSU Manager-এর Modules tab থেকে ZIP flash করো।",
+        "ফোন reboot করো।",
+        "Manager app-এ target game list check করো — installed game auto-detect হয়, চাইলে manually app যোগ/বাদ দাও।",
+        "Game চালালেই tuning auto apply হবে, game বন্ধ করলে আগের setting নিজে ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest ZIP and manager APK from the Download Link.",
+        "Install the manager APK and grant root, or flash the ZIP from the Modules tab in KernelSU Manager.",
+        "Reboot the phone.",
+        "Check the target game list in the manager app — installed games are auto-detected, and you can add or exclude apps manually.",
+        "Tuning applies automatically while a game runs and the previous settings are restored when it ends."
+      ]
+    },
+    {
+      "id": "honor-advanced-settings",
+      "name": "HonorAdvancedSettings",
+      "shortName": "HonorAdvanced",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Honor MagicOS-এ liquid glass customization ফিরিয়ে আনা ও system app purification",
+      "purpose_en": "Restore liquid-glass customization and purify system apps on Honor MagicOS",
+      "desc_bn": "Honor MagicOS 11-এর LSPosed module যা system update-এ কাটা control centre/notification liquid glass ফিরিয়ে আনে এবং lockscreen, banner, launcher ও gallery-র glass parameter নিয়ন্ত্রণ দেয় (160+ parameter, 0–200%)। পাশাপাশি installer, cloud control, SMS, telemetry, browser/app store purification ও temperature limit নিয়ন্ত্রণও আছে। কিছু feature-এ root লাগে।",
+      "desc_en": "An LSPosed module for Honor MagicOS 11 that restores the liquid-glass control centre/notification shade removed by system updates and controls glass parameters for the lockscreen, banners, launcher and gallery (160+ parameters, 0–200%). It also handles installer, cloud-control, SMS and telemetry purification and temperature-limit control. Some features need root.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.voreulch.honoradvanced",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.voreulch.honoradvanced/releases",
+      "downloadLabel": "Download Link",
+      "developer": "VoreulCH",
+      "requirements": "Honor MagicOS 11.0.0.125+ (Android 17), LSPosed with API 102 support (or Vector); root for some features",
+      "social": {
+        "github": "https://github.com/VoreulCH/HonorAdvancedSettings",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "আগে root করে API 102 support করে এমন LSPosed (বা Vector) install করো।",
+        "Download Link থেকে সর্বশেষ APK download করে install করো।",
+        "LSPosed-এ module enable করে recommended scope একবারে apply করো (system সহ মোট 57টি)।",
+        "App খুলে activation status check করো — সবুজ মানে activated ও scope সম্পূর্ণ।",
+        "Glass/thermal setting বদলালে 'Restart scope' দিয়ে সংশ্লিষ্ট app restart করো অথবা ফোন reboot করো; একই কাজের অন্য Honor module একসঙ্গে enable রেখো না।"
+      ],
+      "tutorial_en": [
+        "First root the phone and install an LSPosed build with API 102 support (or Vector).",
+        "Download and install the latest APK from the Download Link.",
+        "Enable the module in LSPosed and apply the recommended scope in one tap (57 entries including system).",
+        "Open the app and check the activation status — green means activated with full scope.",
+        "After changing glass/thermal settings, use 'Restart scope' for the host app or reboot; do not enable overlapping Honor modules at the same time."
       ]
     }
   ]
