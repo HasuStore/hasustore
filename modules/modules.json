@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797243503,
+ "updatedAt": 1797244089,
  "modules": [
   {
    "id": "kernelsu",
@@ -15532,6 +15532,80 @@
     "Open the Boot Animation Studio website on your phone or PC.",
     "Tap Connect to Phone and allow the prompt shown on the device.",
     "Create and apply your boot animation from the website; remove the module and reboot to restore the original."
+   ]
+  },
+  {
+   "id": "stepless-volume",
+   "name": "Stepless Volume",
+   "shortName": "Stepless Volume",
+   "category": "Sound",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Volume button-এ অনেক বেশি সূক্ষ্ম ধাপে শব্দ বাড়ানো-কমানো",
+   "purpose_en": "Much finer volume steps from the volume buttons",
+   "desc_bn": "KernelSU/Magisk/APatch module যা Android-এর মাত্র ১৫টি volume step বদলে ৫ থেকে ১৫০ পর্যন্ত যেকোনো সংখ্যার step বসাতে দেয় — default ৩০ step, ফলে শব্দ আর হঠাৎ বেশি বা কম মনে হয় না। WebUI থেকে preset (Stock/Fine/Finer/Ultra) বা slider দিয়ে step ঠিক করা যায়, media volume বা media + voice call দুটোতেই প্রয়োগ করা যায় এবং safe media volume warning বন্ধ করার option-ও আছে। Bluetooth device-এ AVRCP-র নিজস্ব level থাকায় সেখানে পুরো সুবিধা মিলবে না।",
+   "desc_en": "A KernelSU/Magisk/APatch module that replaces Android's coarse 15 volume steps with any count from 5 to 150 — 30 by default — so volume is never suddenly too loud or too quiet. Set it from the WebUI with presets (Stock/Fine/Finer/Ultra) or a slider, apply it to media only or media plus voice calls, and optionally disable the safe media volume warning. Bluetooth devices keep their own AVRCP levels, so the full benefit is on speakers and wired headphones.",
+   "image": "https://opengraph.githubassets.com/1/dracediax/stepless-volume",
+   "downloadUrl": "https://github.com/dracediax/stepless-volume/releases",
+   "downloadLabel": "Download Link",
+   "developer": "dracediax",
+   "requirements": "Root (Magisk/KernelSU/APatch), Android 12+",
+   "social": {
+    "github": "https://github.com/dracediax/stepless-volume",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ stepless-volume module ZIP download করো।",
+    "Magisk/KernelSU/APatch Manager-এর Modules tab থেকে ZIP install করো।",
+    "Install শেষ হলে ফোন reboot দাও — default হিসেবে ৩০টি volume step চালু হয়ে যাবে।",
+    "Module-এর WebUI খুলে preset বা slider দিয়ে পছন্দমতো step সংখ্যা (৫–১৫০) ঠিক করো।",
+    "Save করে আবার reboot দাও; আগের অবস্থায় ফিরতে module remove করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest stepless-volume module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of Magisk/KernelSU/APatch Manager.",
+    "Reboot the phone after installation — 30 volume steps are active by default.",
+    "Open the module WebUI and pick your step count (5-150) with a preset or the slider.",
+    "Save and reboot again; remove the module and reboot to restore stock volume steps."
+   ]
+  },
+  {
+   "id": "icon-editor",
+   "name": "IconEditor",
+   "shortName": "IconEditor",
+   "category": "Icons & Themes",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "নিজের icon pack ও Magisk icon module তৈরি ও edit করা",
+   "purpose_en": "Create and edit your own icon packs and Magisk icon modules",
+   "desc_bn": "Android icon pack editor app যা MIUI/HyperOS-এর .mtz theme, Magisk/KernelSU Module .zip icon pack এবং Nova/Lawnchair-এর মতো launcher-এর standard icon pack APK — তিন ধরনের project-ই import, edit ও export করতে পারে। Icon যোগ/বদল/মুছে ফেলা, একাধিক style, mask edit এবং অন্য icon pack থেকে bulk import করা যায়; export করা Module ZIP root manager দিয়ে install করে system icon বদলানো যায়।",
+   "desc_en": "An Android icon pack editor that can import, edit and export MIUI/HyperOS .mtz themes, Magisk/KernelSU module .zip icon packs, and standard icon pack APKs for launchers such as Nova and Lawnchair. Add, replace or delete icons, manage multiple styles and masks, bulk-import from other icon packs, then install the exported module ZIP through your root manager to change system icons.",
+   "image": "https://opengraph.githubassets.com/1/Inefy-03/IconEditor",
+   "downloadUrl": "https://github.com/Inefy-03/IconEditor/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Inefy-03",
+   "requirements": "Android 13+ (editor app); root (Magisk/KernelSU) to install exported module ZIPs",
+   "social": {
+    "github": "https://github.com/Inefy-03/IconEditor",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ IconEditor APK download করে install করো।",
+    "App খুলে নতুন project তৈরি করো অথবা পুরোনো .mtz, Module ZIP বা icon pack APK import করো।",
+    "পছন্দমতো app-এর icon যোগ, বদল বা মুছে নিজের icon pack সাজাও।",
+    "Module ZIP হিসেবে export করো (system icon বদলাতে) অথবা icon pack APK export করে launcher-এ ব্যবহার করো।",
+    "Export করা Module ZIP Magisk/KernelSU Manager-এর Modules tab থেকে install করে ফোন reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest IconEditor APK from the Download Link.",
+    "Open the app and create a new project, or import an existing .mtz, module ZIP or icon pack APK.",
+    "Add, replace or delete icons to build your own icon pack.",
+    "Export as a module ZIP to change system icons, or as an icon pack APK for your launcher.",
+    "Install the exported module ZIP from the Modules tab of Magisk/KernelSU Manager and reboot the phone."
    ]
   }
  ]
