@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797246762,
+ "updatedAt": 1797247129,
  "modules": [
   {
    "id": "kernelsu",
@@ -16680,6 +16680,220 @@
     "In your root manager (Magisk/KernelSU/APatch), go to the Modules tab, choose Install from storage and flash the ZIP.",
     "Reboot the phone when flashing finishes.",
     "After reboot the new font applies system-wide. To return to the old font, disable/remove the module and reboot."
+   ]
+  },
+  {
+   "id": "tabs10fe-liveblur",
+   "name": "TabS10FE LiveBlur",
+   "shortName": "TabS10FE LiveBlur",
+   "category": "Samsung One UI",
+   "type": "LSPosed / Vector + KernelSU/Magisk",
+   "purpose_bn": "Galaxy Tab S10 FE-তে One UI 9-এর real-time Live Blur, flagship HighEnd animation ও frosted glass",
+   "purpose_en": "Real-time One UI 9 Live Blur, flagship HighEnd animations and frosted glass on the Galaxy Tab S10 FE",
+   "desc_bn": "Samsung Galaxy Tab S10 FE (SM-X520)-এর জন্য তৈরি experimental module — One UI 9 (Android 17)-এ Samsung যেসব জায়গায় live background blur ও flagship animation বন্ধ করে রেখেছে, সেগুলো চালু করে দেয়: notification, dialog, widget ও system bar-এ frosted glass blur, Quick Panel-এ S25-ধাঁচের glass tint, আর One UI Home-এ HighEnd animation। দুটো অংশ লাগে — LSPosed/Vector APK আর সঙ্গে KernelSU/Magisk companion ZIP (SurfaceFlinger-এর blur flag চালু করতে)। Developer নিজেই বলেছেন এটি v0.1.0 experimental, নিজের ঝুঁকিতে ব্যবহার করতে হবে, আর শুধু Tab S10 FE-তেই পরীক্ষা করা।",
+   "desc_en": "An experimental module built for the Samsung Galaxy Tab S10 FE (SM-X520) that unlocks the live background blur and flagship animations Samsung disabled on One UI 9 (Android 17): frosted glass blur on notifications, dialogs, widgets and system bars, an S25-style glass tint on the Quick Panel, and HighEnd animations in One UI Home. It needs both parts — the LSPosed/Vector APK and the companion KernelSU/Magisk ZIP that enables SurfaceFlinger's blur flags. The developer states plainly that v0.1.0 is experimental, use at your own risk, and it is only tested on the Tab S10 FE.",
+   "image": "https://opengraph.githubassets.com/1/teteonauta/TabS10FE-LiveBlur",
+   "downloadUrl": "https://github.com/teteonauta/TabS10FE-LiveBlur/releases",
+   "downloadLabel": "Download Link",
+   "developer": "teteonauta",
+   "requirements": "Root + Vector/LSPosed + KernelSU/Magisk; Galaxy Tab S10 FE (SM-X520), One UI 9 / Android 17 only",
+   "social": {
+    "github": "https://github.com/teteonauta/TabS10FE-LiveBlur",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK (TabS10FELiveBlur-*.apk) আর companion ZIP (TabS10FE-LiveBlur-SurfaceFlinger-*.zip) দুটোই download করো।",
+    "KernelSU/Magisk-এর Modules tab থেকে Install from storage দিয়ে companion ZIP-টি flash করো — শুধু APK দিলে blur আসবে না, panel শুধু translucent হবে।",
+    "APK-টি install করে Vector/LSPosed Manager-এ module enable করো, scope-এ android, com.android.systemui ও com.sec.android.app.launcher রাখো (recommended scope)।",
+    "Tablet পুরোপুরি reboot দাও, যাতে SurfaceFlinger নতুন blur flag নিয়ে চালু হয়।",
+    "Reboot-এর পর Quick Panel, notification ও app drawer-এ live blur ও HighEnd animation দেখতে পাবে।"
+   ],
+   "tutorial_en": [
+    "Download both the latest APK (TabS10FELiveBlur-*.apk) and the companion ZIP (TabS10FE-LiveBlur-SurfaceFlinger-*.zip) from the Download Link.",
+    "Flash the companion ZIP from the Modules tab in KernelSU/Magisk via Install from storage — the APK alone gives translucent panels with no real blur.",
+    "Install the APK, enable the module in Vector/LSPosed Manager, and keep android, com.android.systemui and com.sec.android.app.launcher in scope (recommended scope).",
+    "Fully reboot the tablet so SurfaceFlinger starts with the new blur flags.",
+    "After reboot you should see live blur and HighEnd animations in the Quick Panel, notifications and app drawer."
+   ]
+  },
+  {
+   "id": "coloros-power-key-customizer",
+   "name": "ColorOS Power Key Customizer",
+   "shortName": "ColorOS Power Key Customizer",
+   "category": "Power Menu",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS-এ power key ও gesture shortcut নিজের পছন্দের assistant/app-এ বদলে দেওয়া",
+   "purpose_en": "Remap ColorOS power-key and gesture shortcuts to your chosen assistant or app",
+   "desc_bn": "ColorOS (Chinese firmware, ColorOS 16-এ পরীক্ষিত)-এর চারটি shortcut আলাদা আলাদা করে নিজের মতো সাজানোর LSPosed module: power key long-press, power key double-press, gesture bar long-press আর bottom-corner swipe — প্রতিটায় system default assistant, ChatGPT, Gemini, Google Wallet, যেকোনো installed app, manual Intent, অথবা বন্ধ রাখা যায়। Gesture bar long-press-এ Circle to Search-ও চালু করা যায়। SOS, shutdown long-press ও তিনবারের বেশি press-এর আচরণ বদলায় না। libxposed API 102 সমর্থন করে এমন framework (LSPosed) আর root (KernelSU/Magisk) লাগে।",
+   "desc_en": "An LSPosed module that lets you remap four ColorOS shortcuts independently (tested on Chinese ColorOS 16 firmware): power-key long press, power-key double press, gesture-bar long press and bottom-corner swipe — each can open the system default assistant, ChatGPT, Gemini, Google Wallet, any installed app, a manual Intent, or be turned off. The gesture-bar long press can also trigger Circle to Search. SOS, shutdown long-press and triple-press behaviour stay untouched. Needs root (KernelSU/Magisk) and a framework with libxposed API 102 support (LSPosed).",
+   "image": "https://opengraph.githubassets.com/1/LusiyAvA/ColorOS-Power-Key-Customizer",
+   "downloadUrl": "https://github.com/LusiyAvA/ColorOS-Power-Key-Customizer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LusiyAvA",
+   "requirements": "Root (KernelSU/Magisk) + LSPosed (libxposed API 102); ColorOS CN firmware (tested ColorOS 16)",
+   "social": {
+    "github": "https://github.com/LusiyAvA/ColorOS-Power-Key-Customizer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ চারটিই রাখো: system, com.android.systemui, com.android.launcher ও com.google.android.googlequicksearchbox — একটা বাদ গেলে সেই feature কাজ করবে না।",
+    "ফোন reboot দাও।",
+    "ColorOS Power Key Customizer app খুলে প্রতিটা shortcut-এর (power long-press, double-press, gesture bar, corner swipe) জন্য পছন্দের assistant/app বেছে নাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in LSPosed Manager with all four scopes: system, com.android.systemui, com.android.launcher and com.google.android.googlequicksearchbox — missing one disables that feature.",
+    "Reboot the phone.",
+    "Open the ColorOS Power Key Customizer app and pick the assistant or app for each shortcut (power long-press, double-press, gesture bar, corner swipe)."
+   ]
+  },
+  {
+   "id": "noswipe-hyperos",
+   "name": "NoSwipe",
+   "shortName": "NoSwipe",
+   "category": "Notification Shade",
+   "type": "LSPosed / Magisk",
+   "purpose_bn": "HyperOS notification shade-এ notification swipe করলে delete না হয়ে page বদলানো",
+   "purpose_en": "Stop HyperOS notification swipes from deleting — swipe switches shade pages instead",
+   "desc_bn": "HyperOS 4 / MIUI-এর notification shade-এর জন্য ছোট্ট Xposed module: notification-এর ওপর horizontal swipe করলে আর notification delete হবে না, পুরনো MIUI-এর মতো swipe-এ notification page আর quick settings (control centre) page-এর মধ্যে যাওয়া-আসা হবে। Default-এ চালু থাকে, app-এর switch থেকে বন্ধ করা যায়। LSPosed/Vector APK হিসেবেও দেওয়া যায়, আবার Magisk/KernelSU module ZIP হিসেবেও — দুটোর একটা বেছে নিতে হবে, দুটো একসঙ্গে নয়। Redmi K90 / HyperOS 4 (Android 17)-এ পরীক্ষিত; HyperOS-এর ভেতরের class name বদলে গেলে OTA-র পর কাজ নাও করতে পারে।",
+   "desc_en": "A tiny Xposed module for the HyperOS 4 / MIUI notification shade: swiping horizontally on a notification no longer deletes it — like old MIUI, the swipe moves between the notifications page and the quick settings (control centre) page instead. It is on by default and can be turned off from the app's switch. Install it either as an LSPosed/Vector APK or as a Magisk/KernelSU module ZIP, not both. Tested on a Redmi K90 with HyperOS 4 (Android 17); a future OTA that renames HyperOS internals could break it.",
+   "image": "https://opengraph.githubassets.com/1/CountChen1/NoSwipe",
+   "downloadUrl": "https://github.com/CountChen1/NoSwipe/releases",
+   "downloadLabel": "Download Link",
+   "developer": "CountChen1",
+   "requirements": "Root + LSPosed/Vector (or Magisk/KernelSU ZIP); HyperOS 4 / MIUI, tested Android 17",
+   "social": {
+    "github": "https://github.com/CountChen1/NoSwipe",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে NoSwipe APK (LSPosed পথ) অথবা module ZIP (Magisk/KernelSU পথ) — যেকোনো একটা বেছে নাও, দুটো একসঙ্গে install করো না।",
+    "APK পথে: APK install করে LSPosed/Vector Manager-এ NoSwipe enable করো, scope-এ শুধু System UI (com.android.systemui) রাখো। ZIP পথে: root manager-এর Modules tab থেকে ZIP flash করো।",
+    "ফোন reboot দাও (অথবা SystemUI force-stop করে আবার চালু হতে দাও)।",
+    "Notification shade খুলে notification-এর ওপর swipe করে দেখো — delete না হয়ে page বদলাবে। বন্ধ করতে চাইলে NoSwipe app-এর switch off করে দাও।"
+   ],
+   "tutorial_en": [
+    "From the Download Link pick either the NoSwipe APK (LSPosed route) or the module ZIP (Magisk/KernelSU route) — do not install both.",
+    "APK route: install the APK, enable NoSwipe in LSPosed/Vector Manager with only System UI (com.android.systemui) in scope. ZIP route: flash the ZIP from your root manager's Modules tab.",
+    "Reboot the phone (or force-stop SystemUI and let it restart).",
+    "Open the notification shade and swipe across a notification — it switches pages instead of deleting. Turn it off anytime with the switch in the NoSwipe app."
+   ]
+  },
+  {
+   "id": "aether-motion",
+   "name": "Aether Motion",
+   "shortName": "Aether Motion",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "AOSP ROM-এ iOS 26-ধাঁচের মসৃণ app-open animation, দ্রুত app drawer ও unlock blur sync",
+   "purpose_en": "iOS 26-style smooth app-open motion, instant app drawer and unlock blur sync on AOSP ROMs",
+   "desc_bn": "AOSP-ভিত্তিক ROM (Android 13–16+, Launcher3QuickStep + SystemUI; Project Infinity X 3.12-এ tune করা)-এর জন্য হালকা LSPosed/Vector module: 60Hz-এ iOS 26-ধাঁচের spring physics দিয়ে app খোলার animation, মাত্র 135ms-এ home থেকে app drawer যাওয়া-আসা, swipe-to-home gesture-এর মসৃণ handoff, আর lockscreen unlock-এর পর থেকে যাওয়া blur সঙ্গে সঙ্গে পরিষ্কার করা। App close animation launcher-এর নিজেরটাই থাকে, তাই double-icon ghosting হয় না।",
+   "desc_en": "A lightweight LSPosed/Vector module for AOSP-based ROMs (Android 13–16+ with Launcher3QuickStep + SystemUI, tuned on Project Infinity X 3.12): iOS 26-style spring-physics app-open motion at 60Hz, home-to-app-drawer transitions capped at 135ms, a fluid swipe-to-home gesture handoff, and instant clearing of leftover lockscreen blur after unlock. App-close keeps the launcher's native animation, so there is no double-icon ghosting.",
+   "image": "https://opengraph.githubassets.com/1/kiran-embedded/Aether-Motion",
+   "downloadUrl": "https://github.com/kiran-embedded/Aether-Motion/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kiran-embedded",
+   "requirements": "Root + LSPosed/Vector + Zygisk; AOSP ROM Android 13–16+ (Launcher3QuickStep)",
+   "social": {
+    "github": "https://github.com/kiran-embedded/Aether-Motion",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ AetherMotion APK download করে install করো।",
+    "LSPosed/Vector Manager-এ Aether Motion enable করে scope-এ com.android.launcher3 ও com.android.systemui দুটোই রাখো।",
+    "Developer Options-এ animation scale 1.0x রাখো (developer-এর নির্দেশ)।",
+    "ফোন reboot দাও, অথবা launcher ও SystemUI force-stop করে আবার চালু করো।",
+    "App খুলে ও app drawer টেনে দেখো — নতুন spring motion ও দ্রুত drawer transition টের পাবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest AetherMotion APK from the Download Link.",
+    "Enable Aether Motion in LSPosed/Vector Manager with both com.android.launcher3 and com.android.systemui in scope.",
+    "Keep Developer Options animation scales at 1.0x, as the developer instructs.",
+    "Reboot the phone, or force-stop the launcher and SystemUI and let them restart.",
+    "Open apps and pull up the app drawer to feel the new spring motion and faster drawer transition."
+   ]
+  },
+  {
+   "id": "return-roboto",
+   "name": "Return Roboto",
+   "shortName": "Return Roboto",
+   "category": "Fonts",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Android 16+ AOSP ROM-এ হারানো bold font weight ফিরিয়ে আনা (Roboto ঠিক করা)",
+   "purpose_en": "Restore broken bold font weights on Android 16+ AOSP ROMs by fixing Roboto aliases",
+   "desc_bn": "Android 16 QPR1 থেকে AOSP SystemUI ও Settings-এর মতো app এমন font family (google-sans ইত্যাদি) খোঁজে যেগুলো শুধু Pixel-এ থাকে — ফলে LineageOS/GrapheneOS-ধাঁচের ROM-এ bold লেখা regular weight-এ নেমে যায়। এই module সেই missing নামগুলো font configuration-এ যোগ করে Roboto variable font-এর সঠিক weight-এর সঙ্গে মিলিয়ে দেয়, তাই bold আবার bold-ই দেখায়। Android version অনুযায়ী আলাদা ZIP আছে (15 / 16 QPR0 / 16 QPR1 / 16 QPR2–17), Pixel বা Pixel-ধাঁচের ROM-এর জন্য আলাদা 'pixel' variant। One UI/HyperOS/ColorOS-এর মতো OEM ROM-এ কাজ করার সম্ভাবনা কম।",
+   "desc_en": "Since Android 16 QPR1, AOSP SystemUI and apps like Settings reference font families (google-sans and friends) that only exist on Pixel, so on LineageOS/GrapheneOS-style ROMs bold text falls back to regular weight. This module adds those missing names to the font configuration, aliased to the correct Roboto variable-font weights, so bold looks bold again. There is a separate ZIP per Android version (15 / 16 QPR0 / 16 QPR1 / 16 QPR2–17) and a 'pixel' variant for Pixel or Pixel-like ROMs. It is unlikely to work on OEM ROMs like One UI, HyperOS or ColorOS.",
+   "image": "https://opengraph.githubassets.com/1/reddxae/return-roboto",
+   "downloadUrl": "https://github.com/reddxae/return-roboto/releases",
+   "downloadLabel": "Download Link",
+   "developer": "reddxae",
+   "requirements": "Root (Magisk/KernelSU); AOSP-based ROM, Android 15–17 (version-matched ZIP)",
+   "social": {
+    "github": "https://github.com/reddxae/return-roboto",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে তোমার Android version-এর সঙ্গে মেলা ZIP বেছে নাও (যেমন Android 16 QPR1 হলে v16.1); Pixel/Pixel-ধাঁচের ROM হলে 'pixel' variant নাও।",
+    "Root manager (Magisk/KernelSU)-এর Modules tab-এ Install from storage দিয়ে ZIP-টি flash করো।",
+    "ফোন reboot দাও।",
+    "Reboot-এর পর SystemUI ও Settings-এ bold লেখা সঠিক weight-এ দেখাবে।"
+   ],
+   "tutorial_en": [
+    "From the Download Link pick the ZIP matching your Android version (for example v16.1 for Android 16 QPR1); on Pixel or Pixel-like ROMs take the 'pixel' variant.",
+    "Flash the ZIP from the Modules tab in your root manager (Magisk/KernelSU) via Install from storage.",
+    "Reboot the phone.",
+    "After reboot, bold text in SystemUI and Settings renders at the correct weight."
+   ]
+  },
+  {
+   "id": "launcher3-layout-customization",
+   "name": "Launcher3 Layout Customization",
+   "shortName": "Launcher3 Layout Customization",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Launcher3-ভিত্তিক launcher-এ home screen grid (column × row) বদলে দেওয়া",
+   "purpose_en": "Change the home screen grid (columns × rows) on Launcher3-based launchers",
+   "desc_bn": "Launcher3-এর partner resources ব্যবহার করে home screen-এর grid বদলে দেওয়ার module — LineageOS Trebuchet-সহ Launcher3-ভিত্তিক launcher-এ কাজ করে। Release-এ তৈরি layout-এর আলাদা আলাদা ZIP আছে (4x6, 4x7, 5x6, 5x7 ইত্যাদি), পছন্দেরটা flash করলেই grid বদলে যাবে। নিজের মাপ চাইলে developer-এর build script দিয়ে custom column/row বসিয়ে নিজে build-ও করা যায়।",
+   "desc_en": "A module that changes the home screen grid through Launcher3's partner resources — it works with Launcher3-based launchers such as LineageOS Trebuchet. The releases offer ready-made layout ZIPs (4x6, 4x7, 5x6, 5x7 and more); flash the one you want and the grid changes. If you want your own size, the developer's build script lets you set custom columns/rows and build it yourself.",
+   "image": "https://opengraph.githubassets.com/1/reddxae/launcher3-layout-customization",
+   "downloadUrl": "https://github.com/reddxae/launcher3-layout-customization/releases",
+   "downloadLabel": "Download Link",
+   "developer": "reddxae",
+   "requirements": "Root (Magisk/KernelSU); Launcher3-based launcher (e.g. LineageOS Trebuchet)",
+   "social": {
+    "github": "https://github.com/reddxae/launcher3-layout-customization",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে পছন্দের grid-এর ZIP বেছে নাও (যেমন 5x6 মানে 5 column, 6 row)।",
+    "Root manager (Magisk/KernelSU)-এর Modules tab-এ Install from storage দিয়ে ZIP-টি flash করো।",
+    "ফোন reboot দাও।",
+    "Reboot-এর পর home screen নতুন grid-এ সাজবে; icon আবার নিজের মতো গুছিয়ে নাও। অন্য মাপ চাইলে পুরনো module সরিয়ে অন্য ZIP flash করো।"
+   ],
+   "tutorial_en": [
+    "Pick the ZIP for the grid you want from the Download Link (for example 5x6 means 5 columns, 6 rows).",
+    "Flash the ZIP from the Modules tab in your root manager (Magisk/KernelSU) via Install from storage.",
+    "Reboot the phone.",
+    "After reboot the home screen uses the new grid; rearrange your icons as you like. For a different size, remove the module and flash another ZIP."
    ]
   }
  ]
