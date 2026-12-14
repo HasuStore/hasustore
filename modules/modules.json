@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797247653,
+ "updatedAt": 1797247979,
  "modules": [
   {
    "id": "kernelsu",
@@ -17114,6 +17114,80 @@
     "On first boot it starts in Smart mode — in Magisk go to Modules → EnreZ Tweaks → Action for the menu, or use the WebUI on KernelSU.",
     "Pick a profile (Performance/Smart/Balanced/Battery/Gaming) from Action/WebUI, and enable debloat, font/emoji or Dynamic Island if you want them.",
     "If anything misbehaves, disable the module and reboot — debloat is reversible and uninstall restores everything."
+   ]
+  },
+  {
+   "id": "disable-mi-font-overlay",
+   "name": "DisableMiFontOverlay",
+   "shortName": "DisableMiFontOverlay",
+   "category": "Fonts",
+   "type": "Zygisk",
+   "purpose_bn": "Xiaomi-র font overlay বন্ধ করে নিজের বসানো font ঠিকমতো দেখানো",
+   "purpose_en": "Disable Xiaomi's font overlay so your own installed font shows correctly",
+   "desc_bn": "Xiaomi/MIUI/HyperOS-এর জন্য ছোট্ট Zygisk module যেটা Xiaomi-র নিজস্ব font overlay বন্ধ করে দেয়। অনেক সময় Magisk/KernelSU দিয়ে system font বদলালেও Xiaomi-র overlay-র কারণে কিছু জায়গায় পুরোনো font-ই থেকে যায় — এই module সেই overlay সরিয়ে দেয় যাতে বসানো font সব জায়গায় একরকম দেখায়। শুধু Xiaomi ডিভাইসের জন্য; অন্য ব্র্যান্ডে দরকার নেই।",
+   "desc_en": "A small Zygisk module for Xiaomi/MIUI/HyperOS that disables Xiaomi's own font overlay. When you replace the system font with Magisk/KernelSU, Xiaomi's overlay can keep the old font showing in places — this module removes that overlay so your installed font appears consistently everywhere. For Xiaomi devices only; other brands do not need it.",
+   "image": "https://opengraph.githubassets.com/1/YuKongA/DisableMiFontOverlay",
+   "downloadUrl": "https://github.com/YuKongA/DisableMiFontOverlay/releases",
+   "downloadLabel": "Download Link",
+   "developer": "YuKongA",
+   "requirements": "Root with Zygisk (Magisk / KernelSU + ZygiskNext); Xiaomi MIUI/HyperOS",
+   "social": {
+    "github": "https://github.com/YuKongA/DisableMiFontOverlay",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ DisableMiFontOverlay ZIP download করো।",
+    "Root manager-এ Zygisk চালু আছে কিনা দেখে নাও (KernelSU হলে ZygiskNext module লাগবে)।",
+    "Root manager-এর Modules tab-এ Install from storage দিয়ে ZIP-টি flash করো।",
+    "ফোন reboot দাও।",
+    "নিজের font module বসানো থাকলে এখন সব জায়গায় সেই font দেখাচ্ছে কিনা যাচাই করো; সমস্যা হলে module disable করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest DisableMiFontOverlay ZIP from the Download Link.",
+    "Make sure Zygisk is enabled in your root manager (on KernelSU you need the ZygiskNext module).",
+    "Flash the ZIP from your root manager's Modules tab via Install from storage.",
+    "Reboot the phone.",
+    "If you have a font module installed, check that your font now shows everywhere; if anything breaks, disable the module and reboot."
+   ]
+  },
+  {
+   "id": "mishare-desktop-tweaks",
+   "name": "MiShare Desktop Tweaks",
+   "shortName": "MiShare Desktop Tweaks",
+   "category": "Xiaomi / HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi Mi Share Desktop-এর ভাসমান window, আকার ও refresh rate customize করা",
+   "purpose_en": "Customize Xiaomi Mi Share Desktop floating window, size and refresh rate",
+   "desc_bn": "Xiaomi-র Mi Share Desktop / cross-screen collaboration-এর জন্য LSPosed module, মূলত tablet-এ phone-এর screen দেখার অভিজ্ঞতা ভালো করার জন্য। পাশে আটকে থাকা নির্দিষ্ট window-র বদলে freely টানা যায় এমন floating window, চার কোণ ধরে phone-এর অনুপাতে আকার বদলানো, আলাদা drag bar, ছোট্ট ভাসমান icon-এ গুটিয়ে রাখা, window-র জায়গা ও আকার মনে রাখা, notification/control centre টানলে নিজে নিজে গুটিয়ে যাওয়া, আর পরীক্ষামূলক 60/90/120 Hz refresh-rate option। এটি Xiaomi-র official project নয়, আর cross-screen service update হলে কিছু feature ভাঙতে পারে — developer-এর tested version তালিকা দেখে নাও। Android 11+।",
+   "desc_en": "An LSPosed module for Xiaomi's Mi Share Desktop / cross-screen collaboration, mainly improving the phone-screen window on a tablet. It replaces the fixed side window with a freely draggable floating window, corner resizing that keeps the phone's aspect ratio, a separate drag bar, collapse to a small floating icon, remembered window position and size, auto-collapse when you pull down notifications or control centre, and experimental 60/90/120 Hz refresh-rate options. It is not an official Xiaomi project, and cross-screen service updates can break features — check the developer's tested-version list. Android 11+.",
+   "image": "https://opengraph.githubassets.com/1/ayyy7128/MiShareDesktopTweaks",
+   "downloadUrl": "https://github.com/ayyy7128/MiShareDesktopTweaks/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ayyy7128",
+   "requirements": "Root + LSPosed/libxposed; Android 11+; Xiaomi Mi Share Desktop (com.xiaomi.mirror)",
+   "social": {
+    "github": "https://github.com/ayyy7128/MiShareDesktopTweaks",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MiShareDesktopTweaks APK download করে phone ও tablet দুটোতেই install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ com.xiaomi.mirror (cross-screen collaboration service) আছে কিনা নিশ্চিত করো।",
+    "Phone-এ 'sender' আর tablet-এ 'receiver' বেছে নাও — auto ঠিক ধরলে auto-ই রাখতে পারো।",
+    "Floating window ও refresh rate পছন্দমতো ঠিক করে 'Save and restart Mi Share Desktop' চাপো।",
+    "আবার Mi Share Desktop connect করে window টেনে, আকার বদলে ও গুটিয়ে পরীক্ষা করো; সমস্যা হলে module disable করে service restart দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest MiShareDesktopTweaks APK from the Download Link and install it on both the phone and the tablet.",
+    "Enable the module in LSPosed Manager and confirm the scope includes com.xiaomi.mirror (the cross-screen collaboration service).",
+    "Choose 'sender' on the phone and 'receiver' on the tablet — or leave it on auto if detection is correct.",
+    "Set the floating window and refresh rate to taste, then tap 'Save and restart Mi Share Desktop'.",
+    "Reconnect Mi Share Desktop and test dragging, resizing and collapsing the window; if anything breaks, disable the module and restart the service."
    ]
   }
  ]
