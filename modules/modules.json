@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797254850,
+  "updatedAt": 1797255147,
   "modules": [
     {
       "id": "kernelsu",
@@ -20078,6 +20078,80 @@
         "Choose Install from storage and flash the ZIP.",
         "Reboot the phone.",
         "Lock the screen and press the power button to check the power menu is blocked, then unlock and test the normal power menu."
+      ]
+    },
+    {
+      "id": "liveboot-verbose-galaga",
+      "name": "LiveBoot Verbose Boot",
+      "shortName": "LiveBoot Verbose Boot",
+      "category": "Boot Animation",
+      "type": "Magisk",
+      "purpose_bn": "Boot-এর সময় live system log দেখিয়ে Unix-style verbose boot animation",
+      "purpose_en": "Unix-style verbose boot showing live system logs while the phone starts",
+      "desc_bn": "Root module যা boot animation-এর জায়গায় kernel-এর dmesg আর Android-এর logcat live screen-এ দেখায় — রঙিন warning/error সহ আসল Linux terminal-এর মতো look। Nothing CMF Phone 2 Pro (Galaga)-এর জন্য calibrated, তবে Voltage OS, LineageOS, PixelOS, crDroid সহ AOSP custom ROM-এও কাজ করে।",
+      "desc_en": "A root module that replaces the boot animation with live kernel dmesg and Android logcat logs on screen, with colour-coded warnings and errors for a real Linux terminal look. Calibrated for the Nothing CMF Phone 2 Pro (Galaga) and also works on AOSP custom ROMs such as Voltage OS, LineageOS, PixelOS and crDroid.",
+      "image": "https://opengraph.githubassets.com/1/tmk69545-gif/liveboot_verbos-boot-galaga",
+      "downloadUrl": "https://github.com/tmk69545-gif/liveboot_verbos-boot-galaga/releases",
+      "downloadLabel": "Download Link",
+      "developer": "tmk69545-gif",
+      "requirements": "Magisk / KernelSU / KernelSU Next / APatch, Android 15+ custom ROM",
+      "social": {
+        "github": "https://github.com/tmk69545-gif/liveboot_verbos-boot-galaga",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ LiveBoot Verbose Boot ZIP download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage থেকে ZIP select করে flash করো।",
+        "ফোন reboot করো।",
+        "Reboot করে boot-এর সময় live log stream দেখো; preset switcher দিয়ে background style বদলাতে পারো।"
+      ],
+      "tutorial_en": [
+        "Download the latest LiveBoot Verbose Boot ZIP from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Choose Install from storage and flash the ZIP.",
+        "Reboot the phone.",
+        "Reboot and watch the live log stream during boot; use the preset switcher to change the background style."
+      ]
+    },
+    {
+      "id": "glowai",
+      "name": "glowAI",
+      "shortName": "glowAI",
+      "category": "Samsung One UI Tweaks",
+      "type": "Magisk",
+      "purpose_bn": "Entry/midrange Samsung-এ flagship Galaxy AI ও hidden feature চালু করা",
+      "purpose_en": "Enable flagship Galaxy AI and hidden features on entry/midrange Samsung phones",
+      "desc_bn": "Magisk module যা select Samsung device-এ (One UI 7.0) internal flag দিয়ে বন্ধ রাখা flagship feature চালু করে — Full Galaxy AI suite (Call Assist, Writing Assist, Interpreter, Note Assist ইত্যাদি), AOD Wallpaper, Seamless AOD, High Performance Mode সহ অনেক কিছু। Galaxy M15 5G / F15 5G-তে tested; developer আর update দেবেন না বলে জানিয়েছেন।",
+      "desc_en": "A Magisk module that enables flagship features disabled by internal flags on select Samsung devices running One UI 7.0 — the full Galaxy AI suite (Call Assist, Writing Assist, Interpreter, Note Assist and more), AOD Wallpaper, Seamless AOD and High Performance Mode. Tested on Galaxy M15 5G / F15 5G; the developer says no further updates are planned.",
+      "image": "https://opengraph.githubassets.com/1/zimboU73/glowAI",
+      "downloadUrl": "https://github.com/zimboU73/glowAI/releases",
+      "downloadLabel": "Download Link",
+      "developer": "zimboU73",
+      "requirements": "Magisk v29.0 + Zygisk, Samsung One UI 7.0 (Android 15)",
+      "social": {
+        "github": "https://github.com/zimboU73/glowAI",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ glowAI ZIP download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage থেকে ZIP select করে flash করো।",
+        "ফোন reboot করো।",
+        "Settings-এ Galaxy AI feature গুলো এসেছে কি না check করো; developer-এর নির্দেশ অনুযায়ী Magisk v29.0 আর Zygisk লাগবে, প্রয়োজনে একই ZIP আবার flash করে reboot করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest glowAI ZIP from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Choose Install from storage and flash the ZIP.",
+        "Reboot the phone.",
+        "Check Settings for the Galaxy AI features; per the developer it needs Magisk v29.0 with Zygisk, and flashing the same ZIP again then rebooting gives best results."
       ]
     }
   ]
