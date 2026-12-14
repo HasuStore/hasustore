@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797270790,
+ "updatedAt": 1797271106,
  "modules": [
   {
    "id": "kernelsu",
@@ -24553,6 +24553,80 @@
    "requirements": "KernelSU / KernelSU Next / APatch, dual-SIM phone (tested: Xiaomi 17 Ultra, HyperOS 3)",
    "social": {
     "github": "https://github.com/utalpt/wifi-sim-switch",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "dualscreenshot",
+   "name": "DualScreenshot",
+   "shortName": "DualScreenshot",
+   "category": "Screenshot / Gestures",
+   "type": "LSPosed",
+   "purpose_bn": "Power + Volume button-এর ringer gesture দিয়ে screenshot নেওয়া",
+   "purpose_en": "Take a screenshot with the power + volume ringer gesture",
+   "desc_bn": "Android 15-এর LSPosed module যা power/volume button-এর ringer (mute) gesture-টাকে native screenshot দিয়ে বদলে দেয় — আসল screenshot chord আর সাধারণ button আচরণ ঠিক থাকে। Module PhoneWindowManager-এর ringer chord hook করে system-এর নিজের screenshot চালায়, screenshot policy bypass করে না। Release এখনো prerelease: developer বলেছেন device-এ compatibility যাচাই বাকি, তাই সাবধানে test করো।",
+   "desc_en": "An Android 15 LSPosed module that replaces the power/volume ringer (mute) gesture with a native screenshot, preserving the original screenshot chord and normal button behaviour. It hooks PhoneWindowManager's ringer chord and calls the system's own screenshot; it does not bypass screenshot policy. Releases are still prereleases — the developer says device compatibility is not yet verified, so test carefully.",
+   "tutorial_bn": [
+    "Download Link থেকে DualScreenshot.apk download করে install করো।",
+    "LSPosed manager-এ DualScreenshot enable করে scope শুধু System Framework (android) দাও।",
+    "Stock ringer gesture চালু আছে নিশ্চিত করো (settings-এ volume hush gesture on)।",
+    "ফোন reboot করো।",
+    "Power + Volume দুই combination test করো — screenshot preview/share ঠিকমতো আসছে কি না দেখো; সমস্যা হলে module disable করে reboot দিলেই আগের অবস্থা ফিরবে।"
+   ],
+   "tutorial_en": [
+    "Download DualScreenshot.apk from the Download Link and install it.",
+    "Enable DualScreenshot in LSPosed and select only System Framework (android) as scope.",
+    "Make sure the stock ringer gesture is enabled (volume hush gesture on).",
+    "Reboot the phone.",
+    "Test both power/volume combinations and check the screenshot preview/share; disable the module and reboot to undo."
+   ],
+   "image": "https://opengraph.githubassets.com/1/voidnullvalue/doublescreenshot",
+   "downloadUrl": "https://github.com/voidnullvalue/doublescreenshot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "voidnullvalue",
+   "requirements": "LSPosed, Android 15 (prerelease, device validation pending)",
+   "social": {
+    "github": "https://github.com/voidnullvalue/doublescreenshot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "pointpic",
+   "name": "PointPic",
+   "shortName": "PointPic",
+   "category": "Screenshot / Image Saving",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "যেকোনো app-এ ছবি long-press করে আসল ছবিটা save ও share করা",
+   "purpose_en": "Long-press any image in any app to save the original and share it",
+   "desc_bn": "LSPosed/Vector module: app-এ কোনো ছবি বা control প্রায় 0.6 সেকেন্ড long-press করলেই সেই আসল bitmap-টা gallery-তে save হয়ে system share panel খুলে যায় — screenshot নয়, screen pixel নয়, control-এর ভেতরের মূল ছবি। Web-এর img, CSS background, inline base64 এমনকি APK-র assets থেকেও আসল file নিতে পারে; এক জায়গায় একাধিক ছবি থাকলে বেছে নেওয়ার panel আসে, একই ছবি আবার save হয় না। শুধু তুমি যেটা press করো সেটাই save হয়, background-এ কিছু ধরে না।",
+   "desc_en": "An LSPosed/Vector module: long-press an image or control in any app for about 0.6 seconds and the original bitmap is saved to the gallery and the system share panel opens — not a screenshot, not screen pixels, the actual image inside the control. It can pull originals from web img tags, CSS backgrounds, inline base64 and even APK assets; if several images overlap it shows a picker, and duplicates are not saved twice. Only the image you press is saved — nothing is grabbed in the background.",
+   "tutorial_bn": [
+    "Download Link থেকে PointPic.apk download করে install করো।",
+    "LSPosed/Vector manager-এ module enable করো (KernelSU/Magisk হলে আগে ZygiskNext লাগবে)।",
+    "Scope-এ যেসব app থেকে ছবি নিতে চাও সেগুলো select করো — developer সব app select করতে বলেন।",
+    "Target app force-stop করে আবার খোলো, অথবা ফোন reboot করো — scope নতুন process-এই কাজ করে।",
+    "ছবির ওপর প্রায় 0.6 সেকেন্ড long-press করো; ছবি Pictures/PointPic folder-এ save হয়ে share panel আসবে।"
+   ],
+   "tutorial_en": [
+    "Download PointPic.apk from the Download Link and install it.",
+    "Enable the module in LSPosed/Vector (on KernelSU/Magisk, install ZygiskNext first).",
+    "Select the apps you want to grab images from as scope — the developer recommends selecting all.",
+    "Force-stop and reopen the target app, or reboot — scope only applies to new processes.",
+    "Long-press an image for about 0.6 seconds; it saves to Pictures and the share panel opens."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Vladivostok1017/PointPic",
+   "downloadUrl": "https://github.com/Vladivostok1017/PointPic/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Vladivostok1017",
+   "requirements": "LSPosed or Vector (Zygisk), Android 10+",
+   "social": {
+    "github": "https://github.com/Vladivostok1017/PointPic",
     "telegram": "",
     "website": "",
     "x": "",
