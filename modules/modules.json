@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797245064,
+ "updatedAt": 1797245334,
  "modules": [
   {
    "id": "kernelsu",
@@ -15869,6 +15869,115 @@
     "Enable the QuickWadb module in LSPosed and select Settings in its scope.",
     "Reboot the phone.",
     "Tap the Wireless debugging tile in Quick Settings — it should turn on directly with no dialog."
+   ]
+  },
+  {
+   "id": "native-longscreenshot",
+   "name": "Native-LongScreenshot",
+   "shortName": "Native-LongScreenshot",
+   "category": "Screenshot",
+   "type": "LSPosed",
+   "purpose_bn": "LineageOS screenshot preview-তে long screenshot বাটন যোগ করা",
+   "purpose_en": "Add a long-screenshot button to the LineageOS screenshot preview",
+   "desc_bn": "LSPosed module যা LineageOS-এর partial-screenshot preview-তে long screenshot বাটন যোগ করে। বাটন চাপলে module নিজে app scroll করে প্রতিটি screen capture করে একটা লম্বা ছবিতে জোড়া দেয়, তারপর একই preview-তে crop, save, share বা edit করা যায়। ছবি Pictures/Screenshots-এ save হয়। কাজ করতে ROM-এ LineageOS partial-screenshot patch থাকতে হবে (LineageOS 22.x/23.x/24.x, crDroid, Evolution X ইত্যাদি) এবং Settings-এ 'Click to partial screenshot' চালু থাকতে হবে; সাধারণ AOSP-তে preview activity-ই খোলে না বলে module কাজ করবে না।",
+   "desc_en": "An LSPosed module that adds a long-screenshot button to the LineageOS partial-screenshot preview. Tapping it scrolls the current app, captures each screen and stitches them into one long image, shown in the same preview where it can still be cropped, saved, shared or edited. Screenshots are saved to Pictures/Screenshots. The ROM must carry the LineageOS partial-screenshot patch (LineageOS 22.x/23.x/24.x, crDroid, Evolution X and similar) and 'Click to partial screenshot' must be enabled in Settings; on plain AOSP the preview never opens, so the module cannot inject its button.",
+   "image": "https://opengraph.githubassets.com/1/liam-hyl/Native-LongScreenshot",
+   "downloadUrl": "https://github.com/liam-hyl/Native-LongScreenshot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "liam-hyl",
+   "requirements": "Root (KernelSU/Magisk) + LSPosed; LineageOS or a ROM with its partial-screenshot patch",
+   "social": {
+    "github": "https://github.com/liam-hyl/Native-LongScreenshot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Native-LongScreenshot APK download করে install করো।",
+    "LSPosed-এ module enable করে scope-এ System UI বেছে নাও।",
+    "Settings → System → Buttons-এ 'Click to partial screenshot' চালু করো।",
+    "ফোন reboot দাও।",
+    "Screenshot নাও, preview-তে Long screenshot বাটন চাপো — module scroll করে লম্বা ছবি বানিয়ে দেবে, তারপর save করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Native-LongScreenshot APK from the Download Link.",
+    "Enable the module in LSPosed and select System UI in its scope.",
+    "Turn on 'Click to partial screenshot' in Settings, System, Buttons.",
+    "Reboot the phone.",
+    "Take a screenshot and tap the Long screenshot button in the preview — the module scrolls and stitches a long image you can then save."
+   ]
+  },
+  {
+   "id": "advanced-power-menu",
+   "name": "Advanced Power Menu",
+   "shortName": "Advanced Power Menu",
+   "category": "Power Menu",
+   "type": "LSPosed",
+   "purpose_bn": "Stock style-এ বাড়তি reboot optionসহ advanced power menu",
+   "purpose_en": "Extended advanced power menu in the stock Android style",
+   "desc_bn": "LSPosed module যা stock Android power menu-র style-এই বাড়তি option যোগ করে: Reboot, Recovery, Bootloader, Safe Mode, Restart SystemUI, Soft Reboot (Zygote/System services restart), Power Off ও Lockdown। সাধারণ কাজে shell বা su লাগে না — system_server-এর ভেতর থেকে Android-এর internal API দিয়ে action চালায়, আর ROM-ভেদে ব্যর্থ হলে fallback পদ্ধতি ব্যবহার করে (তখন SystemUI-কে root permission দেওয়া লাগতে পারে)। Soft reboot কিছু ROM-এ unstable হতে পারে বলে developer সতর্ক করেছেন। Release Xposed-Modules-Repo দিয়ে বিতরণ হয়।",
+   "desc_en": "An LSPosed module that extends the stock Android power menu with Reboot, Recovery, Bootloader, Safe Mode, Restart SystemUI, Soft Reboot (restart Zygote or system services), Power Off and Lockdown. Normal operation needs no shell or su: actions run from system_server through Android internal APIs, with a fallback implementation for ROM-specific failures (which may need root granted to SystemUI). The developer warns soft reboot can be unstable on some ROMs. Releases are distributed via the Xposed-Modules-Repo.",
+   "image": "https://opengraph.githubassets.com/1/Sui9x/AdvancedPowerMenu",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.sui.advancedpowermenu/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Sui9x",
+   "requirements": "Root + LSPosed/Vector (system scope)",
+   "social": {
+    "github": "https://github.com/Sui9x/AdvancedPowerMenu",
+    "telegram": "https://t.me/SuiAndroidMods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ AdvancedPowerMenu APK download করে install করো।",
+    "LSPosed-এ Advanced Power Menu enable করে scope-এ System Framework ও System UI বেছে নাও।",
+    "ফোন reboot দাও।",
+    "Power বাটন চেপে ধরে নতুন power menu দেখো এবং পছন্দের option ব্যবহার করো।",
+    "কোনো action কাজ না করলে module settings-এ fallback চালু করে SystemUI-কে root permission দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest AdvancedPowerMenu APK from the Download Link.",
+    "Enable Advanced Power Menu in LSPosed and select System Framework and System UI in its scope.",
+    "Reboot the phone.",
+    "Long-press the power button to see the new power menu and use the options you need.",
+    "If an action fails, enable the fallback in the module settings and grant root permission to SystemUI."
+   ]
+  },
+  {
+   "id": "screenshot-cleaner",
+   "name": "Screenshot Cleaner",
+   "shortName": "Screenshot Cleaner",
+   "category": "Screenshot",
+   "type": "LSPosed",
+   "purpose_bn": "OnePlus-এ screenshot edit করে save করলে আসল কপি মুছে ফেলা",
+   "purpose_en": "Delete the original copy after saving an edited OnePlus screenshot",
+   "desc_bn": "OnePlus screenshot app-এর (com.oplus.screenshot) জন্য LSPosed module। Screenshot edit করে save করলে আগের আসল কপিটা gallery-তে থেকে গিয়ে duplicate তৈরি হয় — এই module সফলভাবে edited save হওয়ার পর আসল কপিটা মুছে দেয়, ফলে শুধু edited ছবিটাই থাকে। OnePlus 15-এ পরীক্ষিত; screenshot app-এর ভেতরের গঠন বদলে গেলে module নিরাপদে কিছু না করেই থেমে যায়।",
+   "desc_en": "An LSPosed module for the OnePlus screenshot flow (com.oplus.screenshot). When you edit a screenshot and save it, the original pre-edit copy normally stays in the gallery as a duplicate — this module deletes that original only after a successful edited save, so only the edited image remains. Tested on a OnePlus 15; if the screenshot app internals differ, the hooks simply do not resolve and the module no-ops safely.",
+   "image": "https://opengraph.githubassets.com/1/Stashboy/ScreenshotCleaner",
+   "downloadUrl": "https://github.com/Stashboy/ScreenshotCleaner/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Stashboy",
+   "requirements": "Root + LSPosed; OnePlus device with com.oplus.screenshot",
+   "social": {
+    "github": "https://github.com/Stashboy/ScreenshotCleaner",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Screenshot Cleaner APK download করে install করো।",
+    "LSPosed-এ module enable করে scope-এ com.oplus.screenshot বেছে নাও।",
+    "ফোন reboot দাও।",
+    "Screenshot নাও, edit করে save করো — gallery-তে শুধু edited ছবিটাই থাকার কথা।"
+   ],
+   "tutorial_en": [
+    "Download and install the Screenshot Cleaner APK from the Download Link.",
+    "Enable the module in LSPosed and scope it to com.oplus.screenshot.",
+    "Reboot the phone.",
+    "Take a screenshot, edit and save it — only the edited image should remain in the gallery."
    ]
   }
  ]
