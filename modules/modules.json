@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797266852,
+ "updatedAt": 1797267171,
  "modules": [
   {
    "id": "kernelsu",
@@ -23447,6 +23447,43 @@
     "Reboot the phone.",
     "Long-press the gesture bar (small white line) and test that Gemini opens.",
     "If Gemini does not open, check that the Google app is set as the default assistant."
+   ]
+  },
+  {
+   "id": "donotcomplain",
+   "name": "DoNotComplain",
+   "shortName": "DoNotComplain",
+   "category": "Notifications",
+   "type": "LSPosed",
+   "purpose_bn": "Notification বন্ধ করা app-এর 'notification চালু করো' ঘ্যানঘ্যান বন্ধ করা",
+   "purpose_en": "Stop apps nagging you to turn notifications back on",
+   "desc_bn": "LSPosed module যা app-কে বুঝতে দেয় না যে তার notification বন্ধ করা আছে — ফলে 'notification চালু করো' popup, banner আর badge আসে না। Notification সত্যিই বন্ধই থাকে, Settings-এ toggle-ও off দেখায়; সব app-এ একসাথে কাজ করে, per-app configure লাগে না। ColorOS 15/16-এ tested।",
+   "desc_en": "An LSPosed module that stops apps noticing their notifications are turned off, so 'enable notifications' popups, banners and nag badges disappear. Notifications genuinely stay blocked and Settings still shows the toggle off; it covers all apps at once with nothing to configure per app. Tested on ColorOS 15/16.",
+   "image": "https://opengraph.githubassets.com/1/Huai-Tian/DoNotComplain",
+   "downloadUrl": "https://github.com/Huai-Tian/DoNotComplain/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Huai-Tian",
+   "requirements": "LSPosed (libxposed API 102 compatible), Android 8.1+ in theory, ColorOS 15/16 tested",
+   "social": {
+    "github": "https://github.com/Huai-Tian/DoNotComplain",
+    "telegram": "https://t.me/HuaiTiann",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ DoNotComplain APK (app-release.apk) download করে install করো।",
+    "LSPosed → Modules → DoNotComplain → Enable করো; scope built-in, কোনো app tick করতে হয় না।",
+    "ফোন reboot করো।",
+    "যে app-এর notification বন্ধ করেছ সেটা খুলে দেখো — 'notification চালু করো' banner আর আসার কথা নয়।",
+    "বন্ধ করতে চাইলে LSPosed-এ module disable করে reboot করলেই সব আগের মতো হয়ে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest DoNotComplain APK (app-release.apk) from the Download Link.",
+    "Go to LSPosed → Modules → DoNotComplain → Enable; the scope is built-in, so no apps need ticking.",
+    "Reboot the phone.",
+    "Open an app whose notifications you disabled — the 'enable notifications' banner should be gone.",
+    "To undo it, disable the module in LSPosed and reboot; everything returns to normal."
    ]
   }
  ]
