@@ -1,1396 +1,1655 @@
 {
-  "version": 2,
-  "updatedAt": 1797219177,
-  "modules": [
-    {
-      "id": "kernelsu",
-      "name": "KernelSU",
-      "shortName": "KernelSU",
-      "category": "Root",
-      "type": "KernelSU",
-      "purpose_bn": "কার্নেল-ভিত্তিক রুট",
-      "purpose_en": "Kernel-based root",
-      "desc_bn": "কার্নেলের ভিতর থেকে রুট অ্যাক্সেস দেয়, মডিউল সিস্টেমসহ। GKI ডিভাইসের জন্য।",
-      "desc_en": "Kernel-based root solution for Android GKI devices with a module system.",
-      "image": "https://opengraph.githubassets.com/1/tiann/KernelSU",
-      "downloadUrl": "https://github.com/tiann/KernelSU/releases",
-      "downloadLabel": "Download Link",
-      "developer": "tiann",
-      "requirements": "GKI 2.0 / kernel 5.10+",
-      "social": {
-        "github": "https://github.com/tiann",
-        "telegram": "https://t.me/KernelSU",
-        "website": "https://kernelsu.org"
-      },
-      "tutorial_bn": [
-        "Download Link থেকে KernelSU Manager APK আর তোমার কার্নেলের জন্য ঠিক LKM/GKI ফাইল download করো।",
-        "আগে boot/init_boot image-এর backup রাখো — ভুল ফাইল flash করলে bootloop হতে পারে।",
-        "Manager app খুলে Install চাপো, boot image select করে patch করো, তারপর patched image fastboot/download mode দিয়ে flash করো (GKI হলে সরাসরি flash)।",
-        "ফোন reboot করো, KernelSU Manager খুলে দেখো Working লেখা আছে কিনা।",
-        "Modules tab থেকে module zip install করে reboot দিলেই module চালু হবে; Superuser tab থেকে app-কে root permission দাও।"
-      ],
-      "tutorial_en": [
-        "From the Download Link, get the KernelSU Manager APK and the correct LKM/GKI file for your kernel.",
-        "Back up your boot/init_boot image first — flashing a wrong file can bootloop.",
-        "Open the Manager, tap Install, select and patch the boot image, then flash the patched image via fastboot/download mode (flash GKI directly).",
-        "Reboot and open KernelSU Manager — it should say Working.",
-        "Install module zips from the Modules tab and reboot; grant root to apps from the Superuser tab."
-      ]
-    },
-    {
-      "id": "kernelsu-next",
-      "name": "KernelSU-Next",
-      "shortName": "KernelSU-Next",
-      "category": "Root",
-      "type": "KernelSU",
-      "purpose_bn": "উন্নত KernelSU ফর্ক",
-      "purpose_en": "Advanced KernelSU fork",
-      "desc_bn": "KernelSU-এর উন্নত ফর্ক, বেশি ডিভাইস সাপোর্ট ও রুট হাইডিং ফিচারসহ।",
-      "desc_en": "Advanced KernelSU fork with wider device support and root-hiding features.",
-      "image": "https://opengraph.githubassets.com/1/KernelSU-Next/KernelSU-Next",
-      "downloadUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases",
-      "downloadLabel": "Download Link",
-      "developer": "KernelSU-Next",
-      "requirements": "",
-      "social": {
-        "github": "https://github.com/KernelSU-Next",
-        "telegram": "",
-        "website": "https://kernelsu-next.github.io"
-      },
-      "tutorial_bn": [
-        "Download Link থেকে KernelSU-Next Manager APK download করে install করো।",
-        "boot/init_boot image-এর backup রাখো।",
-        "Manager থেকে Install চেপে boot image patch করো, patched image flash করো।",
-        "Reboot করে Manager-এ Working দেখলে root চালু।",
-        "Modules tab থেকে module zip install + reboot; Superuser tab থেকে root permission দাও, দরকার হলে umount/hide অপশন চালু করো।"
-      ],
-      "tutorial_en": [
-        "Download and install the KernelSU-Next Manager APK from the Download Link.",
-        "Back up your boot/init_boot image.",
-        "In the Manager tap Install, patch the boot image and flash the patched image.",
-        "Reboot — if the Manager says Working, root is active.",
-        "Install module zips from the Modules tab and reboot; grant root in the Superuser tab and enable umount/hide options if needed."
-      ]
-    },
-    {
-      "id": "lsposed",
-      "name": "LSPosed",
-      "shortName": "LSPosed",
-      "category": "Framework",
-      "type": "LSPosed",
-      "purpose_bn": "Xposed ফ্রেমওয়ার্ক",
-      "purpose_en": "Xposed framework",
-      "desc_bn": "Zygisk-ভিত্তিক Xposed ফ্রেমওয়ার্ক — অ্যাপ ও সিস্টেম কাস্টমাইজ করার মডিউল চালায়।",
-      "desc_en": "Zygisk-based Xposed framework that runs modules to customize apps and system.",
-      "image": "https://opengraph.githubassets.com/1/LSPosed/LSPosed",
-      "downloadUrl": "https://github.com/LSPosed/LSPosed/releases",
-      "downloadLabel": "Download Link",
-      "developer": "LSPosed",
-      "requirements": "Zygisk",
-      "social": {
-        "github": "https://github.com/LSPosed",
-        "telegram": "https://t.me/LSPosed",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
-        "Download Link থেকে LSPosed zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
-        "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
-      ],
-      "tutorial_en": [
-        "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
-        "Download the LSPosed zip from the Download Link.",
-        "Install the zip from your root manager's Modules tab and reboot.",
-        "Open the Manager from the notification or dial *#*#5776733#*#*.",
-        "Enable modules in the list, select their scope, then reboot or force-stop the target app."
-      ]
-    },
-    {
-      "id": "vector",
-      "name": "Vector",
-      "shortName": "Vector",
-      "category": "Framework",
-      "type": "LSPosed",
-      "purpose_bn": "আধুনিক Xposed ফ্রেমওয়ার্ক",
-      "purpose_en": "Modern Xposed framework",
-      "desc_bn": "LSPosed-এর সক্রিয় ওপেন-সোর্স ধারাবাহিকতা, নতুন Android সাপোর্টসহ।",
-      "desc_en": "Actively maintained open-source continuation of LSPosed with newer Android support.",
-      "image": "https://opengraph.githubassets.com/1/JingMatrix/Vector",
-      "downloadUrl": "https://github.com/JingMatrix/Vector/releases",
-      "downloadLabel": "Download Link",
-      "developer": "JingMatrix",
-      "requirements": "Zygisk",
-      "social": {
-        "github": "https://github.com/JingMatrix",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
-        "Download Link থেকে Vector zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
-        "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
-      ],
-      "tutorial_en": [
-        "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
-        "Download the Vector zip from the Download Link.",
-        "Install the zip from your root manager's Modules tab and reboot.",
-        "Open the Manager from the notification or dial *#*#5776733#*#*.",
-        "Enable modules in the list, select their scope, then reboot or force-stop the target app."
-      ]
-    },
-    {
-      "id": "zygisknext",
-      "name": "Zygisk Next",
-      "shortName": "Zygisk Next",
-      "category": "Zygisk",
-      "type": "KernelSU / Magisk",
-      "purpose_bn": "স্ট্যান্ডঅ্যালোন Zygisk",
-      "purpose_en": "Standalone Zygisk",
-      "desc_bn": "KernelSU/Magisk-এ Zygisk সাপোর্ট দেয়, যাতে LSPosed-এর মতো মডিউল চলে।",
-      "desc_en": "Standalone Zygisk implementation for KernelSU/Magisk so modules like LSPosed can run.",
-      "image": "https://opengraph.githubassets.com/1/Dr-TSNG/ZygiskNext",
-      "downloadUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases",
-      "downloadLabel": "Download Link",
-      "developer": "Dr-TSNG",
-      "requirements": "",
-      "social": {
-        "github": "https://github.com/Dr-TSNG",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর Modules list-এ Zygisk Next enabled দেখালে Zygisk চালু — এখন LSPosed জাতীয় module চলবে।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot, Zygisk Next showing enabled means Zygisk is active — LSPosed-type modules will now work."
-      ]
-    },
-    {
-      "id": "shamiko",
-      "name": "Shamiko",
-      "shortName": "Shamiko",
-      "category": "Root Hide",
-      "type": "Zygisk",
-      "purpose_bn": "রুট লুকানো",
-      "purpose_en": "Hide root",
-      "desc_bn": "নির্বাচিত অ্যাপের কাছ থেকে রুট ও Zygisk লুকায়। DenyList ব্যবহার করে।",
-      "desc_en": "Hides root and Zygisk from selected apps using the DenyList.",
-      "image": "https://opengraph.githubassets.com/1/LSPosed/LSPosed.github.io",
-      "downloadUrl": "https://github.com/LSPosed/LSPosed.github.io/releases",
-      "downloadLabel": "Download Link",
-      "developer": "LSPosed",
-      "requirements": "Zygisk, Enforce DenyList off",
-      "social": {
-        "github": "https://github.com/LSPosed",
-        "telegram": "https://t.me/LSPosed",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Magisk হলে Enforce DenyList OFF রাখো, শুধু DenyList-এ banking/detect করা app গুলো select করো।",
-        "Reboot দিয়ে app খুলে root detect হচ্ছে কিনা test করো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "On Magisk keep Enforce DenyList OFF and only select banking/detecting apps in the DenyList.",
-        "Reboot and test whether the apps still detect root."
-      ]
-    },
-    {
-      "id": "playintegrityfork",
-      "name": "PlayIntegrityFork",
-      "shortName": "PlayIntegrityFork",
-      "category": "Play Integrity",
-      "type": "Zygisk",
-      "purpose_bn": "Play Integrity ঠিক করা",
-      "purpose_en": "Fix Play Integrity",
-      "desc_bn": "Play Integrity verdict ঠিক করতে প্রপার্টি ও ফিঙ্গারপ্রিন্ট সামঞ্জস্য করে।",
-      "desc_en": "Fixes Play Integrity verdicts by adjusting properties and fingerprint fields.",
-      "image": "https://opengraph.githubassets.com/1/osm0sis/PlayIntegrityFork",
-      "downloadUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases",
-      "downloadLabel": "Download Link",
-      "developer": "osm0sis",
-      "requirements": "Zygisk",
-      "social": {
-        "github": "https://github.com/osm0sis",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর Play Store আর Play services-এর data clear করো।",
-        "Play Integrity checker app দিয়ে DEVICE verdict আসছে কিনা দেখো; না এলে module-এর fingerprint update করো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot clear data of Play Store and Play services.",
-        "Check with a Play Integrity checker for the DEVICE verdict; update the module fingerprint if it fails."
-      ]
-    },
-    {
-      "id": "trickystore",
-      "name": "Tricky Store",
-      "shortName": "Tricky Store",
-      "category": "Play Integrity",
-      "type": "Zygisk",
-      "purpose_bn": "Key attestation সামঞ্জস্য",
-      "purpose_en": "Key attestation",
-      "desc_bn": "হার্ডওয়্যার key attestation-এর সার্টিফিকেট চেইন সামঞ্জস্য করে।",
-      "desc_en": "Adjusts the certificate chain produced by hardware key attestation.",
-      "image": "https://opengraph.githubassets.com/1/5ec1cff/TrickyStore",
-      "downloadUrl": "https://github.com/5ec1cff/TrickyStore/releases",
-      "downloadLabel": "Download Link",
-      "developer": "5ec1cff",
-      "requirements": "Zygisk",
-      "social": {
-        "github": "https://github.com/5ec1cff",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Module-এর folder-এ valid keybox.xml আর target.txt-তে target app-এর package name বসাও।",
-        "Reboot দিয়ে Play Integrity checker-এ STRONG verdict আসছে কিনা দেখো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "Put a valid keybox.xml in the module folder and target package names in target.txt.",
-        "Reboot and check for the STRONG verdict in a Play Integrity checker."
-      ]
-    },
-    {
-      "id": "hidemyapplist",
-      "name": "Hide My Applist",
-      "shortName": "Hide My Applist",
-      "category": "Privacy",
-      "type": "LSPosed",
-      "purpose_bn": "অ্যাপ লিস্ট লুকানো",
-      "purpose_en": "Hide app list",
-      "desc_bn": "নির্বাচিত অ্যাপকে অন্য অ্যাপের তালিকা দেখতে বাধা দেয়।",
-      "desc_en": "Stops selected apps from seeing which other apps are installed.",
-      "image": "https://opengraph.githubassets.com/1/Dr-TSNG/Hide-My-Applist",
-      "downloadUrl": "https://github.com/Dr-TSNG/Hide-My-Applist/releases",
-      "downloadLabel": "Download Link",
-      "developer": "Dr-TSNG",
-      "requirements": "LSPosed / Vector",
-      "social": {
-        "github": "https://github.com/Dr-TSNG",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
-        "Scope-এ System Framework আর যেসব app থেকে লুকাবে সেগুলো select করো।",
-        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
-        "App-এর ভিতরে template বানিয়ে কোন app লুকাবে ঠিক করো।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
-        "Select System Framework and the apps you want to hide from in scope.",
-        "Reboot (or force-stop the target app), then open the module app and set it up.",
-        "Create a template inside the app to choose which apps to hide."
-      ]
-    },
-    {
-      "id": "hma-oss",
-      "name": "HMA-OSS",
-      "shortName": "HMA-OSS",
-      "category": "Privacy",
-      "type": "Zygisk",
-      "purpose_bn": "অ্যাপ লিস্ট লুকানো (OSS)",
-      "purpose_en": "Hide app list (OSS)",
-      "desc_bn": "Hide My Applist-এর ওপেন-সোর্স Zygisk সংস্করণ।",
-      "desc_en": "Open-source Zygisk version of Hide My Applist.",
-      "image": "https://opengraph.githubassets.com/1/frknkrc44/HMA-OSS",
-      "downloadUrl": "https://github.com/frknkrc44/HMA-OSS/releases",
-      "downloadLabel": "Download Link",
-      "developer": "frknkrc44",
-      "requirements": "Zygisk",
-      "social": {
-        "github": "https://github.com/frknkrc44",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর HMA-OSS app খুলে template বানাও, কোন app থেকে কোন app লুকাবে select করো।",
-        "Target app force-stop করে আবার খুলে test করো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot open HMA-OSS, create a template and select which apps to hide from which apps.",
-        "Force-stop the target app and reopen it to test."
-      ]
-    },
-    {
-      "id": "knoxpatch",
-      "name": "KnoxPatch",
-      "shortName": "KnoxPatch",
-      "category": "Samsung",
-      "type": "LSPosed",
-      "purpose_bn": "Samsung অ্যাপ ঠিক করা",
-      "purpose_en": "Fix Samsung apps",
-      "desc_bn": "রুট করা Galaxy-তে Samsung অ্যাপ ও ফিচার আবার কাজ করায়।",
-      "desc_en": "Gets Samsung apps and features working again on rooted Galaxy devices.",
-      "image": "https://opengraph.githubassets.com/1/salvogiangri/KnoxPatch",
-      "downloadUrl": "https://github.com/salvogiangri/KnoxPatch/releases",
-      "downloadLabel": "Download Link",
-      "developer": "salvogiangri",
-      "requirements": "LSPosed, Samsung",
-      "social": {
-        "github": "https://github.com/salvogiangri",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
-        "Scope-এ System Framework select করো।",
-        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
-        "Reboot-এর পর Samsung Health / Secure Folder জাতীয় app খুলে test করো।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
-        "Select System Framework in scope.",
-        "Reboot (or force-stop the target app), then open the module app and set it up.",
-        "After reboot test apps like Samsung Health / Secure Folder."
-      ]
-    },
-    {
-      "id": "iconify",
-      "name": "Iconify",
-      "shortName": "Iconify",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "সিস্টেম কাস্টমাইজেশন",
-      "purpose_en": "System customization",
-      "desc_bn": "আইকন, রঙ, আকারসহ Android সিস্টেম UI কাস্টমাইজ করে।",
-      "desc_en": "Customize Android system UI: icons, colors, shapes and more.",
-      "image": "https://opengraph.githubassets.com/1/Mahmud0808/Iconify",
-      "downloadUrl": "https://github.com/Mahmud0808/Iconify/releases",
-      "downloadLabel": "Download Link",
-      "developer": "Mahmud0808",
-      "requirements": "LSPosed, Android 12+",
-      "social": {
-        "github": "https://github.com/Mahmud0808",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
-        "Scope-এ SystemUI আর Android System (framework) select করো।",
-        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
-        "Iconify app থেকে icon pack, QS tile, status bar সাজিয়ে Apply করো; দরকার হলে Restart SystemUI দাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
-        "Select SystemUI and Android System (framework) in scope.",
-        "Reboot (or force-stop the target app), then open the module app and set it up.",
-        "In Iconify apply icon packs, QS tiles and status bar styles; restart SystemUI if needed."
-      ]
-    },
-    {
-      "id": "susfs",
-      "name": "SUSFS Module",
-      "shortName": "SUSFS Module",
-      "category": "Root Hide",
-      "type": "KernelSU",
-      "purpose_bn": "KernelSU রুট হাইডিং",
-      "purpose_en": "KernelSU root hiding",
-      "desc_bn": "KernelSU-এর জন্য অতিরিক্ত রুট-হাইডিং সার্ভিস।",
-      "desc_en": "Addon root-hiding service for KernelSU.",
-      "image": "https://opengraph.githubassets.com/1/sidex15/susfs4ksu-module",
-      "downloadUrl": "https://github.com/sidex15/susfs4ksu-module/releases",
-      "downloadLabel": "Download Link",
-      "developer": "sidex15",
-      "requirements": "KernelSU + SUSFS kernel",
-      "social": {
-        "github": "https://github.com/sidex15",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "তোমার কার্নেলে SUSFS support থাকতেই হবে, না থাকলে module কাজ করবে না।",
-        "Reboot-এর পর module-এর config-এ sus path/mount সেট করে আবার reboot দাও।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "Your kernel must support SUSFS, otherwise the module will not work.",
-        "After reboot set sus paths/mounts in the module config and reboot again."
-      ]
-    },
-    {
-      "id": "magisk",
-      "name": "Magisk",
-      "shortName": "Magisk",
-      "category": "Root",
-      "type": "Magisk",
-      "purpose_bn": "রুট ও মডিউল ম্যানেজার",
-      "purpose_en": "Root & module manager",
-      "desc_bn": "সিস্টেমলেস রুট ও মডিউল সিস্টেম — মডিউল ZIP ইনস্টল করে কাস্টমাইজেশন।",
-      "desc_en": "Systemless root and module system; install module ZIPs to customize.",
-      "image": "https://opengraph.githubassets.com/1/topjohnwu/Magisk",
-      "downloadUrl": "https://github.com/topjohnwu/Magisk/releases",
-      "downloadLabel": "Download Link",
-      "developer": "topjohnwu",
-      "requirements": "",
-      "social": {
-        "github": "https://github.com/topjohnwu",
-        "telegram": "",
-        "website": "https://topjohnwu.github.io/Magisk/"
-      },
-      "tutorial_bn": [
-        "Download Link থেকে Magisk APK install করো, stock boot/init_boot image ফোনে রাখো।",
-        "Magisk app-এ Install চেপে Select and Patch a File দিয়ে boot image patch করো।",
-        "Patched image fastboot/download mode দিয়ে flash করে reboot করো।",
-        "Magisk app খুলে Installed version দেখলে root চালু; Zygisk দরকার হলে Settings থেকে Zygisk ON করে reboot দাও।",
-        "Modules tab থেকে module zip install করে reboot; Superuser tab থেকে root permission দাও।"
-      ],
-      "tutorial_en": [
-        "Install the Magisk APK from the Download Link and keep your stock boot/init_boot image on the phone.",
-        "In Magisk tap Install, choose Select and Patch a File and patch the boot image.",
-        "Flash the patched image via fastboot/download mode and reboot.",
-        "Open Magisk — if an Installed version shows, root works; enable Zygisk in Settings and reboot if you need it.",
-        "Install module zips from the Modules tab and reboot; grant root in the Superuser tab."
-      ]
-    },
-    {
-      "id": "rezygisk",
-      "name": "ReZygisk",
-      "shortName": "ReZygisk",
-      "category": "Zygisk",
-      "type": "Zygisk",
-      "purpose_bn": "ওপেন-সোর্স Zygisk বাস্তবায়ন",
-      "purpose_en": "Open-source Zygisk implementation",
-      "desc_bn": "KernelSU, APatch ও Magisk-এর জন্য সম্পূর্ণ ওপেন-সোর্স Zygisk API সাপোর্ট দেয়, যাতে LSPosed/Vector-এর মতো Zygisk মডিউল চলতে পারে। Magisk ব্যবহার করলে বিল্ট-ইন Zygisk বন্ধ রাখতে হবে।",
-      "desc_en": "Fully open-source standalone Zygisk implementation for KernelSU, APatch and Magisk, providing the Zygisk API for modules like LSPosed/Vector. On Magisk, disable built-in Zygisk.",
-      "image": "https://opengraph.githubassets.com/1/PerformanC/ReZygisk",
-      "downloadUrl": "https://github.com/PerformanC/ReZygisk/releases",
-      "downloadLabel": "Download Link",
-      "developer": "PerformanC",
-      "requirements": "KernelSU / APatch / Magisk (built-in Zygisk off on Magisk)",
-      "social": {
-        "github": "https://github.com/PerformanC",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর Zygisk module গুলো (LSPosed ইত্যাদি) চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot Zygisk modules (LSPosed etc.) will work; do not keep another Zygisk implementation at the same time."
-      ]
-    },
-    {
-      "id": "neozygisk",
-      "name": "NeoZygisk",
-      "shortName": "NeoZygisk",
-      "category": "Zygisk",
-      "type": "Zygisk",
-      "purpose_bn": "ptrace-ভিত্তিক Zygisk বাস্তবায়ন",
-      "purpose_en": "ptrace-based Zygisk implementation",
-      "desc_bn": "ptrace দিয়ে Zygote-এ ইনজেক্ট করে KernelSU ও APatch-এ Zygisk API দেয়; Magisk-এর বিল্ট-ইন Zygisk-এর বিকল্প হিসেবেও ব্যবহার করা যায়। Vector-এর ডেভেলপারের তৈরি।",
-      "desc_en": "Injects into Zygote via ptrace to provide the Zygisk API on KernelSU and APatch; can also replace Magisk's built-in Zygisk. From the Vector developer.",
-      "image": "https://opengraph.githubassets.com/1/JingMatrix/NeoZygisk",
-      "downloadUrl": "https://github.com/JingMatrix/NeoZygisk/releases",
-      "downloadLabel": "Download Link",
-      "developer": "JingMatrix",
-      "requirements": "KernelSU / APatch / Magisk",
-      "social": {
-        "github": "https://github.com/JingMatrix",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর Zygisk module গুলো চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot Zygisk modules will work; do not keep another Zygisk implementation at the same time."
-      ]
-    },
-    {
-      "id": "zygisk-assistant",
-      "name": "Zygisk Assistant",
-      "shortName": "Zygisk Assistant",
-      "category": "Root Hide",
-      "type": "Zygisk",
-      "purpose_bn": "রুট ও Zygisk লুকানো",
-      "purpose_en": "Hide root and Zygisk",
-      "desc_bn": "নির্বাচিত অ্যাপের কাছ থেকে রুট ও Zygisk-এর চিহ্ন লুকায়। KernelSU, Magisk ও APatch-এ কাজ করে।",
-      "desc_en": "Hides root and Zygisk traces from selected apps. Works on KernelSU, Magisk and APatch.",
-      "image": "https://opengraph.githubassets.com/1/snake-4/Zygisk-Assistant",
-      "downloadUrl": "https://github.com/snake-4/Zygisk-Assistant/releases",
-      "downloadLabel": "Download Link",
-      "developer": "snake-4",
-      "requirements": "Zygisk (KernelSU / Magisk / APatch), Android 5.0+",
-      "social": {
-        "github": "https://github.com/snake-4",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
-        "Reboot-এর পর root-detect করা app খুলে test করো — Assistant নিজে থেকেই root-এর চিহ্ন লুকাবে।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
-        "Tap Install from storage, select the zip, then reboot when done.",
-        "After reboot open root-detecting apps to test — Assistant hides root traces automatically."
-      ]
-    },
-    {
-      "id": "apatch",
-      "name": "APatch",
-      "shortName": "APatch",
-      "category": "Root",
-      "type": "APatch",
-      "purpose_bn": "কার্নেল প্যাচ-ভিত্তিক রুট",
-      "purpose_en": "Kernel-patch based root",
-      "desc_bn": "কার্নেল ইমেজ প্যাচ করে রুট ও মডিউল সাপোর্ট দেয় — কার্নেল সোর্স ছাড়াই KernelPatch-ভিত্তিক রুট সমাধান।",
-      "desc_en": "Roots by patching the kernel image with KernelPatch, with module support and no kernel source needed.",
-      "image": "https://opengraph.githubassets.com/1/bmax121/APatch",
-      "downloadUrl": "https://github.com/bmax121/APatch/releases",
-      "downloadLabel": "Download Link",
-      "developer": "bmax121",
-      "requirements": "Compatible kernel image / boot image",
-      "social": {
-        "github": "https://github.com/bmax121",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APatch Manager APK install করো, stock boot image ফোনে রাখো।",
-        "Manager-এ patch অপশন থেকে boot image select করো আর একটা SuperKey সেট করো (মনে রাখো)।",
-        "Patched image flash করে reboot করো।",
-        "APatch app খুলে SuperKey দিয়ে root চালু করো।",
-        "APModule tab থেকে module zip install করে reboot দাও।"
-      ],
-      "tutorial_en": [
-        "Install the APatch Manager APK from the Download Link and keep your stock boot image on the phone.",
-        "In the Manager select the boot image to patch and set a SuperKey (remember it).",
-        "Flash the patched image and reboot.",
-        "Open APatch and activate root with your SuperKey.",
-        "Install module zips from the APModule tab and reboot."
-      ]
-    },
-    {
-      "id": "pixelxpert",
-      "name": "PixelXpert",
-      "shortName": "PixelXpert",
-      "category": "Customization",
-      "type": "LSPosed / Magisk",
-      "purpose_bn": "Pixel/AOSP ফুল কাস্টমাইজেশন",
-      "purpose_en": "Full Pixel/AOSP customization",
-      "desc_bn": "Status bar, QS tile, lockscreen, navbar, gesture সহ Pixel/AOSP রমের প্রায় সবকিছু কাস্টমাইজ করার বড় মডিউল।",
-      "desc_en": "Big customization module for Pixel/AOSP ROMs: status bar, QS tiles, lockscreen, navbar, gestures and more.",
-      "image": "https://opengraph.githubassets.com/1/siavash79/PixelXpert",
-      "downloadUrl": "https://github.com/siavash79/PixelXpert/releases",
-      "developer": "siavash79",
-      "requirements": "LSPosed + Pixel/AOSP Android 12+",
-      "social": {
-        "github": "https://github.com/siavash79",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে PixelXpert zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "LSPosed Manager-এ PixelXpert enable করে scope-এ SystemUI/framework select করো।",
-        "Reboot দিয়ে PixelXpert app খুলে status bar, QS, lockscreen সাজাও।"
-      ],
-      "tutorial_en": [
-        "Download the PixelXpert zip from the Download Link.",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Enable PixelXpert in LSPosed Manager with SystemUI/framework in scope.",
-        "Reboot, open PixelXpert and customize status bar, QS and lockscreen."
-      ]
-    },
-    {
-      "id": "colorblendr",
-      "name": "ColorBlendr",
-      "shortName": "ColorBlendr",
-      "category": "Customization",
-      "type": "Root / Shizuku",
-      "purpose_bn": "Material You রঙ কাস্টমাইজ",
-      "purpose_en": "Customize Material You colors",
-      "desc_bn": "ফোনের পুরো Material You accent রঙ, palette আর style নিজের মতো বদলানোর অ্যাপ — root বা Shizuku দিয়ে কাজ করে।",
-      "desc_en": "Change the whole Material You accent color, palette and style your way — works with root or Shizuku.",
-      "image": "https://opengraph.githubassets.com/1/Mahmud0808/ColorBlendr",
-      "downloadUrl": "https://github.com/Mahmud0808/ColorBlendr/releases",
-      "developer": "Mahmud0808",
-      "requirements": "Android 12+, root or Shizuku",
-      "social": {
-        "github": "https://github.com/Mahmud0808",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "App খুলে root permission দাও (বা Shizuku চালু করে permission দাও)।",
-        "রঙ, palette আর style পছন্দ করে Apply চাপো।",
-        "দরকার হলে Restart SystemUI দিলে নতুন রঙ সব জায়গায় দেখাবে।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Open the app and grant root (or start Shizuku and grant permission).",
-        "Pick colors, palette and style, then tap Apply.",
-        "Restart SystemUI if needed so the new colors show everywhere."
-      ]
-    },
-    {
-      "id": "firefdskit",
-      "name": "Firefds Kit",
-      "shortName": "Firefds Kit",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Samsung One UI কাস্টমাইজেশন",
-      "purpose_en": "Samsung One UI customization",
-      "desc_bn": "Samsung ফোনের জন্য Xposed মডিউল — status bar, lockscreen, call recording, CSC feature সহ অনেক One UI tweak।",
-      "desc_en": "Xposed module for Samsung phones — status bar, lockscreen, call recording, CSC features and many One UI tweaks.",
-      "image": "https://opengraph.githubassets.com/1/Firefds/FirefdsKit",
-      "downloadUrl": "https://github.com/Firefds/FirefdsKit/releases",
-      "developer": "Firefds",
-      "requirements": "LSPosed, Samsung Android up to 14",
-      "social": {
-        "github": "https://github.com/Firefds",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "LSPosed Manager-এ Firefds Kit enable করে scope-এ System Framework select করো।",
-        "Reboot দাও।",
-        "Firefds Kit app খুলে One UI tweak গুলো চালু করো, দরকার হলে আবার reboot দাও।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Enable Firefds Kit in LSPosed Manager with System Framework in scope.",
-        "Reboot.",
-        "Open Firefds Kit, turn on the One UI tweaks you want, reboot again if asked."
-      ]
-    },
-    {
-      "id": "samsung-feature-extension",
-      "name": "Samsung Feature Extension",
-      "shortName": "Samsung Feature Ext",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Samsung লুকানো feature চালু",
-      "purpose_en": "Unlock hidden Samsung features",
-      "desc_bn": "Samsung-এর লুকানো feature চালু করে — My Files WebDAV, Expert RAW, NFC option সহ আরো অনেক কিছু।",
-      "desc_en": "Extends Samsung features including My Files WebDAV, Expert RAW and NFC options.",
-      "image": "https://opengraph.githubassets.com/1/fvffv/samsung-feature-extension",
-      "downloadUrl": "https://github.com/fvffv/samsung-feature-extension/releases",
-      "developer": "fvffv",
-      "requirements": "LSPosed, Samsung One UI",
-      "social": {
-        "github": "https://github.com/fvffv",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "LSPosed Manager-এ module enable করে scope-এ System Framework আর সংশ্লিষ্ট Samsung app select করো।",
-        "Reboot দাও।",
-        "My Files / Camera জাতীয় app খুলে নতুন feature গুলো দেখো।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Enable the module in LSPosed Manager with System Framework and the related Samsung apps in scope.",
-        "Reboot.",
-        "Open apps like My Files / Camera to see the new features."
-      ]
-    },
-    {
-      "id": "corepatch",
-      "name": "CorePatch",
-      "shortName": "CorePatch",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Signature verification বন্ধ",
-      "purpose_en": "Disable signature verification",
-      "desc_bn": "Android-এর APK signature verification বন্ধ করে — পুরনো version-এর উপর নতুন/ভিন্ন sign-এর অ্যাপ install করা যায়।",
-      "desc_en": "Disables Android APK signature verification so differently-signed apps can install over old versions.",
-      "image": "https://opengraph.githubassets.com/1/LSPosed/CorePatch",
-      "downloadUrl": "https://github.com/LSPosed/CorePatch/releases",
-      "developer": "LSPosed",
-      "requirements": "LSPosed",
-      "social": {
-        "github": "https://github.com/LSPosed",
-        "telegram": "https://t.me/LSPosed",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "LSPosed Manager-এ CorePatch enable করে scope-এ System Framework select করো।",
-        "Reboot দাও — এখন ভিন্ন sign-এর APK পুরনোটার উপর install হবে।",
-        "কাজ শেষ হলে নিরাপত্তার জন্য module disable করে রাখতে পারো।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Enable CorePatch in LSPosed Manager with System Framework in scope.",
-        "Reboot — differently-signed APKs will now install over old ones.",
-        "Disable the module afterwards for safety if you like."
-      ]
-    },
-    {
-      "id": "disable-flag-secure",
-      "name": "Disable-FLAG_SECURE",
-      "shortName": "Disable FLAG_SECURE",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Screenshot বাধা সরানো",
-      "purpose_en": "Remove screenshot block",
-      "desc_bn": "যেসব অ্যাপ screenshot/screen record আটকায়, সেই FLAG_SECURE বাধা সরিয়ে দেয়।",
-      "desc_en": "Removes the FLAG_SECURE block that stops screenshots and screen recording in apps.",
-      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure",
-      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure/releases",
-      "developer": "varuns2002",
-      "requirements": "LSPosed",
-      "social": {
-        "github": "https://github.com/Xposed-Modules-Repo",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "LSPosed Manager-এ module enable করে scope-এ System Framework আর যেসব app-এ screenshot নেবে সেগুলো select করো।",
-        "Target app force-stop করে আবার খোলো।",
-        "এখন screenshot/screen record নেওয়া যাবে।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Enable the module in LSPosed Manager with System Framework and your target apps in scope.",
-        "Force-stop and reopen the target app.",
-        "Screenshots and screen recording will now work."
-      ]
-    },
-    {
-      "id": "waenhancer",
-      "name": "WaEnhancer",
-      "shortName": "WaEnhancer",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "WhatsApp কাস্টমাইজেশন",
-      "purpose_en": "WhatsApp customization",
-      "desc_bn": "WhatsApp-এর UI কাস্টমাইজ, privacy option আর বাড়তি feature যোগ করার LSPosed মডিউল।",
-      "desc_en": "LSPosed module for WhatsApp UI customization, privacy options and extra features.",
-      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.waenhancer",
-      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.waenhancer/releases",
-      "developer": "WaEnhancer",
-      "requirements": "LSPosed, WhatsApp",
-      "social": {
-        "github": "https://github.com/Xposed-Modules-Repo",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "LSPosed Manager-এ WaEnhancer enable করে scope-এ WhatsApp select করো।",
-        "WhatsApp force-stop করে আবার খোলো।",
-        "WaEnhancer app থেকে UI/privacy setting সাজাও।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Enable WaEnhancer in LSPosed Manager with WhatsApp in scope.",
-        "Force-stop and reopen WhatsApp.",
-        "Set up UI/privacy options in the WaEnhancer app."
-      ]
-    },
-    {
-      "id": "viper4android",
-      "name": "ViPER4Android FX",
-      "shortName": "ViPER4Android",
-      "category": "Customization",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "সাউন্ড/equalizer কাস্টমাইজ",
-      "purpose_en": "Sound/equalizer customization",
-      "desc_bn": "বিখ্যাত ViPER4Android সাউন্ড মড — equalizer, bass, surround সহ পুরো ফোনের অডিও নিজের মতো সাজানো যায়।",
-      "desc_en": "The famous ViPER4Android sound mod — equalizer, bass, surround and full phone audio tuning.",
-      "image": "https://opengraph.githubassets.com/1/programminghoch10/ViPER4AndroidRepackaged",
-      "downloadUrl": "https://github.com/programminghoch10/ViPER4AndroidRepackaged/releases",
-      "developer": "programminghoch10",
-      "requirements": "Magisk/KernelSU module",
-      "social": {
-        "github": "https://github.com/programminghoch10",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "ViPER4Android app খুলে driver install চাইলে OK দিয়ে আবার reboot দাও।",
-        "App থেকে equalizer/bass সাজিয়ে Master Power ON করো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Open ViPER4Android, accept the driver install if asked, and reboot again.",
-        "Tune equalizer/bass in the app and turn Master Power ON."
-      ]
-    },
-    {
-      "id": "classic-power-menu",
-      "name": "Classic Power Menu",
-      "shortName": "Classic Power Menu",
-      "category": "Customization",
-      "type": "Root / Xposed",
-      "purpose_bn": "Power menu কাস্টমাইজ",
-      "purpose_en": "Customize the power menu",
-      "desc_bn": "Power button চাপলে আসা menu-টা পুরোপুরি নিজের মতো সাজানো যায় — shortcut, tile, style সব।",
-      "desc_en": "Fully customize the power-button menu — shortcuts, tiles and style.",
-      "image": "https://opengraph.githubassets.com/1/KieronQuinn/ClassicPowerMenu",
-      "downloadUrl": "https://github.com/KieronQuinn/ClassicPowerMenu/releases",
-      "developer": "KieronQuinn",
-      "requirements": "Root or Xposed",
-      "social": {
-        "github": "https://github.com/KieronQuinn",
-        "telegram": "",
-        "website": ""
-      },
-      "downloadLabel": "Download Link",
-      "tutorial_bn": [
-        "Download Link থেকে APK install করো।",
-        "App খুলে root permission দাও আর power menu shortcut সেট করো।",
-        "Tile/shortcut সাজিয়ে save করো।",
-        "Power button চেপে নতুন menu test করো।"
-      ],
-      "tutorial_en": [
-        "Install the APK from the Download Link.",
-        "Open the app, grant root and set up the power menu shortcut.",
-        "Arrange tiles/shortcuts and save.",
-        "Press the power button to test the new menu."
-      ]
-    },
-    {
-      "id": "zygisk-detach",
-      "name": "Zygisk-Detach",
-      "shortName": "Zygisk-Detach",
-      "category": "Play Store",
-      "type": "Zygisk",
-      "purpose_bn": "Play Store update থেকে app আলাদা রাখা",
-      "purpose_en": "Detach apps from Play Store updates",
-      "desc_bn": "Zygisk মডিউল — পছন্দের app-গুলোকে Play Store থেকে detach করে রাখে, যাতে সেগুলো auto-update না হয় বা update list-এ না দেখায়। Binder hook করে কাজ করে।",
-      "desc_en": "Zygisk module that detaches chosen apps from the Play Store, so they do not auto-update or show in the update list. It works by hooking binder.",
-      "image": "https://opengraph.githubassets.com/1/j-hc/zygisk-detach",
-      "downloadUrl": "https://github.com/j-hc/zygisk-detach/releases",
-      "downloadLabel": "Download Link",
-      "developer": "j-hc",
-      "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
-      "social": {
-        "github": "https://github.com/j-hc",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "Module-এর config/ detach list-এ যে app update আটকাতে চাও তার package name যোগ করো।",
-        "Play Store খুলে দেখো app-টা update list থেকে সরে গেছে কিনা।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Add the package names you want to keep from updating to the module's detach list/config.",
-        "Open the Play Store and check the app no longer appears in the update list."
-      ]
-    },
-    {
-      "id": "busybox-ndk",
-      "name": "BusyBox for Android NDK",
-      "shortName": "BusyBox NDK",
-      "category": "System Tools",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "BusyBox command-line tools",
-      "purpose_en": "BusyBox command-line tools",
-      "desc_bn": "Android-এর জন্য BusyBox — ls, grep, tar-সহ শত শত Unix command-line tool systemlessভাবে যোগ করে। অনেক root app/module ঠিকমতো চলতে BusyBox লাগে।",
-      "desc_en": "BusyBox for Android — adds hundreds of Unix command-line tools such as ls, grep and tar systemlessly. Many root apps and modules need BusyBox to work properly.",
-      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Repo/busybox-ndk",
-      "downloadUrl": "https://github.com/Magisk-Modules-Repo/busybox-ndk/releases",
-      "downloadLabel": "Download Link",
-      "developer": "osm0sis",
-      "requirements": "Magisk / KernelSU / APatch module",
-      "social": {
-        "github": "https://github.com/Magisk-Modules-Repo",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে BusyBox installer zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "Terminal app-এ busybox লিখে দেখো command চলছে কিনা।",
-        "যে root app/module-এর BusyBox দরকার ছিল, সেটা এখন আবার চালিয়ে দেখো।"
-      ],
-      "tutorial_en": [
-        "Download the BusyBox installer zip from the Download Link.",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Run busybox in a terminal app to confirm the commands work.",
-        "Retry the root app/module that needed BusyBox."
-      ]
-    },
-    {
-      "id": "teesimulator",
-      "name": "TEESimulator",
-      "shortName": "TEESimulator",
-      "category": "Play Integrity",
-      "type": "Zygisk",
-      "purpose_bn": "Key attestation simulation",
-      "purpose_en": "Key attestation simulation",
-      "desc_bn": "Android hardware-backed key pair আর key attestation-এর software simulation করে — Tricky Store-এর মতো integrity setup-এর বিকল্প/সঙ্গী হিসেবে ব্যবহৃত হয়। নিজের keybox লাগতে পারে।",
-      "desc_en": "Software simulation of Android hardware-backed key pairs with key attestation — used as an alternative/companion in integrity setups like Tricky Store. Your own keybox may be required.",
-      "image": "https://opengraph.githubassets.com/1/JingMatrix/TEESimulator",
-      "downloadUrl": "https://github.com/JingMatrix/TEESimulator/releases",
-      "downloadLabel": "Download Link",
-      "developer": "JingMatrix",
-      "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
-      "social": {
-        "github": "https://github.com/JingMatrix",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে Release zip download করো (Debug নয়)।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "Module-এর নির্দেশ অনুযায়ী keybox/target app config সাজাও।",
-        "Integrity checker app দিয়ে verdict test করো; কাজ না করলে Tricky Store-এর সঙ্গে একসাথে চালিও না।"
-      ],
-      "tutorial_en": [
-        "Download the Release zip from the Download Link (not Debug).",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Set up the keybox/target-app config as the module instructs.",
-        "Test the verdict with an integrity checker app; do not run it together with Tricky Store if it conflicts."
-      ]
-    },
-    {
-      "id": "hyperchanger",
-      "name": "HyperChanger",
-      "shortName": "HyperChanger",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "HyperOS কাস্টমাইজেশন",
-      "purpose_en": "HyperOS customization",
-      "desc_bn": "Xiaomi HyperOS-এর Control Center, System UI, lockscreen আর camera কাস্টমাইজ করার LSPosed মডিউল।",
-      "desc_en": "LSPosed module to customize Xiaomi HyperOS Control Center, System UI, lockscreen and camera.",
-      "image": "https://opengraph.githubassets.com/1/ColdP/HyperChanger",
-      "downloadUrl": "https://github.com/ColdP/HyperChanger/releases",
-      "downloadLabel": "Download Link",
-      "developer": "ColdP",
-      "requirements": "LSPosed, Xiaomi HyperOS",
-      "social": {
-        "github": "https://github.com/ColdP",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ HyperChanger enable করো।",
-        "Scope-এ SystemUI আর Android System (framework) select করো।",
-        "Reboot দাও (বা target app force-stop করো)।",
-        "HyperChanger app থেকে Control Center, lockscreen আর camera tweak সাজিয়ে প্রয়োজনে Restart SystemUI দাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable HyperChanger in the Modules list.",
-        "Select SystemUI and Android System (framework) in scope.",
-        "Reboot (or force-stop the target app).",
-        "Tune Control Center, lockscreen and camera tweaks in HyperChanger; restart SystemUI if needed."
-      ]
-    },
-    {
-      "id": "hyperceiler",
-      "name": "HyperCeiler",
-      "shortName": "HyperCeiler",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "HyperOS/MIUI বাড়তি ফিচার",
-      "purpose_en": "HyperOS/MIUI enhancements",
-      "desc_bn": "HyperOS/MIUI-তে অনেক লুকানো setting, status bar, lockscreen আর system tweak চালু করার জনপ্রিয় LSPosed মডিউল।",
-      "desc_en": "Popular LSPosed module unlocking hidden settings, status bar, lockscreen and system tweaks on HyperOS/MIUI.",
-      "image": "https://opengraph.githubassets.com/1/ReChronoRain/HyperCeiler",
-      "downloadUrl": "https://github.com/ReChronoRain/HyperCeiler/releases",
-      "downloadLabel": "Download Link",
-      "developer": "ReChronoRain",
-      "requirements": "LSPosed, Xiaomi HyperOS/MIUI",
-      "social": {
-        "github": "https://github.com/ReChronoRain",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ HyperCeiler enable করো।",
-        "Scope-এ SystemUI, Settings আর Android System (framework) select করো।",
-        "Reboot দাও (বা target app force-stop করো)।",
-        "HyperCeiler app থেকে দরকারি tweak গুলো ON করে প্রয়োজনে reboot দাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable HyperCeiler in the Modules list.",
-        "Select SystemUI, Settings and Android System (framework) in scope.",
-        "Reboot (or force-stop the target app).",
-        "Turn on the tweaks you want in HyperCeiler and reboot if needed."
-      ]
-    },
-    {
-      "id": "jamesdsp",
-      "name": "JamesDSP Manager",
-      "shortName": "JamesDSP",
-      "category": "Customization",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "সাউন্ড/equalizer কাস্টমাইজ",
-      "purpose_en": "Sound/equalizer customization",
-      "desc_bn": "পুরো ফোনের সাউন্ডের জন্য শক্তিশালী DSP/equalizer মড — bass, reverb, convolverসহ অডিও নিজের মতো সাজানো যায়।",
-      "desc_en": "Powerful system-wide DSP/equalizer mod — tune bass, reverb, convolver and overall phone audio.",
-      "image": "https://opengraph.githubassets.com/1/james34602/JamesDSPManager",
-      "downloadUrl": "https://github.com/james34602/JamesDSPManager/releases",
-      "downloadLabel": "Download Link",
-      "developer": "james34602",
-      "requirements": "Magisk/KernelSU module, Android 9+",
-      "social": {
-        "github": "https://github.com/james34602",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে JamesDSP module zip download করো।",
-        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
-        "JamesDSP app খুলে Master switch ON করো।",
-        "Equalizer, bass boost আর effect নিজের মতো সাজাও; অন্য সাউন্ড মড একসাথে চালালে conflict হতে পারে।"
-      ],
-      "tutorial_en": [
-        "Download the JamesDSP module zip from the Download Link.",
-        "Install it from your root manager's Modules tab and reboot.",
-        "Open JamesDSP and turn the Master switch ON.",
-        "Tune equalizer, bass boost and effects; running other sound mods together may conflict."
-      ]
-    },
-    {
-      "id": "keyflux",
-      "name": "KeyFlux",
-      "shortName": "KeyFlux",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Gboard কাস্টমাইজেশন",
-      "purpose_en": "Gboard customization",
-      "desc_bn": "Google Gboard-এর লুকানো feature চালু আর clipboard বাড়তি সুবিধা যোগ করার LSPosed মডিউল।",
-      "desc_en": "LSPosed module exposing hidden Google Gboard features and clipboard enhancements.",
-      "image": "https://opengraph.githubassets.com/1/NawafCode/KeyFlux",
-      "downloadUrl": "https://github.com/NawafCode/KeyFlux/releases",
-      "downloadLabel": "Download Link",
-      "developer": "NawafCode",
-      "requirements": "LSPosed, Google Gboard",
-      "social": {
-        "github": "https://github.com/NawafCode",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ KeyFlux enable করো।",
-        "Scope-এ Gboard select করো।",
-        "Reboot দাও (বা target app force-stop করো)।",
-        "KeyFlux app থেকে Gboard-এর hidden feature আর clipboard option সাজাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable KeyFlux in the Modules list.",
-        "Select Gboard in scope.",
-        "Reboot (or force-stop the target app).",
-        "Set up Gboard hidden features and clipboard options in KeyFlux."
-      ]
-    },
-    {
-      "id": "pixelsuite",
-      "name": "Pixel Suite",
-      "shortName": "PixelSuite",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "Pixel কাস্টমাইজেশন",
-      "purpose_en": "Pixel customization",
-      "desc_bn": "Google Pixel-এর জন্য Super Dark Mode, drawer folder, gesture, screenshot toolসহ অনেক কাস্টমাইজেশন LSPosed মডিউল।",
-      "desc_en": "LSPosed customization for Pixel: Super Dark Mode, drawer folders, gestures, screenshot tools and more.",
-      "image": "https://opengraph.githubassets.com/1/RovianDev/PixelSuite",
-      "downloadUrl": "https://github.com/RovianDev/PixelSuite/releases",
-      "downloadLabel": "Download Link",
-      "developer": "RovianDev",
-      "requirements": "LSPosed, Google Pixel",
-      "social": {
-        "github": "https://github.com/RovianDev",
-        "telegram": "",
-        "website": ""
-      },
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ Pixel Suite enable করো।",
-        "Scope-এ SystemUI, Pixel Launcher আর Android System (framework) select করো।",
-        "Reboot দাও (বা target app force-stop করো)।",
-        "Pixel Suite app থেকে dark mode, gesture আর screenshot tool সাজিয়ে প্রয়োজনে Restart SystemUI দাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable Pixel Suite in the Modules list.",
-        "Select SystemUI, Pixel Launcher and Android System (framework) in scope.",
-        "Reboot (or force-stop the target app).",
-        "Set up dark mode, gestures and screenshot tools in Pixel Suite; restart SystemUI if needed."
-      ]
-    },
-    {
-      "id": "darq",
-      "name": "DarQ",
-      "shortName": "DarQ",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "প্রতি অ্যাপে Force Dark",
-      "purpose_en": "Per-app force dark",
-      "desc_bn": "যেসব অ্যাপে নিজের Dark Mode নেই, সেগুলোতেও আলাদা করে Force Dark চালু করা যায় — প্রতি অ্যাপ বেছে বেছে। Android 10+ এর জন্য LSPosed/Xposed মডিউল।",
-      "desc_en": "Force dark mode per-app for apps that have no dark theme of their own, selectable app by app. LSPosed/Xposed module for Android 10+.",
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ DarQ enable করো।",
-        "Scope-এ যেসব অ্যাপে Force Dark চাও সেগুলো select করো।",
-        "ওই অ্যাপগুলো force-stop করে আবার খোলো (দরকার হলে reboot দাও)।",
-        "DarQ app থেকে প্রতি অ্যাপের dark option on/off করে সাজাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable DarQ in the Modules list.",
-        "Select the apps you want force-dark in scope.",
-        "Force-stop and reopen those apps (reboot if needed).",
-        "Toggle the per-app dark option inside DarQ."
-      ],
-      "image": "https://opengraph.githubassets.com/1/KieronQuinn/DarQ",
-      "downloadUrl": "https://github.com/KieronQuinn/DarQ/releases",
-      "downloadLabel": "Download Link",
-      "developer": "KieronQuinn",
-      "requirements": "LSPosed, Android 10+",
-      "social": {
-        "github": "https://github.com/KieronQuinn",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      }
-    },
-    {
-      "id": "revanced-magisk-module",
-      "name": "ReVanced Magisk Module",
-      "shortName": "ReVanced Module",
-      "category": "Customization",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "ReVanced YouTube/Music মডিউল",
-      "purpose_en": "ReVanced YouTube/Music module",
-      "desc_bn": "ReVanced-patched YouTube, YouTube Music ইত্যাদি root মডিউল হিসেবে install করে — বিজ্ঞাপন ছাড়া, background playসহ। প্রতিদিন auto-update হয়।",
-      "desc_en": "Installs ReVanced-patched YouTube, YouTube Music and more as a root module — ad-free with background play. Updated daily.",
-      "tutorial_bn": [
-        "Download Link থেকে তোমার চাওয়া অ্যাপের module zip download করো।",
-        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage দিয়ে zip select করে flash করো।",
-        "Reboot দাও।",
-        "YouTube/Music খুলে ReVanced setting সাজাও; Play Store-এ ওই অ্যাপের auto-update বন্ধ রাখো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip for the app you want from the Download Link.",
-        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
-        "Tap Install from storage and flash the zip.",
-        "Reboot.",
-        "Open YouTube/Music and set up ReVanced; turn off Play Store auto-update for that app."
-      ],
-      "image": "https://opengraph.githubassets.com/1/j-hc/revanced-magisk-module",
-      "downloadUrl": "https://github.com/j-hc/revanced-magisk-module/releases",
-      "downloadLabel": "Download Link",
-      "developer": "j-hc",
-      "requirements": "Magisk / KernelSU / APatch (root)",
-      "social": {
-        "github": "https://github.com/j-hc",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      }
-    },
-    {
-      "id": "acc",
-      "name": "Advanced Charging Controller (ACC)",
-      "shortName": "ACC",
-      "category": "Battery",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "ব্যাটারি চার্জ নিয়ন্ত্রণ",
-      "purpose_en": "Battery charging control",
-      "desc_bn": "চার্জ কত % এ থামবে, কত % এ আবার শুরু হবে, তাপমাত্রা সীমা — সব নিয়ন্ত্রণ করে ব্যাটারির আয়ু বাড়ায়।",
-      "desc_en": "Controls charging limits, resume levels and temperature caps to extend battery lifespan.",
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage দিয়ে zip flash করো।",
-        "Reboot দাও।",
-        "Terminal/root app দিয়ে acc command চালিয়ে charge limit (যেমন 80%) সাজাও।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
-        "Flash the zip via Install from storage.",
-        "Reboot.",
-        "Run the acc command in a terminal/root app to set your charge limit (e.g. 80%)."
-      ],
-      "image": "https://opengraph.githubassets.com/1/VR-25/acc",
-      "downloadUrl": "https://github.com/VR-25/acc/releases",
-      "downloadLabel": "Download Link",
-      "developer": "VR-25",
-      "requirements": "Magisk / KernelSU / APatch (root)",
-      "social": {
-        "github": "https://github.com/VR-25",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      }
-    },
-    {
-      "id": "universal-gms-doze",
-      "name": "Universal GMS Doze",
-      "shortName": "GMS Doze",
-      "category": "Battery",
-      "type": "Magisk / KernelSU",
-      "purpose_bn": "Play Services ব্যাটারি সাশ্রয়",
-      "purpose_en": "Play Services battery saving",
-      "desc_bn": "Google Play Services-কে battery optimization-এর আওতায় এনে অকারণ ব্যাটারি খরচ কমায়।",
-      "desc_en": "Puts Google Play services under battery optimization to cut idle battery drain.",
-      "tutorial_bn": [
-        "Download Link থেকে module zip download করো।",
-        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
-        "Install from storage দিয়ে zip flash করো।",
-        "Reboot দাও।",
-        "Settings > Battery-তে Google Play Services optimized দেখাচ্ছে কিনা যাচাই করো।"
-      ],
-      "tutorial_en": [
-        "Download the module zip from the Download Link.",
-        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
-        "Flash the zip via Install from storage.",
-        "Reboot.",
-        "Check in Settings > Battery that Google Play Services shows as optimized."
-      ],
-      "image": "https://opengraph.githubassets.com/1/gloeyisk/universal-gms-doze",
-      "downloadUrl": "https://github.com/gloeyisk/universal-gms-doze/releases",
-      "downloadLabel": "Download Link",
-      "developer": "gloeyisk",
-      "requirements": "Magisk / KernelSU / APatch (root)",
-      "social": {
-        "github": "https://github.com/gloeyisk",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      }
-    },
-    {
-      "id": "luckytool",
-      "name": "LuckyTool",
-      "shortName": "LuckyTool",
-      "category": "Customization",
-      "type": "LSPosed",
-      "purpose_bn": "ColorOS/OxygenOS কাস্টমাইজেশন",
-      "purpose_en": "ColorOS/OxygenOS customization",
-      "desc_bn": "OPPO/OnePlus/realme (ColorOS/OxygenOS) ফোনের জন্য status bar, lockscreen, system UIসহ অনেক কাস্টমাইজেশন LSPosed মডিউল।",
-      "desc_en": "LSPosed customization for OPPO/OnePlus/realme (ColorOS/OxygenOS): status bar, lockscreen, system UI and more.",
-      "tutorial_bn": [
-        "Download Link থেকে APK download করে install করো।",
-        "LSPosed/Vector Manager খুলে Modules list-এ LuckyTool enable করো।",
-        "Scope-এ SystemUI আর Android System (framework) select করো।",
-        "Reboot দাও।",
-        "LuckyTool app থেকে status bar, lockscreen আর system setting সাজাও।"
-      ],
-      "tutorial_en": [
-        "Download and install the APK from the Download Link.",
-        "Open LSPosed/Vector Manager and enable LuckyTool in the Modules list.",
-        "Select SystemUI and Android System (framework) in scope.",
-        "Reboot.",
-        "Set up status bar, lockscreen and system options inside LuckyTool."
-      ],
-      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.luckyzyx.luckytool",
-      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.luckyzyx.luckytool/releases",
-      "downloadLabel": "Download Link",
-      "developer": "luckyzyx",
-      "requirements": "LSPosed, ColorOS/OxygenOS (OPPO/OnePlus/realme)",
-      "social": {
-        "github": "https://github.com/luckyzyx",
-        "telegram": "",
-        "website": "",
-        "x": "",
-        "youtube": ""
-      }
-    }
-  ]
+ "version": 2,
+ "updatedAt": 1797219575,
+ "modules": [
+  {
+   "id": "kernelsu",
+   "name": "KernelSU",
+   "shortName": "KernelSU",
+   "category": "Root",
+   "type": "KernelSU",
+   "purpose_bn": "কার্নেল-ভিত্তিক রুট",
+   "purpose_en": "Kernel-based root",
+   "desc_bn": "কার্নেলের ভিতর থেকে রুট অ্যাক্সেস দেয়, মডিউল সিস্টেমসহ। GKI ডিভাইসের জন্য।",
+   "desc_en": "Kernel-based root solution for Android GKI devices with a module system.",
+   "image": "https://opengraph.githubassets.com/1/tiann/KernelSU",
+   "downloadUrl": "https://github.com/tiann/KernelSU/releases",
+   "downloadLabel": "Download Link",
+   "developer": "tiann",
+   "requirements": "GKI 2.0 / kernel 5.10+",
+   "social": {
+    "github": "https://github.com/tiann",
+    "telegram": "https://t.me/KernelSU",
+    "website": "https://kernelsu.org"
+   },
+   "tutorial_bn": [
+    "Download Link থেকে KernelSU Manager APK আর তোমার কার্নেলের জন্য ঠিক LKM/GKI ফাইল download করো।",
+    "আগে boot/init_boot image-এর backup রাখো — ভুল ফাইল flash করলে bootloop হতে পারে।",
+    "Manager app খুলে Install চাপো, boot image select করে patch করো, তারপর patched image fastboot/download mode দিয়ে flash করো (GKI হলে সরাসরি flash)।",
+    "ফোন reboot করো, KernelSU Manager খুলে দেখো Working লেখা আছে কিনা।",
+    "Modules tab থেকে module zip install করে reboot দিলেই module চালু হবে; Superuser tab থেকে app-কে root permission দাও।"
+   ],
+   "tutorial_en": [
+    "From the Download Link, get the KernelSU Manager APK and the correct LKM/GKI file for your kernel.",
+    "Back up your boot/init_boot image first — flashing a wrong file can bootloop.",
+    "Open the Manager, tap Install, select and patch the boot image, then flash the patched image via fastboot/download mode (flash GKI directly).",
+    "Reboot and open KernelSU Manager — it should say Working.",
+    "Install module zips from the Modules tab and reboot; grant root to apps from the Superuser tab."
+   ]
+  },
+  {
+   "id": "kernelsu-next",
+   "name": "KernelSU-Next",
+   "shortName": "KernelSU-Next",
+   "category": "Root",
+   "type": "KernelSU",
+   "purpose_bn": "উন্নত KernelSU ফর্ক",
+   "purpose_en": "Advanced KernelSU fork",
+   "desc_bn": "KernelSU-এর উন্নত ফর্ক, বেশি ডিভাইস সাপোর্ট ও রুট হাইডিং ফিচারসহ।",
+   "desc_en": "Advanced KernelSU fork with wider device support and root-hiding features.",
+   "image": "https://opengraph.githubassets.com/1/KernelSU-Next/KernelSU-Next",
+   "downloadUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases",
+   "downloadLabel": "Download Link",
+   "developer": "KernelSU-Next",
+   "requirements": "",
+   "social": {
+    "github": "https://github.com/KernelSU-Next",
+    "telegram": "",
+    "website": "https://kernelsu-next.github.io"
+   },
+   "tutorial_bn": [
+    "Download Link থেকে KernelSU-Next Manager APK download করে install করো।",
+    "boot/init_boot image-এর backup রাখো।",
+    "Manager থেকে Install চেপে boot image patch করো, patched image flash করো।",
+    "Reboot করে Manager-এ Working দেখলে root চালু।",
+    "Modules tab থেকে module zip install + reboot; Superuser tab থেকে root permission দাও, দরকার হলে umount/hide অপশন চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the KernelSU-Next Manager APK from the Download Link.",
+    "Back up your boot/init_boot image.",
+    "In the Manager tap Install, patch the boot image and flash the patched image.",
+    "Reboot — if the Manager says Working, root is active.",
+    "Install module zips from the Modules tab and reboot; grant root in the Superuser tab and enable umount/hide options if needed."
+   ]
+  },
+  {
+   "id": "lsposed",
+   "name": "LSPosed",
+   "shortName": "LSPosed",
+   "category": "Framework",
+   "type": "LSPosed",
+   "purpose_bn": "Xposed ফ্রেমওয়ার্ক",
+   "purpose_en": "Xposed framework",
+   "desc_bn": "Zygisk-ভিত্তিক Xposed ফ্রেমওয়ার্ক — অ্যাপ ও সিস্টেম কাস্টমাইজ করার মডিউল চালায়।",
+   "desc_en": "Zygisk-based Xposed framework that runs modules to customize apps and system.",
+   "image": "https://opengraph.githubassets.com/1/LSPosed/LSPosed",
+   "downloadUrl": "https://github.com/LSPosed/LSPosed/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LSPosed",
+   "requirements": "Zygisk",
+   "social": {
+    "github": "https://github.com/LSPosed",
+    "telegram": "https://t.me/LSPosed",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
+    "Download Link থেকে LSPosed zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
+    "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
+   ],
+   "tutorial_en": [
+    "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
+    "Download the LSPosed zip from the Download Link.",
+    "Install the zip from your root manager's Modules tab and reboot.",
+    "Open the Manager from the notification or dial *#*#5776733#*#*.",
+    "Enable modules in the list, select their scope, then reboot or force-stop the target app."
+   ]
+  },
+  {
+   "id": "vector",
+   "name": "Vector",
+   "shortName": "Vector",
+   "category": "Framework",
+   "type": "LSPosed",
+   "purpose_bn": "আধুনিক Xposed ফ্রেমওয়ার্ক",
+   "purpose_en": "Modern Xposed framework",
+   "desc_bn": "LSPosed-এর সক্রিয় ওপেন-সোর্স ধারাবাহিকতা, নতুন Android সাপোর্টসহ।",
+   "desc_en": "Actively maintained open-source continuation of LSPosed with newer Android support.",
+   "image": "https://opengraph.githubassets.com/1/JingMatrix/Vector",
+   "downloadUrl": "https://github.com/JingMatrix/Vector/releases",
+   "downloadLabel": "Download Link",
+   "developer": "JingMatrix",
+   "requirements": "Zygisk",
+   "social": {
+    "github": "https://github.com/JingMatrix",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
+    "Download Link থেকে Vector zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
+    "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
+   ],
+   "tutorial_en": [
+    "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
+    "Download the Vector zip from the Download Link.",
+    "Install the zip from your root manager's Modules tab and reboot.",
+    "Open the Manager from the notification or dial *#*#5776733#*#*.",
+    "Enable modules in the list, select their scope, then reboot or force-stop the target app."
+   ]
+  },
+  {
+   "id": "zygisknext",
+   "name": "Zygisk Next",
+   "shortName": "Zygisk Next",
+   "category": "Zygisk",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "স্ট্যান্ডঅ্যালোন Zygisk",
+   "purpose_en": "Standalone Zygisk",
+   "desc_bn": "KernelSU/Magisk-এ Zygisk সাপোর্ট দেয়, যাতে LSPosed-এর মতো মডিউল চলে।",
+   "desc_en": "Standalone Zygisk implementation for KernelSU/Magisk so modules like LSPosed can run.",
+   "image": "https://opengraph.githubassets.com/1/Dr-TSNG/ZygiskNext",
+   "downloadUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Dr-TSNG",
+   "requirements": "",
+   "social": {
+    "github": "https://github.com/Dr-TSNG",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর Modules list-এ Zygisk Next enabled দেখালে Zygisk চালু — এখন LSPosed জাতীয় module চলবে।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot, Zygisk Next showing enabled means Zygisk is active — LSPosed-type modules will now work."
+   ]
+  },
+  {
+   "id": "shamiko",
+   "name": "Shamiko",
+   "shortName": "Shamiko",
+   "category": "Root Hide",
+   "type": "Zygisk",
+   "purpose_bn": "রুট লুকানো",
+   "purpose_en": "Hide root",
+   "desc_bn": "নির্বাচিত অ্যাপের কাছ থেকে রুট ও Zygisk লুকায়। DenyList ব্যবহার করে।",
+   "desc_en": "Hides root and Zygisk from selected apps using the DenyList.",
+   "image": "https://opengraph.githubassets.com/1/LSPosed/LSPosed.github.io",
+   "downloadUrl": "https://github.com/LSPosed/LSPosed.github.io/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LSPosed",
+   "requirements": "Zygisk, Enforce DenyList off",
+   "social": {
+    "github": "https://github.com/LSPosed",
+    "telegram": "https://t.me/LSPosed",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Magisk হলে Enforce DenyList OFF রাখো, শুধু DenyList-এ banking/detect করা app গুলো select করো।",
+    "Reboot দিয়ে app খুলে root detect হচ্ছে কিনা test করো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "On Magisk keep Enforce DenyList OFF and only select banking/detecting apps in the DenyList.",
+    "Reboot and test whether the apps still detect root."
+   ]
+  },
+  {
+   "id": "playintegrityfork",
+   "name": "PlayIntegrityFork",
+   "shortName": "PlayIntegrityFork",
+   "category": "Play Integrity",
+   "type": "Zygisk",
+   "purpose_bn": "Play Integrity ঠিক করা",
+   "purpose_en": "Fix Play Integrity",
+   "desc_bn": "Play Integrity verdict ঠিক করতে প্রপার্টি ও ফিঙ্গারপ্রিন্ট সামঞ্জস্য করে।",
+   "desc_en": "Fixes Play Integrity verdicts by adjusting properties and fingerprint fields.",
+   "image": "https://opengraph.githubassets.com/1/osm0sis/PlayIntegrityFork",
+   "downloadUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases",
+   "downloadLabel": "Download Link",
+   "developer": "osm0sis",
+   "requirements": "Zygisk",
+   "social": {
+    "github": "https://github.com/osm0sis",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর Play Store আর Play services-এর data clear করো।",
+    "Play Integrity checker app দিয়ে DEVICE verdict আসছে কিনা দেখো; না এলে module-এর fingerprint update করো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot clear data of Play Store and Play services.",
+    "Check with a Play Integrity checker for the DEVICE verdict; update the module fingerprint if it fails."
+   ]
+  },
+  {
+   "id": "trickystore",
+   "name": "Tricky Store",
+   "shortName": "Tricky Store",
+   "category": "Play Integrity",
+   "type": "Zygisk",
+   "purpose_bn": "Key attestation সামঞ্জস্য",
+   "purpose_en": "Key attestation",
+   "desc_bn": "হার্ডওয়্যার key attestation-এর সার্টিফিকেট চেইন সামঞ্জস্য করে।",
+   "desc_en": "Adjusts the certificate chain produced by hardware key attestation.",
+   "image": "https://opengraph.githubassets.com/1/5ec1cff/TrickyStore",
+   "downloadUrl": "https://github.com/5ec1cff/TrickyStore/releases",
+   "downloadLabel": "Download Link",
+   "developer": "5ec1cff",
+   "requirements": "Zygisk",
+   "social": {
+    "github": "https://github.com/5ec1cff",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Module-এর folder-এ valid keybox.xml আর target.txt-তে target app-এর package name বসাও।",
+    "Reboot দিয়ে Play Integrity checker-এ STRONG verdict আসছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "Put a valid keybox.xml in the module folder and target package names in target.txt.",
+    "Reboot and check for the STRONG verdict in a Play Integrity checker."
+   ]
+  },
+  {
+   "id": "hidemyapplist",
+   "name": "Hide My Applist",
+   "shortName": "Hide My Applist",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "অ্যাপ লিস্ট লুকানো",
+   "purpose_en": "Hide app list",
+   "desc_bn": "নির্বাচিত অ্যাপকে অন্য অ্যাপের তালিকা দেখতে বাধা দেয়।",
+   "desc_en": "Stops selected apps from seeing which other apps are installed.",
+   "image": "https://opengraph.githubassets.com/1/Dr-TSNG/Hide-My-Applist",
+   "downloadUrl": "https://github.com/Dr-TSNG/Hide-My-Applist/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Dr-TSNG",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Dr-TSNG",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ System Framework আর যেসব app থেকে লুকাবে সেগুলো select করো।",
+    "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+    "App-এর ভিতরে template বানিয়ে কোন app লুকাবে ঠিক করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select System Framework and the apps you want to hide from in scope.",
+    "Reboot (or force-stop the target app), then open the module app and set it up.",
+    "Create a template inside the app to choose which apps to hide."
+   ]
+  },
+  {
+   "id": "hma-oss",
+   "name": "HMA-OSS",
+   "shortName": "HMA-OSS",
+   "category": "Privacy",
+   "type": "Zygisk",
+   "purpose_bn": "অ্যাপ লিস্ট লুকানো (OSS)",
+   "purpose_en": "Hide app list (OSS)",
+   "desc_bn": "Hide My Applist-এর ওপেন-সোর্স Zygisk সংস্করণ।",
+   "desc_en": "Open-source Zygisk version of Hide My Applist.",
+   "image": "https://opengraph.githubassets.com/1/frknkrc44/HMA-OSS",
+   "downloadUrl": "https://github.com/frknkrc44/HMA-OSS/releases",
+   "downloadLabel": "Download Link",
+   "developer": "frknkrc44",
+   "requirements": "Zygisk",
+   "social": {
+    "github": "https://github.com/frknkrc44",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর HMA-OSS app খুলে template বানাও, কোন app থেকে কোন app লুকাবে select করো।",
+    "Target app force-stop করে আবার খুলে test করো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot open HMA-OSS, create a template and select which apps to hide from which apps.",
+    "Force-stop the target app and reopen it to test."
+   ]
+  },
+  {
+   "id": "knoxpatch",
+   "name": "KnoxPatch",
+   "shortName": "KnoxPatch",
+   "category": "Samsung",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung অ্যাপ ঠিক করা",
+   "purpose_en": "Fix Samsung apps",
+   "desc_bn": "রুট করা Galaxy-তে Samsung অ্যাপ ও ফিচার আবার কাজ করায়।",
+   "desc_en": "Gets Samsung apps and features working again on rooted Galaxy devices.",
+   "image": "https://opengraph.githubassets.com/1/salvogiangri/KnoxPatch",
+   "downloadUrl": "https://github.com/salvogiangri/KnoxPatch/releases",
+   "downloadLabel": "Download Link",
+   "developer": "salvogiangri",
+   "requirements": "LSPosed, Samsung",
+   "social": {
+    "github": "https://github.com/salvogiangri",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ System Framework select করো।",
+    "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+    "Reboot-এর পর Samsung Health / Secure Folder জাতীয় app খুলে test করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select System Framework in scope.",
+    "Reboot (or force-stop the target app), then open the module app and set it up.",
+    "After reboot test apps like Samsung Health / Secure Folder."
+   ]
+  },
+  {
+   "id": "iconify",
+   "name": "Iconify",
+   "shortName": "Iconify",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "সিস্টেম কাস্টমাইজেশন",
+   "purpose_en": "System customization",
+   "desc_bn": "আইকন, রঙ, আকারসহ Android সিস্টেম UI কাস্টমাইজ করে।",
+   "desc_en": "Customize Android system UI: icons, colors, shapes and more.",
+   "image": "https://opengraph.githubassets.com/1/Mahmud0808/Iconify",
+   "downloadUrl": "https://github.com/Mahmud0808/Iconify/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Mahmud0808",
+   "requirements": "LSPosed, Android 12+",
+   "social": {
+    "github": "https://github.com/Mahmud0808",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+    "Scope-এ SystemUI আর Android System (framework) select করো।",
+    "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+    "Iconify app থেকে icon pack, QS tile, status bar সাজিয়ে Apply করো; দরকার হলে Restart SystemUI দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+    "Select SystemUI and Android System (framework) in scope.",
+    "Reboot (or force-stop the target app), then open the module app and set it up.",
+    "In Iconify apply icon packs, QS tiles and status bar styles; restart SystemUI if needed."
+   ]
+  },
+  {
+   "id": "susfs",
+   "name": "SUSFS Module",
+   "shortName": "SUSFS Module",
+   "category": "Root Hide",
+   "type": "KernelSU",
+   "purpose_bn": "KernelSU রুট হাইডিং",
+   "purpose_en": "KernelSU root hiding",
+   "desc_bn": "KernelSU-এর জন্য অতিরিক্ত রুট-হাইডিং সার্ভিস।",
+   "desc_en": "Addon root-hiding service for KernelSU.",
+   "image": "https://opengraph.githubassets.com/1/sidex15/susfs4ksu-module",
+   "downloadUrl": "https://github.com/sidex15/susfs4ksu-module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sidex15",
+   "requirements": "KernelSU + SUSFS kernel",
+   "social": {
+    "github": "https://github.com/sidex15",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "তোমার কার্নেলে SUSFS support থাকতেই হবে, না থাকলে module কাজ করবে না।",
+    "Reboot-এর পর module-এর config-এ sus path/mount সেট করে আবার reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "Your kernel must support SUSFS, otherwise the module will not work.",
+    "After reboot set sus paths/mounts in the module config and reboot again."
+   ]
+  },
+  {
+   "id": "magisk",
+   "name": "Magisk",
+   "shortName": "Magisk",
+   "category": "Root",
+   "type": "Magisk",
+   "purpose_bn": "রুট ও মডিউল ম্যানেজার",
+   "purpose_en": "Root & module manager",
+   "desc_bn": "সিস্টেমলেস রুট ও মডিউল সিস্টেম — মডিউল ZIP ইনস্টল করে কাস্টমাইজেশন।",
+   "desc_en": "Systemless root and module system; install module ZIPs to customize.",
+   "image": "https://opengraph.githubassets.com/1/topjohnwu/Magisk",
+   "downloadUrl": "https://github.com/topjohnwu/Magisk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "topjohnwu",
+   "requirements": "",
+   "social": {
+    "github": "https://github.com/topjohnwu",
+    "telegram": "",
+    "website": "https://topjohnwu.github.io/Magisk/"
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Magisk APK install করো, stock boot/init_boot image ফোনে রাখো।",
+    "Magisk app-এ Install চেপে Select and Patch a File দিয়ে boot image patch করো।",
+    "Patched image fastboot/download mode দিয়ে flash করে reboot করো।",
+    "Magisk app খুলে Installed version দেখলে root চালু; Zygisk দরকার হলে Settings থেকে Zygisk ON করে reboot দাও।",
+    "Modules tab থেকে module zip install করে reboot; Superuser tab থেকে root permission দাও।"
+   ],
+   "tutorial_en": [
+    "Install the Magisk APK from the Download Link and keep your stock boot/init_boot image on the phone.",
+    "In Magisk tap Install, choose Select and Patch a File and patch the boot image.",
+    "Flash the patched image via fastboot/download mode and reboot.",
+    "Open Magisk — if an Installed version shows, root works; enable Zygisk in Settings and reboot if you need it.",
+    "Install module zips from the Modules tab and reboot; grant root in the Superuser tab."
+   ]
+  },
+  {
+   "id": "rezygisk",
+   "name": "ReZygisk",
+   "shortName": "ReZygisk",
+   "category": "Zygisk",
+   "type": "Zygisk",
+   "purpose_bn": "ওপেন-সোর্স Zygisk বাস্তবায়ন",
+   "purpose_en": "Open-source Zygisk implementation",
+   "desc_bn": "KernelSU, APatch ও Magisk-এর জন্য সম্পূর্ণ ওপেন-সোর্স Zygisk API সাপোর্ট দেয়, যাতে LSPosed/Vector-এর মতো Zygisk মডিউল চলতে পারে। Magisk ব্যবহার করলে বিল্ট-ইন Zygisk বন্ধ রাখতে হবে।",
+   "desc_en": "Fully open-source standalone Zygisk implementation for KernelSU, APatch and Magisk, providing the Zygisk API for modules like LSPosed/Vector. On Magisk, disable built-in Zygisk.",
+   "image": "https://opengraph.githubassets.com/1/PerformanC/ReZygisk",
+   "downloadUrl": "https://github.com/PerformanC/ReZygisk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "PerformanC",
+   "requirements": "KernelSU / APatch / Magisk (built-in Zygisk off on Magisk)",
+   "social": {
+    "github": "https://github.com/PerformanC",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর Zygisk module গুলো (LSPosed ইত্যাদি) চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot Zygisk modules (LSPosed etc.) will work; do not keep another Zygisk implementation at the same time."
+   ]
+  },
+  {
+   "id": "neozygisk",
+   "name": "NeoZygisk",
+   "shortName": "NeoZygisk",
+   "category": "Zygisk",
+   "type": "Zygisk",
+   "purpose_bn": "ptrace-ভিত্তিক Zygisk বাস্তবায়ন",
+   "purpose_en": "ptrace-based Zygisk implementation",
+   "desc_bn": "ptrace দিয়ে Zygote-এ ইনজেক্ট করে KernelSU ও APatch-এ Zygisk API দেয়; Magisk-এর বিল্ট-ইন Zygisk-এর বিকল্প হিসেবেও ব্যবহার করা যায়। Vector-এর ডেভেলপারের তৈরি।",
+   "desc_en": "Injects into Zygote via ptrace to provide the Zygisk API on KernelSU and APatch; can also replace Magisk's built-in Zygisk. From the Vector developer.",
+   "image": "https://opengraph.githubassets.com/1/JingMatrix/NeoZygisk",
+   "downloadUrl": "https://github.com/JingMatrix/NeoZygisk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "JingMatrix",
+   "requirements": "KernelSU / APatch / Magisk",
+   "social": {
+    "github": "https://github.com/JingMatrix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর Zygisk module গুলো চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot Zygisk modules will work; do not keep another Zygisk implementation at the same time."
+   ]
+  },
+  {
+   "id": "zygisk-assistant",
+   "name": "Zygisk Assistant",
+   "shortName": "Zygisk Assistant",
+   "category": "Root Hide",
+   "type": "Zygisk",
+   "purpose_bn": "রুট ও Zygisk লুকানো",
+   "purpose_en": "Hide root and Zygisk",
+   "desc_bn": "নির্বাচিত অ্যাপের কাছ থেকে রুট ও Zygisk-এর চিহ্ন লুকায়। KernelSU, Magisk ও APatch-এ কাজ করে।",
+   "desc_en": "Hides root and Zygisk traces from selected apps. Works on KernelSU, Magisk and APatch.",
+   "image": "https://opengraph.githubassets.com/1/snake-4/Zygisk-Assistant",
+   "downloadUrl": "https://github.com/snake-4/Zygisk-Assistant/releases",
+   "downloadLabel": "Download Link",
+   "developer": "snake-4",
+   "requirements": "Zygisk (KernelSU / Magisk / APatch), Android 5.0+",
+   "social": {
+    "github": "https://github.com/snake-4",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+    "Reboot-এর পর root-detect করা app খুলে test করো — Assistant নিজে থেকেই root-এর চিহ্ন লুকাবে।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the zip, then reboot when done.",
+    "After reboot open root-detecting apps to test — Assistant hides root traces automatically."
+   ]
+  },
+  {
+   "id": "apatch",
+   "name": "APatch",
+   "shortName": "APatch",
+   "category": "Root",
+   "type": "APatch",
+   "purpose_bn": "কার্নেল প্যাচ-ভিত্তিক রুট",
+   "purpose_en": "Kernel-patch based root",
+   "desc_bn": "কার্নেল ইমেজ প্যাচ করে রুট ও মডিউল সাপোর্ট দেয় — কার্নেল সোর্স ছাড়াই KernelPatch-ভিত্তিক রুট সমাধান।",
+   "desc_en": "Roots by patching the kernel image with KernelPatch, with module support and no kernel source needed.",
+   "image": "https://opengraph.githubassets.com/1/bmax121/APatch",
+   "downloadUrl": "https://github.com/bmax121/APatch/releases",
+   "downloadLabel": "Download Link",
+   "developer": "bmax121",
+   "requirements": "Compatible kernel image / boot image",
+   "social": {
+    "github": "https://github.com/bmax121",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APatch Manager APK install করো, stock boot image ফোনে রাখো।",
+    "Manager-এ patch অপশন থেকে boot image select করো আর একটা SuperKey সেট করো (মনে রাখো)।",
+    "Patched image flash করে reboot করো।",
+    "APatch app খুলে SuperKey দিয়ে root চালু করো।",
+    "APModule tab থেকে module zip install করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Install the APatch Manager APK from the Download Link and keep your stock boot image on the phone.",
+    "In the Manager select the boot image to patch and set a SuperKey (remember it).",
+    "Flash the patched image and reboot.",
+    "Open APatch and activate root with your SuperKey.",
+    "Install module zips from the APModule tab and reboot."
+   ]
+  },
+  {
+   "id": "pixelxpert",
+   "name": "PixelXpert",
+   "shortName": "PixelXpert",
+   "category": "Customization",
+   "type": "LSPosed / Magisk",
+   "purpose_bn": "Pixel/AOSP ফুল কাস্টমাইজেশন",
+   "purpose_en": "Full Pixel/AOSP customization",
+   "desc_bn": "Status bar, QS tile, lockscreen, navbar, gesture সহ Pixel/AOSP রমের প্রায় সবকিছু কাস্টমাইজ করার বড় মডিউল।",
+   "desc_en": "Big customization module for Pixel/AOSP ROMs: status bar, QS tiles, lockscreen, navbar, gestures and more.",
+   "image": "https://opengraph.githubassets.com/1/siavash79/PixelXpert",
+   "downloadUrl": "https://github.com/siavash79/PixelXpert/releases",
+   "developer": "siavash79",
+   "requirements": "LSPosed + Pixel/AOSP Android 12+",
+   "social": {
+    "github": "https://github.com/siavash79",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে PixelXpert zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "LSPosed Manager-এ PixelXpert enable করে scope-এ SystemUI/framework select করো।",
+    "Reboot দিয়ে PixelXpert app খুলে status bar, QS, lockscreen সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the PixelXpert zip from the Download Link.",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Enable PixelXpert in LSPosed Manager with SystemUI/framework in scope.",
+    "Reboot, open PixelXpert and customize status bar, QS and lockscreen."
+   ]
+  },
+  {
+   "id": "colorblendr",
+   "name": "ColorBlendr",
+   "shortName": "ColorBlendr",
+   "category": "Customization",
+   "type": "Root / Shizuku",
+   "purpose_bn": "Material You রঙ কাস্টমাইজ",
+   "purpose_en": "Customize Material You colors",
+   "desc_bn": "ফোনের পুরো Material You accent রঙ, palette আর style নিজের মতো বদলানোর অ্যাপ — root বা Shizuku দিয়ে কাজ করে।",
+   "desc_en": "Change the whole Material You accent color, palette and style your way — works with root or Shizuku.",
+   "image": "https://opengraph.githubassets.com/1/Mahmud0808/ColorBlendr",
+   "downloadUrl": "https://github.com/Mahmud0808/ColorBlendr/releases",
+   "developer": "Mahmud0808",
+   "requirements": "Android 12+, root or Shizuku",
+   "social": {
+    "github": "https://github.com/Mahmud0808",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "App খুলে root permission দাও (বা Shizuku চালু করে permission দাও)।",
+    "রঙ, palette আর style পছন্দ করে Apply চাপো।",
+    "দরকার হলে Restart SystemUI দিলে নতুন রঙ সব জায়গায় দেখাবে।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Open the app and grant root (or start Shizuku and grant permission).",
+    "Pick colors, palette and style, then tap Apply.",
+    "Restart SystemUI if needed so the new colors show everywhere."
+   ]
+  },
+  {
+   "id": "firefdskit",
+   "name": "Firefds Kit",
+   "shortName": "Firefds Kit",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung One UI কাস্টমাইজেশন",
+   "purpose_en": "Samsung One UI customization",
+   "desc_bn": "Samsung ফোনের জন্য Xposed মডিউল — status bar, lockscreen, call recording, CSC feature সহ অনেক One UI tweak।",
+   "desc_en": "Xposed module for Samsung phones — status bar, lockscreen, call recording, CSC features and many One UI tweaks.",
+   "image": "https://opengraph.githubassets.com/1/Firefds/FirefdsKit",
+   "downloadUrl": "https://github.com/Firefds/FirefdsKit/releases",
+   "developer": "Firefds",
+   "requirements": "LSPosed, Samsung Android up to 14",
+   "social": {
+    "github": "https://github.com/Firefds",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "LSPosed Manager-এ Firefds Kit enable করে scope-এ System Framework select করো।",
+    "Reboot দাও।",
+    "Firefds Kit app খুলে One UI tweak গুলো চালু করো, দরকার হলে আবার reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Enable Firefds Kit in LSPosed Manager with System Framework in scope.",
+    "Reboot.",
+    "Open Firefds Kit, turn on the One UI tweaks you want, reboot again if asked."
+   ]
+  },
+  {
+   "id": "samsung-feature-extension",
+   "name": "Samsung Feature Extension",
+   "shortName": "Samsung Feature Ext",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung লুকানো feature চালু",
+   "purpose_en": "Unlock hidden Samsung features",
+   "desc_bn": "Samsung-এর লুকানো feature চালু করে — My Files WebDAV, Expert RAW, NFC option সহ আরো অনেক কিছু।",
+   "desc_en": "Extends Samsung features including My Files WebDAV, Expert RAW and NFC options.",
+   "image": "https://opengraph.githubassets.com/1/fvffv/samsung-feature-extension",
+   "downloadUrl": "https://github.com/fvffv/samsung-feature-extension/releases",
+   "developer": "fvffv",
+   "requirements": "LSPosed, Samsung One UI",
+   "social": {
+    "github": "https://github.com/fvffv",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ System Framework আর সংশ্লিষ্ট Samsung app select করো।",
+    "Reboot দাও।",
+    "My Files / Camera জাতীয় app খুলে নতুন feature গুলো দেখো।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Enable the module in LSPosed Manager with System Framework and the related Samsung apps in scope.",
+    "Reboot.",
+    "Open apps like My Files / Camera to see the new features."
+   ]
+  },
+  {
+   "id": "corepatch",
+   "name": "CorePatch",
+   "shortName": "CorePatch",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Signature verification বন্ধ",
+   "purpose_en": "Disable signature verification",
+   "desc_bn": "Android-এর APK signature verification বন্ধ করে — পুরনো version-এর উপর নতুন/ভিন্ন sign-এর অ্যাপ install করা যায়।",
+   "desc_en": "Disables Android APK signature verification so differently-signed apps can install over old versions.",
+   "image": "https://opengraph.githubassets.com/1/LSPosed/CorePatch",
+   "downloadUrl": "https://github.com/LSPosed/CorePatch/releases",
+   "developer": "LSPosed",
+   "requirements": "LSPosed",
+   "social": {
+    "github": "https://github.com/LSPosed",
+    "telegram": "https://t.me/LSPosed",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "LSPosed Manager-এ CorePatch enable করে scope-এ System Framework select করো।",
+    "Reboot দাও — এখন ভিন্ন sign-এর APK পুরনোটার উপর install হবে।",
+    "কাজ শেষ হলে নিরাপত্তার জন্য module disable করে রাখতে পারো।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Enable CorePatch in LSPosed Manager with System Framework in scope.",
+    "Reboot — differently-signed APKs will now install over old ones.",
+    "Disable the module afterwards for safety if you like."
+   ]
+  },
+  {
+   "id": "disable-flag-secure",
+   "name": "Disable-FLAG_SECURE",
+   "shortName": "Disable FLAG_SECURE",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Screenshot বাধা সরানো",
+   "purpose_en": "Remove screenshot block",
+   "desc_bn": "যেসব অ্যাপ screenshot/screen record আটকায়, সেই FLAG_SECURE বাধা সরিয়ে দেয়।",
+   "desc_en": "Removes the FLAG_SECURE block that stops screenshots and screen recording in apps.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure/releases",
+   "developer": "varuns2002",
+   "requirements": "LSPosed",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ System Framework আর যেসব app-এ screenshot নেবে সেগুলো select করো।",
+    "Target app force-stop করে আবার খোলো।",
+    "এখন screenshot/screen record নেওয়া যাবে।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Enable the module in LSPosed Manager with System Framework and your target apps in scope.",
+    "Force-stop and reopen the target app.",
+    "Screenshots and screen recording will now work."
+   ]
+  },
+  {
+   "id": "waenhancer",
+   "name": "WaEnhancer",
+   "shortName": "WaEnhancer",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "WhatsApp কাস্টমাইজেশন",
+   "purpose_en": "WhatsApp customization",
+   "desc_bn": "WhatsApp-এর UI কাস্টমাইজ, privacy option আর বাড়তি feature যোগ করার LSPosed মডিউল।",
+   "desc_en": "LSPosed module for WhatsApp UI customization, privacy options and extra features.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.waenhancer",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.waenhancer/releases",
+   "developer": "WaEnhancer",
+   "requirements": "LSPosed, WhatsApp",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "LSPosed Manager-এ WaEnhancer enable করে scope-এ WhatsApp select করো।",
+    "WhatsApp force-stop করে আবার খোলো।",
+    "WaEnhancer app থেকে UI/privacy setting সাজাও।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Enable WaEnhancer in LSPosed Manager with WhatsApp in scope.",
+    "Force-stop and reopen WhatsApp.",
+    "Set up UI/privacy options in the WaEnhancer app."
+   ]
+  },
+  {
+   "id": "viper4android",
+   "name": "ViPER4Android FX",
+   "shortName": "ViPER4Android",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "সাউন্ড/equalizer কাস্টমাইজ",
+   "purpose_en": "Sound/equalizer customization",
+   "desc_bn": "বিখ্যাত ViPER4Android সাউন্ড মড — equalizer, bass, surround সহ পুরো ফোনের অডিও নিজের মতো সাজানো যায়।",
+   "desc_en": "The famous ViPER4Android sound mod — equalizer, bass, surround and full phone audio tuning.",
+   "image": "https://opengraph.githubassets.com/1/programminghoch10/ViPER4AndroidRepackaged",
+   "downloadUrl": "https://github.com/programminghoch10/ViPER4AndroidRepackaged/releases",
+   "developer": "programminghoch10",
+   "requirements": "Magisk/KernelSU module",
+   "social": {
+    "github": "https://github.com/programminghoch10",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "ViPER4Android app খুলে driver install চাইলে OK দিয়ে আবার reboot দাও।",
+    "App থেকে equalizer/bass সাজিয়ে Master Power ON করো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Open ViPER4Android, accept the driver install if asked, and reboot again.",
+    "Tune equalizer/bass in the app and turn Master Power ON."
+   ]
+  },
+  {
+   "id": "classic-power-menu",
+   "name": "Classic Power Menu",
+   "shortName": "Classic Power Menu",
+   "category": "Customization",
+   "type": "Root / Xposed",
+   "purpose_bn": "Power menu কাস্টমাইজ",
+   "purpose_en": "Customize the power menu",
+   "desc_bn": "Power button চাপলে আসা menu-টা পুরোপুরি নিজের মতো সাজানো যায় — shortcut, tile, style সব।",
+   "desc_en": "Fully customize the power-button menu — shortcuts, tiles and style.",
+   "image": "https://opengraph.githubassets.com/1/KieronQuinn/ClassicPowerMenu",
+   "downloadUrl": "https://github.com/KieronQuinn/ClassicPowerMenu/releases",
+   "developer": "KieronQuinn",
+   "requirements": "Root or Xposed",
+   "social": {
+    "github": "https://github.com/KieronQuinn",
+    "telegram": "",
+    "website": ""
+   },
+   "downloadLabel": "Download Link",
+   "tutorial_bn": [
+    "Download Link থেকে APK install করো।",
+    "App খুলে root permission দাও আর power menu shortcut সেট করো।",
+    "Tile/shortcut সাজিয়ে save করো।",
+    "Power button চেপে নতুন menu test করো।"
+   ],
+   "tutorial_en": [
+    "Install the APK from the Download Link.",
+    "Open the app, grant root and set up the power menu shortcut.",
+    "Arrange tiles/shortcuts and save.",
+    "Press the power button to test the new menu."
+   ]
+  },
+  {
+   "id": "zygisk-detach",
+   "name": "Zygisk-Detach",
+   "shortName": "Zygisk-Detach",
+   "category": "Play Store",
+   "type": "Zygisk",
+   "purpose_bn": "Play Store update থেকে app আলাদা রাখা",
+   "purpose_en": "Detach apps from Play Store updates",
+   "desc_bn": "Zygisk মডিউল — পছন্দের app-গুলোকে Play Store থেকে detach করে রাখে, যাতে সেগুলো auto-update না হয় বা update list-এ না দেখায়। Binder hook করে কাজ করে।",
+   "desc_en": "Zygisk module that detaches chosen apps from the Play Store, so they do not auto-update or show in the update list. It works by hooking binder.",
+   "image": "https://opengraph.githubassets.com/1/j-hc/zygisk-detach",
+   "downloadUrl": "https://github.com/j-hc/zygisk-detach/releases",
+   "downloadLabel": "Download Link",
+   "developer": "j-hc",
+   "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
+   "social": {
+    "github": "https://github.com/j-hc",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "Module-এর config/ detach list-এ যে app update আটকাতে চাও তার package name যোগ করো।",
+    "Play Store খুলে দেখো app-টা update list থেকে সরে গেছে কিনা।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Add the package names you want to keep from updating to the module's detach list/config.",
+    "Open the Play Store and check the app no longer appears in the update list."
+   ]
+  },
+  {
+   "id": "busybox-ndk",
+   "name": "BusyBox for Android NDK",
+   "shortName": "BusyBox NDK",
+   "category": "System Tools",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "BusyBox command-line tools",
+   "purpose_en": "BusyBox command-line tools",
+   "desc_bn": "Android-এর জন্য BusyBox — ls, grep, tar-সহ শত শত Unix command-line tool systemlessভাবে যোগ করে। অনেক root app/module ঠিকমতো চলতে BusyBox লাগে।",
+   "desc_en": "BusyBox for Android — adds hundreds of Unix command-line tools such as ls, grep and tar systemlessly. Many root apps and modules need BusyBox to work properly.",
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Repo/busybox-ndk",
+   "downloadUrl": "https://github.com/Magisk-Modules-Repo/busybox-ndk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "osm0sis",
+   "requirements": "Magisk / KernelSU / APatch module",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Repo",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে BusyBox installer zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "Terminal app-এ busybox লিখে দেখো command চলছে কিনা।",
+    "যে root app/module-এর BusyBox দরকার ছিল, সেটা এখন আবার চালিয়ে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the BusyBox installer zip from the Download Link.",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Run busybox in a terminal app to confirm the commands work.",
+    "Retry the root app/module that needed BusyBox."
+   ]
+  },
+  {
+   "id": "teesimulator",
+   "name": "TEESimulator",
+   "shortName": "TEESimulator",
+   "category": "Play Integrity",
+   "type": "Zygisk",
+   "purpose_bn": "Key attestation simulation",
+   "purpose_en": "Key attestation simulation",
+   "desc_bn": "Android hardware-backed key pair আর key attestation-এর software simulation করে — Tricky Store-এর মতো integrity setup-এর বিকল্প/সঙ্গী হিসেবে ব্যবহৃত হয়। নিজের keybox লাগতে পারে।",
+   "desc_en": "Software simulation of Android hardware-backed key pairs with key attestation — used as an alternative/companion in integrity setups like Tricky Store. Your own keybox may be required.",
+   "image": "https://opengraph.githubassets.com/1/JingMatrix/TEESimulator",
+   "downloadUrl": "https://github.com/JingMatrix/TEESimulator/releases",
+   "downloadLabel": "Download Link",
+   "developer": "JingMatrix",
+   "requirements": "Zygisk (Magisk / KernelSU + Zygisk Next)",
+   "social": {
+    "github": "https://github.com/JingMatrix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Release zip download করো (Debug নয়)।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "Module-এর নির্দেশ অনুযায়ী keybox/target app config সাজাও।",
+    "Integrity checker app দিয়ে verdict test করো; কাজ না করলে Tricky Store-এর সঙ্গে একসাথে চালিও না।"
+   ],
+   "tutorial_en": [
+    "Download the Release zip from the Download Link (not Debug).",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Set up the keybox/target-app config as the module instructs.",
+    "Test the verdict with an integrity checker app; do not run it together with Tricky Store if it conflicts."
+   ]
+  },
+  {
+   "id": "hyperchanger",
+   "name": "HyperChanger",
+   "shortName": "HyperChanger",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS কাস্টমাইজেশন",
+   "purpose_en": "HyperOS customization",
+   "desc_bn": "Xiaomi HyperOS-এর Control Center, System UI, lockscreen আর camera কাস্টমাইজ করার LSPosed মডিউল।",
+   "desc_en": "LSPosed module to customize Xiaomi HyperOS Control Center, System UI, lockscreen and camera.",
+   "image": "https://opengraph.githubassets.com/1/ColdP/HyperChanger",
+   "downloadUrl": "https://github.com/ColdP/HyperChanger/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ColdP",
+   "requirements": "LSPosed, Xiaomi HyperOS",
+   "social": {
+    "github": "https://github.com/ColdP",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ HyperChanger enable করো।",
+    "Scope-এ SystemUI আর Android System (framework) select করো।",
+    "Reboot দাও (বা target app force-stop করো)।",
+    "HyperChanger app থেকে Control Center, lockscreen আর camera tweak সাজিয়ে প্রয়োজনে Restart SystemUI দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable HyperChanger in the Modules list.",
+    "Select SystemUI and Android System (framework) in scope.",
+    "Reboot (or force-stop the target app).",
+    "Tune Control Center, lockscreen and camera tweaks in HyperChanger; restart SystemUI if needed."
+   ]
+  },
+  {
+   "id": "hyperceiler",
+   "name": "HyperCeiler",
+   "shortName": "HyperCeiler",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS/MIUI বাড়তি ফিচার",
+   "purpose_en": "HyperOS/MIUI enhancements",
+   "desc_bn": "HyperOS/MIUI-তে অনেক লুকানো setting, status bar, lockscreen আর system tweak চালু করার জনপ্রিয় LSPosed মডিউল।",
+   "desc_en": "Popular LSPosed module unlocking hidden settings, status bar, lockscreen and system tweaks on HyperOS/MIUI.",
+   "image": "https://opengraph.githubassets.com/1/ReChronoRain/HyperCeiler",
+   "downloadUrl": "https://github.com/ReChronoRain/HyperCeiler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ReChronoRain",
+   "requirements": "LSPosed, Xiaomi HyperOS/MIUI",
+   "social": {
+    "github": "https://github.com/ReChronoRain",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ HyperCeiler enable করো।",
+    "Scope-এ SystemUI, Settings আর Android System (framework) select করো।",
+    "Reboot দাও (বা target app force-stop করো)।",
+    "HyperCeiler app থেকে দরকারি tweak গুলো ON করে প্রয়োজনে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable HyperCeiler in the Modules list.",
+    "Select SystemUI, Settings and Android System (framework) in scope.",
+    "Reboot (or force-stop the target app).",
+    "Turn on the tweaks you want in HyperCeiler and reboot if needed."
+   ]
+  },
+  {
+   "id": "jamesdsp",
+   "name": "JamesDSP Manager",
+   "shortName": "JamesDSP",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "সাউন্ড/equalizer কাস্টমাইজ",
+   "purpose_en": "Sound/equalizer customization",
+   "desc_bn": "পুরো ফোনের সাউন্ডের জন্য শক্তিশালী DSP/equalizer মড — bass, reverb, convolverসহ অডিও নিজের মতো সাজানো যায়।",
+   "desc_en": "Powerful system-wide DSP/equalizer mod — tune bass, reverb, convolver and overall phone audio.",
+   "image": "https://opengraph.githubassets.com/1/james34602/JamesDSPManager",
+   "downloadUrl": "https://github.com/james34602/JamesDSPManager/releases",
+   "downloadLabel": "Download Link",
+   "developer": "james34602",
+   "requirements": "Magisk/KernelSU module, Android 9+",
+   "social": {
+    "github": "https://github.com/james34602",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে JamesDSP module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+    "JamesDSP app খুলে Master switch ON করো।",
+    "Equalizer, bass boost আর effect নিজের মতো সাজাও; অন্য সাউন্ড মড একসাথে চালালে conflict হতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download the JamesDSP module zip from the Download Link.",
+    "Install it from your root manager's Modules tab and reboot.",
+    "Open JamesDSP and turn the Master switch ON.",
+    "Tune equalizer, bass boost and effects; running other sound mods together may conflict."
+   ]
+  },
+  {
+   "id": "keyflux",
+   "name": "KeyFlux",
+   "shortName": "KeyFlux",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Gboard কাস্টমাইজেশন",
+   "purpose_en": "Gboard customization",
+   "desc_bn": "Google Gboard-এর লুকানো feature চালু আর clipboard বাড়তি সুবিধা যোগ করার LSPosed মডিউল।",
+   "desc_en": "LSPosed module exposing hidden Google Gboard features and clipboard enhancements.",
+   "image": "https://opengraph.githubassets.com/1/NawafCode/KeyFlux",
+   "downloadUrl": "https://github.com/NawafCode/KeyFlux/releases",
+   "downloadLabel": "Download Link",
+   "developer": "NawafCode",
+   "requirements": "LSPosed, Google Gboard",
+   "social": {
+    "github": "https://github.com/NawafCode",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ KeyFlux enable করো।",
+    "Scope-এ Gboard select করো।",
+    "Reboot দাও (বা target app force-stop করো)।",
+    "KeyFlux app থেকে Gboard-এর hidden feature আর clipboard option সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable KeyFlux in the Modules list.",
+    "Select Gboard in scope.",
+    "Reboot (or force-stop the target app).",
+    "Set up Gboard hidden features and clipboard options in KeyFlux."
+   ]
+  },
+  {
+   "id": "pixelsuite",
+   "name": "Pixel Suite",
+   "shortName": "PixelSuite",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel কাস্টমাইজেশন",
+   "purpose_en": "Pixel customization",
+   "desc_bn": "Google Pixel-এর জন্য Super Dark Mode, drawer folder, gesture, screenshot toolসহ অনেক কাস্টমাইজেশন LSPosed মডিউল।",
+   "desc_en": "LSPosed customization for Pixel: Super Dark Mode, drawer folders, gestures, screenshot tools and more.",
+   "image": "https://opengraph.githubassets.com/1/RovianDev/PixelSuite",
+   "downloadUrl": "https://github.com/RovianDev/PixelSuite/releases",
+   "downloadLabel": "Download Link",
+   "developer": "RovianDev",
+   "requirements": "LSPosed, Google Pixel",
+   "social": {
+    "github": "https://github.com/RovianDev",
+    "telegram": "",
+    "website": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ Pixel Suite enable করো।",
+    "Scope-এ SystemUI, Pixel Launcher আর Android System (framework) select করো।",
+    "Reboot দাও (বা target app force-stop করো)।",
+    "Pixel Suite app থেকে dark mode, gesture আর screenshot tool সাজিয়ে প্রয়োজনে Restart SystemUI দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable Pixel Suite in the Modules list.",
+    "Select SystemUI, Pixel Launcher and Android System (framework) in scope.",
+    "Reboot (or force-stop the target app).",
+    "Set up dark mode, gestures and screenshot tools in Pixel Suite; restart SystemUI if needed."
+   ]
+  },
+  {
+   "id": "darq",
+   "name": "DarQ",
+   "shortName": "DarQ",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "প্রতি অ্যাপে Force Dark",
+   "purpose_en": "Per-app force dark",
+   "desc_bn": "যেসব অ্যাপে নিজের Dark Mode নেই, সেগুলোতেও আলাদা করে Force Dark চালু করা যায় — প্রতি অ্যাপ বেছে বেছে। Android 10+ এর জন্য LSPosed/Xposed মডিউল।",
+   "desc_en": "Force dark mode per-app for apps that have no dark theme of their own, selectable app by app. LSPosed/Xposed module for Android 10+.",
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ DarQ enable করো।",
+    "Scope-এ যেসব অ্যাপে Force Dark চাও সেগুলো select করো।",
+    "ওই অ্যাপগুলো force-stop করে আবার খোলো (দরকার হলে reboot দাও)।",
+    "DarQ app থেকে প্রতি অ্যাপের dark option on/off করে সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable DarQ in the Modules list.",
+    "Select the apps you want force-dark in scope.",
+    "Force-stop and reopen those apps (reboot if needed).",
+    "Toggle the per-app dark option inside DarQ."
+   ],
+   "image": "https://opengraph.githubassets.com/1/KieronQuinn/DarQ",
+   "downloadUrl": "https://github.com/KieronQuinn/DarQ/releases",
+   "downloadLabel": "Download Link",
+   "developer": "KieronQuinn",
+   "requirements": "LSPosed, Android 10+",
+   "social": {
+    "github": "https://github.com/KieronQuinn",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "revanced-magisk-module",
+   "name": "ReVanced Magisk Module",
+   "shortName": "ReVanced Module",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "ReVanced YouTube/Music মডিউল",
+   "purpose_en": "ReVanced YouTube/Music module",
+   "desc_bn": "ReVanced-patched YouTube, YouTube Music ইত্যাদি root মডিউল হিসেবে install করে — বিজ্ঞাপন ছাড়া, background playসহ। প্রতিদিন auto-update হয়।",
+   "desc_en": "Installs ReVanced-patched YouTube, YouTube Music and more as a root module — ad-free with background play. Updated daily.",
+   "tutorial_bn": [
+    "Download Link থেকে তোমার চাওয়া অ্যাপের module zip download করো।",
+    "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage দিয়ে zip select করে flash করো।",
+    "Reboot দাও।",
+    "YouTube/Music খুলে ReVanced setting সাজাও; Play Store-এ ওই অ্যাপের auto-update বন্ধ রাখো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip for the app you want from the Download Link.",
+    "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+    "Tap Install from storage and flash the zip.",
+    "Reboot.",
+    "Open YouTube/Music and set up ReVanced; turn off Play Store auto-update for that app."
+   ],
+   "image": "https://opengraph.githubassets.com/1/j-hc/revanced-magisk-module",
+   "downloadUrl": "https://github.com/j-hc/revanced-magisk-module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "j-hc",
+   "requirements": "Magisk / KernelSU / APatch (root)",
+   "social": {
+    "github": "https://github.com/j-hc",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "acc",
+   "name": "Advanced Charging Controller (ACC)",
+   "shortName": "ACC",
+   "category": "Battery",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "ব্যাটারি চার্জ নিয়ন্ত্রণ",
+   "purpose_en": "Battery charging control",
+   "desc_bn": "চার্জ কত % এ থামবে, কত % এ আবার শুরু হবে, তাপমাত্রা সীমা — সব নিয়ন্ত্রণ করে ব্যাটারির আয়ু বাড়ায়।",
+   "desc_en": "Controls charging limits, resume levels and temperature caps to extend battery lifespan.",
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage দিয়ে zip flash করো।",
+    "Reboot দাও।",
+    "Terminal/root app দিয়ে acc command চালিয়ে charge limit (যেমন 80%) সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+    "Flash the zip via Install from storage.",
+    "Reboot.",
+    "Run the acc command in a terminal/root app to set your charge limit (e.g. 80%)."
+   ],
+   "image": "https://opengraph.githubassets.com/1/VR-25/acc",
+   "downloadUrl": "https://github.com/VR-25/acc/releases",
+   "downloadLabel": "Download Link",
+   "developer": "VR-25",
+   "requirements": "Magisk / KernelSU / APatch (root)",
+   "social": {
+    "github": "https://github.com/VR-25",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "universal-gms-doze",
+   "name": "Universal GMS Doze",
+   "shortName": "GMS Doze",
+   "category": "Battery",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Play Services ব্যাটারি সাশ্রয়",
+   "purpose_en": "Play Services battery saving",
+   "desc_bn": "Google Play Services-কে battery optimization-এর আওতায় এনে অকারণ ব্যাটারি খরচ কমায়।",
+   "desc_en": "Puts Google Play services under battery optimization to cut idle battery drain.",
+   "tutorial_bn": [
+    "Download Link থেকে module zip download করো।",
+    "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage দিয়ে zip flash করো।",
+    "Reboot দাও।",
+    "Settings > Battery-তে Google Play Services optimized দেখাচ্ছে কিনা যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Download the module zip from the Download Link.",
+    "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+    "Flash the zip via Install from storage.",
+    "Reboot.",
+    "Check in Settings > Battery that Google Play Services shows as optimized."
+   ],
+   "image": "https://opengraph.githubassets.com/1/gloeyisk/universal-gms-doze",
+   "downloadUrl": "https://github.com/gloeyisk/universal-gms-doze/releases",
+   "downloadLabel": "Download Link",
+   "developer": "gloeyisk",
+   "requirements": "Magisk / KernelSU / APatch (root)",
+   "social": {
+    "github": "https://github.com/gloeyisk",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "luckytool",
+   "name": "LuckyTool",
+   "shortName": "LuckyTool",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS/OxygenOS কাস্টমাইজেশন",
+   "purpose_en": "ColorOS/OxygenOS customization",
+   "desc_bn": "OPPO/OnePlus/realme (ColorOS/OxygenOS) ফোনের জন্য status bar, lockscreen, system UIসহ অনেক কাস্টমাইজেশন LSPosed মডিউল।",
+   "desc_en": "LSPosed customization for OPPO/OnePlus/realme (ColorOS/OxygenOS): status bar, lockscreen, system UI and more.",
+   "tutorial_bn": [
+    "Download Link থেকে APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ LuckyTool enable করো।",
+    "Scope-এ SystemUI আর Android System (framework) select করো।",
+    "Reboot দাও।",
+    "LuckyTool app থেকে status bar, lockscreen আর system setting সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable LuckyTool in the Modules list.",
+    "Select SystemUI and Android System (framework) in scope.",
+    "Reboot.",
+    "Set up status bar, lockscreen and system options inside LuckyTool."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.luckyzyx.luckytool",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.luckyzyx.luckytool/releases",
+   "downloadLabel": "Download Link",
+   "developer": "luckyzyx",
+   "requirements": "LSPosed, ColorOS/OxygenOS (OPPO/OnePlus/realme)",
+   "social": {
+    "github": "https://github.com/luckyzyx",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "oneuix",
+   "name": "One UI X",
+   "shortName": "One UI X",
+   "category": "Samsung",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung One UI-এর পুরো কাস্টমাইজেশন",
+   "purpose_en": "Full Samsung One UI customization",
+   "desc_bn": "Samsung ফোনে custom ROM-এর মতো ৯০+ tweak: status bar, Quick Settings, lockscreen/AOD, notification, camera, phone আর system-এর নানা setting বদলানো যায়।",
+   "desc_en": "90+ custom-ROM style tweaks for Samsung: status bar, Quick Settings, lockscreen/AOD, notifications, camera, phone and system options.",
+   "tutorial_bn": [
+    "Download Link থেকে One UI X-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ One UI X enable করো।",
+    "Scope-এ SystemUI আর Android System (framework) select করো (recommended scope থাকলে সেটাই রাখো)।",
+    "Reboot দাও।",
+    "One UI X app খুলে পছন্দের tweakগুলো একে একে চালু করো; কোনোটা কাজ না করলে reboot দিয়ে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the One UI X APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable One UI X in the Modules list.",
+    "Select SystemUI and Android System (framework) in scope (keep the recommended scope if offered).",
+    "Reboot.",
+    "Open One UI X and turn on the tweaks you want one by one; reboot if one does not apply."
+   ],
+   "image": "https://opengraph.githubassets.com/1/SoClear/OneUIX",
+   "downloadUrl": "https://github.com/SoClear/OneUIX/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SoClear",
+   "requirements": "LSPosed, Samsung One UI 5+ (Android 13+), root (Magisk/KernelSU/APatch)",
+   "social": {
+    "github": "https://github.com/SoClear",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "paddington",
+   "name": "Paddington",
+   "shortName": "Paddington",
+   "category": "Samsung",
+   "type": "LSPosed",
+   "purpose_bn": "Status bar-এর পাশের ফাঁকা জায়গা ঠিক করা",
+   "purpose_en": "Custom status bar side padding",
+   "desc_bn": "Samsung One UI 8.5 (Android 16)-এ status bar-এর দুই পাশে নিজের মতো padding বসানো যায়, যাতে ঘড়ি আর iconগুলো ঠিক জায়গায় থাকে।",
+   "desc_en": "Adds custom side padding to the status bar on Samsung One UI 8.5 / Android 16 so the clock and icons sit where you want.",
+   "tutorial_bn": [
+    "Download Link থেকে Paddington-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ Paddington enable করো।",
+    "Scope-এ SystemUI select করো (recommended scope থাকলে সেটাই রাখো)।",
+    "Reboot দাও।",
+    "Paddington app থেকে বাম আর ডান পাশের padding-এর মান বসাও; প্রয়োজনে SystemUI restart/reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the Paddington APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable Paddington in the Modules list.",
+    "Select SystemUI in scope (keep the recommended scope if offered).",
+    "Reboot.",
+    "Set the left and right padding values in Paddington; restart SystemUI or reboot if needed."
+   ],
+   "image": "https://opengraph.githubassets.com/1/mschiller890/paddington",
+   "downloadUrl": "https://github.com/mschiller890/paddington/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mschiller890",
+   "requirements": "LSPosed, Samsung One UI 8.5 / Android 16",
+   "social": {
+    "github": "https://github.com/mschiller890",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "prismlock",
+   "name": "PrismLock",
+   "shortName": "PrismLock",
+   "category": "Samsung",
+   "type": "LSPosed",
+   "purpose_bn": "Fingerprint icon আর touch effect বদলানো",
+   "purpose_en": "Fingerprint icons and touch effects",
+   "desc_bn": "Samsung One UI-তে in-display fingerprint-এর icon আর ছোঁয়ার animation বদলানো যায় — তৈরি design-এর বড় সংগ্রহ আছে, নিজের PNG/Lottie ছবিও বসানো যায়।",
+   "desc_en": "Replace the in-display fingerprint icon and touch animation on Samsung One UI, with a built-in design catalog or your own PNG/Lottie artwork.",
+   "tutorial_bn": [
+    "Download Link থেকে PrismLock-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ PrismLock enable করো।",
+    "Scope-এ com.samsung.android.biometrics.app.setting select করো (recommended scope থাকলে সেটাই রাখো)।",
+    "Reboot দাও।",
+    "PrismLock app থেকে পছন্দের fingerprint design আর touch effect বেছে নাও; setting নিজে থেকেই save হয়।"
+   ],
+   "tutorial_en": [
+    "Download and install the PrismLock APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable PrismLock in the Modules list.",
+    "Select com.samsung.android.biometrics.app.setting in scope (keep the recommended scope if offered).",
+    "Reboot.",
+    "Pick a fingerprint design and touch effect in PrismLock; changes save automatically."
+   ],
+   "image": "https://opengraph.githubassets.com/1/AurelioMo/prismlock",
+   "downloadUrl": "https://github.com/AurelioMo/prismlock/releases",
+   "downloadLabel": "Download Link",
+   "developer": "AurelioMo",
+   "requirements": "LSPosed (libxposed API 102), Samsung One UI with in-display fingerprint, Android 8+",
+   "social": {
+    "github": "https://github.com/AurelioMo",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "pixelinjector",
+   "name": "PixelInjector",
+   "shortName": "PixelInjector",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel ফোনের নানা tweak একসাথে",
+   "purpose_en": "Pixel tweaks in one module",
+   "desc_bn": "Google Pixel-এর জন্য SystemUI, Quick Settings, launcher, Gboard আর dialer-এর ছোট ছোট tweak এক মডিউলেই — আলাদা অনেক মডিউল লাগে না।",
+   "desc_en": "SystemUI, Quick Settings, launcher, Gboard and dialer tweaks for Google Pixel phones in a single module, instead of twenty separate ones.",
+   "tutorial_bn": [
+    "Download Link থেকে PixelInjector-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ PixelInjector enable করো।",
+    "Scope-এ SystemUIসহ recommended scope-এর appগুলো select করো (recommended scope থাকলে সেটাই রাখো)।",
+    "Reboot দাও।",
+    "PixelInjector app থেকে দরকারি tweakগুলো চালু করো; কোনো app-এ না ধরলে সেই app force-stop করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the PixelInjector APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable PixelInjector in the Modules list.",
+    "Select SystemUI and the other recommended-scope apps in scope (keep the recommended scope if offered).",
+    "Reboot.",
+    "Turn on the tweaks you want in PixelInjector; force-stop an app if a tweak does not apply to it."
+   ],
+   "image": "https://opengraph.githubassets.com/1/hxreborn/PixelInjector",
+   "downloadUrl": "https://github.com/hxreborn/PixelInjector/releases",
+   "downloadLabel": "Download Link",
+   "developer": "hxreborn",
+   "requirements": "LSPosed, Google Pixel",
+   "social": {
+    "github": "https://github.com/hxreborn",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "cemiuiler",
+   "name": "Cemiuiler",
+   "shortName": "Cemiuiler",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "MIUI কাস্টমাইজেশন",
+   "purpose_en": "MIUI customization",
+   "desc_bn": "Xiaomi-র MIUI-এর জন্য status bar, lockscreen, launcher আর system-এর নানা কাস্টমাইজেশন LSPosed মডিউল (পুরোনো MIUI-এর জন্য; HyperOS-এ HyperCeiler দেখো)।",
+   "desc_en": "LSPosed customization for Xiaomi MIUI: status bar, lockscreen, launcher and system options (for older MIUI; see HyperCeiler for HyperOS).",
+   "tutorial_bn": [
+    "Download Link থেকে Cemiuiler-এর APK download করে install করো।",
+    "LSPosed/Vector Manager খুলে Modules list-এ Cemiuiler enable করো।",
+    "Scope-এ SystemUI, launcher আর Android System (framework) select করো (recommended scope থাকলে সেটাই রাখো)।",
+    "Reboot দাও।",
+    "Cemiuiler app থেকে status bar, lockscreen আর system-এর setting সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the Cemiuiler APK from the Download Link.",
+    "Open LSPosed/Vector Manager and enable Cemiuiler in the Modules list.",
+    "Select SystemUI, the launcher and Android System (framework) in scope (keep the recommended scope if offered).",
+    "Reboot.",
+    "Set up status bar, lockscreen and system options inside Cemiuiler."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.sevtinge.cemiuiler",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.sevtinge.cemiuiler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sevtinge",
+   "requirements": "LSPosed, Xiaomi MIUI",
+   "social": {
+    "github": "https://github.com/sevtinge",
+    "telegram": "",
+    "website": "https://cemiuiler.sevtinge.cc/",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "ios-emoji",
+   "name": "iOS Emoji",
+   "shortName": "iOS Emoji",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Android-এ iOS-এর emoji",
+   "purpose_en": "iOS emoji on Android",
+   "desc_bn": "Systemlessভাবে Android-এর emoji font বদলে iOS-এর emoji বসিয়ে দেয়, সব app-এই iOS স্টাইলের emoji দেখা যায়।",
+   "desc_en": "Systemlessly replaces the Android emoji font with the iOS emoji font, so iOS-style emoji show across apps.",
+   "tutorial_bn": [
+    "Download Link থেকে iOS Emoji-এর module ZIP download করো।",
+    "KernelSU/Magisk/APatch Manager খুলে Modules tab-এ যাও।",
+    "Install from storage থেকে ZIP fileটা select করে install করো।",
+    "Install শেষ হলে reboot দাও।",
+    "Reboot-এর পর keyboard আর appগুলোতে iOS emoji দেখা যাবে; কোনো app-এ পুরোনো emoji থাকলে সেই app-এর cache clear করো।"
+   ],
+   "tutorial_en": [
+    "Download the iOS Emoji module ZIP from the Download Link.",
+    "Open KernelSU/Magisk/APatch Manager and go to the Modules tab.",
+    "Choose Install from storage and select the ZIP file.",
+    "Reboot when installation finishes.",
+    "After reboot, iOS emoji appear in the keyboard and apps; clear an app's cache if it still shows old emoji."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Keinta15/Magisk-iOS-Emoji",
+   "downloadUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Keinta15",
+   "requirements": "Magisk / KernelSU / APatch",
+   "social": {
+    "github": "https://github.com/Keinta15",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "liveboot",
+   "name": "LiveBoot",
+   "shortName": "LiveBoot",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Boot-এর সময় লাইভ log দেখানো boot animation",
+   "purpose_en": "Verbose live-log boot animation",
+   "desc_bn": "ফোন চালু হওয়ার সময় সাধারণ boot animation-এর বদলে Unix/Linux-এর মতো লাইভ boot log স্ক্রিনে দেখায়।",
+   "desc_en": "Shows a Unix-style verbose boot log on screen during startup instead of the normal boot animation.",
+   "tutorial_bn": [
+    "Download Link থেকে LiveBoot-এর module ZIP download করো।",
+    "KernelSU/Magisk/APatch Manager খুলে Modules tab-এ যাও।",
+    "Install from storage থেকে ZIP fileটা select করে install করো।",
+    "Install শেষ হলে reboot দাও।",
+    "পরের reboot-এ boot-এর সময় লাইভ log দেখা যাবে; বন্ধ করতে চাইলে Modules tab থেকে moduleটা disable/remove করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the LiveBoot module ZIP from the Download Link.",
+    "Open KernelSU/Magisk/APatch Manager and go to the Modules tab.",
+    "Choose Install from storage and select the ZIP file.",
+    "Reboot when installation finishes.",
+    "The live boot log appears on the next reboot; disable or remove the module in the Modules tab and reboot to turn it off."
+   ],
+   "image": "https://opengraph.githubassets.com/1/symbuzzer/livebootmodule",
+   "downloadUrl": "https://github.com/symbuzzer/livebootmodule/releases",
+   "downloadLabel": "Download Link",
+   "developer": "symbuzzer",
+   "requirements": "Magisk / KernelSU / APatch",
+   "social": {
+    "github": "https://github.com/symbuzzer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  }
+ ]
 }
