@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797248557,
+ "updatedAt": 1797248834,
  "modules": [
   {
    "id": "kernelsu",
@@ -17299,6 +17299,43 @@
     "Reboot the phone, then open HyperTweaks and turn on only the features you will use — everything is off by default.",
     "For keep-alive, add the package names of the apps to protect; protecting too many apps can cost RAM and battery.",
     "After changing a switch, restart the target app or reboot so the hook fully takes effect; if anything breaks, turn the feature off and reboot."
+   ]
+  },
+  {
+   "id": "qs-buried-toggles",
+   "name": "QS & Buried Toggles",
+   "shortName": "QS Toggles",
+   "category": "Samsung One UI",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "One UI-তে লুকানো system setting আর native Quick Settings tile এক WebUI dashboard থেকে চালু-বন্ধ করা",
+   "purpose_en": "Control buried system settings and native Quick Settings tiles on One UI from one WebUI dashboard",
+   "desc_bn": "Samsung One UI ও Android-এর জন্য KernelSU / Magisk / APatch module — কোনো আলাদা app লাগে না, root manager-এর Modules tab থেকে WebUI dashboard খুললেই সব toggle পাওয়া যায়। Extra Dim, Dolby Atmos, Eye Comfort Shield, Dark Mode, Auto-Rotate, Adaptive Brightness, Animation Scale (0x/0.5x/1x), Power Saving, One-Handed Mode, USB Debugging ও Developer Options-এর মতো লুকানো setting এখান থেকে বদলানো যায়। Quick Settings panel-এ Extra Dim, Eye Comfort Shield, Dark Mode-এর built-in SystemUI tile এবং Dolby Atmos, Sensors Off, Battery Protection-এর native tile যোগ করা যায়। চাইলে নির্দিষ্ট setting boot-এর পরও lock করে রাখা যায় (BOOT button) — default-এ কিছুই জোর করে চালু হয় না। CLI script (toggles.sh) দিয়েও terminal থেকে সব করা যায়।",
+   "desc_en": "A KernelSU / Magisk / APatch module for Samsung One UI and Android — no extra app needed; open its WebUI dashboard from the root manager's Modules tab to reach every toggle. It controls buried settings such as Extra Dim, Dolby Atmos, Eye Comfort Shield, Dark Mode, Auto-Rotate, Adaptive Brightness, Animation Scale (0x/0.5x/1x), Power Saving, One-Handed Mode, USB Debugging and Developer Options. It can add the built-in SystemUI Quick Settings tiles for Extra Dim, Eye Comfort Shield and Dark Mode, plus native Dolby Atmos, Sensors Off and Battery Protection tiles. Chosen settings can optionally be locked across boot with the BOOT button — nothing is forced on by default. A CLI script (toggles.sh) offers the same controls from a terminal.",
+   "image": "https://opengraph.githubassets.com/1/0xsiante/qs-toggles",
+   "downloadUrl": "https://github.com/0xsiante/qs-toggles/releases",
+   "downloadLabel": "Download Link",
+   "developer": "0xsiante",
+   "requirements": "Root: KernelSU / KernelSU Next / Magisk / APatch; Samsung One UI / Android",
+   "social": {
+    "github": "https://github.com/0xsiante/qs-toggles",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ qs_toggles zip file download করো।",
+    "KernelSU Manager / KernelSU Next / Magisk / APatch-এর Modules tab-এ গিয়ে zip file-টা install (flash) করো।",
+    "ফোন reboot করো।",
+    "Root manager-এ Modules → QS & Buried Toggles → WebUI খুলে যে toggle দরকার সেটা চালু-বন্ধ করো; Quick Settings tile যোগ করতে tile manager অংশটা ব্যবহার করো।",
+    "কোনো setting reboot-এর পরও একই রাখতে চাইলে সেই toggle-এর পাশে BOOT button চাপো; না চাইলে কিছুই boot-এ জোর করে চালু হবে না।"
+   ],
+   "tutorial_en": [
+    "Download the latest qs_toggles zip from the Download Link.",
+    "Install (flash) the zip from the Modules tab of KernelSU Manager / KernelSU Next / Magisk / APatch.",
+    "Reboot the phone.",
+    "Open Modules → QS & Buried Toggles → WebUI in your root manager and flip the toggles you need; use the tile manager section to add Quick Settings tiles.",
+    "To keep a setting after reboot, tap the BOOT button next to that toggle; otherwise nothing is forced on at boot."
    ]
   }
  ]
