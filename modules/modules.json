@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797238113,
+  "updatedAt": 1797238355,
   "modules": [
     {
       "id": "kernelsu",
@@ -12631,6 +12631,117 @@
         "Put your full-character TTF font file in the module fonts folder (/data/adb/modules/omnifont/fonts/).",
         "Open the module WebUI, select the font and tap Apply (low coverage fonts are rejected).",
         "Reboot to see the new font system-wide; roll back from the WebUI and reboot to undo."
+      ]
+    },
+    {
+      "id": "noto-unicode-fallback",
+      "name": "Noto Unicode Fallback",
+      "shortName": "Noto Unicode Fallback",
+      "category": "Fonts",
+      "type": "Magisk",
+      "purpose_bn": "Symbol ও গাণিতিক চিহ্ন ঠিকমতো দেখানোর জন্য Noto fallback font যোগ করা",
+      "purpose_en": "Add Noto Unicode fallback fonts for better symbol and maths character support",
+      "desc_bn": "Systemless Magisk module হিসেবে Noto Unicode fallback font যোগ করে, যাতে symbol, গাণিতিক চিহ্ন ও বিশেষ Unicode অক্ষর ফাঁকা বাক্স (tofu) না দেখিয়ে ঠিকমতো render হয়। System partition ছোঁয়া হয় না, module বন্ধ করলেই আগের অবস্থা ফিরে আসে।",
+      "desc_en": "A systemless Magisk module that adds Noto Unicode fallback fonts so symbols, mathematical characters and special Unicode glyphs render correctly instead of empty tofu boxes. The system partition is untouched, and disabling the module restores the previous state.",
+      "image": "https://opengraph.githubassets.com/1/anemia004/noto-unicode-fallback-magisk",
+      "downloadUrl": "https://github.com/anemia004/noto-unicode-fallback-magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "anemia004",
+      "requirements": "Magisk (root)",
+      "social": {
+        "github": "https://github.com/anemia004",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Noto-Unicode-Fallback zip download করো।",
+        "Magisk app খুলে Modules tab-এ যাও এবং Install from storage থেকে zip-টা select করো।",
+        "Flash শেষ হলে ফোন reboot করো।",
+        "Reboot-এর পর symbol/গাণিতিক অক্ষর আছে এমন লেখা খুলে দেখো ঠিকমতো render হচ্ছে কিনা।",
+        "ফিরতে চাইলে Magisk-এ module disable/remove করে আবার reboot করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Noto-Unicode-Fallback zip from the Download Link.",
+        "Open Magisk, go to the Modules tab and choose Install from storage, then select the zip.",
+        "Reboot the phone when flashing finishes.",
+        "After reboot, open text containing symbols or mathematical characters and check they render correctly.",
+        "To revert, disable or remove the module in Magisk and reboot again."
+      ]
+    },
+    {
+      "id": "mcmejiro-font",
+      "name": "MCMejiro Font",
+      "shortName": "MCMejiro Font",
+      "category": "Fonts",
+      "type": "Magisk",
+      "purpose_bn": "System font হিসেবে MCMejiro font ব্যবহার করা",
+      "purpose_en": "Use the MCMejiro font as the system font",
+      "desc_bn": "AndroPlus-এর Magisk font module — MCMejiro font-কে systemless ভাবে ফোনের system font করে দেয়। System partition বদলানো হয় না, তাই module remove করলেই stock font ফিরে আসে।",
+      "desc_en": "A Magisk font module by AndroPlus that applies the MCMejiro font systemlessly as the phone's system font. The system partition is not modified, so removing the module restores the stock font.",
+      "image": "https://opengraph.githubassets.com/1/AndroPlus-org/magisk-module-mcmejiro-font",
+      "downloadUrl": "https://github.com/AndroPlus-org/magisk-module-mcmejiro-font/releases",
+      "downloadLabel": "Download Link",
+      "developer": "AndroPlus-org",
+      "requirements": "Magisk (root)",
+      "social": {
+        "github": "https://github.com/AndroPlus-org",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ magisk-module-mcmejiro-font.zip download করো।",
+        "Magisk app খুলে Modules tab-এ যাও এবং Install from storage থেকে zip-টা select করো।",
+        "Flash শেষ হলে ফোন reboot করো।",
+        "Reboot-এর পর Settings ও app-গুলোতে নতুন system font দেখা যাবে।",
+        "Stock font-এ ফিরতে Magisk-এ module remove করে reboot করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest magisk-module-mcmejiro-font.zip from the Download Link.",
+        "Open Magisk, go to the Modules tab and choose Install from storage, then select the zip.",
+        "Reboot the phone when flashing finishes.",
+        "After reboot, the new system font appears in Settings and apps.",
+        "To return to the stock font, remove the module in Magisk and reboot."
+      ]
+    },
+    {
+      "id": "inkpanel",
+      "name": "InkPanel",
+      "shortName": "InkPanel",
+      "category": "Quick Settings",
+      "type": "LSPosed / Magisk",
+      "purpose_bn": "Hisense e-ink ফোনে এক ট্যাপে brightness panel আনা",
+      "purpose_en": "One-tap brightness panel for Hisense e-ink phones",
+      "desc_bn": "Hisense e-ink (HITV205N) ফোনের জন্য brightness panel — Quick Settings tile, LSPosed ও Magisk অংশ মিলিয়ে এক ট্যাপে brightness নিয়ন্ত্রণের panel খোলে, যাতে e-ink screen-এ বারবার Settings-এ যেতে না হয়।",
+      "desc_en": "A brightness panel for Hisense e-ink phones (HITV205N), combining a Quick Settings tile with LSPosed and Magisk parts so brightness can be controlled in one tap without repeatedly opening Settings on the e-ink screen.",
+      "image": "https://opengraph.githubassets.com/1/zuakeo/InkPanel",
+      "downloadUrl": "https://github.com/zuakeo/InkPanel/releases",
+      "downloadLabel": "Download Link",
+      "developer": "zuakeo",
+      "requirements": "LSPosed / Magisk, Hisense e-ink (HITV205N)",
+      "social": {
+        "github": "https://github.com/zuakeo",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ InkPanel APK download করে install করো।",
+        "LSPosed manager-এ InkPanel module enable করে developer-এর নির্দেশ অনুযায়ী scope দাও।",
+        "প্রয়োজনে root manager (Magisk/KernelSU) থেকে সংশ্লিষ্ট অংশ flash করে reboot করো।",
+        "Quick Settings panel edit করে InkPanel tile যোগ করো।",
+        "Tile-এ ট্যাপ করলেই brightness panel খুলবে; সেখান থেকে brightness ঠিক করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest InkPanel APK from the Download Link.",
+        "Enable the InkPanel module in LSPosed manager and set its scope as the developer directs.",
+        "If required, flash the Magisk part from your root manager and reboot.",
+        "Edit the Quick Settings panel and add the InkPanel tile.",
+        "Tap the tile to open the brightness panel and adjust brightness there."
       ]
     }
   ]
