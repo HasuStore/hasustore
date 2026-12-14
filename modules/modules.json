@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797219832,
+ "updatedAt": 1797220183,
  "modules": [
   {
    "id": "kernelsu",
@@ -1867,6 +1867,80 @@
    "requirements": "Magisk/KernelSU + LSPosed, Pixel ROM Android 17+",
    "social": {
     "github": "https://github.com/anirudhgupta109",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "bluetooth-library-patcher",
+   "name": "Bluetooth Library Patcher",
+   "shortName": "BT Library Patcher",
+   "category": "Samsung",
+   "type": "Magisk",
+   "purpose_bn": "Samsung-এ Bluetooth pairing হারানো বন্ধ করা",
+   "purpose_en": "Stop losing Bluetooth pairings on Samsung",
+   "desc_bn": "Root করা Samsung ফোনে reboot বা airplane mode বদলানোর পর Bluetooth pairing হারিয়ে যাওয়ার সমস্যা ঠিক করে। Bluetooth library-টা on-the-fly patch করে, Android 7 থেকে 16 পর্যন্ত বেশিরভাগ Samsung ডিভাইসে কাজ করে। শুধু Samsung stock/stock-based ROM-এর জন্য, AOSP ROM-এ নয়।",
+   "desc_en": "Fixes losing Bluetooth pairings after reboot or airplane-mode switches on rooted Samsung devices. It patches the Bluetooth library on the fly and supports most Samsung devices on Android 7 to 16. For Samsung stock/stock-based ROMs only, not AOSP ROMs.",
+   "tutorial_bn": [
+    "Download Link থেকে BluetoothLibraryPatcher-এর module ZIP download করো (TWRP zipটা নয়, সাধারণ module zipটা)।",
+    "Magisk Manager খুলে Modules tab-এ যাও, Install from storage থেকে ZIPটা select করে install করো।",
+    "Install শেষ হলে reboot দাও।",
+    "Reboot-এর পর Bluetooth ডিভাইসগুলো আবার pair করে দেখো — এরপর reboot/airplane mode-এর পরও pairing থাকার কথা।",
+    "Galaxy Watch-এর pairing-এ সমস্যা থাকলে developer-এর সতর্কতা মেনে চলো — S21 বা তার পরের মডেলে vendor partition-এর manual command চালাবে না, brick হতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download the BluetoothLibraryPatcher module ZIP from the Download Link (the normal module zip, not the TWRP zip).",
+    "Open Magisk Manager, go to the Modules tab, and install the ZIP via Install from storage.",
+    "Reboot when installation finishes.",
+    "Pair your Bluetooth devices again after reboot — pairings should now survive reboots and airplane-mode switches.",
+    "For Galaxy Watch pairing issues, heed the developer warning: do not run the manual vendor-partition commands on S21 or newer models, as they can brick the device."
+   ],
+   "image": "https://opengraph.githubassets.com/1/3arthur6/BluetoothLibraryPatcher",
+   "downloadUrl": "https://github.com/3arthur6/BluetoothLibraryPatcher/releases",
+   "downloadLabel": "Download Link",
+   "developer": "3arthur6",
+   "requirements": "Magisk, Samsung stock/stock-based ROM, Android 7-16",
+   "social": {
+    "github": "https://github.com/3arthur6",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "video-to-bootanimation",
+   "name": "Video to BootAnimation",
+   "shortName": "Video BootAnimation",
+   "category": "Customization",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "ভিডিও দিয়ে boot animation বানানো",
+   "purpose_en": "Set a video as boot animation",
+   "desc_bn": "নিজের পছন্দের MP4 ভিডিওকে ফোনের boot animation বানিয়ে ফেলা যায়, PC লাগে না। Module install করার সময়ই ভিডিওটা bootanimation ZIP-এ convert হয়ে যায়, চাইলে resolution, fps আর audio-ও ঠিক করা যায়।",
+   "desc_en": "Turns your own MP4 video into your phone's boot animation with no PC needed. The module converts the video to a bootanimation ZIP during installation, with optional resolution, frame-rate and audio settings.",
+   "tutorial_bn": [
+    "পছন্দের MP4 ভিডিওটার নাম বদলে bootvideo.mp4 রাখো আর internal storage-এর মূল জায়গায় (/sdcard/) রাখো।",
+    "চাইলে /sdcard/-এ cfg.txt ফাইল বানিয়ে width, height, fps বা audio=on/off ঠিক করে দিতে পারো — না দিলে নিজে থেকেই detect করবে।",
+    "Download Link থেকে module ZIP download করো।",
+    "Magisk/KernelSU Manager-এর Modules tab থেকে Install from storage দিয়ে ZIPটা install করো — install-এর সময়ই ভিডিও convert হবে।",
+    "Reboot দাও, নতুন boot animation দেখা যাবে। ভিডিও বদলাতে চাইলে নতুন bootvideo.mp4 রেখে moduleটা আবার install করো।"
+   ],
+   "tutorial_en": [
+    "Rename your MP4 video to bootvideo.mp4 and put it in the root of internal storage (/sdcard/).",
+    "Optionally create cfg.txt in /sdcard/ to set width, height, fps or audio on/off — leave it out for auto-detection.",
+    "Download the module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab in Magisk/KernelSU Manager via Install from storage — the video converts during installation.",
+    "Reboot to see the new boot animation. To change the video, replace bootvideo.mp4 and install the module again."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/video-to-bootanimation",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Magisk-Modules-Alt-Repo",
+   "requirements": "Magisk / KernelSU, ROM using bootanimation.zip",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo",
     "telegram": "",
     "website": "",
     "x": "",
