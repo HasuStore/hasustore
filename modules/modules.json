@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797250944,
+  "updatedAt": 1797251320,
   "modules": [
     {
       "id": "kernelsu",
@@ -19186,6 +19186,80 @@
         "Choose Install from storage and flash the ZIP.",
         "Reboot the phone.",
         "After rebooting, check the new system font is applied."
+      ]
+    },
+    {
+      "id": "biometric-app-lock",
+      "name": "Biometric App Lock",
+      "shortName": "Biometric App Lock",
+      "category": "Privacy",
+      "type": "LSPosed",
+      "purpose_bn": "পছন্দের app fingerprint/face unlock দিয়ে lock করা",
+      "purpose_en": "Lock chosen apps behind fingerprint or face unlock",
+      "desc_bn": "LSPosed/Xposed module — stock Android-এ per-app lock নেই, এই module সেটা যোগ করে; System Framework level-এ launch আটকে দেয়, authenticate না করা পর্যন্ত locked app-এর activity তৈরি হয় না।",
+      "desc_en": "An Xposed module that locks apps you choose behind fingerprint or face unlock, intercepting launches at the System Framework level so a locked app never opens until you authenticate.",
+      "image": "https://opengraph.githubassets.com/1/hxreborn/biometric-app-lock",
+      "downloadUrl": "https://github.com/hxreborn/biometric-app-lock/releases",
+      "downloadLabel": "Download Link",
+      "developer": "hxreborn",
+      "requirements": "LSPosed / Xposed",
+      "social": {
+        "github": "https://github.com/hxreborn/biometric-app-lock",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Biometric App Lock APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module-এর app খুলে কোন app lock করবে select করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Biometric App Lock APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module app and choose which apps to lock."
+      ]
+    },
+    {
+      "id": "boosteroid-plus",
+      "name": "Boosteroid+",
+      "shortName": "Boosteroid+",
+      "category": "Per-App Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Boosteroid app-এ advanced streaming setting unlock করা",
+      "purpose_en": "Unlock advanced streaming settings in the Boosteroid app",
+      "desc_bn": "Xposed module — Boosteroid app-এর advanced setting unlock করে: display refresh rate অনুযায়ী frame rate, বেশি bitrate ও custom resolution।",
+      "desc_en": "An Xposed module to customize advanced settings in the Boosteroid app, including frame rate matched to your display, higher bitrate and custom resolution.",
+      "image": "https://opengraph.githubassets.com/1/nitanmarcel/BoosteroidPlus",
+      "downloadUrl": "https://github.com/nitanmarcel/BoosteroidPlus/releases",
+      "downloadLabel": "Download Link",
+      "developer": "nitanmarcel",
+      "requirements": "LSPosed / Xposed, Boosteroid app",
+      "social": {
+        "github": "https://github.com/nitanmarcel/BoosteroidPlus",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Boosteroid+ APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ Boosteroid app select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Boosteroid খুলে frame rate, bitrate ও resolution নিজের মতো set করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Boosteroid+ APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the Boosteroid app in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open Boosteroid and set frame rate, bitrate and resolution to your liking."
       ]
     }
   ]
