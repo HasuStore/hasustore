@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797269922,
+ "updatedAt": 1797270185,
  "modules": [
   {
    "id": "kernelsu",
@@ -24257,6 +24257,117 @@
    "requirements": "LSPosed + root; verified on iQOO Neo11 / OriginOS 7 (Android 17)",
    "social": {
     "github": "https://github.com/ykl03/VpnTether",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "coloros-enhance",
+   "name": "ColorOS Enhance",
+   "shortName": "ColorOS Enhance",
+   "category": "ColorOS Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS-এর fluid cloud, status bar, control center, navigation gesture আর AOD customize করা",
+   "purpose_en": "Customize ColorOS fluid cloud, status bar, control center, navigation gestures and AOD",
+   "desc_bn": "LSPosed module যা ColorOS-এর fluid cloud capsule ও expanded card, notification-to-fluid-cloud, status bar, control center, navigation gesture আর panoramic AOD গভীরভাবে customize করতে দেয় — capsule-এর আকার/অবস্থান/আচরণ, media rhythm, lockscreen card ইত্যাদি। ColorOS 16 (Android 16) ও ColorOS 17 (Android 17)-এর জন্য; libxposed API 102 সাপোর্ট করা LSPosed লাগবে, মডেল ও firmware অনুযায়ী feature ভিন্ন হতে পারে।",
+   "desc_en": "An LSPosed module to deeply customize ColorOS fluid cloud capsules and expanded cards, notification-to-fluid-cloud, the status bar, control center, navigation gestures and panoramic AOD — capsule size/position/behaviour, media rhythm, lockscreen cards and more. For ColorOS 16 (Android 16) and ColorOS 17 (Android 17); needs an LSPosed with libxposed API 102 support, and features may vary by model and firmware.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ColorOS Enhance APK download করে install করো।",
+    "LSPosed (libxposed API 102 সাপোর্ট করা) খুলে module enable করো এবং recommended scope select করো।",
+    "ফোন পুরোপুরি reboot করো (developer install/upgrade-এর পর full restart বলেছেন)।",
+    "Module app খুলে fluid cloud, status bar, control center, gesture বা AOD-এর setting নিজের মতো সাজাও।",
+    "কোনো feature কাজ না করলে মনে রেখো মডেল/firmware অনুযায়ী সাপোর্ট ভিন্ন হতে পারে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest ColorOS Enhance APK from the Download Link.",
+    "Open LSPosed (with libxposed API 102 support), enable the module and select the recommended scope.",
+    "Fully reboot the phone (the developer asks for a full restart after install/upgrade).",
+    "Open the module app and set up fluid cloud, status bar, control center, gesture or AOD options to your liking.",
+    "If a feature does not work, note that support can vary by model and firmware."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Howard-Tse/ColorOS-Enhance",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Howard-Tse",
+   "requirements": "LSPosed with libxposed API 102, ColorOS 16/17 (Android 16/17)",
+   "social": {
+    "github": "https://github.com/Howard-Tse/ColorOS-Enhance",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "screenshot-muort521",
+   "name": "Screenshot (Anti-Disable)",
+   "shortName": "Screenshot",
+   "category": "Screenshot / Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "FLAG_SECURE দেওয়া app-এও screenshot ও screen recording জোর করে চালু করা",
+   "purpose_en": "Force-enable screenshots and screen recording in FLAG_SECURE apps",
+   "desc_bn": "LSPosed/Vector module যা system_server পর্যায়ে window-কে non-secure ধরে FLAG_SECURE bypass করে, Android 14+-এর layer-level 'skip screenshot' mark আর recents thumbnail block-ও সরায় — ফলে সুরক্ষিত app-এও screenshot/record হয় এবং recents-এ আসল thumbnail ফিরে আসে। OPPO/ColorOS casting (phone-to-PC) ভাঙে না বলে developer জানিয়েছেন। Android 12–17; libxposed API 102 framework লাগবে।",
+   "desc_en": "An LSPosed/Vector module that treats windows as non-secure at the system_server level to bypass FLAG_SECURE, also clearing Android 14+ layer-level 'skip screenshot' marks and the recents-thumbnail block — so protected apps can be screenshotted/recorded and recents shows real thumbnails again. The developer notes OPPO/ColorOS casting (phone-to-PC) keeps working. Android 12–17; needs a libxposed API 102 framework.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Screenshot APK download করে install করো।",
+    "LSPosed/Vector খুলে module enable করো; scope-এ system (অবশ্যই) আর যেসব app-এ screenshot/record চাও সেগুলো select করো — যত বেশি app, তত কম সমস্যা।",
+    "ফোন reboot বা soft-reboot করো।",
+    "সুরক্ষিত app খুলে screenshot/record করে test করো।",
+    "কোনো app-এ এখনো ধূসর/blank এলে সেই app-কে scope-এ যোগ করে force-stop করে আবার খোলো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Screenshot APK from the Download Link.",
+    "Open LSPosed/Vector, enable the module, and in its scope select system (required) plus every app you want to screenshot/record — the more apps, the fewer issues.",
+    "Reboot or soft-reboot the phone.",
+    "Open a protected app and test screenshot/recording.",
+    "If an app still comes out grey/blank, add that app to the scope, force-stop it and reopen it."
+   ],
+   "image": "https://opengraph.githubassets.com/1/muort521/screenshot",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.muort521.screenshot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "muort521",
+   "requirements": "LSPosed/Vector with libxposed API 102, Android 12–17, scope: system + target apps",
+   "social": {
+    "github": "https://github.com/muort521/screenshot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "safewalk",
+   "name": "SafeWalk",
+   "shortName": "SafeWalk",
+   "category": "Safety / System UI",
+   "type": "LSPosed",
+   "purpose_bn": "হাঁটার সময় rear camera-র রাস্তার ছবি ছোট window-তে দেখিয়ে নিরাপদে চলতে সাহায্য করা",
+   "purpose_en": "Show a rear-camera road preview in a small window while walking, for safer walking",
+   "desc_bn": "হাঁটার নিরাপত্তার tool: accelerometer দিয়ে বুঝে তুমি সত্যিই হাঁটছো কি না, হাঁটলেই rear camera-র রাস্তার ছবি ছোট floating window-তে দেখায় আর নিচের দিকে তাকিয়ে হাঁটলে সতর্ক করে; location/trajectory ফোনের বাইরে যায় না। Root ছাড়া সাধারণ app হিসেবেও চলে; LSPosed module হিসেবে enable করলে (scope শুধু SystemUI) 50-step smart reminder, HyperOS super island/focus notification আর System UI adaptation যোগ হয়। Android 13+।",
+   "desc_en": "A walking-safety tool: it uses the accelerometer to tell whether you are really walking, then shows a rear-camera road preview in a small floating window and warns you when you walk looking down; location/trajectory never leaves the phone. It also runs as a normal app without root; enabling it as an LSPosed module (SystemUI scope only) adds the 50-step smart reminder, HyperOS super island/focus notification and System UI adaptation. Android 13+.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ SafeWalk APK download করে install করো।",
+    "App খুলে চাওয়া permission গুলো দাও — root ছাড়াই road-preview window আর gait detection চলবে।",
+    "LSPosed feature চাইলে LSPosed/Vector-এ module enable করে scope-এ শুধু System UI (com.android.systemui) select করো।",
+    "SystemUI restart করো বা ফোন reboot করো, যাতে module ঠিকমতো inject হয়।",
+    "হাঁটা শুরু করে road-preview window ও reminder ঠিকমতো আসছে কি না test করো; window-র আকার/অবস্থান/স্বচ্ছতা app থেকেই বদলানো যায়।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest SafeWalk APK from the Download Link.",
+    "Open the app and grant the permissions it asks for — the road-preview window and gait detection work without root.",
+    "For the LSPosed features, enable the module in LSPosed/Vector and select only System UI (com.android.systemui) in its scope.",
+    "Restart SystemUI or reboot the phone so the module injects properly.",
+    "Start walking and test the road-preview window and reminders; window size/position/transparency can be changed in the app."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.wumisc.safewalk",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.wumisc.safewalk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wumisc",
+   "requirements": "Android 13+; optional LSPosed/Vector (libxposed API 102) with SystemUI scope",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.wumisc.safewalk",
     "telegram": "",
     "website": "",
     "x": "",
