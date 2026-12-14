@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797248274,
+ "updatedAt": 1797248557,
  "modules": [
   {
    "id": "kernelsu",
@@ -17262,6 +17262,43 @@
     "Set your launcher as the default home app.",
     "Open the HyperLauncher app and follow its setup screen — fix any failing item with the button it offers, and grant superuser access in your root manager if asked.",
     "Turn on gesture navigation and test home, recents, quick-switch and back gestures; if anything breaks, disable the module and restart the launchers."
+   ]
+  },
+  {
+   "id": "hypertweaks",
+   "name": "HyperTweaks",
+   "shortName": "HyperTweaks",
+   "category": "Xiaomi / HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ keyboard navigation bar, app background keep-alive আর system behaviour-এর ছোটখাটো tweak এক module-এ",
+   "purpose_en": "Small HyperOS system tweaks in one module: keyboard navigation bar, app keep-alive and more",
+   "desc_bn": "HyperOS-এর জন্য তৈরি ব্যক্তিগত LSPosed module — সব feature শুরুতে বন্ধ থাকে, settings থেকে যেটা চাও সেটাই চালু করো। Input method (keyboard) navigation bar-এর আচরণ ঠিক করা যায়, navigation button সাজানো যায়, আর Android 16-এ input method বদলের button-এ short press দিলে সরাসরি input method বেছে নেওয়ার list খোলার option আছে। Package নামের list দিয়ে নির্দিষ্ট app-কে HyperOS-এর background cleaning থেকে বাঁচানো যায়, যাতে অনেকক্ষণ পরে ফিরলে app আবার reload না হয় (যেমন Firefox)। Google Photos-এর map-এ China-র coordinate ঠিক দেখানোর feature-ও আছে। Settings page-এ Monet dynamic colour ও dark mode চলে। Developer Xiaomi 15 Ultra, HyperOS 3-তে পরীক্ষা করেছেন; সব HyperOS/Android version-এ চলার নিশ্চয়তা নেই, তাই সাবধানে ব্যবহার করো। Android 13+ ও LSPosed লাগবে।",
+   "desc_en": "A personal LSPosed module for HyperOS — every feature is off by default, so enable only what you want in its settings. It tweaks the input method (keyboard) navigation bar, lets you customise its buttons, and on Android 16 can make a short press of the input-method switch button open the input method picker directly. A package-name list protects chosen apps from HyperOS background cleaning so they do not reload when you return to them (for example Firefox). It also corrects map coordinates in Google Photos for mainland China. The settings page supports Monet dynamic colour and dark mode. The developer tested on a Xiaomi 15 Ultra running HyperOS 3; compatibility with every HyperOS/Android version is not guaranteed, so use with care. Requires Android 13+ and LSPosed.",
+   "image": "https://opengraph.githubassets.com/1/togls/HyperTweaks",
+   "downloadUrl": "https://github.com/togls/HyperTweaks/releases",
+   "downloadLabel": "Download Link",
+   "developer": "togls",
+   "requirements": "Root + LSPosed; HyperOS; Android 13+ (IME hook)",
+   "social": {
+    "github": "https://github.com/togls/HyperTweaks",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperTweaks APK download করে install করো।",
+    "LSPosed Manager-এ HyperTweaks enable করে scope-এ অন্তত system tick করো; keyboard feature-এর জন্য তোমার keyboard app, keep-alive-এর জন্য com.miui.powerkeeper ও যে app বাঁচাতে চাও সেটা, আর Google Photos feature-এর জন্য Google Photos tick করো।",
+    "ফোন reboot করো, তারপর HyperTweaks app খুলে শুধু যে feature ব্যবহার করবে সেটাই চালু করো — সব feature শুরুতে বন্ধ থাকে।",
+    "Keep-alive ব্যবহার করলে বাঁচাতে চাও এমন app-এর package নাম list-এ যোগ করো; বেশি app যোগ করলে RAM ও battery বেশি খরচ হতে পারে।",
+    "Switch বদলালে target app restart বা ফোন reboot দিলে hook পুরোপুরি কার্যকর হয়; সমস্যা হলে feature বন্ধ করে reboot দাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperTweaks APK from the Download Link and install it.",
+    "Enable HyperTweaks in LSPosed Manager and tick at least system in its scope; for the keyboard features tick your keyboard app, for keep-alive tick com.miui.powerkeeper and the app you want to protect, and for the Google Photos feature tick Google Photos.",
+    "Reboot the phone, then open HyperTweaks and turn on only the features you will use — everything is off by default.",
+    "For keep-alive, add the package names of the apps to protect; protecting too many apps can cost RAM and battery.",
+    "After changing a switch, restart the target app or reboot so the hook fully takes effect; if anything breaks, turn the feature off and reboot."
    ]
   }
  ]
