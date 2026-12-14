@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797232929,
+  "updatedAt": 1797233230,
   "modules": [
     {
       "id": "kernelsu",
@@ -9637,6 +9637,191 @@
       "requirements": "KernelSU / Magisk, Vector, MIUI / HyperOS",
       "social": {
         "github": "https://github.com/ayankarmakar913",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "samsung-notihighlights-ai",
+      "name": "Samsung Notification Highlights AI",
+      "shortName": "NotiHighlightsAI",
+      "category": "Samsung One UI",
+      "type": "LSPosed",
+      "purpose_bn": "One UI 8.5-এ সব ভাষায় notification summary চালু করা",
+      "purpose_en": "Unlock notification summaries in all languages on One UI 8.5",
+      "desc_bn": "Samsung One UI 8.5-এর Notification Highlights / Summarize Notifications ফিচার সব ভাষায় ব্যবহার করতে দেয়, নিজের পছন্দের LLM দিয়ে custom summary আর priority notification-সহ।",
+      "desc_en": "Enables Samsung One UI 8.5 Notification Highlights / Summarize Notifications in all languages, with custom LLM summaries and priority notifications.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ NotiHighlightsAI APK download করো।",
+        "APK-টা install করো (unknown apps থেকে install-এর অনুমতি লাগলে দিয়ে দাও)।",
+        "LSPosed/Vector Manager খুলে Modules-এ গিয়ে module-টা enable করো।",
+        "Scope-এ SystemUI / সংশ্লিষ্ট Samsung notification app select করো।",
+        "ফোন reboot করো বা SystemUI force-stop করো, তারপর module app খুলে ভাষা/LLM সেটিং ঠিক করে নাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest NotiHighlightsAI APK from the Download Link.",
+        "Install the APK (allow installs from unknown apps if asked).",
+        "Open LSPosed/Vector Manager, go to Modules and enable the module.",
+        "In scope, select SystemUI / the related Samsung notification apps.",
+        "Reboot or force-stop SystemUI, then open the module app and set your language/LLM options."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Furkan-Tsc/Samsung-NotiHighlights-AI",
+      "downloadUrl": "https://github.com/Furkan-Tsc/Samsung-NotiHighlights-AI/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Furkan-Tsc",
+      "requirements": "Root, LSPosed / Vector, Samsung One UI 8.5",
+      "social": {
+        "github": "https://github.com/Furkan-Tsc",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperlyrics-enhanced",
+      "name": "HyperLyrics Enhanced",
+      "shortName": "HyperLyrics",
+      "category": "Lyrics / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS-এ HyperIsland ও AOD-তে গানের lyric দেখানো",
+      "purpose_en": "Show song lyrics on HyperIsland and AOD on HyperOS",
+      "desc_bn": "Xiaomi HyperOS-এর জন্য LSPosed module — HyperIsland আর always-on display-তে lyric দেখায়, সাথে সব Android-এর জন্য Apple Music অভিজ্ঞতার উন্নতি।",
+      "desc_en": "An LSPosed module for Xiaomi HyperOS that shows lyrics on HyperIsland and the always-on display, plus general Android Apple Music experience improvements.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ HyperLyrics Enhanced APK download করো।",
+        "APK-টা install করো (unknown apps থেকে install-এর অনুমতি লাগলে দিয়ে দাও)।",
+        "LSPosed/Vector Manager খুলে Modules-এ গিয়ে module-টা enable করো।",
+        "Scope-এ SystemUI ও তোমার music app (যেমন Apple Music) select করো।",
+        "ফোন reboot করো, তারপর module app খুলে lyric style ও display অপশন ঠিক করে নাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest HyperLyrics Enhanced APK from the Download Link.",
+        "Install the APK (allow installs from unknown apps if asked).",
+        "Open LSPosed/Vector Manager, go to Modules and enable the module.",
+        "In scope, select SystemUI and your music app (e.g. Apple Music).",
+        "Reboot the phone, then open the module app and set the lyric style and display options."
+      ],
+      "image": "https://opengraph.githubassets.com/1/juren233/HyperLyrics-Enhanced",
+      "downloadUrl": "https://github.com/juren233/HyperLyrics-Enhanced/releases",
+      "downloadLabel": "Download Link",
+      "developer": "juren233",
+      "requirements": "Root, LSPosed / Vector, Xiaomi HyperOS (Apple Music tweaks on general Android)",
+      "social": {
+        "github": "https://github.com/juren233",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "custom-certificate-authorities",
+      "name": "Custom Certificate Authorities",
+      "shortName": "Custom CA",
+      "category": "Security / Network",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "User CA certificate-কে system trust store-এ নেওয়া",
+      "purpose_en": "Move user CA certificates into the system trust store",
+      "desc_bn": "Magisk module যা user-installed certificate authority-গুলোকে system trust store-এ সরিয়ে দেয়, যাতে সব app সেগুলোকে trusted হিসেবে মানে।",
+      "desc_en": "A Magisk module that moves user-installed certificate authorities into the system trust store, making them trusted by all apps.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Custom_Certificate_Authorities ZIP download করো।",
+        "আগে Android Settings থেকে তোমার CA certificate-টা user certificate হিসেবে install করে নাও।",
+        "KernelSU/Magisk Manager খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে ZIP-টা select করে install শেষ হতে দাও।",
+        "ফোন reboot করো; এখন সব app ওই CA-কে trusted হিসেবে মানবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest Custom_Certificate_Authorities ZIP from the Download Link.",
+        "First install your CA certificate as a user certificate in Android Settings.",
+        "Open KernelSU/Magisk Manager and go to the Modules tab.",
+        "Tap Install from storage, pick the ZIP and let it finish installing.",
+        "Reboot the phone; all apps should now trust that CA."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/custom-certificate-authorities",
+      "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/custom-certificate-authorities/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Magisk-Modules-Alt-Repo",
+      "requirements": "Magisk / KernelSU / APatch, a user-installed CA certificate",
+      "social": {
+        "github": "https://github.com/Magisk-Modules-Alt-Repo",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "origin-ceiler",
+      "name": "OriginCeiler",
+      "shortName": "OriginCeiler",
+      "category": "OriginOS Customization",
+      "type": "LSPosed",
+      "purpose_bn": "OriginOS-এ গভীর customization — glass, icon, status bar",
+      "purpose_en": "Deep OriginOS customization — glass, icons, status bar",
+      "desc_bn": "OriginOS-এর জন্য গভীর customization LSPosed module: liquid glass, iOS-style icon, status bar সাজানো, Atomic Island বাড়তি ফিচার আর system update tool। Root + LSPosed লাগে।",
+      "desc_en": "A deep-customization LSPosed module for OriginOS: liquid glass, iOS-style icons, status bar rearrangement, Atomic Island enhancements and system update tools. Needs root + LSPosed.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OriginCeiler APK download করো।",
+        "APK-টা install করো (unknown apps থেকে install-এর অনুমতি লাগলে দিয়ে দাও)।",
+        "LSPosed/Vector Manager খুলে Modules-এ গিয়ে module-টা enable করো।",
+        "Scope-এ SystemUI, launcher ও সংশ্লিষ্ট system app select করো।",
+        "ফোন reboot করো, তারপর module app খুলে glass/icon/status bar অপশনগুলো নিজের মতো সাজিয়ে নাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest OriginCeiler APK from the Download Link.",
+        "Install the APK (allow installs from unknown apps if asked).",
+        "Open LSPosed/Vector Manager, go to Modules and enable the module.",
+        "In scope, select SystemUI, the launcher and related system apps.",
+        "Reboot the phone, then open the module app and set the glass/icon/status bar options to your taste."
+      ],
+      "image": "https://opengraph.githubassets.com/1/lesonata/OriginCeiler-zh",
+      "downloadUrl": "https://github.com/lesonata/OriginCeiler-zh/releases",
+      "downloadLabel": "Download Link",
+      "developer": "lesonata",
+      "requirements": "Root, LSPosed / Vector, OriginOS",
+      "social": {
+        "github": "https://github.com/lesonata",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "card-studio",
+      "name": "CardStudio",
+      "shortName": "CardStudio",
+      "category": "Wallet Customization",
+      "type": "LSPosed",
+      "purpose_bn": "OnePlus/OPPO Wallet কার্ডের ছবি নিজের মতো সাজানো",
+      "purpose_en": "Customise OnePlus/OPPO Wallet card artwork",
+      "desc_bn": "OnePlus / OPPO Wallet-এর কার্ড artwork নিজের মতো বদলানোর free LSPosed module; OnePlus 13T-তে ColorOS 17-এ পরীক্ষিত।",
+      "desc_en": "A free LSPosed module to customise OnePlus / OPPO Wallet card artwork; tested on the OnePlus 13T with ColorOS 17.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ CardStudio APK download করো।",
+        "APK-টা install করো (unknown apps থেকে install-এর অনুমতি লাগলে দিয়ে দাও)।",
+        "LSPosed/Vector Manager খুলে Modules-এ গিয়ে module-টা enable করো।",
+        "Scope-এ Wallet app select করো।",
+        "Wallet app force-stop করে আবার খোলো, তারপর module app থেকে কার্ডের ছবি বেছে সাজিয়ে নাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest CardStudio APK from the Download Link.",
+        "Install the APK (allow installs from unknown apps if asked).",
+        "Open LSPosed/Vector Manager, go to Modules and enable the module.",
+        "In scope, select the Wallet app.",
+        "Force-stop and reopen the Wallet app, then pick and arrange your card artwork in the module app."
+      ],
+      "image": "https://opengraph.githubassets.com/1/TheSmallHanCat/CardStudio",
+      "downloadUrl": "https://github.com/TheSmallHanCat/CardStudio/releases",
+      "downloadLabel": "Download Link",
+      "developer": "TheSmallHanCat",
+      "requirements": "Root, LSPosed / Vector, OnePlus / OPPO Wallet (ColorOS)",
+      "social": {
+        "github": "https://github.com/TheSmallHanCat",
         "telegram": "",
         "website": "",
         "x": "",
