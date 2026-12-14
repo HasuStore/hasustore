@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797229024,
+  "updatedAt": 1797230737,
   "modules": [
     {
       "id": "kernelsu",
@@ -7935,6 +7935,117 @@
       "requirements": "LSPosed + Android 13, MIUI 14 / HyperOS 1",
       "social": {
         "github": "https://github.com/thetvplus",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "restore-rounded-sliders",
+      "name": "RestoreRoundedSliders",
+      "shortName": "Rounded Sliders",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Pixel-এ পুরনো গোল brightness/volume slider ফিরিয়ে আনা",
+      "purpose_en": "Restore classic rounded brightness and volume sliders on Pixel",
+      "desc_bn": "Android 17 Pixel ফোনে brightness ও volume slider-এর আগের গোল (rounded) চেহারা ফিরিয়ে আনে — SystemUI-এর slider appearance কাস্টমাইজ করার ছোট্ট Xposed/LSPosed module।",
+      "desc_en": "Restores the classic rounded brightness and volume slider appearance on Android 17 Pixel phones — a small Xposed/LSPosed SystemUI appearance module.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module-টা enable করো।",
+        "Scope-এ SystemUI select করো।",
+        "Reboot দাও অথবা SystemUI restart/force-stop করো।",
+        "Brightness বা volume slider খুলে গোল চেহারা ফিরেছে কিনা যাচাই করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the latest release at the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select SystemUI in the scope.",
+        "Reboot, or restart/force-stop SystemUI.",
+        "Open the brightness or volume slider and check the rounded look is back."
+      ],
+      "image": "https://opengraph.githubassets.com/1/cgiangreco/RestoreRoundedSliders",
+      "downloadUrl": "https://github.com/cgiangreco/RestoreRoundedSliders/releases",
+      "downloadLabel": "Download Link",
+      "developer": "cgiangreco",
+      "requirements": "LSPosed/Xposed, Android 17 Pixel",
+      "social": {
+        "github": "https://github.com/cgiangreco",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyper-topctl",
+      "name": "Hyper-TopCtl",
+      "shortName": "Hyper TopCtl",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Status bar tap করে scroll-to-top gesture কাস্টমাইজ করা",
+      "purpose_en": "Customise the status bar tap-to-scroll-to-top gesture",
+      "desc_bn": "HyperOS-এ status bar-এ tap করলে উপরে scroll হওয়ার gesture নিজের মতো সাজানোর LSPosed module।",
+      "desc_en": "An LSPosed module for customising the status bar tap-to-scroll-to-top gesture on HyperOS.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর release APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module-টা enable করো।",
+        "Scope-এ SystemUI select করো (module যা suggest করে সেটাই রাখো)।",
+        "Reboot দাও, তারপর module-এর app খুলো।",
+        "App থেকে tap gesture-এর setting সাজিয়ে status bar-এ tap করে যাচাই করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the release APK from the latest release at the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select SystemUI in the scope (keep whatever the module suggests).",
+        "Reboot, then open the module app.",
+        "Set up the tap gesture in the app and test it by tapping the status bar."
+      ],
+      "image": "https://opengraph.githubassets.com/1/NoneStudioSoftware/Hyper-TopCtl",
+      "downloadUrl": "https://github.com/NoneStudioSoftware/Hyper-TopCtl/releases",
+      "downloadLabel": "Download Link",
+      "developer": "NoneStudioSoftware",
+      "requirements": "LSPosed, HyperOS",
+      "social": {
+        "github": "https://github.com/NoneStudioSoftware",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperos-boot-animation",
+      "name": "HyperOS Boot Animation Module",
+      "shortName": "Boot Animation",
+      "category": "Customization",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "Partition না বদলে boot animation বদলানো",
+      "purpose_en": "Replace boot animation without repartitioning",
+      "desc_bn": "Partition modify না করেই HyperOS/MIUI (ColorOS/OxygenOS variant-ও আছে) ফোনের boot animation বদলানোর Magisk/KernelSU/APatch module।",
+      "desc_en": "Magisk/KernelSU/APatch module to replace the boot animation on HyperOS/MIUI (ColorOS/OxygenOS variants included) without modifying partitions.",
+      "tutorial_bn": [
+        "Download Link থেকে তোমার ROM অনুযায়ী সঠিক ZIP (HyperOS/MIUI বা ColorOS variant) download করো।",
+        "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে ZIP-টা select করে install করো।",
+        "Reboot দাও এবং নতুন boot animation দেখো।",
+        "কাজ না হলে module disable করে reboot দিলে আগের animation ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download the correct ZIP for your ROM (HyperOS/MIUI or ColorOS variant) from the Download Link.",
+        "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+        "Choose Install from storage and select the ZIP to install it.",
+        "Reboot and watch the new boot animation.",
+        "If it does not work, disable the module and reboot to restore the old animation."
+      ],
+      "image": "https://opengraph.githubassets.com/1/disbishxb/HyperOS-Boot-Animation-Module",
+      "downloadUrl": "https://github.com/disbishxb/HyperOS-Boot-Animation-Module/releases",
+      "downloadLabel": "Download Link",
+      "developer": "disbishxb",
+      "requirements": "Magisk / KernelSU / APatch, HyperOS/MIUI",
+      "social": {
+        "github": "https://github.com/disbishxb",
         "telegram": "",
         "website": "",
         "x": "",
