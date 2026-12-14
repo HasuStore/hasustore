@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797247129,
+ "updatedAt": 1797247391,
  "modules": [
   {
    "id": "kernelsu",
@@ -16894,6 +16894,115 @@
     "Flash the ZIP from the Modules tab in your root manager (Magisk/KernelSU) via Install from storage.",
     "Reboot the phone.",
     "After reboot the home screen uses the new grid; rearrange your icons as you like. For a different size, remove the module and flash another ZIP."
+   ]
+  },
+  {
+   "id": "persian-font-switcher",
+   "name": "Persian Font Switcher",
+   "shortName": "Persian Font Switcher",
+   "category": "Fonts",
+   "type": "KernelSU Next",
+   "purpose_bn": "Latin font না বদলে Android-এর Persian/Arabic fallback font বেছে নেওয়া",
+   "purpose_en": "Choose Android's Persian/Arabic fallback font without changing your Latin font",
+   "desc_bn": "KernelSU Next-এর জন্য open-source font module, সঙ্গে offline WebUI — Android-এর Persian/Arabic-script fallback font বেছে নেওয়া যায়, কিন্তু তোমার বেছে নেওয়া Latin sans-serif font ঠিকই থাকে। শুধু AOSP-এর চারটি পরিচিত Arabic fallback entry বদলায়; v0.3.0 থেকে কোনো system overlay বা mount নেই, বদলটা শুধু system_server-এর ভেতরে হয়, তাই যেসব app থেকে KernelSU module mount লুকায় সেখানেও কাজ করে। WebUI-তে searchable font list, আসল Regular/Bold preview, একটা Apply button, System Default, Reboot now, আর নিজের Regular+Bold font import করার সুবিধা আছে। Zygisk, telemetry বা network access নেই।",
+   "desc_en": "An open-source KernelSU Next font module with an offline WebUI for choosing Android's Persian/Arabic-script fallback font while preserving your selected Latin sans-serif family. It changes only the four known AOSP Arabic fallback entries; since v0.3.0 it ships no system overlay and creates no mount — the change happens inside system_server, so it keeps working in apps that KernelSU hides module mounts from. The WebUI has a searchable font list with real Regular/Bold previews, one Apply button, System Default, Reboot now, and custom Regular+Bold font import. No Zygisk component, telemetry or network access.",
+   "image": "https://opengraph.githubassets.com/1/ggYasin/android-persian-font-switcher",
+   "downloadUrl": "https://github.com/ggYasin/android-persian-font-switcher/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ggYasin",
+   "requirements": "Root (KernelSU Next); AOSP-based ROM",
+   "social": {
+    "github": "https://github.com/ggYasin/android-persian-font-switcher",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Persian-Font-Switcher ZIP download করো।",
+    "KernelSU Next Manager-এর Modules tab-এ Install from storage দিয়ে ZIP-টি flash করো, তারপর reboot দাও।",
+    "Reboot-এর পর KernelSU Next-এ module-এর WebUI খোলো।",
+    "Searchable list থেকে পছন্দের Persian/Arabic font বেছে নাও — preview দেখে নিতে পারো, চাইলে নিজের Regular+Bold font import-ও করা যায়।",
+    "Apply চাপো; দরকার হলে WebUI-র Reboot now বা Apply now (SystemUI ও launcher restart) ব্যবহার করো। ফিরতে চাইলে System Default বেছে Apply করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Persian-Font-Switcher ZIP from the Download Link.",
+    "Flash the ZIP from the Modules tab in KernelSU Next Manager via Install from storage, then reboot.",
+    "After reboot, open the module's WebUI in KernelSU Next.",
+    "Pick your Persian/Arabic font from the searchable list — check the previews, or import your own Regular+Bold font.",
+    "Tap Apply; use Reboot now or Apply now (restarts SystemUI and the launcher) if needed. To undo, choose System Default and Apply."
+   ]
+  },
+  {
+   "id": "hyperclock",
+   "name": "HyperClock",
+   "shortName": "HyperClock",
+   "category": "Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS lockscreen/AOD বড় clock-এর position ও scale সূক্ষ্মভাবে ঠিক করা",
+   "purpose_en": "Fine-tune the position and scale of HyperOS's big lockscreen/AOD clock",
+   "desc_bn": "HyperOS-এর বড় lockscreen/AOD clock-এর জন্য LSPosed module। System-এর '息屏与锁屏编辑' editor-এ drag/pinch করে clock বসালে module save-এর মুহূর্তে আসল position ধরে রাখে, তারপর lockscreen ও AOD-তে ঠিক সেই জায়গাতেই render হয় — editor-এ যা দেখো, lockscreen-এও তাই। এর ওপর নিজের offset আর scale (20%–250%) যোগ করা যায়, clock আর date আলাদা আলাদা সরানো যায়, সব slider live preview সহ সঙ্গে সঙ্গে কার্যকর হয়।",
+   "desc_en": "An LSPosed module for HyperOS's big lockscreen/AOD clock. When you drag and pinch the clock into place in the system lockscreen editor, the module captures the real saved position at that moment, so lockscreen and AOD render it exactly where the editor showed it. On top of that you can add your own offset and scale (20%–250%), move the clock and date separately, and every slider applies instantly with live preview.",
+   "image": "https://opengraph.githubassets.com/1/lingyanglly/HyperClock",
+   "downloadUrl": "https://github.com/lingyanglly/HyperClock/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lingyanglly",
+   "requirements": "Root + LSPosed; HyperOS (MIUI AOD)",
+   "social": {
+    "github": "https://github.com/lingyanglly/HyperClock",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperClock APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ com.android.systemui ও com.miui.aod অবশ্যই রাখো (চাইলে com.miui.keyguard-ও)।",
+    "ফোন reboot দাও, অথবা SystemUI ও AOD force-stop করে আবার চালু হতে দাও।",
+    "Settings → 息屏与锁屏 → 息屏与锁屏编辑-এ গিয়ে clock drag/pinch করে পছন্দের জায়গায় বসিয়ে Apply করো — module position-টা ধরে নেবে।",
+    "HyperClock app খুলে scale (20%–250%) ও X/Y offset slider দিয়ে সূক্ষ্মভাবে ঠিক করো; সব সঙ্গে সঙ্গে কার্যকর হয়।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest HyperClock APK from the Download Link.",
+    "Enable the module in LSPosed Manager with com.android.systemui and com.miui.aod in scope (com.miui.keyguard optional).",
+    "Reboot the phone, or force-stop SystemUI and AOD and let them restart.",
+    "Go to Settings → AOD & lock screen editor, drag/pinch the clock into place and Apply — the module captures that position.",
+    "Open HyperClock and fine-tune scale (20%–250%) and X/Y offsets with the sliders; changes apply instantly."
+   ]
+  },
+  {
+   "id": "drawertweaks",
+   "name": "DrawerTweaks",
+   "shortName": "DrawerTweaks",
+   "category": "Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS launcher app drawer search-এ back, auto-focus ও Enter-to-open সুবিধা",
+   "purpose_en": "ColorOS launcher drawer search tweaks: one-step back, auto-focus and Enter to open",
+   "desc_bn": "ColorOS/OnePlus system launcher-এর app drawer search-এর জন্য ছোট্ট LSPosed module (libxposed API 102, Android 12+)। তিনটি সুবিধা: search-এ back চাপলেই একবারে drawer home-এ ফেরা (Cancel-এর মতো), drawer খুললেই search box auto-focus হয়ে keyboard ওঠা, আর search-এ Enter/ search key চাপলে প্রথম result app-টা খুলে যাওয়া। প্রতিটা আলাদা switch দিয়ে চালু/বন্ধ করা যায়, config LSPosed RemotePreferences দিয়ে সঙ্গে সঙ্গে launcher-এ পৌঁছে যায়।",
+   "desc_en": "A small LSPosed module (libxposed API 102, Android 12+) for the ColorOS/OnePlus system launcher's app drawer search. Three tweaks: pressing Back in search returns straight to the drawer home in one step (like Cancel), opening the drawer auto-focuses the search box and raises the keyboard, and pressing Enter/search opens the first result. Each has its own switch, and config is pushed to the launcher instantly via LSPosed RemotePreferences.",
+   "image": "https://opengraph.githubassets.com/1/cxhuyo/DrawerTweaks",
+   "downloadUrl": "https://github.com/cxhuyo/DrawerTweaks/releases",
+   "downloadLabel": "Download Link",
+   "developer": "cxhuyo",
+   "requirements": "Root + LSPosed (libxposed API 102); ColorOS/OnePlus launcher, Android 12+",
+   "social": {
+    "github": "https://github.com/cxhuyo/DrawerTweaks",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে DrawerTweaks APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ ColorOS/OnePlus system launcher (System Launcher) রাখো।",
+    "Launcher process restart করো — recent apps থেকে launcher সরিয়ে দিলেই আবার চালু হবে, অথবা ফোন reboot দাও।",
+    "DrawerTweaks app খুলে পছন্দের switch চালু করো: back একবারে বের হওয়া, auto-focus search, Enter-এ প্রথম app খোলা। বদল সঙ্গে সঙ্গে কার্যকর হয়।"
+   ],
+   "tutorial_en": [
+    "Download and install the DrawerTweaks APK from the Download Link.",
+    "Enable the module in LSPosed Manager with the ColorOS/OnePlus system launcher in scope.",
+    "Restart the launcher process — swipe it away from recents so it restarts, or reboot the phone.",
+    "Open DrawerTweaks and turn on the switches you want: one-step Back, auto-focus search, Enter opens the first app. Changes apply instantly."
    ]
   }
  ]
