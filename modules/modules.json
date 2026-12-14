@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797291814,
+  "updatedAt": 1797292174,
   "modules": [
     {
       "id": "kernelsu",
@@ -31633,6 +31633,80 @@
       "requirements": "LSPosed, Android 12+, AOSP-based ROM only",
       "social": {
         "github": "https://github.com/AsyJAIZ/Notification-Shade-Transparency",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "custom-font-switcher",
+      "name": "Custom Font Switcher",
+      "shortName": "Font Switcher",
+      "category": "Fonts / Customization",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "নিজের font import করে এক ক্লিকে পুরো ফোনের system font বদলানো",
+      "purpose_en": "Import your own font and switch the whole phone's system font in one tap",
+      "desc_bn": "ayss2188-এর font module — নিজের পছন্দের font ফাইল import করে এক ক্লিকে global system font বদলে ফেলা যায়। Magisk, KernelSU, SukiSU ও APatch-এ চলে, নিজস্ব mount ব্যবস্থা আছে (system partition-এ লেখে না), Google apps-এর font-এর সঙ্গেও compatible, আর FontBridge Hook দিয়ে app-এর ভিতরের font-ও বদলানো যায়। Module-এর WebUI থেকে font বেছে switch করতে হয়।",
+      "desc_en": "A font module by ayss2188 — import your own font file and switch the global system font in one tap. Works with Magisk, KernelSU, SukiSU and APatch, uses its own mounting (no writing to the system partition), stays compatible with Google apps' fonts, and its FontBridge Hook can also change fonts inside apps. Fonts are chosen and switched from the module WebUI.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ custom-font-switcher zip download করো।",
+        "Root manager (Magisk/KernelSU/APatch)-এ Modules → Install from storage থেকে zip-টা install করে reboot দাও।",
+        "Module-এর WebUI খোলো — KernelSU/APatch-এ manager থেকেই, Magisk-এ KsuWebUI বা WebUI X app দিয়ে।",
+        "WebUI-তে নিজের font ফাইল import করে সেটা select/apply করো।",
+        "Font বদলাতে বা আগের font-এ ফিরতে WebUI থেকেই switch করো; পুরোপুরি সরাতে module remove করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest custom-font-switcher zip from the Download Link.",
+        "Install the zip via Modules → Install from storage in your root manager (Magisk/KernelSU/APatch) and reboot.",
+        "Open the module WebUI — from the manager on KernelSU/APatch, or via KsuWebUI / WebUI X on Magisk.",
+        "Import your font file in the WebUI and select/apply it.",
+        "Switch fonts or go back from the WebUI; remove the module and reboot to fully revert."
+      ],
+      "image": "https://opengraph.githubassets.com/1/ayss2188/custom-font-switcher",
+      "downloadUrl": "https://github.com/ayss2188/custom-font-switcher/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ayss2188",
+      "requirements": "Magisk 20.4+ / KernelSU / SukiSU / APatch; WebUI (KsuWebUI/WebUI X on Magisk)",
+      "social": {
+        "github": "https://github.com/ayss2188/custom-font-switcher",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "porsche-font",
+      "name": "Porsche Font",
+      "shortName": "Porsche Font",
+      "category": "Fonts / Customization",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Porsche-স্টাইল font পুরো ফোনে বসানো, তিনটি colour variant-সহ",
+      "purpose_en": "Apply a Porsche-style font across the phone, with three colour variants",
+      "desc_bn": "ayss2188-এর font module — Porsche-এর 718, 911 আর GT3, এই তিনটি colour variant-এর font pack ফোনে বসিয়ে দেয়, flash করলেই চালু। Magisk, KernelSU, SukiSU ও APatch-এ চলে, নিজস্ব mount ব্যবস্থা থাকায় system partition-এ লেখে না, Google apps compatible, আর FontBridge Hook দিয়ে app-এর ভিতরের font-ও মানিয়ে নেয়। Release-এ variant অনুযায়ী আলাদা zip থাকে।",
+      "desc_en": "A font module by ayss2188 that applies Porsche-style fonts in three colour variants — 718, 911 and GT3 — ready to use right after flashing. Works with Magisk, KernelSU, SukiSU and APatch, uses its own mounting (no writing to the system partition), is Google-apps compatible, and its FontBridge Hook adapts fonts inside apps too. Each release has a separate zip per variant.",
+      "tutorial_bn": [
+        "Download Link থেকে পছন্দের variant-এর (718/911/GT3/multi) সর্বশেষ zip download করো।",
+        "Root manager (Magisk/KernelSU/APatch)-এ Modules → Install from storage থেকে zip-টা install করো।",
+        "ফোন reboot করো — font সঙ্গে সঙ্গে চালু হয়ে যাবে।",
+        "Variant বদলাতে অন্য variant-এর zip একইভাবে install করে reboot দাও।",
+        "আগের font-এ ফিরতে module remove/disable করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest zip for your chosen variant (718/911/GT3/multi) from the Download Link.",
+        "Install the zip via Modules → Install from storage in your root manager (Magisk/KernelSU/APatch).",
+        "Reboot the phone — the font applies immediately.",
+        "To change variant, install another variant's zip the same way and reboot.",
+        "Remove or disable the module and reboot to return to the stock font."
+      ],
+      "image": "https://opengraph.githubassets.com/1/ayss2188/porsche-font",
+      "downloadUrl": "https://github.com/ayss2188/porsche-font/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ayss2188",
+      "requirements": "Magisk / KernelSU / SukiSU / APatch",
+      "social": {
+        "github": "https://github.com/ayss2188/porsche-font",
         "telegram": "",
         "website": "",
         "x": "",
