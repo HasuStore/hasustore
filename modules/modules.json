@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": 1797218245,
+  "version": 2,
+  "updatedAt": 1797218451,
   "modules": [
     {
       "id": "kernelsu",
@@ -21,7 +21,21 @@
         "github": "https://github.com/tiann",
         "telegram": "https://t.me/KernelSU",
         "website": "https://kernelsu.org"
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে KernelSU Manager APK আর তোমার কার্নেলের জন্য ঠিক LKM/GKI ফাইল download করো।",
+        "আগে boot/init_boot image-এর backup রাখো — ভুল ফাইল flash করলে bootloop হতে পারে।",
+        "Manager app খুলে Install চাপো, boot image select করে patch করো, তারপর patched image fastboot/download mode দিয়ে flash করো (GKI হলে সরাসরি flash)।",
+        "ফোন reboot করো, KernelSU Manager খুলে দেখো Working লেখা আছে কিনা।",
+        "Modules tab থেকে module zip install করে reboot দিলেই module চালু হবে; Superuser tab থেকে app-কে root permission দাও।"
+      ],
+      "tutorial_en": [
+        "From the Download Link, get the KernelSU Manager APK and the correct LKM/GKI file for your kernel.",
+        "Back up your boot/init_boot image first — flashing a wrong file can bootloop.",
+        "Open the Manager, tap Install, select and patch the boot image, then flash the patched image via fastboot/download mode (flash GKI directly).",
+        "Reboot and open KernelSU Manager — it should say Working.",
+        "Install module zips from the Modules tab and reboot; grant root to apps from the Superuser tab."
+      ]
     },
     {
       "id": "kernelsu-next",
@@ -42,7 +56,21 @@
         "github": "https://github.com/KernelSU-Next",
         "telegram": "",
         "website": "https://kernelsu-next.github.io"
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে KernelSU-Next Manager APK download করে install করো।",
+        "boot/init_boot image-এর backup রাখো।",
+        "Manager থেকে Install চেপে boot image patch করো, patched image flash করো।",
+        "Reboot করে Manager-এ Working দেখলে root চালু।",
+        "Modules tab থেকে module zip install + reboot; Superuser tab থেকে root permission দাও, দরকার হলে umount/hide অপশন চালু করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the KernelSU-Next Manager APK from the Download Link.",
+        "Back up your boot/init_boot image.",
+        "In the Manager tap Install, patch the boot image and flash the patched image.",
+        "Reboot — if the Manager says Working, root is active.",
+        "Install module zips from the Modules tab and reboot; grant root in the Superuser tab and enable umount/hide options if needed."
+      ]
     },
     {
       "id": "lsposed",
@@ -63,7 +91,21 @@
         "github": "https://github.com/LSPosed",
         "telegram": "https://t.me/LSPosed",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
+        "Download Link থেকে LSPosed zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
+        "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
+      ],
+      "tutorial_en": [
+        "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
+        "Download the LSPosed zip from the Download Link.",
+        "Install the zip from your root manager's Modules tab and reboot.",
+        "Open the Manager from the notification or dial *#*#5776733#*#*.",
+        "Enable modules in the list, select their scope, then reboot or force-stop the target app."
+      ]
     },
     {
       "id": "vector",
@@ -84,7 +126,21 @@
         "github": "https://github.com/JingMatrix",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "আগে Zygisk চালু থাকতে হবে (KernelSU-তে Zygisk Next, Magisk-এ built-in Zygisk)।",
+        "Download Link থেকে Vector zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "Notification থেকে বা dialer-এ *#*#5776733#*#* দিয়ে Manager খোলো।",
+        "Modules list থেকে module enable করে scope select করো, তারপর reboot বা target app force-stop করো।"
+      ],
+      "tutorial_en": [
+        "Zygisk must be active first (Zygisk Next on KernelSU, built-in Zygisk on Magisk).",
+        "Download the Vector zip from the Download Link.",
+        "Install the zip from your root manager's Modules tab and reboot.",
+        "Open the Manager from the notification or dial *#*#5776733#*#*.",
+        "Enable modules in the list, select their scope, then reboot or force-stop the target app."
+      ]
     },
     {
       "id": "zygisknext",
@@ -105,7 +161,19 @@
         "github": "https://github.com/Dr-TSNG",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর Modules list-এ Zygisk Next enabled দেখালে Zygisk চালু — এখন LSPosed জাতীয় module চলবে।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot, Zygisk Next showing enabled means Zygisk is active — LSPosed-type modules will now work."
+      ]
     },
     {
       "id": "shamiko",
@@ -126,7 +194,21 @@
         "github": "https://github.com/LSPosed",
         "telegram": "https://t.me/LSPosed",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Magisk হলে Enforce DenyList OFF রাখো, শুধু DenyList-এ banking/detect করা app গুলো select করো।",
+        "Reboot দিয়ে app খুলে root detect হচ্ছে কিনা test করো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "On Magisk keep Enforce DenyList OFF and only select banking/detecting apps in the DenyList.",
+        "Reboot and test whether the apps still detect root."
+      ]
     },
     {
       "id": "playintegrityfork",
@@ -147,7 +229,21 @@
         "github": "https://github.com/osm0sis",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর Play Store আর Play services-এর data clear করো।",
+        "Play Integrity checker app দিয়ে DEVICE verdict আসছে কিনা দেখো; না এলে module-এর fingerprint update করো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot clear data of Play Store and Play services.",
+        "Check with a Play Integrity checker for the DEVICE verdict; update the module fingerprint if it fails."
+      ]
     },
     {
       "id": "trickystore",
@@ -168,7 +264,21 @@
         "github": "https://github.com/5ec1cff",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Module-এর folder-এ valid keybox.xml আর target.txt-তে target app-এর package name বসাও।",
+        "Reboot দিয়ে Play Integrity checker-এ STRONG verdict আসছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "Put a valid keybox.xml in the module folder and target package names in target.txt.",
+        "Reboot and check for the STRONG verdict in a Play Integrity checker."
+      ]
     },
     {
       "id": "hidemyapplist",
@@ -189,7 +299,21 @@
         "github": "https://github.com/Dr-TSNG",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+        "Scope-এ System Framework আর যেসব app থেকে লুকাবে সেগুলো select করো।",
+        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+        "App-এর ভিতরে template বানিয়ে কোন app লুকাবে ঠিক করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select System Framework and the apps you want to hide from in scope.",
+        "Reboot (or force-stop the target app), then open the module app and set it up.",
+        "Create a template inside the app to choose which apps to hide."
+      ]
     },
     {
       "id": "hma-oss",
@@ -210,7 +334,21 @@
         "github": "https://github.com/frknkrc44",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর HMA-OSS app খুলে template বানাও, কোন app থেকে কোন app লুকাবে select করো।",
+        "Target app force-stop করে আবার খুলে test করো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot open HMA-OSS, create a template and select which apps to hide from which apps.",
+        "Force-stop the target app and reopen it to test."
+      ]
     },
     {
       "id": "knoxpatch",
@@ -231,7 +369,21 @@
         "github": "https://github.com/salvogiangri",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+        "Scope-এ System Framework select করো।",
+        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+        "Reboot-এর পর Samsung Health / Secure Folder জাতীয় app খুলে test করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select System Framework in scope.",
+        "Reboot (or force-stop the target app), then open the module app and set it up.",
+        "After reboot test apps like Samsung Health / Secure Folder."
+      ]
     },
     {
       "id": "iconify",
@@ -252,7 +404,21 @@
         "github": "https://github.com/Mahmud0808",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে Modules list-এ এই module enable করো।",
+        "Scope-এ SystemUI আর Android System (framework) select করো।",
+        "Reboot দাও (বা target app force-stop করো), তারপর module-এর app খুলে setting সাজাও।",
+        "Iconify app থেকে icon pack, QS tile, status bar সাজিয়ে Apply করো; দরকার হলে Restart SystemUI দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Open LSPosed/Vector Manager and enable this module in the Modules list.",
+        "Select SystemUI and Android System (framework) in scope.",
+        "Reboot (or force-stop the target app), then open the module app and set it up.",
+        "In Iconify apply icon packs, QS tiles and status bar styles; restart SystemUI if needed."
+      ]
     },
     {
       "id": "susfs",
@@ -273,7 +439,21 @@
         "github": "https://github.com/sidex15",
         "telegram": "",
         "website": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "তোমার কার্নেলে SUSFS support থাকতেই হবে, না থাকলে module কাজ করবে না।",
+        "Reboot-এর পর module-এর config-এ sus path/mount সেট করে আবার reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "Your kernel must support SUSFS, otherwise the module will not work.",
+        "After reboot set sus paths/mounts in the module config and reboot again."
+      ]
     },
     {
       "id": "magisk",
@@ -294,7 +474,21 @@
         "github": "https://github.com/topjohnwu",
         "telegram": "",
         "website": "https://topjohnwu.github.io/Magisk/"
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে Magisk APK install করো, stock boot/init_boot image ফোনে রাখো।",
+        "Magisk app-এ Install চেপে Select and Patch a File দিয়ে boot image patch করো।",
+        "Patched image fastboot/download mode দিয়ে flash করে reboot করো।",
+        "Magisk app খুলে Installed version দেখলে root চালু; Zygisk দরকার হলে Settings থেকে Zygisk ON করে reboot দাও।",
+        "Modules tab থেকে module zip install করে reboot; Superuser tab থেকে root permission দাও।"
+      ],
+      "tutorial_en": [
+        "Install the Magisk APK from the Download Link and keep your stock boot/init_boot image on the phone.",
+        "In Magisk tap Install, choose Select and Patch a File and patch the boot image.",
+        "Flash the patched image via fastboot/download mode and reboot.",
+        "Open Magisk — if an Installed version shows, root works; enable Zygisk in Settings and reboot if you need it.",
+        "Install module zips from the Modules tab and reboot; grant root in the Superuser tab."
+      ]
     },
     {
       "id": "rezygisk",
@@ -317,7 +511,19 @@
         "website": "",
         "x": "",
         "youtube": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর Zygisk module গুলো (LSPosed ইত্যাদি) চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot Zygisk modules (LSPosed etc.) will work; do not keep another Zygisk implementation at the same time."
+      ]
     },
     {
       "id": "neozygisk",
@@ -340,7 +546,19 @@
         "website": "",
         "x": "",
         "youtube": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর Zygisk module গুলো চালু হবে; একসাথে অন্য Zygisk implementation রাখবে না।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot Zygisk modules will work; do not keep another Zygisk implementation at the same time."
+      ]
     },
     {
       "id": "zygisk-assistant",
@@ -363,7 +581,19 @@
         "website": "",
         "x": "",
         "youtube": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage চেপে zip select করো, install শেষ হলে reboot দাও।",
+        "Reboot-এর পর root-detect করা app খুলে test করো — Assistant নিজে থেকেই root-এর চিহ্ন লুকাবে।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Tap Install from storage, select the zip, then reboot when done.",
+        "After reboot open root-detecting apps to test — Assistant hides root traces automatically."
+      ]
     },
     {
       "id": "apatch",
@@ -386,7 +616,318 @@
         "website": "",
         "x": "",
         "youtube": ""
-      }
+      },
+      "tutorial_bn": [
+        "Download Link থেকে APatch Manager APK install করো, stock boot image ফোনে রাখো।",
+        "Manager-এ patch অপশন থেকে boot image select করো আর একটা SuperKey সেট করো (মনে রাখো)।",
+        "Patched image flash করে reboot করো।",
+        "APatch app খুলে SuperKey দিয়ে root চালু করো।",
+        "APModule tab থেকে module zip install করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Install the APatch Manager APK from the Download Link and keep your stock boot image on the phone.",
+        "In the Manager select the boot image to patch and set a SuperKey (remember it).",
+        "Flash the patched image and reboot.",
+        "Open APatch and activate root with your SuperKey.",
+        "Install module zips from the APModule tab and reboot."
+      ]
+    },
+    {
+      "id": "pixelxpert",
+      "name": "PixelXpert",
+      "shortName": "PixelXpert",
+      "category": "Customization",
+      "type": "LSPosed / Magisk",
+      "purpose_bn": "Pixel/AOSP ফুল কাস্টমাইজেশন",
+      "purpose_en": "Full Pixel/AOSP customization",
+      "desc_bn": "Status bar, QS tile, lockscreen, navbar, gesture সহ Pixel/AOSP রমের প্রায় সবকিছু কাস্টমাইজ করার বড় মডিউল।",
+      "desc_en": "Big customization module for Pixel/AOSP ROMs: status bar, QS tiles, lockscreen, navbar, gestures and more.",
+      "image": "https://opengraph.githubassets.com/1/siavash79/PixelXpert",
+      "downloadUrl": "https://github.com/siavash79/PixelXpert/releases",
+      "developer": "siavash79",
+      "requirements": "LSPosed + Pixel/AOSP Android 12+",
+      "social": {
+        "github": "https://github.com/siavash79",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে PixelXpert zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "LSPosed Manager-এ PixelXpert enable করে scope-এ SystemUI/framework select করো।",
+        "Reboot দিয়ে PixelXpert app খুলে status bar, QS, lockscreen সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the PixelXpert zip from the Download Link.",
+        "Install it from your root manager's Modules tab and reboot.",
+        "Enable PixelXpert in LSPosed Manager with SystemUI/framework in scope.",
+        "Reboot, open PixelXpert and customize status bar, QS and lockscreen."
+      ]
+    },
+    {
+      "id": "colorblendr",
+      "name": "ColorBlendr",
+      "shortName": "ColorBlendr",
+      "category": "Customization",
+      "type": "Root / Shizuku",
+      "purpose_bn": "Material You রঙ কাস্টমাইজ",
+      "purpose_en": "Customize Material You colors",
+      "desc_bn": "ফোনের পুরো Material You accent রঙ, palette আর style নিজের মতো বদলানোর অ্যাপ — root বা Shizuku দিয়ে কাজ করে।",
+      "desc_en": "Change the whole Material You accent color, palette and style your way — works with root or Shizuku.",
+      "image": "https://opengraph.githubassets.com/1/Mahmud0808/ColorBlendr",
+      "downloadUrl": "https://github.com/Mahmud0808/ColorBlendr/releases",
+      "developer": "Mahmud0808",
+      "requirements": "Android 12+, root or Shizuku",
+      "social": {
+        "github": "https://github.com/Mahmud0808",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "App খুলে root permission দাও (বা Shizuku চালু করে permission দাও)।",
+        "রঙ, palette আর style পছন্দ করে Apply চাপো।",
+        "দরকার হলে Restart SystemUI দিলে নতুন রঙ সব জায়গায় দেখাবে।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Open the app and grant root (or start Shizuku and grant permission).",
+        "Pick colors, palette and style, then tap Apply.",
+        "Restart SystemUI if needed so the new colors show everywhere."
+      ]
+    },
+    {
+      "id": "firefdskit",
+      "name": "Firefds Kit",
+      "shortName": "Firefds Kit",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Samsung One UI কাস্টমাইজেশন",
+      "purpose_en": "Samsung One UI customization",
+      "desc_bn": "Samsung ফোনের জন্য Xposed মডিউল — status bar, lockscreen, call recording, CSC feature সহ অনেক One UI tweak।",
+      "desc_en": "Xposed module for Samsung phones — status bar, lockscreen, call recording, CSC features and many One UI tweaks.",
+      "image": "https://opengraph.githubassets.com/1/Firefds/FirefdsKit",
+      "downloadUrl": "https://github.com/Firefds/FirefdsKit/releases",
+      "developer": "Firefds",
+      "requirements": "LSPosed, Samsung Android up to 14",
+      "social": {
+        "github": "https://github.com/Firefds",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "LSPosed Manager-এ Firefds Kit enable করে scope-এ System Framework select করো।",
+        "Reboot দাও।",
+        "Firefds Kit app খুলে One UI tweak গুলো চালু করো, দরকার হলে আবার reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Enable Firefds Kit in LSPosed Manager with System Framework in scope.",
+        "Reboot.",
+        "Open Firefds Kit, turn on the One UI tweaks you want, reboot again if asked."
+      ]
+    },
+    {
+      "id": "samsung-feature-extension",
+      "name": "Samsung Feature Extension",
+      "shortName": "Samsung Feature Ext",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Samsung লুকানো feature চালু",
+      "purpose_en": "Unlock hidden Samsung features",
+      "desc_bn": "Samsung-এর লুকানো feature চালু করে — My Files WebDAV, Expert RAW, NFC option সহ আরো অনেক কিছু।",
+      "desc_en": "Extends Samsung features including My Files WebDAV, Expert RAW and NFC options.",
+      "image": "https://opengraph.githubassets.com/1/fvffv/samsung-feature-extension",
+      "downloadUrl": "https://github.com/fvffv/samsung-feature-extension/releases",
+      "developer": "fvffv",
+      "requirements": "LSPosed, Samsung One UI",
+      "social": {
+        "github": "https://github.com/fvffv",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "LSPosed Manager-এ module enable করে scope-এ System Framework আর সংশ্লিষ্ট Samsung app select করো।",
+        "Reboot দাও।",
+        "My Files / Camera জাতীয় app খুলে নতুন feature গুলো দেখো।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Enable the module in LSPosed Manager with System Framework and the related Samsung apps in scope.",
+        "Reboot.",
+        "Open apps like My Files / Camera to see the new features."
+      ]
+    },
+    {
+      "id": "corepatch",
+      "name": "CorePatch",
+      "shortName": "CorePatch",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Signature verification বন্ধ",
+      "purpose_en": "Disable signature verification",
+      "desc_bn": "Android-এর APK signature verification বন্ধ করে — পুরনো version-এর উপর নতুন/ভিন্ন sign-এর অ্যাপ install করা যায়।",
+      "desc_en": "Disables Android APK signature verification so differently-signed apps can install over old versions.",
+      "image": "https://opengraph.githubassets.com/1/LSPosed/CorePatch",
+      "downloadUrl": "https://github.com/LSPosed/CorePatch/releases",
+      "developer": "LSPosed",
+      "requirements": "LSPosed",
+      "social": {
+        "github": "https://github.com/LSPosed",
+        "telegram": "https://t.me/LSPosed",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "LSPosed Manager-এ CorePatch enable করে scope-এ System Framework select করো।",
+        "Reboot দাও — এখন ভিন্ন sign-এর APK পুরনোটার উপর install হবে।",
+        "কাজ শেষ হলে নিরাপত্তার জন্য module disable করে রাখতে পারো।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Enable CorePatch in LSPosed Manager with System Framework in scope.",
+        "Reboot — differently-signed APKs will now install over old ones.",
+        "Disable the module afterwards for safety if you like."
+      ]
+    },
+    {
+      "id": "disable-flag-secure",
+      "name": "Disable-FLAG_SECURE",
+      "shortName": "Disable FLAG_SECURE",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Screenshot বাধা সরানো",
+      "purpose_en": "Remove screenshot block",
+      "desc_bn": "যেসব অ্যাপ screenshot/screen record আটকায়, সেই FLAG_SECURE বাধা সরিয়ে দেয়।",
+      "desc_en": "Removes the FLAG_SECURE block that stops screenshots and screen recording in apps.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.varuns2002.disable_flag_secure/releases",
+      "developer": "varuns2002",
+      "requirements": "LSPosed",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "LSPosed Manager-এ module enable করে scope-এ System Framework আর যেসব app-এ screenshot নেবে সেগুলো select করো।",
+        "Target app force-stop করে আবার খোলো।",
+        "এখন screenshot/screen record নেওয়া যাবে।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Enable the module in LSPosed Manager with System Framework and your target apps in scope.",
+        "Force-stop and reopen the target app.",
+        "Screenshots and screen recording will now work."
+      ]
+    },
+    {
+      "id": "waenhancer",
+      "name": "WaEnhancer",
+      "shortName": "WaEnhancer",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "WhatsApp কাস্টমাইজেশন",
+      "purpose_en": "WhatsApp customization",
+      "desc_bn": "WhatsApp-এর UI কাস্টমাইজ, privacy option আর বাড়তি feature যোগ করার LSPosed মডিউল।",
+      "desc_en": "LSPosed module for WhatsApp UI customization, privacy options and extra features.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.waenhancer",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.waenhancer/releases",
+      "developer": "WaEnhancer",
+      "requirements": "LSPosed, WhatsApp",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "LSPosed Manager-এ WaEnhancer enable করে scope-এ WhatsApp select করো।",
+        "WhatsApp force-stop করে আবার খোলো।",
+        "WaEnhancer app থেকে UI/privacy setting সাজাও।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Enable WaEnhancer in LSPosed Manager with WhatsApp in scope.",
+        "Force-stop and reopen WhatsApp.",
+        "Set up UI/privacy options in the WaEnhancer app."
+      ]
+    },
+    {
+      "id": "viper4android",
+      "name": "ViPER4Android FX",
+      "shortName": "ViPER4Android",
+      "category": "Customization",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "সাউন্ড/equalizer কাস্টমাইজ",
+      "purpose_en": "Sound/equalizer customization",
+      "desc_bn": "বিখ্যাত ViPER4Android সাউন্ড মড — equalizer, bass, surround সহ পুরো ফোনের অডিও নিজের মতো সাজানো যায়।",
+      "desc_en": "The famous ViPER4Android sound mod — equalizer, bass, surround and full phone audio tuning.",
+      "image": "https://opengraph.githubassets.com/1/programminghoch10/ViPER4AndroidRepackaged",
+      "downloadUrl": "https://github.com/programminghoch10/ViPER4AndroidRepackaged/releases",
+      "developer": "programminghoch10",
+      "requirements": "Magisk/KernelSU module",
+      "social": {
+        "github": "https://github.com/programminghoch10",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে module zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করে reboot দাও।",
+        "ViPER4Android app খুলে driver install চাইলে OK দিয়ে আবার reboot দাও।",
+        "App থেকে equalizer/bass সাজিয়ে Master Power ON করো।"
+      ],
+      "tutorial_en": [
+        "Download the module zip from the Download Link.",
+        "Install it from your root manager's Modules tab and reboot.",
+        "Open ViPER4Android, accept the driver install if asked, and reboot again.",
+        "Tune equalizer/bass in the app and turn Master Power ON."
+      ]
+    },
+    {
+      "id": "classic-power-menu",
+      "name": "Classic Power Menu",
+      "shortName": "Classic Power Menu",
+      "category": "Customization",
+      "type": "Root / Xposed",
+      "purpose_bn": "Power menu কাস্টমাইজ",
+      "purpose_en": "Customize the power menu",
+      "desc_bn": "Power button চাপলে আসা menu-টা পুরোপুরি নিজের মতো সাজানো যায় — shortcut, tile, style সব।",
+      "desc_en": "Fully customize the power-button menu — shortcuts, tiles and style.",
+      "image": "https://opengraph.githubassets.com/1/KieronQuinn/ClassicPowerMenu",
+      "downloadUrl": "https://github.com/KieronQuinn/ClassicPowerMenu/releases",
+      "developer": "KieronQuinn",
+      "requirements": "Root or Xposed",
+      "social": {
+        "github": "https://github.com/KieronQuinn",
+        "telegram": "",
+        "website": ""
+      },
+      "downloadLabel": "Download Link",
+      "tutorial_bn": [
+        "Download Link থেকে APK install করো।",
+        "App খুলে root permission দাও আর power menu shortcut সেট করো।",
+        "Tile/shortcut সাজিয়ে save করো।",
+        "Power button চেপে নতুন menu test করো।"
+      ],
+      "tutorial_en": [
+        "Install the APK from the Download Link.",
+        "Open the app, grant root and set up the power menu shortcut.",
+        "Arrange tiles/shortcuts and save.",
+        "Press the power button to test the new menu."
+      ]
     }
   ]
 }
