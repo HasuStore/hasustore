@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797353183,
+  "updatedAt": 1797353456,
   "modules": [
     {
       "id": "kernelsu",
@@ -49696,6 +49696,80 @@
         "Select only Kuaidui (com.kuaiduizuoye.scan) in the scope.",
         "Force-stop the Kuaidui app and reopen it.",
         "Open KdKit, finish the first-run guide, then apply the Recommended configuration from Overview; most switches take effect in 1–2 seconds, cold switches need a force-stop."
+      ]
+    },
+    {
+      "id": "ofont",
+      "name": "OFont",
+      "shortName": "OFont",
+      "category": "Fonts",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "ColorOS-এ reboot ছাড়াই system font বদলানো",
+      "purpose_en": "Switch the ColorOS system font without rebooting",
+      "desc_bn": "ColorOS-এর নিজস্ব system interface ব্যবহার করে reboot ছাড়াই system font বদলানোর LSPosed module। TTF, OTF, TTC, OTC, WOFF ও WOFF2 font সমর্থন করে — TTC/OTC-তে নির্দিষ্ট font face বেছে নেওয়া যায়, WOFF/WOFF2 নিজে থেকে convert হয়, variable font-এর আলাদা weight-ও চলে। এক tap-এ font apply বা default-এ ফেরত, theme store-এর উপর নির্ভর করে না। OnePlus PLK110/PJD110, Android 17 / ColorOS 17-এ পরীক্ষিত।",
+      "desc_en": "An LSPosed module that switches the system font through ColorOS's own system interface, with no reboot needed. It supports TTF, OTF, TTC, OTC, WOFF and WOFF2 files — pick a specific face from TTC/OTC, WOFF/WOFF2 are converted automatically, and variable-font weights work. One tap applies a font or restores the default, with no dependence on the theme store. Tested on OnePlus PLK110/PJD110, Android 17 / ColorOS 17.",
+      "image": "https://opengraph.githubassets.com/1/lo0kie/OFont-lsposed",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.lo0kie.ofont/releases",
+      "downloadLabel": "Download Link",
+      "developer": "lo0kie",
+      "requirements": "LSPosed, ColorOS 17 / Android 17 (arm64-v8a), SystemUI scope only",
+      "social": {
+        "github": "https://github.com/lo0kie/OFont-lsposed",
+        "telegram": "",
+        "website": "https://modules.lsposed.org/module/io.github.lo0kie.ofont",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OFont APK download করে install করো।",
+        "LSPosed Manager খুলে OFont module enable করো।",
+        "Scope-এ শুধু System UI select করো।",
+        "একবার SystemUI process restart করো (install/update-এর পর একবারই লাগে)।",
+        "LSPosed Manager থেকে OFont খুলে font file বেছে Apply font চাপো; ডানদিকের উপরের Reset দিয়ে default font-এ ফেরা যায়।"
+      ],
+      "tutorial_en": [
+        "Download the latest OFont APK from the Download Link and install it.",
+        "Open LSPosed Manager and enable the OFont module.",
+        "Select only System UI in the scope.",
+        "Restart the SystemUI process once (only needed after install/update).",
+        "Open OFont from LSPosed Manager, pick a font file and tap Apply font; use Reset at the top-right to restore the default."
+      ]
+    },
+    {
+      "id": "customizemypoco",
+      "name": "CustomizeMyPoco",
+      "shortName": "CustomizeMyPoco",
+      "category": "Full Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "POCO HyperOS-এ Liquid Glass blur, বড় icon আর 120Hz unlock সহ flagship customization",
+      "purpose_en": "Flagship-style customization for POCO HyperOS — Liquid Glass blur, giant icons and 120Hz unlock",
+      "desc_bn": "Xiaomi HyperOS চালানো POCO ফোনের জন্য LSPosed customization suite। POCO Launcher-এ icon 50%–200% পর্যন্ত বড় করা ও label লুকানো, Control Center/notification shade-এ real-time Liquid Glass Gaussian blur (10–100px), Super Icons ও XXL 3×3 large folder, notification খুললে 120Hz থেকে 60Hz-এ নেমে যাওয়া ঠিক করা, আর flagship profile spoofing করে উন্নত animation/shader unlock করা। HyperOS 1.0–3.0+ (Android 14–16) সমর্থন করে।",
+      "desc_en": "An LSPosed customization suite for POCO phones on Xiaomi HyperOS. It scales POCO Launcher icons from 50% to 200% and can hide labels, adds real-time Liquid Glass Gaussian blur (10–100px) to Control Center and the notification shade, unlocks Super Icons and XXL 3×3 large folders, fixes the 120Hz-to-60Hz drop when notifications open, and spoofs a flagship device profile to unlock advanced animations and shaders. Supports HyperOS 1.0–3.0+ (Android 14–16).",
+      "image": "https://opengraph.githubassets.com/1/Zyaster/CustomizeMyPoco",
+      "downloadUrl": "https://github.com/Zyaster/CustomizeMyPoco/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Zyaster",
+      "requirements": "Root (KernelSU/Magisk/APatch), LSPosed (Zygisk-Next/LSPosed_mod), POCO on HyperOS 1.0+ (Android 14+)",
+      "social": {
+        "github": "https://github.com/Zyaster/CustomizeMyPoco",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ CustomizeMyPoco APK download করে install করো।",
+        "LSPosed Manager খুলে CustomizeMyPoco module enable করো।",
+        "Recommended scope গুলো রাখো: System Framework, System UI, System UI Plugin আর POCO Launcher।",
+        "CustomizeMyPoco app খুলে icon size, blur আর বাকি option নিজের মতো সাজাও।",
+        "Launcher/SystemUI restart করো (force-stop করে আবার খোলো) যাতে সব পরিবর্তন কার্যকর হয়।"
+      ],
+      "tutorial_en": [
+        "Download the latest CustomizeMyPoco APK from the Download Link and install it.",
+        "Open LSPosed Manager and enable the CustomizeMyPoco module.",
+        "Keep the recommended scopes: System Framework, System UI, System UI Plugin and POCO Launcher.",
+        "Open the CustomizeMyPoco app and set icon size, blur and the other options.",
+        "Restart the launcher/SystemUI (force-stop and reopen) so every change takes effect."
       ]
     }
   ]
