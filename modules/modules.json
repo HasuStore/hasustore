@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797349165,
+  "updatedAt": 1797349507,
   "modules": [
     {
       "id": "kernelsu",
@@ -48448,6 +48448,117 @@
       "requirements": "Root, LSPosed, MIUI 13/14 (latest build: Android 13-based MIUI 14)",
       "social": {
         "github": "https://github.com/yonghen/chimi-",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "enhance-google-phone",
+      "name": "Enhance Google Phone",
+      "shortName": "Enhance Google Phone",
+      "category": "Customization / Phone",
+      "type": "LSPosed",
+      "purpose_bn": "Google Phone-এ native call recording চালু করে আর settings page Material Design 3 card style-এ সাজায়",
+      "purpose_en": "Unlocks native call recording in Google Phone and restyles its settings pages as Material Design 3 cards",
+      "desc_bn": "Enhance Google Phone হলো Google Phone/Dialer-এর জন্য হালকা LSPosed/Xposed module। এটি অঞ্চল ও মডেলের সীমা পেরিয়ে Google Phone-এর নিজস্ব native call recording চালু করে — contacts-এ না থাকা নম্বরে auto-record এবং বেছে নেওয়া নম্বরে সবসময় auto-recordসহ, Google-এর নিজের recording logic ব্যবহার করে পরিষ্কার শব্দে। পাশাপাশি call recording, selected numbers, accessibility, blocked numbers, display options-সহ সব secondary settings page-কে Material Design 3 Expressive grouped rounded-card style-এ নতুন করে সাজায়, আধুনিক MD3 switch, Monet dynamic colour আর dark/light theme supportসহ। Moduleটি শুধু com.google.android.dialer-এ কাজ করে, background-এ কিছু চলে না। Call recording ব্যবহারের আগে নিজের দেশের আইন জেনে নেওয়া উচিত।",
+      "desc_en": "Enhance Google Phone is a lightweight LSPosed/Xposed module for Google Phone/Dialer. It force-enables Google Phone's built-in native call recording past region and model limits, including auto-record for numbers not in contacts and always-record for selected numbers, using Google's own recording logic for clean audio. It also rebuilds every secondary settings page (call recording, selected numbers, accessibility, blocked numbers, display options) in a Material Design 3 Expressive grouped rounded-card style, with modern MD3 switches, Monet dynamic colour and dark/light theme support. It only hooks com.google.android.dialer with no background process. Check your local laws before using call recording.",
+      "tutorial_bn": [
+        "Magisk/KernelSU/APatch পরিবেশে LSPosed ঠিকমতো চালু আছে কিনা নিশ্চিত করো।",
+        "Download Link থেকে সর্বশেষ Enhance Google Phone APK download করে install করো।",
+        "LSPosed Manager-এ module enable করে scope-এ Google Phone (com.google.android.dialer) select করো।",
+        "Google Phone একবার force-stop করে আবার খোলো।",
+        "Google Phone → Settings → Call recording-এ গিয়ে native recording ও auto-record option চালু করো।"
+      ],
+      "tutorial_en": [
+        "Make sure LSPosed is working in your Magisk/KernelSU/APatch setup.",
+        "Download and install the latest Enhance Google Phone APK from the Download Link.",
+        "Enable the module in LSPosed Manager and select Google Phone (com.google.android.dialer) in the scope.",
+        "Force-stop Google Phone once, then reopen it.",
+        "Go to Google Phone → Settings → Call recording and turn on native recording and the auto-record options."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Rove24/EnhanceGooglePhone",
+      "downloadUrl": "https://github.com/Rove24/EnhanceGooglePhone/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Rove24",
+      "requirements": "Root, LSPosed/EdXposed, Android 9+, Google Phone (com.google.android.dialer)",
+      "social": {
+        "github": "https://github.com/Rove24/EnhanceGooglePhone",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "enhanced-chrome",
+      "name": "Enhanced Chrome",
+      "shortName": "Enhanced Chrome",
+      "category": "Customization / Browser",
+      "type": "LSPosed",
+      "purpose_bn": "Chrome-এর startup, download popup আর banner নিজের মতো করে — সরাসরি homepage, ঝামেলাহীন download",
+      "purpose_en": "Customises Chrome's startup, download popups and banners — straight to homepage, hassle-free downloads",
+      "desc_bn": "Enhanced Chrome হলো Android-এর Google Chrome stable-এর জন্য LSPosed module (libxposed API 102, Material Design 3 Expressive settings UI)। Cold start-এ আগের tab restore না করে সরাসরি homepage খোলে, new-tab (+) button সরাসরি custom homepage-এ যায়, আর recently-closed tab history মুছে ফেলা যায়। Download-এর সব বিরক্তিকর popup auto-skip হয় — 'file may be harmful', unsafe (non-HTTPS) download, duplicate download, policy warning, location/rename জিজ্ঞাসা আর download শেষে 'open this file?' dialog। APK download শেষে auto-install, একই নামে overwrite (নামে (1) যোগ হয় না), file type অনুযায়ী বাইরের app দিয়ে auto-open, download/translate banner hide করে হালকা toast দেখানো — এসবও আছে। Scope static ভাবে com.android.chrome-এ বাঁধা। সতর্কতা: download warning skip মানে ক্ষতিকর file-এর সতর্কতাও আসবে না, তাই শুধু বিশ্বস্ত source থেকে download করা উচিত।",
+      "desc_en": "Enhanced Chrome is an LSPosed module for Google Chrome stable on Android (libxposed API 102, Material Design 3 Expressive settings UI). On cold start it opens the homepage directly instead of restoring old tabs, the new-tab (+) button goes straight to your custom homepage, and recently-closed tab history can be cleared. It auto-skips Chrome's download popups — 'file may be harmful', unsafe (non-HTTPS) downloads, duplicate downloads, policy warnings, the location/rename prompt and the 'open this file?' dialog. Extras include auto-installing downloaded APKs, overwriting same-name downloads instead of adding (1), auto-opening files in external apps by type, and hiding download/translate banners in favour of a light toast. The scope is statically bound to com.android.chrome. Caution: skipping download warnings also removes harmful-file warnings, so only download from trusted sources.",
+      "tutorial_bn": [
+        "Root পরিবেশে (Magisk/KernelSU/APatch + Zygisk) LSPosed চালু আছে কিনা নিশ্চিত করো।",
+        "Download Link থেকে সর্বশেষ Enhanced Chrome APK download করে install করো।",
+        "LSPosed Manager-এ module enable করো — scope নিজে থেকেই com.android.chrome-এ set থাকে।",
+        "Chrome force-stop করে আবার খোলো।",
+        "Module-এর settings app খুলে homepage, download popup skip আর banner option পছন্দমতো চালু করো।"
+      ],
+      "tutorial_en": [
+        "Make sure LSPosed is working in your root setup (Magisk/KernelSU/APatch + Zygisk).",
+        "Download and install the latest Enhanced Chrome APK from the Download Link.",
+        "Enable the module in LSPosed Manager — the scope is statically set to com.android.chrome.",
+        "Force-stop Chrome, then reopen it.",
+        "Open the module's settings and turn on the homepage, download-popup-skip and banner options you want."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Rove24/Enhanced-Chrome",
+      "downloadUrl": "https://github.com/Rove24/Enhanced-Chrome/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Rove24",
+      "requirements": "Root, LSPosed (libxposed API 102), Android 8–16+, Google Chrome stable (com.android.chrome)",
+      "social": {
+        "github": "https://github.com/Rove24/Enhanced-Chrome",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "heybox-liquidglass",
+      "name": "HeyBox-LiquidGlass",
+      "shortName": "HeyBox-LiquidGlass",
+      "category": "Customization / App UI",
+      "type": "LSPosed",
+      "purpose_bn": "HeyBox (小黑盒) app-এ liquid glass bottom navigation bar বসায়",
+      "purpose_en": "Adds a liquid glass bottom navigation bar to the HeyBox app",
+      "desc_bn": "HeyBox-LiquidGlass হলো HeyBox (小黑盒) app-এর জন্য LSPosed module (libxposed API 102), যা app-এর bottom navigation bar-কে আসল liquid glass style-এ বদলে দেয় — single-pass AGSL lens pipeline দিয়ে rounded-rectangle refraction, edge dispersion আর gravity-sensor highlight, tab বদলালে glass droplet slide/stretch/bounce animationসহ, আঙুলে drag করেও tab বাছা যায়। Dark/light app-এর আসল theme অনুসরণ করে, Settings-এ 'General settings' long-press করলে ভেতরের config খোলে (base colour/opacity, invert, reset), notification bar glass bar-এর উপরে সরে যায়, tab width 50%–150% পর্যন্ত বদলানো যায়, আর BetterHeybox-এর hidden tab-এর সঙ্গে মানিয়ে নেয়। Android 13-এর নিচে frosted-glass fallback চলে। HeyBox v1.3.392-এ tested।",
+      "desc_en": "HeyBox-LiquidGlass is an LSPosed module (libxposed API 102) for the HeyBox app that replaces its bottom navigation bar with a real liquid glass bar — a single-pass AGSL lens pipeline with rounded-rectangle refraction, edge dispersion and gravity-sensor highlights, plus a glass-droplet slide/stretch/bounce animation when switching tabs, including drag-to-select. Dark/light follows the app's real theme, long-pressing 'General settings' in Settings opens the built-in config (base colour/opacity, invert, reset), notification bars lift above the glass bar, tab width adjusts from 50% to 150%, and it adapts to BetterHeybox's hidden tabs. Below Android 13 it falls back to a frosted-glass pipeline. Tested on HeyBox v1.3.392.",
+      "tutorial_bn": [
+        "libxposed API 102 support করে এমন LSPosed পরিবেশ তৈরি রাখো।",
+        "Download Link থেকে সর্বশেষ HeyBox-LiquidGlass APK download করে install করো।",
+        "LSPosed Manager-এ module enable করো — scope com.max.xiaoheihe (HeyBox)-এ সীমাবদ্ধ।",
+        "HeyBox force-stop করে আবার খোলো, liquid glass bottom bar দেখা যাবে।",
+        "সাজাতে চাইলে HeyBox Settings-এ 'General settings' long-press করে glass config বদলাও।"
+      ],
+      "tutorial_en": [
+        "Prepare an LSPosed setup that supports libxposed API 102.",
+        "Download and install the latest HeyBox-LiquidGlass APK from the Download Link.",
+        "Enable the module in LSPosed Manager — the scope is limited to com.max.xiaoheihe (HeyBox).",
+        "Force-stop HeyBox and reopen it; the liquid glass bottom bar should appear.",
+        "To customise, long-press 'General settings' in HeyBox Settings to open the glass config."
+      ],
+      "image": "https://opengraph.githubassets.com/1/sjtt2/HeyBox-LiquidGlass",
+      "downloadUrl": "https://github.com/sjtt2/HeyBox-LiquidGlass/releases",
+      "downloadLabel": "Download Link",
+      "developer": "sjtt2",
+      "requirements": "Root, LSPosed with libxposed API 102, Android 13+ recommended, HeyBox (com.max.xiaoheihe)",
+      "social": {
+        "github": "https://github.com/sjtt2/HeyBox-LiquidGlass",
         "telegram": "",
         "website": "",
         "x": "",
