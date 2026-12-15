@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797354343,
+  "updatedAt": 1797354663,
   "modules": [
     {
       "id": "kernelsu",
@@ -49881,6 +49881,43 @@
         "Reboot the phone when installation finishes.",
         "After reboot, unlock the phone once and wait about 30 seconds for the module to load.",
         "Test an NFC tag with the screen off; if it fails, uninstall, reboot, then clean-install again."
+      ]
+    },
+    {
+      "id": "noticon",
+      "name": "Noticon",
+      "shortName": "Noticon",
+      "category": "Notifications / Icons",
+      "type": "LSPosed",
+      "purpose_bn": "Theme-এর সঙ্গে মেলেনি এমন notification ছোট icon ঠিক করে চেনা যায় এমন করা",
+      "purpose_en": "Fix unthemed notification small icons so they stay recognisable",
+      "desc_bn": "Xposed module যা theme-এর জন্য তৈরি নয় এমন app-এর notification ছোট icon বদলে দেয়: হয় app-এর icon-কে একরঙা silhouette বানিয়ে system-এর theme রঙে সাজায়, নয়তো রঙসহ আসল launcher icon দেখায়। যেসব icon আগে থেকেই একরঙা, সেগুলো ছোঁয় না। শুধু SystemUI-তে কাজ করে, mode বদলালে reboot লাগে না। Developer জানিয়েছেন project-টি archived — এর কাজ এখন Opticon module-এ মিশে গেছে, তবে v1.1.0 এখনও ব্যবহার করা যায়।",
+      "desc_en": "An Xposed module that replaces notification small icons from apps that never adapted to themed icons: either it flattens the app icon into a monochrome silhouette tinted by the system theme, or it shows the real colour launcher icon. Already-monochrome icons are left untouched. It injects only into SystemUI and mode changes need no reboot. The developer notes the project is archived and its feature merged into Opticon, but v1.1.0 still works.",
+      "image": "https://opengraph.githubassets.com/1/IamCanincan/Noticon",
+      "downloadUrl": "https://github.com/IamCanincan/Noticon/releases",
+      "downloadLabel": "Download Link",
+      "developer": "IamCanincan",
+      "requirements": "Root, LSPosed/Vector with LibXposed API 102, Android 12+",
+      "social": {
+        "github": "https://github.com/IamCanincan/Noticon",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে Noticon APK download করে install করো।",
+        "LSPosed/Vector-এ Noticon module enable করো; scope নিজে থেকেই SystemUI-তে fixed থাকে।",
+        "Module চালু করতে phone reboot করো, অথবা developer-এর নির্দেশমতো SystemUI restart করো।",
+        "Home screen থেকে Noticon app খুলে পছন্দের mode বেছে নাও — একরঙা silhouette অথবা রঙিন launcher icon।",
+        "Mode বদলালে reboot লাগে না; নতুন notification এলেই নতুন icon দেখা যাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the Noticon APK from the Download Link.",
+        "Enable Noticon in LSPosed/Vector; its scope is fixed to SystemUI automatically.",
+        "Reboot the phone, or restart SystemUI as the developer directs, to activate the module.",
+        "Open the Noticon app and pick a mode — monochrome silhouette or colour launcher icon.",
+        "Mode changes need no reboot; new notifications use the new icon right away."
       ]
     }
   ]
