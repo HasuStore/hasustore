@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797353456,
+  "updatedAt": 1797353881,
   "modules": [
     {
       "id": "kernelsu",
@@ -49770,6 +49770,43 @@
         "Keep the recommended scopes: System Framework, System UI, System UI Plugin and POCO Launcher.",
         "Open the CustomizeMyPoco app and set icon size, blur and the other options.",
         "Restart the launcher/SystemUI (force-stop and reopen) so every change takes effect."
+      ]
+    },
+    {
+      "id": "dns-vpn-autotoggle",
+      "name": "DNS VPN Autotoggle",
+      "shortName": "DNS VPN Autotoggle",
+      "category": "Network & Privacy",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "VPN চালু হলে Private DNS নিজে বন্ধ, VPN বন্ধ হলে আগের সেটিং ফিরিয়ে আনা",
+      "purpose_en": "Auto-disable Private DNS when a VPN connects and restore it on disconnect",
+      "desc_bn": "Stock Android-এ VPN আর Private DNS একসাথে চললে DNS conflict, leak আর internet বন্ধ হয়ে যাওয়ার সমস্যা হয়। এই ছোট্ট Magisk/KernelSU module VPN interface (tun, wg ইত্যাদি) detect করে: VPN connect হলে তোমার বর্তমান Private DNS mode/hostname মনে রেখে Private DNS বন্ধ করে দেয়, VPN disconnect হলে ঠিক আগের সেটিংটাই ফিরিয়ে আনে। কোনো UI লাগে না, airplane mode-এ polling বন্ধ থাকে, log থাকে module folder-এ।",
+      "desc_en": "On stock Android, running a VPN with Private DNS causes DNS conflicts, leaks and broken internet. This small Magisk/KernelSU module detects VPN interfaces (tun, wg and more): when a VPN connects it remembers your current Private DNS mode/hostname and turns Private DNS off, and when the VPN disconnects it restores the exact previous setting. No UI needed, polling pauses in airplane mode, and logs live in the module folder.",
+      "image": "https://opengraph.githubassets.com/1/ceryneian775/dns-vpn-autotoggle",
+      "downloadUrl": "https://github.com/ceryneian775/dns-vpn-autotoggle/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ceryneian775",
+      "requirements": "Root, Magisk 24+ or KernelSU, Android 9+",
+      "social": {
+        "github": "https://github.com/ceryneian775/dns-vpn-autotoggle",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ module ZIP download করো।",
+        "Magisk/KernelSU Manager খুলে Modules → Install from storage থেকে ZIP টা select করে install করো।",
+        "ফোন reboot করো।",
+        "Settings → Network & Internet → Private DNS-এ নিজের পছন্দের DoT hostname বসাও।",
+        "VPN চালু/বন্ধ করে দেখো — Private DNS নিজে নিজে off হয়ে আবার আগের সেটিংয়ে ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest module ZIP from the Download Link.",
+        "Open Magisk/KernelSU Manager, go to Modules → Install from storage, select the ZIP and install it.",
+        "Reboot the phone.",
+        "Set your preferred DoT hostname in Settings → Network & Internet → Private DNS.",
+        "Connect and disconnect your VPN — Private DNS will switch off and restore itself automatically."
       ]
     }
   ]
