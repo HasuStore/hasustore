@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797311916,
+ "updatedAt": 1797312353,
  "modules": [
   {
    "id": "kernelsu",
@@ -39326,6 +39326,117 @@
     "In the Magisk/KernelSU Manager Modules tab, choose Install from storage and select the ZIP.",
     "Reboot the phone after installation finishes.",
     "After reboot, verify Hardware Level 3 / RAW support with the Manual Camera Compatibility app, then use manual controls in a RAW-capable camera app."
+   ]
+  },
+  {
+   "id": "hyper-helper",
+   "name": "Hyper Helper (XiaomiHelper)",
+   "shortName": "Hyper Helper",
+   "category": "HyperOS Tweaks",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi HyperOS-এর daily-use tweak ও customization",
+   "purpose_en": "Daily-use tweaks and customization for Xiaomi HyperOS",
+   "desc_bn": "Xiaomi HyperOS-এর জন্য lightweight LSPosed module, প্রতিদিনের ব্যবহারের অভিজ্ঞতা ভালো করার দিকে focus করে তৈরি — সর্বশেষ stable HyperOS (Xiaomi 15 Pro)-এর উপর ভিত্তি করে develop করা, system app ও UI আচরণে নানা ছোট ছোট tweak যোগ করে।",
+   "desc_en": "A lightweight LSPosed module for Xiaomi HyperOS focused on improving the everyday experience — developed against the latest stable HyperOS (Xiaomi 15 Pro), adding many small tweaks to system apps and UI behaviour.",
+   "image": "https://opengraph.githubassets.com/1/HowieHChen/XiaomiHelper",
+   "downloadUrl": "https://github.com/HowieHChen/XiaomiHelper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "HowieHChen (lackluster)",
+   "requirements": "LSPosed; Xiaomi HyperOS",
+   "social": {
+    "github": "https://github.com/HowieHChen/XiaomiHelper",
+    "telegram": "https://t.me/lackluster_stuff",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Hyper Helper APK download করে install করো।",
+    "LSPosed Manager খুলে Modules list-এ Hyper Helper enable করো।",
+    "Scope-এ module যেসব system app suggest করে সেগুলো select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট system app force-stop করো)।",
+    "Hyper Helper app খুলে HyperOS tweak গুলো নিজের মতো on/off করে সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest Hyper Helper APK from the Download Link.",
+    "Open LSPosed Manager and enable Hyper Helper in the Modules list.",
+    "Select the system apps the module suggests in scope.",
+    "Reboot the phone (or force-stop the related system apps).",
+    "Open the Hyper Helper app and turn the HyperOS tweaks on or off to your liking."
+   ]
+  },
+  {
+   "id": "nostoragerestrict",
+   "name": "NoStorageRestrict",
+   "shortName": "NoStorageRestrict",
+   "category": "Privacy & Storage",
+   "type": "LSPosed",
+   "purpose_bn": "File picker-এ Sdcard/Download/data/obb folder select করার restriction সরানো",
+   "purpose_en": "Remove folder-selection restrictions in the file picker",
+   "desc_bn": "Android 11+ এ stock Files app / Storage Access Framework দিয়ে Sdcard, Download, Android/data ও Android/obb folder select করার সময় যে restriction আসে, এই LSPosed module সেটা সরিয়ে দেয়। খেয়াল রাখো: এটা কোনো app-কে সরাসরি /data বা /obb access দেয় না, শুধু file selection-এর বাধা দূর করে।",
+   "desc_en": "Removes the restriction when selecting folders (Sdcard, Download, Android/data and Android/obb) through the stock Files app / Storage Access Framework on Android 11 and higher. Note: it does not give any app direct /data or /obb access — it only gets around the file-selection limitation.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.github.dan.nostoragerestrict",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.github.dan.nostoragerestrict/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Dan",
+   "requirements": "LSPosed; Android 11+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.github.dan.nostoragerestrict",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ NoStorageRestrict APK download করে install করো।",
+    "LSPosed Manager খুলে Modules list-এ NoStorageRestrict enable করো।",
+    "Scope-এ শুধু External Storage app select করো — সাধারণত Files app-এ enable করার দরকার নেই।",
+    "শুধু যখন কোনো app-কে Files app দিয়ে Android/data-র কিছু access করাতে চাও, তখনই Files app-ও scope-এ যোগ করো।",
+    "Reboot দাও বা External Storage/Files force-stop করো, তারপর file picker দিয়ে আগের restricted folder select করে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest NoStorageRestrict APK from the Download Link.",
+    "Open LSPosed Manager and enable NoStorageRestrict in the Modules list.",
+    "In scope, select only the External Storage app — normally do not enable it for the Files app.",
+    "Only add the Files app to scope when you want an app to access something in Android/data through the Files app.",
+    "Reboot or force-stop External Storage/Files, then try selecting a previously restricted folder in the file picker."
+   ]
+  },
+  {
+   "id": "open-webview",
+   "name": "Open WebView",
+   "shortName": "Open WebView",
+   "category": "Privacy & System",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "System WebView বদলে privacy-friendly WebView (Mulch/Vanadium/Cromite) বসানো",
+   "purpose_en": "Replace the system WebView with a privacy-friendly one (Mulch/Vanadium/Cromite)",
+   "desc_bn": "Magisk/KernelSU module দিয়ে system WebView replace করে Mulch, Vanadium বা Cromite বসানো যায় — install-এর সময় volume key দিয়ে পছন্দের WebView বেছে নিতে হয়। WebView auto-update হয় না, update চাইলে module আবার install করতে হয়।",
+   "desc_en": "A Magisk/KernelSU module that replaces your system WebView with Mulch, Vanadium or Cromite, chosen during installation. The WebView does not auto-update — reinstall the module to update it.",
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/open_webview",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/open_webview/releases",
+   "downloadLabel": "Download Link",
+   "developer": "f3ff0",
+   "requirements": "Magisk 20.4+ / KernelSU 0.6+; Android 8+ (13+ recommended)",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo/open_webview",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ open-webview ZIP download করো।",
+    "Magisk/KernelSU Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP select করো।",
+    "Install চলার সময় নির্দেশনা অনুযায়ী volume key দিয়ে পছন্দের WebView (Mulch/Vanadium/Cromite) বেছে নাও।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Settings-এ WebView implementation দেখে নিশ্চিত হও নতুন WebView চালু হয়েছে; update চাইলে module আবার install করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest open-webview ZIP from the Download Link.",
+    "In the Magisk/KernelSU Manager Modules tab, choose Install from storage and select the ZIP.",
+    "During installation, follow the prompts and pick your WebView (Mulch/Vanadium/Cromite) with the volume keys.",
+    "Reboot the phone after installation finishes.",
+    "Check the WebView implementation in Settings to confirm the new WebView is active; reinstall the module to update it."
    ]
   }
  ]
