@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797352887,
+  "updatedAt": 1797353183,
   "modules": [
     {
       "id": "kernelsu",
@@ -49659,6 +49659,43 @@
         "Make sure the scope includes both com.hyper.gallery.plugin and com.miui.gallery.",
         "Force-stop Gallery (com.miui.gallery) and Gallery Components (com.hyper.gallery.plugin).",
         "Open Gallery and check the Map Album shows Google Maps with location names in your language. To refresh old Chinese names, clear Gallery app data and let it re-scan (local photos are not deleted)."
+      ]
+    },
+    {
+      "id": "kdkit",
+      "name": "KdKit",
+      "shortName": "KdKit",
+      "category": "Per-App Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "কুয়াইদুই (快对 AI) app-এর বিজ্ঞাপন ও মেম্বারশিপ প্রচার সরিয়ে পরিষ্কার করে ব্যবহার করা",
+      "purpose_en": "Clean up the Kuaidui AI (快对) app by removing ads and membership upsells",
+      "desc_bn": "快对 AI (com.kuaiduizuoye.scan)-এর জন্য LSPosed/Vector module (libxposed API 102+)। 52টি switch-এর মধ্যে বেশিরভাগ hot switch — splash, banner, popup ও feed বিজ্ঞাপন উৎস থেকেই আটকায়, VIP/মেম্বারশিপ প্রচার লুকায়, জোরপূর্বক update ও বিরক্তিকর prompt এড়ায়, বইয়ের পৃষ্ঠায় screenshot ও HD/zoom সুবিধা দেয় এবং interface-এর রঙ/কোণ পরিষ্কার করে। মেম্বারশিপ শুধু client-side display বদলায় — server-এর paid সুবিধা unlock হয় না।",
+      "desc_en": "An LSPosed/Vector module (libxposed API 102+) for Kuaidui AI (com.kuaiduizuoye.scan). Most of its 52 switches are hot switches: it blocks splash, banner, popup and feed ads at the source, hides VIP/membership upsells, skips forced-update and nagging prompts, allows screenshots and HD/zoom on book pages, and tidies the interface colours and corners. Membership changes are client-side display only — paid server features are not unlocked.",
+      "image": "https://opengraph.githubassets.com/1/xalor888/KdKit",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.xalor888.kdkit/releases",
+      "downloadLabel": "Download Link",
+      "developer": "xalor888",
+      "requirements": "Root (Magisk/KernelSU), LSPosed/Vector with libxposed API 102+, Android 8.0+, Kuaidui AI app installed",
+      "social": {
+        "github": "https://github.com/xalor888/KdKit",
+        "telegram": "",
+        "website": "https://modules.lsposed.org/module/io.github.xalor888.kdkit",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ KdKit APK download করে install করো (LSPosed/Vector module list-এ KdKit খুঁজেও install করা যায়)।",
+        "LSPosed/Vector Manager খুলে KdKit module enable করো।",
+        "Scope-এ শুধু 快对 (com.kuaiduizuoye.scan) select করো।",
+        "快对 app force-stop করে আবার খোলো।",
+        "KdKit খুলে প্রথমবারের guide শেষ করে Overview থেকে Recommended configuration চালু করো; বেশিরভাগ switch 1–2 সেকেন্ডে কার্যকর হয়, cold switch-এর জন্য app force-stop লাগে।"
+      ],
+      "tutorial_en": [
+        "Download the latest KdKit APK from the Download Link and install it (or find KdKit in the LSPosed/Vector module list).",
+        "Open LSPosed/Vector Manager and enable the KdKit module.",
+        "Select only Kuaidui (com.kuaiduizuoye.scan) in the scope.",
+        "Force-stop the Kuaidui app and reopen it.",
+        "Open KdKit, finish the first-run guide, then apply the Recommended configuration from Overview; most switches take effect in 1–2 seconds, cold switches need a force-stop."
       ]
     }
   ]
