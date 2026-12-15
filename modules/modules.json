@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797335706,
+  "updatedAt": 1797336343,
   "modules": [
     {
       "id": "kernelsu",
@@ -44513,6 +44513,43 @@
       "requirements": "Rooted Android 10+ (API 29+), LSPosed 2.x (API 101+); scope: com.whatsapp (or com.whatsapp.w4b)",
       "social": {
         "github": "https://github.com/DerekH-233/whatsapp-translate-xposed",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyper-battery-info",
+      "name": "Hyper Battery Info",
+      "shortName": "HyperBatteryInfo",
+      "category": "Battery / HyperOS",
+      "type": "LSPosed / Vector (optional) + Root",
+      "purpose_bn": "Xiaomi HyperOS-এ ব্যাটারির আসল health, cycle count, charging ও তাপমাত্রার বিস্তারিত তথ্য দেখা",
+      "purpose_en": "See detailed battery health, cycle count, charging and thermal analytics on Xiaomi HyperOS",
+      "desc_bn": "Hyper Battery Info Xiaomi HyperOS-এর জন্য তৈরি একটি battery telemetry app ও optional Xposed module। এতে HyperOS-এর calibrated System Health আর hardware BMS-এর আসল health আলাদা করে দেখা যায়, সঙ্গে cycle count, design capacity বনাম full charge capacity, charging power ও তাপমাত্রার graph, drain rate, screen-on time-এর হিসাব এবং thermal analysis। LSPosed/Vector দিয়ে scope দিলে Security Center-এর Battery Protection অংশেও বাড়তি সুবিধা যোগ হয়, তবে মূল dashboard Xposed ছাড়াই চলে। Root থাকলে hardware তথ্য সরাসরি পড়তে পারে।",
+      "desc_en": "Hyper Battery Info is a battery telemetry app and optional Xposed module built for Xiaomi HyperOS. It separates calibrated HyperOS System Health from the hardware BMS health, and shows cycle count, design versus full-charge capacity, charging power and temperature graphs, drain rate, estimated screen-on time and thermal analysis. Scoping it in LSPosed/Vector adds enhancements to the Security Center Battery Protection page, but the main dashboard works without Xposed. Root lets it read hardware telemetry directly.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর HyperBatteryInfo APK download করে install করো। (আগের v2.0.0 থাকলে আগে uninstall করো — নতুন version-এর signing key বদলেছে।)",
+        "App খুলে setup wizard-এ root permission দাও, যাতে hardware ব্যাটারির তথ্য পড়তে পারে।",
+        "Security Center-এর Battery Protection সুবিধা চাইলে LSPosed/Vector manager-এ module enable করো।",
+        "Scope হিসেবে শুধু Security Center (com.miui.securitycenter) select করো।",
+        "ফোন reboot করে app-এ ব্যাটারির health, charging ও তাপমাত্রার তথ্য দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the HyperBatteryInfo APK from the latest release via the Download Link. (If you have the old v2.0.0, uninstall it first — the signing key changed.)",
+        "Open the app and grant root in the setup wizard so it can read hardware battery telemetry.",
+        "For the Security Center Battery Protection enhancements, enable the module in your LSPosed/Vector manager.",
+        "Select only Security Center (com.miui.securitycenter) as the scope.",
+        "Reboot the phone, then check battery health, charging and thermal data in the app."
+      ],
+      "image": "https://raw.githubusercontent.com/hinzdc/HyperBatteryInfo/main/Preview/com.sargaverse.hyperbatteryinfo.mainui.jpg",
+      "downloadUrl": "https://github.com/hinzdc/HyperBatteryInfo/releases",
+      "downloadLabel": "Download Link",
+      "developer": "SARGAVERSE (hinzdc)",
+      "requirements": "Xiaomi HyperOS, Android 8.0+; root (KernelSU/Magisk/APatch) recommended; optional LSPosed/Vector scoped to com.miui.securitycenter",
+      "social": {
+        "github": "https://github.com/hinzdc/HyperBatteryInfo",
         "telegram": "",
         "website": "",
         "x": "",
