@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797307500,
+ "updatedAt": 1797307728,
  "modules": [
   {
    "id": "kernelsu",
@@ -36532,6 +36532,80 @@
     "Restart those apps by force-stopping and reopening them.",
     "Import MTZ files from Theme Manager's local themes list, and use theme mixing from the My/Account page.",
     "To change catalog switches, go to LSPosed, this module, Module settings; restart the related app after changing them."
+   ]
+  },
+  {
+   "id": "volume-key-track-control",
+   "name": "Volume Key Track Control",
+   "shortName": "Volume Key Track",
+   "category": "Media",
+   "type": "LSPosed",
+   "purpose_bn": "Volume button long-press করে গান বদলানো, play/pause আর seek করা",
+   "purpose_en": "Skip tracks, play/pause and seek by long-pressing the volume buttons",
+   "desc_bn": "Volume Key Track Control হলো LSPosed/Xposed module, যেটা দিয়ে volume button long-press করে media নিয়ন্ত্রণ করা যায় — screen বন্ধ থাকলেও কাজ করে। Default-ভাবে Volume Up long-press করলে পরের গান, Volume Down long-press করলে আগের গান, আর দুটো button একসাথে long-press করলে play/pause হয়। Settings-এ long-press-এর সময়, seek-এর সময়, button-এর কাজ অদলবদল, vibration feedback আর app whitelist/blacklist নিজের মতো সাজানো যায়। GravityBox থেকে অনুপ্রাণিত এই module Android 11+ এ চলে, OnePlus 13 (Android 16)-এ পরীক্ষা করা।",
+   "desc_en": "Volume Key Track Control is an LSPosed/Xposed module that controls media playback with the volume buttons, even while the screen is off. By default, long-pressing Volume Up skips to the next track, Volume Down goes to the previous track, and long-pressing both together plays or pauses. Settings let you configure the long-press duration, seek duration, swapped button actions, optional vibration feedback, and an app whitelist/blacklist. Inspired by GravityBox, it needs Android 11+ and was tested on a OnePlus 13 running Android 16.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/ru.hepolise.volumekeymusicmanagermodule",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/ru.hepolise.volumekeymusicmanagermodule/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Hepolise",
+   "requirements": "Android 11+; root; LSPosed or another Xposed-compatible framework",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/ru.hepolise.volumekeymusicmanagermodule",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ release APK download করে install করো।",
+    "LSPosed খুলে Volume Key Track Control module-টা enable করো।",
+    "Phone restart করো, যাতে module-টা system-এ ঠিকমতো লোড হয়।",
+    "গান চালিয়ে Volume Up long-press করে পরের গান, Volume Down long-press করে আগের গান পরীক্ষা করো; দুটো একসাথে long-press করলে play/pause হবে।",
+    "Module-এর settings-এ long-press-এর সময়, seek, vibration আর whitelist/blacklist নিজের পছন্দমতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest release APK from the Download Link.",
+    "Open LSPosed and enable the Volume Key Track Control module.",
+    "Restart the phone so the module loads into the system properly.",
+    "Play some music and test: long-press Volume Up for the next track, Volume Down for the previous track, and both together for play/pause.",
+    "In the module settings, adjust long-press duration, seek, vibration and the app whitelist/blacklist to your liking."
+   ]
+  },
+  {
+   "id": "hidescreen",
+   "name": "HideScreen",
+   "shortName": "HideScreen",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Screenshot, screen recording আর casting-এ বাছাই করা app-কে অদৃশ্য রাখা",
+   "purpose_en": "Hide selected apps from screenshots, screen recordings and casting",
+   "desc_bn": "HideScreen (隐屏) হলো হালকা LSPosed/Xposed module। Scope-এ দেওয়া app ফোনের screen-এ স্বাভাবিকভাবেই দেখা ও ব্যবহার করা যায়, কিন্তু screenshot, screen recording বা casting-এর চূড়ান্ত ছবিতে ওই app-এর window একদম থাকে না। এটি Android-এর নিজস্ব SurfaceControl.setSkipScreenshot ব্যবস্থা ব্যবহার করে, app-এর ভেতরে কিছু বদলায় না, কোনো background service বা UI-ও নেই — একবার setup করলেই চলে। Android 6.0 থেকে 15+ পর্যন্ত বেশিরভাগ custom ROM-এ কাজ করে, keyboard, dialog, Toast-সহ WindowManager দিয়ে তৈরি সব window-তেই প্রযোজ্য।",
+   "desc_en": "HideScreen is a lightweight LSPosed/Xposed module. Apps in its scope look and behave completely normally on the phone, yet their windows vanish entirely from the final screenshot, screen recording or cast. It uses Android's own SurfaceControl.setSkipScreenshot mechanism, does not modify app content, and has no background service or UI — set it once and it keeps working. It supports Android 6.0 to 15+ on most custom ROMs and applies to every WindowManager window, including keyboards, dialogs and Toasts.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/ac.no.screenshot",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/ac.no.screenshot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "zjkkzk",
+   "requirements": "Android 6.0+; root; LSPosed / Xposed framework",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/ac.no.screenshot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে HideScreen-এর সর্বশেষ release APK download করে install করো।",
+    "LSPosed খুলে HideScreen module-টা enable করো।",
+    "Scope-এ শুধু যেসব app screenshot/recording থেকে লুকাতে চাও সেগুলো select করো।",
+    "ওই app-গুলো force-stop করে আবার খোলো (দরকার হলে phone restart করো)।",
+    "Screenshot বা screen recording নিয়ে পরীক্ষা করো — বাছাই করা app-টা ছবিতে থাকবে না, কিন্তু ফোনে স্বাভাবিকভাবেই দেখা যাবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest HideScreen release APK from the Download Link.",
+    "Open LSPosed and enable the HideScreen module.",
+    "In its scope, select only the apps you want hidden from screenshots and recordings.",
+    "Force-stop and reopen those apps (restart the phone if needed).",
+    "Take a screenshot or screen recording to test — the selected app will be absent from the image while staying fully visible on the phone."
    ]
   }
  ]
