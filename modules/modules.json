@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797309889,
+ "updatedAt": 1797310260,
  "modules": [
   {
    "id": "kernelsu",
@@ -38306,6 +38306,302 @@
     "Select System Framework (default scope) in the scope.",
     "Reboot the phone (or force-stop/restart the target app/SystemUI).",
     "Double-press the power button and check the camera opens directly."
+   ]
+  },
+  {
+   "id": "app-settings-reborn",
+   "name": "App Settings Reborn",
+   "shortName": "App Settings Reborn",
+   "category": "Per-App Customisation",
+   "type": "LSPosed",
+   "purpose_bn": "প্রতি app-এর DPI, ভাষা, orientation, notification ইত্যাদি আলাদা করে সাজানো",
+   "purpose_en": "Per-app DPI, language, orientation, notifications and more",
+   "desc_bn": "Rovo89-র আসল App Settings-এর fork, Android 8.0+ সমর্থন করে। প্রতি app-এর জন্য আলাদা করে screenshot control, density/DPI, font scale, ভুয়া screen size, locale (ভাষা), fullscreen, title bar লুকানো, screen on রাখা, lockscreen-এর উপরে দেখানো, orientation জোর করা, audio/notification mute, recents থেকে লুকানো বা জোর করে রাখা, permission revoke ইত্যাদি সাজানো যায়। Developer Samsung firmware-এ Android 10–13-এ পরীক্ষা করেছেন; সব app-এ সব feature নাও চলতে পারে।",
+   "desc_en": "A fork of Rovo89's original App Settings, supporting Android 8.0+. Per app you can set screenshot control, density/DPI, font scale, fake screen size, locale, fullscreen, hidden title bar, keep-screen-on, show above lockscreen, forced orientation, muted audio/notifications, forced or excluded recents, revoked permissions and more. The developer tested on Samsung firmware with Android 10–13; not every feature works in every app.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/ru.bluecat.android.xposed.mods.appsettings",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/ru.bluecat.android.xposed.mods.appsettings/releases",
+   "downloadLabel": "Download Link",
+   "developer": "bluecat",
+   "requirements": "LSPosed / Vector, Android 8.0+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/ru.bluecat.android.xposed.mods.appsettings",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ App Settings Reborn APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ যেসব app-এ setting বদলাতে চাও (ও System Framework, default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "App Settings Reborn খুলে app বেছে setting সাজিয়ে save করো; কিছু feature-এর জন্য reboot লাগে।"
+   ],
+   "tutorial_en": [
+    "Download the latest App Settings Reborn APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The apps you want to tweak (and System Framework, per the default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open App Settings Reborn, pick an app, set your options and save; some features need a reboot."
+   ]
+  },
+  {
+   "id": "settings-firewall",
+   "name": "SettingsFirewall",
+   "shortName": "SettingsFirewall",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "App-দের system settings পড়া আটকানো (developer options, accessibility ইত্যাদি)",
+   "purpose_en": "Block apps from reading system settings (developer options, accessibility and more)",
+   "desc_bn": "Xposed module যা app-দের system settings access আটকায় — যেমন কোনো app developer settings চালু আছে কিনা বা কোন accessibility service চলছে কিনা যাচাই করতে চাইলে। শুধু Settings API দিয়ে পড়া আটকানো যায়; system property বা অন্য system API আটকানো যায় না। Root Xposed framework লাগে, rootless framework (LSPatch ইত্যাদি) চলবে না।",
+   "desc_en": "An Xposed module that blocks apps from accessing system settings — for example checking whether developer settings are enabled or which accessibility services are running. Only reads through the Settings APIs can be intercepted; system properties and other system APIs cannot be blocked. Needs a root Xposed framework; rootless frameworks such as LSPatch are not supported.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/top.canyie.settingsfirewall",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/top.canyie.settingsfirewall/releases",
+   "downloadLabel": "Download Link",
+   "developer": "canyie",
+   "requirements": "LSPosed / Vector, root, Android 4.3+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/top.canyie.settingsfirewall",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ SettingsFirewall APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ শুধু System Framework select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Reboot-এর পর module settings-এ কোন settings আটকাবে সাজিয়ে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest SettingsFirewall APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework only in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "After rebooting, choose which settings to block in the module settings and test."
+   ]
+  },
+  {
+   "id": "pixel-mods",
+   "name": "Pixel Mods",
+   "shortName": "Pixel Mods",
+   "category": "Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel Launcher-এ app লুকানো ও debug flag",
+   "purpose_en": "Hide apps and enable debug flags in Pixel Launcher",
+   "desc_bn": "Pixel Launcher গুছিয়ে রাখার module: home screen-এ long-click করে মূল interface খুলে পছন্দের app লুকানো যায় (3টি app free, তারপর ছোট payment-এ সব unlock), launcher-এর debug flag-ও চালু করা যায়। সব বদল সঙ্গে সঙ্গে কার্যকর হয়। Rootless Pixel Launcher সমর্থিত নয়।",
+   "desc_en": "A module to tidy up Pixel Launcher: long-click the home screen to open its interface and hide the apps you want (3 apps free, then a small payment unlocks everything), and enable debug flags in the launcher. All changes happen instantly. The rootless Pixel Launcher is not supported.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.metris.xposed.pmods",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.metris.xposed.pmods/releases",
+   "downloadLabel": "Download Link",
+   "developer": "metris",
+   "requirements": "LSPosed / Vector, Pixel Launcher (root)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.metris.xposed.pmods",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Mods APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Pixel Launcher select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Home screen-এ long-press করে Pixel Mods খুলে কোন app লুকাবে বেছে নাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Mods APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Pixel Launcher in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Long-press the home screen, open Pixel Mods, and choose which apps to hide."
+   ]
+  },
+  {
+   "id": "automatic-advanced-settings-expander",
+   "name": "Automatic Advanced Settings Expander",
+   "shortName": "Automatic Advanced Settings Expander",
+   "category": "Settings",
+   "type": "LSPosed",
+   "purpose_bn": "Settings-এর 'Advanced' অংশ নিজে নিজে expanded রাখা",
+   "purpose_en": "Automatically expand the Advanced section in Settings",
+   "desc_bn": "ছোট্ট module যা Settings app-এর advanced settings নিজে নিজে expand করে রাখে — প্রতিবার নিজে expand করার ঝামেলা নেই। যেসব Android version-এ Settings app PreferenceGroup ব্যবহার করে, সেগুলোতে চলার কথা।",
+   "desc_en": "A tiny module that automatically expands the advanced settings in the Settings app, so you never have to expand them yourself. It should work on Android versions where the Settings app uses PreferenceGroup.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/de.binarynoise.automaticadvancedsettingsexpander",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/de.binarynoise.automaticadvancedsettingsexpander/releases",
+   "downloadLabel": "Download Link",
+   "developer": "binarynoise",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/de.binarynoise.automaticadvancedsettingsexpander",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Automatic Advanced Settings Expander APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Settings app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Settings খুলে advanced অংশ নিজে নিজে expanded আছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Automatic Advanced Settings Expander APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The Settings app in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open Settings and check the advanced sections are already expanded."
+   ]
+  },
+  {
+   "id": "pixelspoof",
+   "name": "PixelSpoof",
+   "shortName": "PixelSpoof",
+   "category": "Device Spoofing",
+   "type": "LSPosed",
+   "purpose_bn": "বেছে নেওয়া app-এর কাছে ফোনকে high-end Pixel হিসেবে দেখানো",
+   "purpose_en": "Make chosen apps see your phone as a high-end Pixel",
+   "desc_bn": "LSPosed module যা বেছে নেওয়া প্রতিটি app-এর জন্য আলাদা করে ফোনের সব device-specific property high-end Pixel-এর মতো spoof করে — বর্তমানে Pixel 11 Pro XL (kodiak)। আসল Pixel firmware-এর build.prop মান ও Pixel feature XML ব্যবহার করে।",
+   "desc_en": "An LSPosed module that spoofs all device-specific properties of your phone, selectively for individual apps, to a high-end Pixel — currently the Pixel 11 Pro XL (kodiak). It uses build.prop values from the latest Pixel firmware and Pixel feature XMLs.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/org.klab.pixelspoof",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/org.klab.pixelspoof/releases",
+   "downloadLabel": "Download Link",
+   "developer": "klab",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/org.klab.pixelspoof",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ PixelSpoof APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ যেসব app-এ Pixel identity চাও select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Scope-এর app restart করে Pixel feature/identity কার্যকর হয়েছে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest PixelSpoof APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The apps you want to see a Pixel identity in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Restart the scoped apps and check the Pixel identity is in effect."
+   ]
+  },
+  {
+   "id": "zui-hotspot-fix",
+   "name": "ZUI Hotspot Fix",
+   "shortName": "ZUI Hotspot Fix",
+   "category": "Quick Settings",
+   "type": "LSPosed",
+   "purpose_bn": "Lenovo ZUI/ZUXOS-এ হারানো Hotspot tile ও tethering settings ফিরিয়ে আনা",
+   "purpose_en": "Restore the missing Hotspot tile and tethering settings on Lenovo ZUI/ZUXOS",
+   "desc_bn": "Lenovo ZUI/ZUXOS ফোনে OEM সীমাবদ্ধতায় হারিয়ে যাওয়া Hotspot Quick Settings tile ও Tethering/Hotspot settings page ফিরিয়ে আনে — system file না বদলে শুধু LSPosed runtime hook দিয়ে। Experimental ও device-specific: developer শুধু Lenovo Idea Tab Pro-তে (ZUXOS 1.5.10.060, Android 16) পরীক্ষা করেছেন; hardware/kernel support না থাকলে hotspot চালু হবে না।",
+   "desc_en": "Restores the Hotspot Quick Settings tile and the Tethering/Hotspot settings page missing on Lenovo ZUI/ZUXOS devices due to OEM restrictions, using LSPosed runtime hooks with no system file changes. Experimental and device-specific: tested only on a Lenovo Idea Tab Pro (ZUXOS 1.5.10.060, Android 16); it cannot enable hotspot where hardware or kernel support is missing.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.xeno.zuihotspotfix",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.xeno.zuihotspotfix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Xeno761",
+   "requirements": "LSPosed / Vector, root, Lenovo ZUI/ZUXOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.xeno.zuihotspotfix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ZUI Hotspot Fix APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework ও SystemUI/Settings (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Quick Settings edit করে Hotspot tile যোগ করো এবং tethering settings page খোলে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest ZUI Hotspot Fix APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework and SystemUI/Settings (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Edit Quick Settings to add the Hotspot tile and check the tethering settings page opens."
+   ]
+  },
+  {
+   "id": "pixel-photos-evolved",
+   "name": "Pixel Photos Evolved",
+   "shortName": "Pixel Photos Evolved",
+   "category": "Google Photos",
+   "type": "LSPosed",
+   "purpose_bn": "Google Photos-এর ভিতরেই backup identity ও Video Boost control",
+   "purpose_en": "Backup identity and Video Boost controls inside Google Photos itself",
+   "desc_bn": "Google Photos-এর ভিতরেই backup ও Video Boost control: profile picture → Pixel Photos Evolved। আলাদা launcher icon বা settings app নেই; page-টি Photos-এর নিজের font, রং ও switch ব্যবহার করে। Unlimited Original Quality (Pixel XL identity) ও Unlimited Storage Saver (Pixel 2–5a identity) option আছে, Video Boost recording আসল identity দিয়ে upload হয়। তবে backup eligibility Google server-ই ঠিক করে — unlimited storage-এর নিশ্চয়তা নেই, Google-এর শর্তের সঙ্গে সংঘর্ষ হতে পারে; account storage যাচাই করে নাও।",
+   "desc_en": "Backup and Video Boost controls inside Google Photos itself: profile picture, then Pixel Photos Evolved. No launcher icon and no separate settings app; the page uses Photos' own fonts, colours and switches. Options include Unlimited Original Quality (Pixel XL identity) and Unlimited Storage Saver (Pixel 2 to 5a identity), and Video Boost recordings upload with the phone's real identity. Google decides backup eligibility on its servers, so unlimited storage is not promised and use may conflict with Google's terms; check your account storage.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mrxsin.pixelphotosevolved",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mrxsin.pixelphotosevolved/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MrxSiN",
+   "requirements": "LSPosed / Vector, Google Photos",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mrxsin.pixelphotosevolved",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Photos Evolved APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ শুধু Google Photos (com.google.android.apps.photos) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Google Photos-এ profile picture → Pixel Photos Evolved খুলে option সাজাও; identity বদলালে Photos force-stop করে আবার খোলো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Photos Evolved APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Google Photos only (com.google.android.apps.photos) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "In Google Photos open profile picture, then Pixel Photos Evolved, and set your options; force-stop and reopen Photos after changing identity."
+   ]
+  },
+  {
+   "id": "hyperos-settings-layout",
+   "name": "HyperOS Settings Layout",
+   "shortName": "HyperOS Settings Layout",
+   "category": "HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi Settings-এ glass search pill-সহ নতুন layout",
+   "purpose_en": "A new layout for Xiaomi Settings with a glass search pill",
+   "desc_bn": "Xiaomi Settings-এর জন্য নতুন layout, Xiaomi-র নিজের নাম ও icon রেখেই, সঙ্গে glass search pill। Developer Redmi Note 14 Pro 4G, HyperOS Global-এ পরীক্ষা করেছেন। Settings-এর data clear কোরো না; পুরোনো module থাকলে আগে সেটি disable করো।",
+   "desc_en": "A new layout for Xiaomi Settings that keeps Xiaomi names and icons, including a glass search pill. Tested by the developer on a Redmi Note 14 Pro 4G with HyperOS Global. Do not clear Settings data, and disable any old version of the module first.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.settingslayout",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.settingslayout/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "LSPosed / Vector, Xiaomi HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.settingslayout",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperOS Settings Layout APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ শুধু Settings (com.android.settings) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Settings force-stop করে আবার খুলে নতুন layout ও glass search pill দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperOS Settings Layout APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Settings only (com.android.settings) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Force-stop and reopen Settings to see the new layout and glass search pill."
    ]
   }
  ]
