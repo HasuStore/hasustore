@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797301564,
+ "updatedAt": 1797301807,
  "modules": [
   {
    "id": "kernelsu",
@@ -34952,6 +34952,45 @@
     "Reboot the phone.",
     "Open the module's WebUI, pick the game you want to unlock FPS in and set its device/GPU profile, then force-stop and reopen the game.",
     "If anything misbehaves, turn the profile off in the WebUI or disable the module in the manager and reboot."
+   ]
+  },
+  {
+   "id": "gl-spoofer-a36",
+   "name": "GL Spoofer (A36 Good Lock Spoofer)",
+   "shortName": "GL Spoofer",
+   "category": "Samsung One UI",
+   "type": "LSPosed",
+   "purpose_bn": "Good Lock ও Galaxy Store-কে Galaxy A36 পরিচয় দেখিয়ে Good Lock module unlock করা",
+   "purpose_en": "Spoof a Galaxy A36 identity to Good Lock and Galaxy Store to unlock Good Lock modules",
+   "desc_bn": "GL Spoofer হলো Samsung ফোনের জন্য একটি LSPosed মডিউল যা শুধু Good Lock (com.samsung.android.goodlock) ও Galaxy Store (com.sec.android.app.samsungapps)-এর ভেতরে ফোনটিকে Galaxy A36 5G (SM-A366B) হিসেবে দেখায় — ফলে যেসব ডিভাইস/অঞ্চলে Good Lock catalogue restricted, সেখানে Good Lock ও তার customization module-গুলো (LockStar, QuickStar, Home Up ইত্যাদি) পাওয়ার সুযোগ তৈরি হয়। অন্য app বা system-এর পরিচয় বদলায় না। প্রথম hooked launch-এ Galaxy Store ও Good Lock-এর একবারের local data cleanup হয়। এটি Samsung-এর অফিসিয়াল feature নয় — module পাওয়া/কাজ করা region, app version ও server-side check-এর ওপর নির্ভর করে, guarantee নেই। Android 17 / One UI 9.0-তে developer-এর ডিভাইসে confirmed; Android 16 / One UI 8.5 সহ আগের version unverified — কাজ করতেও পারে, নাও পারে।",
+   "desc_en": "GL Spoofer is an LSPosed module for Samsung phones that makes only Good Lock (com.samsung.android.goodlock) and Galaxy Store (com.sec.android.app.samsungapps) see the phone as a Galaxy A36 5G (SM-A366B) — opening up Good Lock and its customization modules (LockStar, QuickStar, Home Up and more) on devices or regions where the catalogue is otherwise restricted. It does not change the identity seen by other apps or the system. On first hooked launch it runs a one-time local data cleanup for Galaxy Store and Good Lock. This is not an official Samsung feature — module availability still depends on region, app versions and server-side checks, with no guarantee. Confirmed on the maintainer's Android 17 / One UI 9.0 device; Android 16 / One UI 8.5 and earlier are unverified and may or may not work.",
+   "image": "https://opengraph.githubassets.com/1/s26998063-hub/GL-Spoofer",
+   "downloadUrl": "https://github.com/s26998063-hub/GL-Spoofer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "s26998063-hub",
+   "requirements": "Samsung Galaxy with LSPosed (root + Zygisk); Android 13+ (confirmed only on Android 17 / One UI 9.0)",
+   "social": {
+    "github": "https://github.com/s26998063-hub/GL-Spoofer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ GLSpoofer.apk download করে install করো।",
+    "LSPosed manager খুলে Modules-এ GL Spoofer enable করো।",
+    "Scope-এ Good Lock ও Galaxy Store (Samsung Apps) দুটোই tick দাও।",
+    "Galaxy Store ও Good Lock force-stop করে আবার খোলো — প্রথমবার একবারের data cleanup হবে, এটা স্বাভাবিক।",
+    "Good Lock খুলে দেখো module-গুলো (LockStar, QuickStar ইত্যাদি) দেখাচ্ছে কিনা; না দেখালে region/server restriction থাকতে পারে।",
+    "বন্ধ করতে LSPosed-এ module disable করে Good Lock/Galaxy Store force-stop করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest GLSpoofer.apk from the Download Link and install it.",
+    "Open the LSPosed manager and enable GL Spoofer under Modules.",
+    "In its scope, tick both Good Lock and Galaxy Store (Samsung Apps).",
+    "Force-stop Galaxy Store and Good Lock, then reopen them — a one-time data cleanup on first launch is expected.",
+    "Open Good Lock and check whether its modules (LockStar, QuickStar, etc.) now appear; if not, a region/server restriction may still apply.",
+    "To turn it off, disable the module in LSPosed and force-stop Good Lock and Galaxy Store."
    ]
   }
  ]
