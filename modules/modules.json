@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797333972,
+  "updatedAt": 1797334227,
   "modules": [
     {
       "id": "kernelsu",
@@ -44143,6 +44143,80 @@
       "requirements": "LSPosed / Xposed; mainly LineageOS / AOSP-based ROMs; rooted device; reboot required after install",
       "social": {
         "github": "https://github.com/Xposed-Modules-Repo/io.github.guys222.processkeepalive",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "fakescreen",
+      "name": "FakeScreen",
+      "shortName": "FakeScreen",
+      "category": "Display",
+      "type": "LSPosed",
+      "purpose_bn": "Power button চাপলে শুধু screen বন্ধ করে app/game background-এ চলতে দেওয়া (screen-off idle)",
+      "purpose_en": "Pressing the power button only turns the screen off while apps/games keep running (screen-off idle)",
+      "desc_bn": "FakeScreen একটি Xposed/LSPosed module যা screen-off idle সুবিধা দেয়: module চালু থাকলে power button চাপলে শুধু screen-টাই বন্ধ হয়, ফোন আসলে sleep-এ যায় না — ফলে game, download বা অন্য কাজ screen বন্ধ অবস্থায়ও চলতে থাকে। Pixel 6 (GrapheneOS, Android 16) ও MiPad 6 Pro (HyperOS 2, Android 15)-এ পরীক্ষিত। Multi-screen ডিভাইসে এটি ঠিকমতো কাজ নাও করতে পারে; screen আর চালু না হলে ফোন restart করলেই আগের অবস্থা ফিরে আসে।",
+      "desc_en": "FakeScreen is an Xposed/LSPosed module that adds screen-off idle: with the module active, pressing the power button only turns the display off and the phone does not actually sleep — so games, downloads and other work keep running with the screen dark. Tested on a Pixel 6 (GrapheneOS, Android 16) and MiPad 6 Pro (HyperOS 2, Android 15). It may not work correctly on multi-screen devices; if the screen will not turn back on, restarting the phone restores normal behaviour.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর FakeScreen APK download করে install করো।",
+        "LSPosed manager-এ FakeScreen module enable করো।",
+        "Scope হিসেবে System framework select করো।",
+        "ফোন reboot করো যাতে hook কার্যকর হয়।",
+        "FakeScreen app খুলে main switch চালু করো — এরপর power button চাপলে শুধু screen বন্ধ হবে, কাজ চলতে থাকবে; বন্ধ করতে switch off করে দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the FakeScreen APK from the latest release via the Download Link.",
+        "Enable the FakeScreen module in the LSPosed manager.",
+        "Select System framework as the scope.",
+        "Reboot the phone so the hook takes effect.",
+        "Open the FakeScreen app and turn on the main switch — after that, pressing the power button only darkens the screen while work keeps running; turn the switch off to disable it."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/top.chuyb.fakeScreen",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/top.chuyb.fakeScreen/releases",
+      "downloadLabel": "Download Link",
+      "developer": "chuyb-re",
+      "requirements": "Android 9+; LSPosed with libxposed API 102; scope: System framework; rooted device; may not work on multi-screen devices",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/top.chuyb.fakeScreen",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "facebiometricfix-pgim10",
+      "name": "FaceBiometricFix (PGIM10)",
+      "shortName": "FaceBiometricFix",
+      "category": "Biometrics",
+      "type": "LSPosed",
+      "purpose_bn": "OPPO PGIM10-এ ColorOS 14-এর face unlock strength ভুলের কারণে app-এর BiometricPrompt আটকে যাওয়া ঠিক করা",
+      "purpose_en": "Fix app BiometricPrompt being rejected on the OPPO PGIM10 due to ColorOS 14 face-sensor strength reporting",
+      "desc_bn": "FaceBiometricFix (PGIM10) OPPO PGIM10 (ColorOS 14 / Android 14)-এর জন্য LSPosed module: ColorOS 14-এ face sensor private strength 4095 report করলে সাধারণ app-এর BiometricPrompt pre-check 'strength যথেষ্ট নয়' বলে আটকে যায় — এই module শুধু সাধারণ app-এর সেই pre-check পথটাই ঠিক করে। SystemUI ও lock screen-এর আচরণ একদম native থাকে, hardware strength globally বদলানো হয় না। মনে রাখো, এটি সাধারণ app-এর biometric strength শর্ত শিথিল করে, তাই নিজের ডিভাইসে ঝুঁকি বুঝে ব্যবহার করো।",
+      "desc_en": "FaceBiometricFix (PGIM10) is an LSPosed module for the OPPO PGIM10 (ColorOS 14 / Android 14): when ColorOS 14's face sensor reports the private strength value 4095, ordinary apps' BiometricPrompt pre-check wrongly fails as 'strength too weak' — this module fixes only that app pre-check path. SystemUI and lock-screen behaviour stay fully native, and hardware strength is not overridden globally. Note that it relaxes the biometric strength requirement for ordinary apps, so use it on your own device with that risk understood.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর FaceBiometricFix APK download করে install করো (পুরনো com.dsh.facebiometricfix থাকলে দুটো একসঙ্গে enable কোরো না)।",
+        "LSPosed manager-এ FaceBiometricFix (PGIM10) enable করো।",
+        "Scope হিসেবে System framework (system) select করো।",
+        "ফোন reboot করো।",
+        "Reboot-এর পর যেকোনো app-এ face biometric prompt পরীক্ষা করে দেখো; সমস্যা হলে LSPosed-এ module disable করে reboot করলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the FaceBiometricFix APK from the latest release via the Download Link (if the old com.dsh.facebiometricfix is present, do not enable both at once).",
+        "Enable FaceBiometricFix (PGIM10) in the LSPosed manager.",
+        "Select System framework (system) as the scope.",
+        "Reboot the phone.",
+        "After reboot, test a face biometric prompt in any app; if anything goes wrong, disable the module in LSPosed and reboot to restore the previous state."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.pensivecar5231.facebiometricfix",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.pensivecar5231.facebiometricfix/releases",
+      "downloadLabel": "Download Link",
+      "developer": "PensiveCar5231",
+      "requirements": "OPPO PGIM10 only; ColorOS 14 / Android 14 (SDK 34); LSPosed with libxposed API 102; scope: System framework; rooted device",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.pensivecar5231.facebiometricfix",
         "telegram": "",
         "website": "",
         "x": "",
