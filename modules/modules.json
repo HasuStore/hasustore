@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797335489,
+  "updatedAt": 1797335706,
   "modules": [
     {
       "id": "kernelsu",
@@ -44439,6 +44439,80 @@
       "requirements": "ColorOS 13 / OxygenOS 13 only (tested on OnePlus 8/8T), LSPosed/Xposed",
       "social": {
         "github": "https://github.com/libxzr/OplusHideZoomWindow",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "flyme-status-bar-sizer",
+      "name": "FlymeStatusBarSizer",
+      "shortName": "FlymeBarSizer",
+      "category": "Full Phone Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Flyme ফোনের status bar, battery, notification, recents ও gesture পুরোপুরি নিজের মতো সাজানো",
+      "purpose_en": "Fully customise the status bar, battery, notifications, recents and gestures on Flyme",
+      "desc_bn": "FlymeStatusBarSizer (app-এর নাম FlymeBarSizer) Meizu Flyme-এর জন্য একটি LSPosed module যা status bar icon, battery সংখ্যা ও notification icon-এর size বদলায়, 24 ধরনের system status icon আলাদাভাবে লুকায়, battery icon-এর style/font/আকার, camera-ring battery, signal/Wi-Fi icon ও clock (second, weekday, AM/PMসহ) সাজায়। এছাড়া notification ও recents card, iOS-ধাঁচের stacked recents, mBack ও side gesture, share list এবং input-method toolbar-ও customize করা যায়। কোন feature কাজ করবে তা device ও Flyme version-এর ওপর নির্ভর করে।",
+      "desc_en": "FlymeStatusBarSizer (app name FlymeBarSizer) is an LSPosed module for Meizu Flyme that resizes status-bar, battery-number and notification icons, hides 24 kinds of system status icons individually, and restyles the battery icon, font and shape, a camera-ring battery, signal/Wi-Fi icons and the clock (seconds, weekday, AM/PM). It also customises notification and recents cards, iOS-style stacked recents, mBack and side gestures, the share list and the input-method toolbar. Which features work depends on the device and Flyme version.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর APK download করে install করো।",
+        "LSPosed manager-এ module-টি enable করো (libxposed API 101 support লাগবে)।",
+        "Scope হিসেবে System UI (com.android.systemui) select করো; desktop/recents-এর জন্য com.meizu.flyme.launcher ও share list-এর জন্য com.android.intentresolver যোগ করো।",
+        "প্রথমবার enable করার পর ফোন reboot করো।",
+        "FlymeBarSizer app খুলে status bar, battery, clock ও gesture নিজের পছন্দমতো সাজিয়ে নাও; কিছু feature-এ সংশ্লিষ্ট component restart লাগতে পারে।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the latest release via the Download Link.",
+        "Enable the module in your LSPosed manager (libxposed API 101 support required).",
+        "Select System UI (com.android.systemui) as the scope; add com.meizu.flyme.launcher for desktop/recents and com.android.intentresolver for the share list.",
+        "Reboot the phone after enabling it for the first time.",
+        "Open the FlymeBarSizer app and customise the status bar, battery, clock and gestures to taste; some features need the related component restarted."
+      ],
+      "image": "https://opengraph.githubassets.com/1/shenymo/FlymeStatusBarSizer",
+      "downloadUrl": "https://github.com/shenymo/FlymeStatusBarSizer/releases",
+      "downloadLabel": "Download Link",
+      "developer": "shenymo",
+      "requirements": "Rooted Flyme device, LSPosed with libxposed API 101; scope: com.android.systemui (+ com.meizu.flyme.launcher, com.android.intentresolver)",
+      "social": {
+        "github": "https://github.com/shenymo/FlymeStatusBarSizer",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "whatsapp-translate-assistant",
+      "name": "WhatsApp Translate Assistant",
+      "shortName": "LSTrans",
+      "category": "Per-App Customization",
+      "type": "LSPosed",
+      "purpose_bn": "WhatsApp chat-এর message মূল লেখার নিচে ছোট করে অনুবাদ দেখানো",
+      "purpose_en": "Show WhatsApp message translations in small text under the original",
+      "desc_bn": "WhatsApp Translate Assistant (LSTrans) একটি Xposed module যা WhatsApp-এর chat message নির্দিষ্ট ভাষায় অনুবাদ করে মূল লেখার নিচে ছোট অক্ষরে দেখায় — 569টি ভাষা support করে, অনুবাদের রং, size ও italic বদলানো যায়। Input box-এর ওপরে language ও translate button দিয়ে নিজের লেখা draft-ও পাঠানোর আগে অনুবাদ করা যায়, আর অপর পক্ষের নম্বরের country code দেখে তার ভাষা নিজে থেকে বেছে নেয়। Key ছাড়া 4টি public engine আছে, চাইলে নিজের AI/translation engine-ও যোগ করা যায়। এটি unofficial third-party module, Meta-র সঙ্গে সম্পর্কিত নয়।",
+      "desc_en": "WhatsApp Translate Assistant (LSTrans) is an Xposed module that translates WhatsApp chat messages into your chosen language and shows the translation in small text under the original — 569 languages are supported, and the translation colour, size and italics are adjustable. Language and translate buttons above the input box translate your own draft before sending, and the other person's language is picked automatically from their number's country code. Four key-free public engines are built in, and your own AI/translation engine can be added. This is an unofficial third-party module, not affiliated with Meta.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর LSTrans.apk download করে install করো।",
+        "LSPosed manager-এর module list-এ WhatsApp Translate Assistant enable করো।",
+        "Scope হিসেবে WhatsApp (com.whatsapp) select করো; Business হলে com.whatsapp.w4b select করো।",
+        "WhatsApp force-stop করে আবার চালু করো।",
+        "Module app খুলে অনুবাদের ভাষা ও engine বেছে নাও — এবার chat-এ মূল message-এর নিচেই অনুবাদ দেখা যাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install LSTrans.apk from the latest release via the Download Link.",
+        "Enable WhatsApp Translate Assistant in your LSPosed manager's module list.",
+        "Select WhatsApp (com.whatsapp) as the scope; for the Business app select com.whatsapp.w4b.",
+        "Force-stop WhatsApp and reopen it.",
+        "Open the module app and choose your translation language and engine — translations will now appear under each chat message."
+      ],
+      "image": "https://opengraph.githubassets.com/1/DerekH-233/whatsapp-translate-xposed",
+      "downloadUrl": "https://github.com/DerekH-233/whatsapp-translate-xposed/releases",
+      "downloadLabel": "Download Link",
+      "developer": "DerekH-233",
+      "requirements": "Rooted Android 10+ (API 29+), LSPosed 2.x (API 101+); scope: com.whatsapp (or com.whatsapp.w4b)",
+      "social": {
+        "github": "https://github.com/DerekH-233/whatsapp-translate-xposed",
         "telegram": "",
         "website": "",
         "x": "",
