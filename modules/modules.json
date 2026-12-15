@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797342207,
+  "updatedAt": 1797342716,
   "modules": [
     {
       "id": "kernelsu",
@@ -45625,6 +45625,82 @@
       "requirements": "ColorOS/OnePlus stock camera, root, Vector/LSPosed framework, Google Play services for Passkey sign-in",
       "social": {
         "github": "https://github.com/Youngv/OPlusCameraFido",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "s25-ultra-tweaks",
+      "name": "S25 Ultra Tweaks",
+      "shortName": "S25 Ultra Tweaks",
+      "category": "Samsung One UI Tweaks",
+      "type": "KernelSU",
+      "purpose_bn": "Galaxy S25 Ultra-তে One UI-এর লুকানো ফিচার ও নেটওয়ার্ক/সিস্টেম টুইক WebUI থেকে চালু করা",
+      "purpose_en": "Enable hidden One UI features and network/system tweaks on the Galaxy S25 Ultra from a WebUI",
+      "desc_bn": "S25 Ultra Tweaks একটি অফলাইন KernelSU মডিউল (Material 3 WebUI সহ) শুধু Samsung Galaxy S25 Ultra (SM-S938*, SC-52F, SCG32), One UI 9 / Android 17-এর জন্য। এতে 19টি টুইক আছে: 5/6 GHz হটস্পট আনলক, Samsung নেটিভ কল রেকর্ডিং, LTE only / 5G only নেটওয়ার্ক মোড, Dual SIM 5G, লকস্ক্রিন/AOD-তে লাইভ চার্জিং ওয়াট, FLAG_SECURE অ্যাপে স্ক্রিনশট, স্ট্যাটাস বারে নেটওয়ার্ক স্পিড, ব্যাটারি হেলথ/সাইকেল কাউন্ট ইত্যাদি। সব পরিবর্তন ব্যাকআপসহ reversible, runtime-এ কিছু download হয় না, SELinux enforcing থাকে। চারটি binary-patch টুইক শুধু নির্দিষ্ট firmware-এ কাজ করে; বাকিগুলো firmware-নির্ভর নয়।",
+      "desc_en": "S25 Ultra Tweaks is an offline KernelSU module with a Material 3 WebUI, made only for the Samsung Galaxy S25 Ultra (SM-S938*, SC-52F, SCG32) on One UI 9 / Android 17. It offers 19 tweaks: 5/6 GHz hotspot unlock, Samsung native call recording, LTE-only / 5G-only network modes, Dual SIM 5G, live charging watts on the lock screen/AOD, screenshots in FLAG_SECURE apps, status-bar network speed, battery health/cycle count and more. Every change is backed up and reversible, nothing is downloaded at runtime, and SELinux stays enforcing. Four binary-patch tweaks only work on listed firmwares; the rest are firmware-independent.",
+      "tutorial_bn": [
+        "Download Link থেকে s25-ultra-tweaks zip download করো (চাইলে SHA256SUMS দিয়ে যাচাই করো)।",
+        "KernelSU Manager-এর Modules ট্যাব থেকে zip-টি flash/install করো — install-এর পর নিজে থেকে কিছু বদলায় না।",
+        "Modules > S25 Ultra Tweaks > WebUI খুলে পছন্দের টুইকগুলো select করে Apply চাপো।",
+        "কিছু টুইকে Android/SystemUI restart লাগতে পারে — WebUI-তে প্রতিটির পাশে লেখা থাকে।",
+        "চাইলে More options থেকে 'Turn features back on after a restart' চালু করো, যাতে reboot-এর পর পছন্দগুলো আবার apply হয়।",
+        "সরাতে চাইলে KernelSU Manager থেকে মডিউল remove করে reboot করো; ব্যাকআপ থেকে আগের অবস্থা ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download the s25-ultra-tweaks zip from the Download Link (optionally verify it against SHA256SUMS).",
+        "Flash/install the zip from the Modules tab in KernelSU Manager — nothing changes until you apply tweaks.",
+        "Open Modules > S25 Ultra Tweaks > WebUI, pick the tweaks you want and tap Apply.",
+        "Some tweaks need an Android/SystemUI restart — the WebUI shows this next to each one.",
+        "Optionally enable 'Turn features back on after a restart' under More options so your picks re-apply after boot.",
+        "To remove it, uninstall the module in KernelSU Manager and reboot; backups restore the previous state."
+      ],
+      "image": "https://opengraph.githubassets.com/1/ElXreno/s25-ultra-tweaks",
+      "downloadUrl": "https://github.com/ElXreno/s25-ultra-tweaks/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ElXreno",
+      "requirements": "Galaxy S25 Ultra (SM-S938*/SC-52F/SCG32), unlocked bootloader, One UI 9 / Android 17, KernelSU with WebUI support",
+      "social": {
+        "github": "https://github.com/ElXreno",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "advanced-power-menu-xcroot",
+      "name": "Advanced Power Menu (X-croot)",
+      "shortName": "Advanced Power Menu",
+      "category": "Power Menu / Customization",
+      "type": "Root App",
+      "purpose_bn": "স্টক পাওয়ার মেনুর বদলে কাস্টমাইজযোগ্য advanced power menu — সব reboot মোডসহ",
+      "purpose_en": "Replace the stock power dialog with a customizable advanced power menu with every reboot mode",
+      "desc_bn": "Advanced Power Menu (X-croot) একটি root অ্যাপ (Magisk সুপারিশ করা) যা power বাটন long-press করলে Android-এর স্টক পাওয়ার ডায়ালগের বদলে নিজের সুন্দর মেনু দেখায় — লকস্ক্রিনেও কাজ করে, বাড়তি tap লাগে না। এতে Power Off, Reboot, Recovery, Bootloader, Fastboot, Soft Reboot, Safe Mode, Screenshot ও Lock Screen আছে। কোন action দেখাবে তা enable/disable করা যায়, accent color ও haptic feedback বদলানো যায়, Light/Dark/Monochrome থিম আছে, আর Quick Settings tile দিয়েও খোলা যায়। এটি LSPosed মডিউল নয় — AccessibilityService দিয়ে স্টক ডায়ালগ ধরে overlay দেখায় এবং root দিয়ে কাজগুলো করে।",
+      "desc_en": "Advanced Power Menu (X-croot) is a root app (Magisk recommended) that replaces Android's stock power dialog with its own menu when you long-press the power button — it works even on the lock screen with no extra taps. It offers Power Off, Reboot, Recovery, Bootloader, Fastboot, Soft Reboot, Safe Mode, Screenshot and Lock Screen. You can enable/disable each action, change the accent colour and haptic feedback, pick Light/Dark/Monochrome themes, and open it from a Quick Settings tile. It is not an LSPosed module — an AccessibilityService detects the stock dialog, draws the overlay, and root performs the actions.",
+      "tutorial_bn": [
+        "Download Link থেকে APM APK download করে install করো।",
+        "অ্যাপ খুলে Magisk prompt এলে root permission grant করো।",
+        "অ্যাপের ভিতরে 'Enable Accessibility Service' চেপে Advanced Power Menu accessibility service চালু করো (কিছু ROM-এ 'restricted setting' allow করতে হতে পারে)।",
+        "এবার যেকোনো জায়গায় power বাটন long-press করলেই কাস্টম মেনু আসবে, লকস্ক্রিনেও।",
+        "অ্যাপের settings থেকে কোন action দেখাবে, accent color, থিম ও haptic feedback নিজের মতো সাজাও; চাইলে Power Menu QS tile-ও যোগ করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the APM APK from the Download Link.",
+        "Open the app and grant root when Magisk prompts.",
+        "Tap 'Enable Accessibility Service' in the app and turn on the Advanced Power Menu accessibility service (some ROMs also ask to allow the 'restricted setting').",
+        "Now long-press the power button anywhere and the custom menu takes over, even on the lock screen.",
+        "In the app settings, choose which actions show, the accent colour, theme and haptic feedback; optionally add the Power Menu QS tile."
+      ],
+      "image": "https://opengraph.githubassets.com/1/X-croot/AdvancedPowerMenu",
+      "downloadUrl": "https://github.com/X-croot/AdvancedPowerMenu/releases",
+      "downloadLabel": "Download Link",
+      "developer": "X-croot",
+      "requirements": "Rooted device (Magisk recommended), Android 7.0+ (API 24+), AccessibilityService enabled",
+      "social": {
+        "github": "https://github.com/X-croot",
         "telegram": "",
         "website": "",
         "x": "",
