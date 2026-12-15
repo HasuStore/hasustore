@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797295112,
+ "updatedAt": 1797295475,
  "modules": [
   {
    "id": "kernelsu",
@@ -32949,6 +32949,146 @@
     "Enable LiquidFrame in LSPosed and select the Xiaomi Camera package installed on the device.",
     "Force-stop the camera, reopen it, and adjust the watermark in the module settings.",
     "Take a test photo to confirm the watermark changed; disable the module if the camera behaves unexpectedly."
+   ]
+  },
+  {
+   "id": "addimmer",
+   "name": "ADDimmer (Ambient Display Dimmer)",
+   "shortName": "ADDimmer",
+   "category": "Lockscreen / AOD",
+   "type": "LSPosed",
+   "purpose_bn": "AOD-এর brightness আশেপাশের আলো অনুযায়ী নিজে নিজে কমানো-বাড়ানো আর pocket detection ঠিক করা",
+   "purpose_en": "Auto-adjust AOD brightness to ambient light and improve in-pocket detection",
+   "desc_bn": "ADDimmer একটি Xposed module যা Ambient Display (AOD)-এর brightness ambient light sensor দেখে dim/bright দুই level-এর মধ্যে বদলায় — battery বাঁচাতে update system maintenance window-এর সঙ্গে মিলিয়ে হয়, charging-এ থাকলে প্রতি ৫ সেকেন্ডে। সঙ্গে pocket-এ বা উল্টো করে রাখলে screen/AOD ঠিকমতো বন্ধ হওয়ার in-pocket detection-ও আরও নির্ভরযোগ্য করে, আর black-screen battery drain-এর fix-ও আছে।",
+   "desc_en": "ADDimmer is an Xposed module that adjusts Ambient Display (AOD) brightness between dim and bright levels based on the ambient light sensor — synced with system maintenance windows on battery to save power, and every 5 seconds while charging. It also improves in-pocket detection so the AOD turns off reliably in a pocket or face down, and includes a fix for black-screen battery drain.",
+   "image": "https://opengraph.githubassets.com/1/SmArT-32-projects/ADDimmer",
+   "downloadUrl": "https://github.com/SmArT-32-projects/ADDimmer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SmArT-32-projects",
+   "requirements": "Magisk / KernelSU + LSPosed, AOD-capable ROM (AOSP-based tested)",
+   "social": {
+    "github": "https://github.com/SmArT-32-projects/ADDimmer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ADDimmer APK download করে install করো (নতুন feature চাইলে experimental pre-release)।",
+    "LSPosed Manager-এ module enable করে scope হিসেবে শুধু System UI (com.android.systemui) বেছে নাও।",
+    "ফোন reboot করো, তারপর AOD চালু করে আলো-অন্ধকারে brightness বদলায় কিনা দেখো।",
+    "কিছু device-এ brightness level config file দিয়ে manually ঠিক করতে হতে পারে — developer-এর release note দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest ADDimmer APK from the Download Link and install it (pick the experimental pre-release for the newest features).",
+    "Enable the module in LSPosed Manager and select only System UI (com.android.systemui) as the scope.",
+    "Reboot the phone, turn on AOD, and check the brightness changes between light and dark surroundings.",
+    "Some devices need the brightness levels set manually via the config file — see the developer's release notes."
+   ]
+  },
+  {
+   "id": "gboard-rgb-studio",
+   "name": "Gboard RGB Studio",
+   "shortName": "Gboard RGB",
+   "category": "Keyboard / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Gboard-এর চারপাশে RGB underglow, particle আর reactive visual effect যোগ করা",
+   "purpose_en": "Add RGB underglow, particles and reactive visual effects around Gboard",
+   "desc_bn": "Gboard RGB Studio একটি LSPosed module ও companion control app যা Google Keyboard-এর ভিতরে dynamic visual effect বসায়: keyboard-এর চারপাশে mechanical keyboard-এর মতো RGB perimeter underglow, keypress-এ reactive pulse, আর fluid particle physics। Docked, floating ও one-handed — তিন mode-এই কাজ করে, keyboard layout বদলায় না। Companion app থেকে real-time-এ effect সাজানো যায়।",
+   "desc_en": "Gboard RGB Studio is an LSPosed module and companion control app that injects dynamic visual effects into Google Keyboard: a mechanical-keyboard-style RGB perimeter underglow around the keyboard chassis, reactive pulses on every keypress, and fluid particle physics. It works in docked, floating and one-handed modes without changing the keyboard layout, and effects are tuned in real time from the companion app.",
+   "image": "https://opengraph.githubassets.com/1/m4mental/gboard-RGB-studio",
+   "downloadUrl": "https://github.com/m4mental/gboard-RGB-studio/releases",
+   "downloadLabel": "Download Link",
+   "developer": "m4mental",
+   "requirements": "Android 10+, LSPosed (Xposed API 93+), Gboard",
+   "social": {
+    "github": "https://github.com/m4mental/gboard-RGB-studio",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Gboard RGB Studio APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ Gboard (com.google.android.inputmethod.latin) আছে কিনা নিশ্চিত করো।",
+    "Gboard force-stop করে আবার খোলো যাতে overlay effect বসে।",
+    "Companion app খুলে underglow, particle আর colour effect নিজের মতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest Gboard RGB Studio APK from the Download Link and install it.",
+    "Enable the module in LSPosed Manager and make sure Gboard (com.google.android.inputmethod.latin) is in its scope.",
+    "Force-stop Gboard and reopen it so the overlay effects attach.",
+    "Open the companion app and tune the underglow, particles and colours to your taste."
+   ]
+  },
+  {
+   "id": "honeyboard-x",
+   "name": "HoneyBoard X",
+   "shortName": "HoneyBoard X",
+   "category": "Samsung One UI / Keyboard",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung Keyboard-এ voice dictation বোতাম আর ChatGPT/Codex translation যোগ করা",
+   "purpose_en": "Add voice dictation and ChatGPT/Codex translation to Samsung Keyboard",
+   "desc_bn": "HoneyBoard X একটি LSPosed module যা Samsung Keyboard-এর toolbar-এ Rambler voice dictation বোতাম যোগ করে — live transcription, বহু ভাষা recognition আর voice editing command সহ, লেখা একবারে বসে। সঙ্গে Samsung Keyboard-এর translation panel-এর request বদলে ChatGPT/Codex translation ব্যবহার করা যায়, model ও reasoning effort বেছে নেওয়া যায়। Voice-এর জন্য নিজের Google API key আর translation-এর জন্য ChatGPT/Codex sign-in লাগে।",
+   "desc_en": "HoneyBoard X is an LSPosed module that adds a Rambler voice dictation button to the Samsung Keyboard toolbar, with live transcription, multilingual recognition and voice editing commands, inserting the final text in one batch. It can also replace Samsung Keyboard's translation panel requests with ChatGPT/Codex translation, with a choice of model and reasoning effort. Voice input needs your own Google API key, and translation needs a ChatGPT/Codex sign-in.",
+   "image": "https://opengraph.githubassets.com/1/sampple-korea/honeyboard-x",
+   "downloadUrl": "https://github.com/sampple-korea/honeyboard-x/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sampple-korea",
+   "requirements": "Android 12+, LSPosed with libxposed API 102, Samsung Keyboard, internet",
+   "social": {
+    "github": "https://github.com/sampple-korea/honeyboard-x",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে signed HoneyBoard X APK download করে install করো।",
+    "LSPosed-এ HoneyBoard X enable করে scope Samsung Keyboard (com.samsung.android.honeyboard) করো।",
+    "Samsung Keyboard force-stop করে আবার খোলো, আর voice-এর জন্য Samsung Keyboard-কে microphone permission দাও।",
+    "HoneyBoard X app খুলে voice input সাজাও (Google API key লাগবে); translation চাইলে feature চালু করে ChatGPT/Codex-এ sign in করো।"
+   ],
+   "tutorial_en": [
+    "Download the signed HoneyBoard X APK from the Download Link and install it.",
+    "Enable HoneyBoard X in LSPosed and set its scope to Samsung Keyboard (com.samsung.android.honeyboard).",
+    "Force-stop Samsung Keyboard and reopen it, and grant Samsung Keyboard microphone permission for voice input.",
+    "Open the HoneyBoard X app to configure voice input (a Google API key is required); for translation, enable the feature and sign in to ChatGPT/Codex."
+   ]
+  },
+  {
+   "id": "keyboard-gpt",
+   "name": "KeyboardGPT",
+   "shortName": "KeyboardGPT",
+   "category": "Keyboard / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "যেকোনো keyboard-এর ভিতর থেকে ChatGPT-ধরনের AI দিয়ে লেখা তৈরি/বদলানো",
+   "purpose_en": "Use ChatGPT-style generative AI from inside any keyboard",
+   "desc_bn": "KeyboardGPT একটি LSPosed module যা পছন্দের যেকোনো keyboard-এর ভিতরে Generative AI (ChatGPT-ধরনের) বসায় — normal prompt, custom prompt, text formatting, custom pattern আর web search সহ। সব app-এ ও সব keyboard-এ কাজ করে, Android 16 পর্যন্ত test করা। Rooted device-এ LSPosed দিয়ে, আর unrooted পথও developer দিয়েছে।",
+   "desc_en": "KeyboardGPT is an LSPosed module that integrates generative AI like ChatGPT into your favourite keyboard, with normal prompts, custom prompts, text formatting, custom patterns and web search. It works in all apps and with all keyboards, and is tested up to Android 16. Use it via LSPosed on a rooted device; the developer also documents an unrooted path.",
+   "image": "https://opengraph.githubassets.com/1/Mino260806/KeyboardGPT",
+   "downloadUrl": "https://github.com/Mino260806/KeyboardGPT/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Mino260806",
+   "requirements": "LSPosed (rooted) or developer's unrooted path, any keyboard, tested up to Android 16",
+   "social": {
+    "github": "https://github.com/Mino260806/KeyboardGPT",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ KeyboardGPT APK download করে install করো।",
+    "LSPosed-এ module enable করে পছন্দের keyboard app scope-এ বেছে নাও।",
+    "Keyboard force-stop করে আবার খোলো, তারপর module app-এ নিজের AI/API setting সাজাও।",
+    "যেকোনো app-এ লিখতে গিয়ে keyboard থেকে AI prompt ব্যবহার করে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest KeyboardGPT APK from the Download Link and install it.",
+    "Enable the module in LSPosed and select your favourite keyboard app in its scope.",
+    "Force-stop the keyboard and reopen it, then set up your AI/API settings in the module app.",
+    "Try an AI prompt from the keyboard while typing in any app."
    ]
   }
  ]
