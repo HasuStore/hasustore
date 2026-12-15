@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797316303,
+ "updatedAt": 1797316652,
  "modules": [
   {
    "id": "kernelsu",
@@ -40435,6 +40435,43 @@
    "requirements": "Root; LSPosed; RMX3834 Android 15 SystemUI",
    "social": {
     "github": "https://github.com/tranducquy0/FifUI",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "blockdirs",
+   "name": "BlockDirs",
+   "shortName": "BlockDirs",
+   "category": "Storage / Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "SD card/USB storage-এ system-এর নিজে নিজে default media folder বানানো আটকানো",
+   "purpose_en": "Stop the system auto-creating default media folders on SD card / USB removable storage",
+   "desc_bn": "LSPosed module যা removable storage-এর default directory initialization সীমিত করে — 12টি standard folder-এর প্রতিটির আলাদা switch (সব default ON), কোনটা বন্ধ করলে system সেটা বানাতে পারবে। পুরনো file delete করে না, সাধারণ file পড়া/লেখা বা file enumeration-এ হাত দেয় না। চাইলে নির্দিষ্ট app-এর data/media/obb folder বানানোও বাইরের volume-এ আটকানো যায়।",
+   "desc_en": "An LSPosed module that limits default-directory initialisation on removable storage — 12 standard folders each have their own switch (all on by default); turning one off lets the system create it. It never deletes existing files and does not touch normal file read/write or enumeration. Optionally it can also block selected apps creating data/media/obb folders on the external volume.",
+   "tutorial_bn": [
+    "Root করা ফোনে LSPosed থাকতে হবে।",
+    "Download Link থেকে app-release.apk download করে install করো।",
+    "LSPosed-এ BlockDirs enable করে scope-এ MediaProvider (com.android.providers.media.module) দাও — System Framework দিও না।",
+    "Module-এর settings-এ 'standard directory' অংশে কোন folder আটকাবে তা বেছে নাও।",
+    "সংশ্লিষ্ট process বা ফোন restart করে নতুন SD/USB volume লাগিয়ে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed on a rooted phone.",
+    "Download and install app-release.apk from the Download Link.",
+    "Enable BlockDirs in LSPosed and scope it to MediaProvider (com.android.providers.media.module) — not System Framework.",
+    "In the module settings, choose which standard folders to block.",
+    "Restart the related process or the phone, then test with a fresh SD/USB volume."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/top.yixiangren.blockdirs",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/top.yixiangren.blockdirs/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yixiangren",
+   "requirements": "Root; LSPosed; removable SD/USB storage",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/top.yixiangren.blockdirs",
     "telegram": "",
     "website": "",
     "x": "",
