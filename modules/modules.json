@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797340093,
+  "updatedAt": 1797340330,
   "modules": [
     {
       "id": "kernelsu",
@@ -45107,6 +45107,43 @@
       "requirements": "Android 15+ (API 35), arm64-v8a, root, Vector supporting libxposed API 102",
       "social": {
         "github": "https://github.com/Android-Mods-Tools/package-installer-compat",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "shotmute",
+      "name": "ShotMute",
+      "shortName": "ShotMute",
+      "category": "Screenshot / Sound",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "HyperOS-এ AOSP screenshot-এর shutter sound MIUI-এর Screenshot sound সেটিং অনুযায়ী বন্ধ/চালু করা",
+      "purpose_en": "Make the AOSP screenshot shutter sound on HyperOS follow MIUI's Screenshot sound setting",
+      "desc_bn": "ShotMute Xiaomi HyperOS-এর জন্য একটি Xposed/LSPosed (Vector) মডিউল। HyperCeiler দিয়ে MIUI screenshot app বদলে AOSP screenshot service ব্যবহার করলে AOSP সবসময় shutter sound বাজায়, Settings-এ Screenshot sound বন্ধ থাকলেও। এই মডিউল SystemUI-তে hook করে সেই সেটিং মেনে চলে — সেটিং বন্ধ থাকলে শব্দ হবে না, চালু থাকলে আগের মতোই শব্দ হবে। প্রতিবার screenshot নেওয়ার সময় সেটিং পড়া হয়, তাই টগল বদলালে restart ছাড়াই সঙ্গে সঙ্গে প্রযোজ্য হয়। HyperOS 3.0 (Android 16)-এ পরীক্ষিত।",
+      "desc_en": "ShotMute is an Xposed/LSPosed (Vector) module for Xiaomi HyperOS. When tools such as HyperCeiler replace the MIUI screenshot app with the AOSP screenshot service, AOSP always plays the shutter sound even if Screenshot sound is turned off in Settings. This module hooks SystemUI so the sound follows that setting — silent when it is off, normal shutter sound when it is on. The setting is read on every screenshot, so toggling it applies immediately without a restart. Tested on HyperOS 3.0 (Android 16).",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর ShotMute APK download করে install করো (MIUI adb install আটকালে root দিয়ে install করো)।",
+        "LSPosed/Vector Manager-এ ShotMute enable করো।",
+        "Scope-এ System UI (com.android.systemui) আছে কিনা নিশ্চিত করো।",
+        "SystemUI restart করো অথবা ফোন reboot দাও।",
+        "MIUI Settings-এ Screenshot sound বন্ধ/চালু করে screenshot নিয়ে যাচাই করো — সেটিং অনুযায়ী শব্দ হবে বা হবে না।"
+      ],
+      "tutorial_en": [
+        "Download and install the ShotMute APK from the latest release at the Download Link (install as root if MIUI blocks adb install).",
+        "Enable ShotMute in the LSPosed/Vector manager.",
+        "Make sure System UI (com.android.systemui) is in its scope.",
+        "Restart SystemUI or reboot the phone.",
+        "Toggle Screenshot sound in MIUI Settings and take a screenshot to verify the sound follows the setting."
+      ],
+      "image": "https://opengraph.githubassets.com/1/JunMuraKami/shotmute",
+      "downloadUrl": "https://github.com/JunMuraKami/shotmute/releases",
+      "downloadLabel": "Download Link",
+      "developer": "JunMuraKami",
+      "requirements": "Rooted Xiaomi HyperOS (tested HyperOS 3.0 / Android 16), LSPosed or Vector; AOSP screenshot service in SystemUI (e.g. via HyperCeiler)",
+      "social": {
+        "github": "https://github.com/JunMuraKami/shotmute",
         "telegram": "",
         "website": "",
         "x": "",
