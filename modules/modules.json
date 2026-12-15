@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797324268,
+  "updatedAt": 1797324516,
   "modules": [
     {
       "id": "kernelsu",
@@ -42441,6 +42441,117 @@
         "Select Launcher3 (or System Framework) in the scope.",
         "Reboot the phone (or force-stop the target app).",
         "Open the app drawer, type an app name and press Enter to launch the first result."
+      ]
+    },
+    {
+      "id": "xiaoai-ime-round",
+      "name": "XiaoAiImeRound",
+      "shortName": "XiaoAiImeRound",
+      "category": "Keyboard Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Xiaomi-র XiaoAi keyboard-এ সব জায়গায় rounded corner রাখা",
+      "purpose_en": "Keep rounded corners on Xiaomi's XiaoAi keyboard everywhere",
+      "desc_bn": "LSPosed module যা Xiaomi-র Super XiaoAi input method (com.xiaomi.type)-কে সাধারণ input box-এও rounded keyboard outline ব্যবহার করতে বাধ্য করে — theme, key style বা light/dark setting বদলায় না। কোনো UI বা desktop icon নেই, configuration-ও লাগে না। LSPosed API 102; keyboard update-এর পর module আবার adapt করা লাগতে পারে।",
+      "desc_en": "An LSPosed module that makes Xiaomi's Super XiaoAi input method (com.xiaomi.type) keep its rounded keyboard outline in ordinary input fields too, without changing the theme, key style or light/dark settings. It has no UI, no desktop icon and needs no configuration. LSPosed API 102; a keyboard update may require the module to be re-adapted.",
+      "image": "https://opengraph.githubassets.com/1/ThursCvc/XiaoAiImeRound",
+      "downloadUrl": "https://github.com/ThursCvc/XiaoAiImeRound/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ThursCvc",
+      "requirements": "LSPosed / Vector (API 102), Xiaomi Super XiaoAi IME (com.xiaomi.type)",
+      "social": {
+        "github": "https://github.com/ThursCvc/XiaoAiImeRound",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ XiaoAiImeRound APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ Super XiaoAi input method (com.xiaomi.type) select করো।",
+        "Keyboard app force-stop করো, বা ফোন reboot করো।",
+        "যেকোনো app-এ keyboard খুলে দেখো rounded corner আসছে কিনা।"
+      ],
+      "tutorial_en": [
+        "Download the latest XiaoAiImeRound APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the Super XiaoAi input method (com.xiaomi.type) in the scope.",
+        "Force-stop the keyboard app, or reboot the phone.",
+        "Open the keyboard in any app and check the rounded corners appear."
+      ]
+    },
+    {
+      "id": "repose",
+      "name": "Repose",
+      "shortName": "Repose",
+      "category": "Power Menu / Security",
+      "type": "KernelSU / Magisk + LSPosed",
+      "purpose_bn": "Work profile pause করে ফোন Before First Unlock অবস্থায় reboot করা",
+      "purpose_en": "Pause a work profile and reboot the phone into Before First Unlock",
+      "desc_bn": "Android 13+ (ARM64)-এর জন্য security module — নির্দিষ্ট work profile pause করে ফোন পুরোপুরি reboot করে Before First Unlock (BFU) অবস্থায় নিয়ে যায়। Power menu-তে Restart/Power off-এর আগে work-profile pause, unlock-এর পর সময় অনুযায়ী নিয়ম, failed-unlock সীমা, lock-screen panic PIN (Vector/LSPosed দিয়ে), SMS/HTTPS command আর QS tile আছে। Magisk বা KernelSU আর screen lock লাগবে; সব trigger প্রথমে বন্ধ থাকে।",
+      "desc_en": "A security module for Android 13+ (ARM64) that pauses a chosen work profile and fully reboots the phone into Before First Unlock (BFU). It offers work-profile pause before Restart/Power off in the power menu, time-since-unlock rules, a failed-unlock threshold, a lock-screen panic PIN via Vector/LSPosed, SMS/HTTPS commands and QS controls. Needs Magisk or KernelSU and a screen lock; all triggers start disabled.",
+      "image": "https://opengraph.githubassets.com/1/doccstat/repose",
+      "downloadUrl": "https://github.com/doccstat/repose/releases",
+      "downloadLabel": "Download Link",
+      "developer": "doccstat",
+      "requirements": "Android 13+, ARM64, Magisk or KernelSU, screen lock; Vector/LSPosed for hook features",
+      "social": {
+        "github": "https://github.com/doccstat/repose",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে একই release-এর Repose.apk আর Repose-module.zip দুটোই download করো।",
+        "Root manager (KernelSU/Magisk)-এর Modules tab থেকে zip install করো, আর APK install করো।",
+        "Repose app খুলে Start root engine select করো।",
+        "Device and work profile-এ monitored user আর work profile বেছে timer/security rule চালু করে Save changes দাও।",
+        "Power-menu feature-এর জন্য Vector/LSPosed-এ Repose-এর System UI scope enable করে framework restart দাও।"
+      ],
+      "tutorial_en": [
+        "Download both Repose.apk and Repose-module.zip from the same release via the Download Link.",
+        "Install the zip from the Modules tab of your root manager (KernelSU/Magisk) and install the APK.",
+        "Open Repose and select Start root engine.",
+        "Under Device and work profile, choose the monitored user and work profile, enable a timer or security rule, then Save changes.",
+        "For power-menu features, enable Repose's System UI scope in Vector/LSPosed and restart the framework."
+      ]
+    },
+    {
+      "id": "telesin-bridge",
+      "name": "TelesinBridge",
+      "shortName": "TelesinBridge",
+      "category": "Per-App / Hardware Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Telesin Master Grip-কে universal hardware input controller বানানো",
+      "purpose_en": "Turn the Telesin Master Grip into a universal hardware input controller",
+      "desc_bn": "Xposed/LSPosed module যা Telesin Master Grip-কে Android-এ universal hardware input controller হিসেবে bridge করে — ReefColor companion app বা floating touch-simulation overlay লাগে না। Key Mapper-এর মতো hardware KeyEvent শোনে এমন input remapper দিয়ে button গুলো নিজের মতো সাজানো যায়। Android 8.0+, Xposed API 93+।",
+      "desc_en": "An Xposed/LSPosed module that bridges the Telesin Master Grip into a universal hardware input controller on Android, without the ReefColor companion app or floating touch-simulation overlays. Map its buttons with an input remapper such as Key Mapper that listens for hardware KeyEvents. Android 8.0+, Xposed API 93+.",
+      "image": "https://opengraph.githubassets.com/1/ryborg/TelesinMasterGrip-LSPosed",
+      "downloadUrl": "https://github.com/ryborg/TelesinMasterGrip-LSPosed/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ryborg",
+      "requirements": "Rooted Android 8.0+, LSPosed (Xposed API 93+), Telesin Master Grip, Key Mapper or similar",
+      "social": {
+        "github": "https://github.com/ryborg/TelesinMasterGrip-LSPosed",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Bluetooth settings-এ Telesin Master Grip pair করো।",
+        "Download Link থেকে সর্বশেষ TelesinBridge APK download করে install করো।",
+        "LSPosed Manager-এ module enable করে scope অনুযায়ী app select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Key Mapper খুলে Grip-এর button গুলোতে নিজের পছন্দের action map করো।"
+      ],
+      "tutorial_en": [
+        "Pair the Telesin Master Grip in Android's Bluetooth settings.",
+        "Download and install the latest TelesinBridge APK from the Download Link.",
+        "Enable the module in LSPosed Manager and select the target apps in its scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open Key Mapper and map the Grip's buttons to the actions you want."
       ]
     }
   ]
