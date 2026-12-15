@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797314079,
+ "updatedAt": 1797314472,
  "modules": [
   {
    "id": "kernelsu",
@@ -39924,6 +39924,111 @@
    "social": {
     "github": "https://github.com/Xposed-Modules-Repo/io.github.zilinhero.zilinx",
     "telegram": "https://t.me/zilinxx",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "adblocker-li",
+   "name": "ADBlocker",
+   "shortName": "ADBlocker",
+   "category": "Privacy / Ad Blocking",
+   "type": "LSPosed / Root",
+   "purpose_bn": "app-এর ভেতরে ad ও tracker block করা",
+   "purpose_en": "Block ads and trackers inside apps",
+   "desc_bn": "EasyList, uBlock Origin ও AdGuard-এর filter list দিয়ে Android app-এর ad ও tracker block করে। কোন app filter হবে তা বেছে নেওয়া যায়, কোন request block হলো দেখা যায়, recording থেকে নিজের rule-ও বানানো যায়। Filtering ফোনেই চলে, কোনো telemetry পাঠায় না; APK-তে app, root module ও optional LSPosed module একসঙ্গে থাকে।",
+   "desc_en": "Blocks ads and trackers in Android apps using filter lists from EasyList, uBlock Origin and AdGuard. Choose which apps to filter, see which requests were blocked and create rules from a recording. Filtering runs on your device with no telemetry; the APK includes the app, root module and an optional LSPosed module.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ADBlocker APK download করে install করো।",
+    "ADBlocker খুলে কোন app filter হবে আর কোন filter list ব্যবহার হবে তা বেছে নাও।",
+    "Root mode চাইলে root permission দাও (এতে VPN slot খালি থাকে); LSPosed module ব্যবহার করলে LSPosed-এ enable করে দরকারি app scope-এ দাও।",
+    "সংশ্লিষ্ট app force-stop করে আবার চালু করো এবং ADBlocker-এ blocked request দেখে rule ঠিক করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest ADBlocker APK from the Download Link.",
+    "Open ADBlocker and choose which apps to filter and which filter lists to use.",
+    "Grant root access for root mode (this leaves the VPN slot free); if using the LSPosed module, enable it in LSPosed and scope the apps you need.",
+    "Force-stop and reopen the filtered apps, then check blocked requests in ADBlocker and adjust your rules."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/li.mercury.adblocker",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/li.mercury.adblocker/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lihenggui",
+   "requirements": "Root (optional) / LSPosed (optional); Android",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/li.mercury.adblocker",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "supl-replacer",
+   "name": "SUPL Replacer",
+   "shortName": "SUPL Replacer",
+   "category": "Privacy / Location",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "GPS SUPL provider বদলে SIM-এর IMSI Google-এর কাছে যাওয়া আটকানো",
+   "purpose_en": "Replace the GPS SUPL provider so your IMSI is not sent to Google",
+   "desc_bn": "Android-এর gps.conf-এ SUPL (A-GPS) provider বদলে দেয়। Default Google SUPL provider-এর কাছে ফোন অকারণে SIM-এর IMSI পাঠিয়ে দেয় — এই module সেটি GrapheneOS-এর privacy proxy দিয়ে বদলে দেয়, ফলে দ্রুত GPS fix-ও থাকে, privacy-ও বাঁচে।",
+   "desc_en": "Replaces the SUPL (A-GPS) provider in Android's gps.conf. The default Google SUPL provider receives your SIM's IMSI for no good reason — this module swaps it for GrapheneOS's privacy proxy, keeping fast GPS fixes while protecting your privacy.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ supl-replacer ZIP download করো।",
+    "Magisk/KernelSU Manager-এর Modules tab থেকে ZIP-টি install করো।",
+    "ফোন reboot করো।",
+    "এরপর থেকে A-GPS SUPL request GrapheneOS proxy দিয়ে যাবে; বন্ধ করতে module disable করে reboot করলেই হবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest supl-replacer ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of Magisk/KernelSU Manager.",
+    "Reboot your phone.",
+    "A-GPS SUPL requests will now go through the GrapheneOS proxy; disable the module and reboot to undo."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/supl-replacer",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/supl-replacer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Magisk-Modules-Alt-Repo",
+   "requirements": "Magisk / KernelSU / APatch",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo/supl-replacer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "abootloop",
+   "name": "abootloop",
+   "shortName": "abootloop",
+   "category": "Safety / Bootloop Protection",
+   "type": "Magisk",
+   "purpose_bn": "bootloop হলে key combination চেপে সব module বন্ধ করে ফোন বাঁচানো",
+   "purpose_en": "Disable all modules with a key combo during boot to escape a bootloop",
+   "desc_bn": "Bootloop protection module — late_start ও post-fs-data দুই mode-এই কাজ করে, তাই boot-এর একদম শুরুতেই bootloop ঠিক করা যায়। Install-এর সময় নিজের key combination বেছে নেওয়া যায়; boot হওয়ার সময় সেই combination চাপলেই সব Magisk module disable হয়ে যায়। Action button দিয়ে আবার সব module enable করা যায়।",
+   "desc_en": "A bootloop protection module that works in both late_start and post-fs-data modes, so it can fix a bootloop at the very early boot stage. Customise your key combination during installation and press it while the system is booting to disable all Magisk modules. The action button re-enables all modules.",
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ abootloop ZIP download করো।",
+    "Magisk Manager-এর Modules tab থেকে install করো এবং install-এর সময় নিজের key combination বেছে নাও।",
+    "ফোন reboot করো; combination-টি মনে রাখো।",
+    "Bootloop হলে boot হওয়ার সময় সেই key combination চাপো — সব module disable হয়ে ফোন চালু হবে; পরে action button দিয়ে module আবার enable করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest abootloop ZIP from the Download Link.",
+    "Install it from the Modules tab of Magisk Manager and choose your key combination during installation.",
+    "Reboot your phone and remember the combination.",
+    "If a bootloop happens, press that key combination while booting — all modules will be disabled so the phone starts; re-enable them later with the action button."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/abootloop",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/abootloop/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Magisk-Modules-Alt-Repo",
+   "requirements": "Magisk",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo/abootloop",
+    "telegram": "",
     "website": "",
     "x": "",
     "youtube": ""
