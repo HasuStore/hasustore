@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797351241,
+  "updatedAt": 1797351586,
   "modules": [
     {
       "id": "kernelsu",
@@ -49008,6 +49008,80 @@
         "youtube": ""
       },
       "downloadLabel": "Download Link"
+    },
+    {
+      "id": "torchbutton",
+      "name": "torchbutton",
+      "shortName": "torchbutton",
+      "category": "Customization / Power Button",
+      "type": "Magisk",
+      "purpose_bn": "Screen off/locked অবস্থায় Power button long-press করে flashlight on/off করা",
+      "purpose_en": "Toggle the flashlight by long-pressing Power while the screen is off or locked",
+      "desc_bn": "torchbutton একটি Magisk module যা screen off বা locked থাকলে Power button long-press করলে flashlight on/off করে, screen জ্বালানো ছাড়াই। Screen on ও unlocked থাকলে long-press-এ আগের মতোই system power dialog আসে, আর Power+VolumeDown (screenshot ইত্যাদি) অপরিবর্তিত থাকে; short press-এ স্বাভাবিক sleep/wake হয়। Flashlight জ্বলতে থাকলে যেকোনো অবস্থায় long-press করলেই নিভে যাবে। Module-এর সঙ্গে Torch Button launcher app ও Quick Settings tile থাকে — দুটোই একই on/off flag বদলায়, বন্ধ করলে daemon Power event হুবহু পাস করে দেয়, module ছাড়া ফোনের মতোই আচরণ করে। Google Pixel 8 Pro, Android 16, Magisk 30.7-এ পরীক্ষিত।",
+      "desc_en": "torchbutton is a Magisk module that toggles the flashlight when you long-press the Power button while the screen is off or locked, without waking the screen. When the screen is on and unlocked, long-press still shows the system power dialog, Power+VolumeDown (screenshot and similar chords) keep working, and a short press sleeps/wakes as usual. If the flashlight is already on, a long-press turns it off in any screen state. It ships with a Torch Button launcher app and a Quick Settings tile that flip the same on/off flag; when disabled the daemon forwards every Power event transparently, indistinguishable from not having the module. Tested on Google Pixel 8 Pro, Android 16, Magisk 30.7.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোনে Magisk root আছে।",
+        "Download Link থেকে সর্বশেষ torchbutton-v*.zip download করো।",
+        "Magisk app → Modules → Install from storage থেকে zip-টি install করো।",
+        "ফোন reboot করো।",
+        "Screen off/locked অবস্থায় Power button long-press করে flashlight জ্বলে কিনা দেখো; দরকার হলে Torch Button app বা QS tile দিয়ে module on/off করো।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone is rooted with Magisk.",
+        "Download the latest torchbutton-v*.zip from the Download Link.",
+        "Install the zip via the Magisk app → Modules → Install from storage.",
+        "Reboot the phone.",
+        "Long-press Power with the screen off or locked to check the flashlight toggles; use the Torch Button app or QS tile to switch the module on or off."
+      ],
+      "image": "https://opengraph.githubassets.com/1/zazaulola/magisk-torchbutton",
+      "downloadUrl": "https://github.com/zazaulola/magisk-torchbutton/releases",
+      "downloadLabel": "Download Link",
+      "developer": "zazaulola",
+      "requirements": "Root, Magisk (tested Pixel 8 Pro, Android 16, Magisk 30.7)",
+      "social": {
+        "github": "https://github.com/zazaulola/magisk-torchbutton",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "double-tap-power-max-brightness",
+      "name": "Double Tap Power → Max Brightness",
+      "shortName": "Double Tap Power → Max Brightness",
+      "category": "Customization / Power Button",
+      "type": "Magisk",
+      "purpose_bn": "Power button double-tap করলেই screen সর্বোচ্চ brightness-এ নেওয়া",
+      "purpose_en": "Set the screen to maximum brightness by double-tapping the power button",
+      "desc_bn": "এই ছোট Magisk module Power button double-tap করলে screen-এর brightness সর্বোচ্চ করে দেয় — রোদে হঠাৎ screen দেখতে না পেলে কাজে লাগে। এটি শুধু power key শোনে, কখনো grab/block/remap করে না, তাই power menu, long press ও power off সব স্বাভাবিক থাকে। Polling নেই: blocking getevent read ব্যবহার করে বলে idle অবস্থায় CPU খরচ হয় না, log বা storage-এ কিছু লেখে না, আর low-memory killer থেকে নিজেকে রক্ষা করে। Tap-এর গতি /data/adb/modules/double_tap_power_brightness/config.txt-এ INTERVAL_MS (default 500) ও APPLY_DELAY (default 0.6 সেকেন্ড) দিয়ে বদলানো যায়, বদলে reboot লাগে। Screen backlight /sys/class/backlight/*-এ থাকা device লাগে; Redmi Pad SE (Snapdragon 680), Android 14/HyperOS-এ পরীক্ষিত। ফোনের নিজের double-press power shortcut (যেমন camera) থাকলে সেটি পাশাপাশি চলবে — বিরক্ত করলে system settings থেকে বন্ধ করে দাও।",
+      "desc_en": "This tiny Magisk module sets the screen to maximum brightness when you double-tap the power button — handy when you suddenly cannot see the screen in sunlight. It only listens to the power key and never grabs, blocks or remaps it, so the power menu, long press and power off all work exactly as normal. There is no polling: it uses a blocking getevent read, so it uses no CPU while idle, writes no logs or storage, and protects itself from the low-memory killer. Tap speed is adjustable in /data/adb/modules/double_tap_power_brightness/config.txt via INTERVAL_MS (default 500) and APPLY_DELAY (default 0.6 seconds), with a reboot after changing it. The device must expose its backlight in /sys/class/backlight/*; tested on Redmi Pad SE (Snapdragon 680), Android 14/HyperOS. If the phone has its own double-press power shortcut such as opening the camera, it will run alongside — disable it in system settings if it gets in the way.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোনে Magisk root আছে।",
+        "Download Link থেকে double_tap_power_brightness.zip download করো।",
+        "Magisk → Modules → Install from storage থেকে zip-টি install করো।",
+        "ফোন reboot করো।",
+        "Power button double-tap করে দেখো screen সর্বোচ্চ brightness-এ যাচ্ছে কিনা; দরকার হলে config.txt-এ tap interval বদলে আবার reboot করো।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone is rooted with Magisk.",
+        "Download double_tap_power_brightness.zip from the Download Link.",
+        "Install the zip via Magisk → Modules → Install from storage.",
+        "Reboot the phone.",
+        "Double-tap the power button and check the screen jumps to maximum brightness; adjust the tap interval in config.txt and reboot if needed."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Jamagoze/2-Power-Max-Brightness",
+      "downloadUrl": "https://github.com/Jamagoze/2-Power-Max-Brightness/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Jamagoze",
+      "requirements": "Root, Magisk, backlight node in /sys/class/backlight/*",
+      "social": {
+        "github": "https://github.com/Jamagoze/2-Power-Max-Brightness",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
