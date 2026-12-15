@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797295475,
+ "updatedAt": 1797295790,
  "modules": [
   {
    "id": "kernelsu",
@@ -33089,6 +33089,181 @@
     "Enable the module in LSPosed and select your favourite keyboard app in its scope.",
     "Force-stop the keyboard and reopen it, then set up your AI/API settings in the module app.",
     "Try an AI prompt from the keyboard while typing in any app."
+   ]
+  },
+  {
+   "id": "aosp-stacking-recents",
+   "name": "AOSP Stacking Recents",
+   "shortName": "Stacking Recents",
+   "category": "Launcher / Recents",
+   "type": "LSPosed",
+   "purpose_bn": "Recents-এর app card গুলো একটার উপর আরেকটা সাজানো stacked style-এ দেখানো",
+   "purpose_en": "Show recents app cards in an elegant stacked-card style",
+   "desc_bn": "AOSP Stacking Recents একটি Xposed module যা AOSP Launcher3 ও Pixel Launcher-এর Recents (multitasking) screen-এ card গুলোকে একটার উপর আরেকটা overlap করে scale হওয়া stacked effect-এ দেখায়। RecentsView hook করে আসল card overlapping ও scaling animation বসায়, launcher-এর বাকি কাজ বদলায় না।",
+   "desc_en": "AOSP Stacking Recents is an Xposed module that brings an elegant stacked-card effect to the Recents (multitasking) screen of AOSP Launcher3 and Pixel Launcher. It hooks RecentsView to add realistic card overlapping and scaling, without changing the rest of the launcher.",
+   "image": "https://opengraph.githubassets.com/1/C70246247/AOSPStackingRecent",
+   "downloadUrl": "https://github.com/C70246247/AOSPStackingRecent/releases",
+   "downloadLabel": "Download Link",
+   "developer": "C70246247",
+   "requirements": "LSPosed, Android 12-16, AOSP Launcher3 or Pixel Launcher",
+   "social": {
+    "github": "https://github.com/C70246247/AOSPStackingRecent",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ AOSP Stacking Recents APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ Launcher3 বা Pixel Launcher বেছে নাও।",
+    "ফোন reboot করো অথবা launcher force-stop করে আবার খোলো।",
+    "Recents খুলে card গুলো stacked style-এ সাজানো দেখাচ্ছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest AOSP Stacking Recents APK from the Download Link and install it.",
+    "Enable the module in LSPosed Manager and include Launcher3 or Pixel Launcher in its scope.",
+    "Reboot the phone, or force-stop the launcher and reopen it.",
+    "Open Recents and check the cards now show in the stacked style."
+   ]
+  },
+  {
+   "id": "dialerpatch",
+   "name": "DialerPatch",
+   "shortName": "DialerPatch",
+   "category": "Dialer / Call",
+   "type": "LSPosed",
+   "purpose_bn": "Google Dialer-এ Audio Emoji চালু করা, নিজের sound বসানো আর call recording unlock করা",
+   "purpose_en": "Enable Audio Emoji in Google Dialer, use custom sounds and unlock call recording",
+   "desc_bn": "DialerPatch হলো Phone by Google-এর জন্য Xposed module: server-side flag-এ বন্ধ থাকলেও Audio Emoji চালু করে, ছয়টি Audio Emoji sound নিজের file দিয়ে বদলানো যায় module app-এর settings থেকে, আর built-in call recording announcement ছাড়া unlock করা যায়। Non-Pixel ফোনে Pixel build-এর Dialer-এর 'device not supported' বাধাও সরায়। Dialer-এর obfuscated class runtime-এ DexKit দিয়ে খুঁজে নেয় বলে version বদলেও টিকে থাকে।",
+   "desc_en": "DialerPatch is an Xposed module for Phone by Google: it enables Audio Emoji even when a server-side flag has turned them off, lets you replace the six Audio Emoji sounds with your own files from the module app's settings, and can unlock built-in call recording without the announcement. It also removes the 'device not supported' block for Pixel-build Dialer on other phones. It finds the Dialer's obfuscated classes at runtime with DexKit, so it survives version changes.",
+   "image": "https://opengraph.githubassets.com/1/venkras/DialerPatch",
+   "downloadUrl": "https://github.com/venkras/DialerPatch/releases",
+   "downloadLabel": "Download Link",
+   "developer": "venkras",
+   "requirements": "Root + Zygisk/ReZygisk, LSPosed or Vector, Phone by Google",
+   "social": {
+    "github": "https://github.com/venkras/DialerPatch",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ DialerPatch APK download করে install করো এবং root permission দাও।",
+    "LSPosed/Vector-এ module enable করে scope-এ Phone by Google (com.google.android.dialer) ও System Framework (android) দুটোই বেছে নাও।",
+    "ফোন reboot করো, তারপর Phone by Google force-stop করে আবার খোলো।",
+    "Phone app-এর Settings-এ Audio Emoji/call recording option দেখো; নিজের sound বসাতে module app-এর settings ব্যবহার করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest DialerPatch APK from the Download Link, install it and grant root permission.",
+    "Enable the module in LSPosed/Vector and select both Phone by Google (com.google.android.dialer) and System Framework (android) in its scope.",
+    "Reboot the phone, then force-stop Phone by Google and reopen it.",
+    "Check the Audio Emoji / call recording options in the Phone app's Settings; use the module app's settings to set your own sounds."
+   ]
+  },
+  {
+   "id": "recents-meter",
+   "name": "Recents Meter",
+   "shortName": "Recents Meter",
+   "category": "Launcher / Recents",
+   "type": "LSPosed",
+   "purpose_bn": "Recents screen-এর উপরে live RAM, ZRAM আর CPU usage দেখানো",
+   "purpose_en": "Show live RAM, ZRAM and CPU usage at the top of the Recents screen",
+   "desc_bn": "Recents Meter একটি LSPosed module যা Pixel Launcher-এর Recents screen-এর উপরে live RAM, ZRAM (swap) ও CPU usage-এর pill দেখায় — শুধু Recents খোলা থাকলেই, বন্ধ থাকলে কিছুই পড়ে না। প্রতিটি pill দেখানো/লুকানো ও বাঁয়ে/ডানে বসানো যায়, polling rate ০.৫–৫ সেকেন্ড। Settings Material 3 Expressive style-এ wallpaper-এর রঙ (Monet) নেয়, home screen-এ icon নেই — LSPosed থেকে settings খুলতে হয়।",
+   "desc_en": "Recents Meter is an LSPosed module for Pixel Launcher that shows live RAM, ZRAM (swap) and CPU usage pills at the top of the Recents screen — only while Recents is open; nothing is read while it is closed. Each pill can be shown or hidden and placed top-left or top-right, with a 0.5-5 second polling rate. Its Material 3 Expressive settings use wallpaper colours (Monet), and there is no home-screen icon — open settings from LSPosed.",
+   "image": "https://opengraph.githubassets.com/1/kaixenberg/RecentsMeter",
+   "downloadUrl": "https://github.com/kaixenberg/RecentsMeter/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kaixenberg",
+   "requirements": "LSPosed with libxposed API 102, Pixel Launcher, Android 12+",
+   "social": {
+    "github": "https://github.com/kaixenberg/RecentsMeter",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Recents Meter APK download করে install করো।",
+    "LSPosed-এ Recents Meter enable করো; Pixel Launcher scope-এ আগে থেকেই বেছে দেওয়া থাকে।",
+    "Pixel Launcher force-stop করো অথবা ফোন restart করো যাতে module load হয়।",
+    "Recents খুললেই উপরে RAM/ZRAM/CPU pill দেখবে; settings বদলাতে LSPosed-এ module-টিতে tap করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Recents Meter APK from the Download Link and install it.",
+    "Enable Recents Meter in LSPosed; Pixel Launcher is already selected as its scope.",
+    "Force-stop Pixel Launcher, or restart the phone, so the module loads.",
+    "Open Recents to see the RAM/ZRAM/CPU pills at the top; tap the module in LSPosed to change settings."
+   ]
+  },
+  {
+   "id": "vibrate-first-then-ring",
+   "name": "Vibrate First Then Ring",
+   "shortName": "Vibrate Ramp",
+   "category": "Sound / Call",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "Vibrate mode-এ প্রথমে vibrate, তারপর আস্তে আস্তে ringtone বাড়ানো",
+   "purpose_en": "Vibrate first in vibrate mode, then ramp the ringtone up gradually",
+   "desc_bn": "Vibrate First Then Ring একটি KernelSU/KernelSU Next/APatch/Magisk module যা Vibrate Mode-এ (আর চাইলে Priority DND-তে) call এলে প্রথমে vibrate করে তারপর ringtone আস্তে আস্তে বাড়ায় — cellular call, WhatsApp ও Notification.CallStyle VoIP app সবখানে। Engine পুরোপুরি event-driven, polling নেই বলে idle-এ battery খরচ প্রায় শূন্য। Volume/Power button চেপে mute করা যায়, WebUI থেকে vibrate delay (১–৩০ সেকেন্ড), ramp সময় (১–৬০ সেকেন্ড) ও সর্বোচ্চ volume সাজানো যায়। Android 9–17+, Samsung One UI সহ সব ROM-এ চলে, /system বদলায় না।",
+   "desc_en": "Vibrate First Then Ring is a KernelSU / KernelSU Next / APatch / Magisk module that, in Vibrate Mode (and optionally Priority DND), vibrates first and then smoothly ramps the ringtone up — for cellular calls, WhatsApp and Notification.CallStyle VoIP apps. The engine is fully event-driven with zero polling, so idle battery use is effectively zero. Volume/Power keys mute it, and the WebUI configures vibrate delay (1-30s), ramp duration (1-60s) and maximum volume. It supports Android 9-17+ on all ROMs including Samsung One UI, without modifying /system.",
+   "image": "https://opengraph.githubassets.com/1/maventra-dev/vibrate-ramp",
+   "downloadUrl": "https://github.com/maventra-dev/vibrate-ramp/releases",
+   "downloadLabel": "Download Link",
+   "developer": "maventra-dev",
+   "requirements": "KernelSU / KernelSU Next / APatch / Magisk, Android 9-17+",
+   "social": {
+    "github": "https://github.com/maventra-dev/vibrate-ramp",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ vibrate-ramp zip download করো।",
+    "KernelSU/KernelSU Next/APatch/Magisk-এর Modules tab থেকে zip flash করে ফোন reboot করো।",
+    "ফোন Vibrate Mode-এ রাখো যাতে call এলে আগে vibrate, পরে ringtone বাড়ে।",
+    "Root manager-এ module-এর WebUI button থেকে delay, ramp সময় আর volume নিজের মতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest vibrate-ramp zip from the Download Link.",
+    "Flash the zip from the Modules tab of KernelSU / KernelSU Next / APatch / Magisk and reboot.",
+    "Put the phone in Vibrate Mode so calls vibrate first, then ramp the ringtone up.",
+    "Use the module's WebUI button in your root manager to tune the delay, ramp duration and volume."
+   ]
+  },
+  {
+   "id": "recents-clear-all-always-visible",
+   "name": "Recents Clear All (Always Visible)",
+   "shortName": "Clear All",
+   "category": "Launcher / Recents",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel Launcher-এর Recents-এ সবসময় দেখা যায় এমন Clear all বোতাম যোগ করা",
+   "purpose_en": "Add an always-visible Clear all button to Pixel Launcher Recents",
+   "desc_bn": "Recents Clear All একটি Xposed module যা Pixel Launcher-এর Overview (Recents) screen-এ সবসময় চোখে পড়ে এমন Clear all বোতাম বসায় — stock বোতামটা সব card পেরিয়ে শেষ page-এ থাকে বলে খুঁজতে হয়। ফোনে বোতামটা Screenshot/Select row-এর ভিতরে বসে আর পাশের বোতামের style হুবহু নেয়; বড় screen-এ task carousel-এর পাশে floating থাকে। শুধু এই একটা কাজই করে, অন্য launcher/SystemUI tweak-এর সঙ্গে ধাক্কা খায় না।",
+   "desc_en": "Recents Clear All is an Xposed module that puts an always-visible Clear all button in Pixel Launcher's Overview (Recents) screen — the stock one hides as the last page past every task card. On phones the button sits inside the Screenshot / Select row and copies its neighbour's styling exactly; on large screens it floats beside the task carousel. It does this one thing only, so it will not collide with other launcher or SystemUI tweaks.",
+   "image": "https://opengraph.githubassets.com/1/aayy-dev/recents-clear-all",
+   "downloadUrl": "https://github.com/aayy-dev/recents-clear-all/releases",
+   "downloadLabel": "Download Link",
+   "developer": "aayy-dev",
+   "requirements": "LSPosed or Vector, Pixel Launcher",
+   "social": {
+    "github": "https://github.com/aayy-dev/recents-clear-all",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Recents Clear All APK download করে install করো।",
+    "LSPosed/Vector-এ module enable করে scope-এ Pixel Launcher বেছে নাও।",
+    "Pixel Launcher force-stop করে আবার খোলো অথবা ফোন reboot করো।",
+    "Recents খুললেই Clear all বোতামটা সামনে দেখবে — tap করলেই সব app বন্ধ।"
+   ],
+   "tutorial_en": [
+    "Download the latest Recents Clear All APK from the Download Link and install it.",
+    "Enable the module in LSPosed/Vector and select Pixel Launcher in its scope.",
+    "Force-stop Pixel Launcher and reopen it, or reboot the phone.",
+    "Open Recents and the Clear all button is right there — tap it to close all apps."
    ]
   }
  ]
