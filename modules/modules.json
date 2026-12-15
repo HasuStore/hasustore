@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797305587,
+ "updatedAt": 1797305867,
  "modules": [
   {
    "id": "kernelsu",
@@ -35975,6 +35975,117 @@
     "Select only System UI (com.android.systemui) in its scope.",
     "Restart System UI (a full phone restart is not needed).",
     "Open the PillBack app, set the switch and vibration strength, then test with a light tap on the gesture bar inside any app."
+   ]
+  },
+  {
+   "id": "dreamglass",
+   "name": "DreamGlass",
+   "shortName": "DreamGlass",
+   "category": "Theme / Liquid Glass",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "ColorOS 17-এ liquid glass ডিজাইন আনা",
+   "purpose_en": "Bring a liquid glass design to ColorOS 17",
+   "desc_bn": "DreamGlass হলো ColorOS 17-এর জন্য LSPosed module যা system UI, notification, lockscreen আর app-গুলোতে স্বচ্ছ liquid glass-এর মতো উপাদান (material) আনে — পেছনের দৃশ্য ঝাপসা হয়ে কাচের ভেতর দিয়ে দেখা যায়। মূল glass material সম্পূর্ণ ফ্রি; কণা ছড়ানো, app/notification-এর হেলানো ভাব আর lockscreen glass-এর মতো বাড়তি সাজ সদস্য (member) অংশে থাকে। Android 13+ চললেও আসল লক্ষ্য ColorOS 17-এর SystemUI ও Launcher। Module নিজে root চায় না, process restart করে না — config সেভ করে framework-এ scope বেছে নিজে target process reload করতে হয়।",
+   "desc_en": "DreamGlass is an LSPosed module for ColorOS 17 that brings translucent liquid-glass materials to the system UI, notifications, lockscreen and apps — the scene behind blurs through the glass. The base glass material is completely free; extras like scattering particles, tilting app/notification cards and lockscreen glass sit in a member section. It runs on Android 13+, but the real target is ColorOS 17's SystemUI and Launcher. The module never asks for root or restarts processes itself — you save the config, pick the scope in the framework, and reload the target processes your own way.",
+   "image": "https://opengraph.githubassets.com/1/V0idream/DreamGlass",
+   "downloadUrl": "https://github.com/V0idream/DreamGlass/releases",
+   "downloadLabel": "Download Link",
+   "developer": "V0idream",
+   "requirements": "Android 13+; ColorOS 17 target; framework with LibXposed API 102 (LSPosed)",
+   "social": {
+    "github": "https://github.com/V0idream/DreamGlass",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে DreamGlass-এর সর্বশেষ APK download করে install করো।",
+    "DreamGlass app খুলে পছন্দমতো glass সেটিং সাজিয়ে config সেভ করো।",
+    "LSPosed Manager-এ DreamGlass enable করে System UI ও Launcher scope-এ select করো।",
+    "ফোন restart করো, অথবা target process (System UI/Launcher) force-stop করে আবার চালু হতে দাও।",
+    "সেটিং বদলাতে চাইলে app-এ বদলে আবার config সেভ করে process reload করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest DreamGlass APK from the Download Link.",
+    "Open DreamGlass, set up the glass options your way and save the config.",
+    "Enable DreamGlass in LSPosed Manager and select System UI and Launcher in its scope.",
+    "Restart the phone, or force-stop the target processes (System UI/Launcher) and let them start again.",
+    "To change settings later, edit them in the app, save the config again and reload the processes."
+   ]
+  },
+  {
+   "id": "iconpickersearch",
+   "name": "IconPickerSearch",
+   "shortName": "IconPickerSearch",
+   "category": "Icons / Launcher",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "ColorOS-এর icon বদলানোর panel-এ search bar যোগ করা",
+   "purpose_en": "Add a search bar to the ColorOS icon picker panel",
+   "desc_bn": "IconPickerSearch হলো ছোট্ট LSPosed module যা ColorOS / OxygenOS-এর system launcher-এ 'icon বদলাও' panel-এর উপরে একটা search box বসিয়ে দেয়। App-এর নাম, package name বা drawable resource-এর নাম দিয়ে icon খোঁজা যায়; search মুছে দিলে আগের default icon তালিকা ফিরে আসে। ColorOS 16-এর OplusLauncher-এর জন্য বানানো।",
+   "desc_en": "IconPickerSearch is a small LSPosed module that puts a search box at the top of the Change Icon panel in the ColorOS / OxygenOS system launcher. You can search icons by app name, package name or drawable resource name; clearing the search brings back the default icon list. Built for ColorOS 16's OplusLauncher.",
+   "image": "https://opengraph.githubassets.com/1/hanchuan8/IconPickerSearch",
+   "downloadUrl": "https://github.com/hanchuan8/IconPickerSearch/releases",
+   "downloadLabel": "Download Link",
+   "developer": "hanchuan8",
+   "requirements": "ColorOS 16 / OplusLauncher (com.android.launcher); LSPosed",
+   "social": {
+    "github": "https://github.com/hanchuan8/IconPickerSearch",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে IconPickerSearch-এর APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে scope-এ System Launcher (com.android.launcher) select করো।",
+    "Module app খুলে 'icon search চালু' অপশনটা on করো।",
+    "System Launcher force-stop করো, অথবা ফোন restart করো।",
+    "Home screen edit → কোনো app বেছে icon বদলাও panel খুলে উপরের search box-এ খুঁজো।"
+   ],
+   "tutorial_en": [
+    "Download and install the IconPickerSearch APK from the Download Link.",
+    "Enable the module in LSPosed Manager and select the System Launcher (com.android.launcher) in its scope.",
+    "Open the module app and turn on the icon search option.",
+    "Force-stop the System Launcher, or restart the phone.",
+    "Edit the home screen, pick an app, open the Change Icon panel and search from the box at the top."
+   ]
+  },
+  {
+   "id": "hyperfcmfix",
+   "name": "HyperFCMFix",
+   "shortName": "HyperFCMFix",
+   "category": "Notification / HyperOS",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "HyperOS 4-এ FCM push notification দেরি/বন্ধ হওয়া ঠিক করা",
+   "purpose_en": "Fix delayed or blocked FCM push notifications on HyperOS 4",
+   "desc_bn": "HyperFCMFix হলো Xiaomi HyperOS 4 (Android 15)-এর জন্য LSPosed module যা lockscreen-এ app freeze হয়ে Telegram, Discord-এর মতো app-এর FCM push দেরিতে আসা বা একদম না আসা ঠিক করে। এটা system_server স্তরে Greezer-এর broadcast আটকানো বাইপাস করে, FCM broadcast-কে whitelist-এ তোলে, app recents থেকে সরিয়ে দিলেও push-এ জাগতে দেয়, আর Google Play services-কে battery optimization-এর বাইরে রাখে। আধুনিক LibXposed API 102 দিয়ে বানানো, তাই system_server crash-এর ঝুঁকি কম।",
+   "desc_en": "HyperFCMFix is an LSPosed module for Xiaomi HyperOS 4 (Android 15) that fixes FCM push notifications arriving late or not at all when apps like Telegram or Discord are frozen on the lockscreen. Working at the system_server level, it bypasses Greezer's broadcast blocking, whitelists FCM broadcasts, lets apps wake for push even after being swiped from recents, and keeps Google Play services out of battery optimisation. Built on the modern LibXposed API 102, so the risk of crashing system_server is low.",
+   "image": "https://opengraph.githubassets.com/1/Kettycard/HyperFCMFix",
+   "downloadUrl": "https://github.com/Kettycard/HyperFCMFix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Kettycard",
+   "requirements": "Xiaomi HyperOS 4 (Android 15); LSPosed with LibXposed API 102",
+   "social": {
+    "github": "https://github.com/Kettycard/HyperFCMFix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে HyperFCMFix-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed Manager-এ HyperOS FCM Fix module enable করো।",
+    "Scope-এ শুধু System Framework (android) select করো।",
+    "ফোন restart করো — boot-এর কয়েক সেকেন্ডের মধ্যে module নিজে setup শেষ করে।",
+    "Dialer-এ *#*#426#*#* চেপে FCM Diagnostics খুলে push event 'Successful broadcast' দেখাচ্ছে কিনা যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest HyperFCMFix APK from the Download Link.",
+    "Enable the HyperOS FCM Fix module in LSPosed Manager.",
+    "Select only System Framework (android) in its scope.",
+    "Restart the phone — the module finishes its setup within seconds of boot.",
+    "Dial *#*#426#*#* to open FCM Diagnostics and check that push events show 'Successful broadcast'."
    ]
   }
  ]
