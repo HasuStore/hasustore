@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797338802,
+  "updatedAt": 1797339104,
   "modules": [
     {
       "id": "kernelsu",
@@ -44885,6 +44885,80 @@
       "requirements": "Root with Magisk, KernelSU or APatch (any common root manager)",
       "social": {
         "github": "https://github.com/Veutexus/disable-hw-overlays",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "statcolor",
+      "name": "StatColor",
+      "shortName": "StatColor",
+      "category": "Status Bar",
+      "type": "LSPosed",
+      "purpose_bn": "স্ট্যাটাস বারের লেখা, আইকন ও ব্যাটারির রঙ নিজের মতো বদলানো",
+      "purpose_en": "Change the colour of status-bar text, icons and battery your way",
+      "desc_bn": "StatColor একটি LSPosed মডিউল যা ColorOS/OxygenOS ও HyperOS-এ স্ট্যাটাস বারের লেখা, সিস্টেম আইকন আর ব্যাটারির রঙ ও স্বচ্ছতা একসাথে সেট করে। গাঢ় আর হালকা ব্যাকগ্রাউন্ডের জন্য আলাদা রঙ রাখা যায়, সিস্টেমের স্ট্যাটাস বার উজ্জ্বলতা অনুযায়ী নিজে থেকে বদলে যায়। ঘড়ি, নেটওয়ার্ক স্পিড, Wi-Fi, মোবাইল সিগন্যাল, VPN, NFC, ব্লুটুথ, ব্যাটারি ও পারসেন্টেজ রঙ পায়; নোটিফিকেশন আইকন, কন্ট্রোল সেন্টার, লকস্ক্রিন ও AOD এর আওতায় পড়ে না। কালার প্রিসেট, ARGB কালার পিকার আর গাঢ়/হালকা ব্যাকগ্রাউন্ড প্রিভিউ আছে। চার্জিং সবুজ, লো-ব্যাটারি লালের মতো স্ট্যাটাস রঙ সিস্টেমেরটাই থাকে, শুধু স্বচ্ছতা বদলায়।",
+      "desc_en": "StatColor is an LSPosed module that sets the colour and transparency of status-bar text, system icons and the battery together on ColorOS/OxygenOS and HyperOS. You can keep separate colours for dark and light backgrounds, and it switches automatically with the system's status-bar brightness judgement. The clock, network speed, Wi-Fi, mobile signal, VPN, NFC, Bluetooth, battery and percentage are tinted; notification icons, the control centre, lock screen and AOD are excluded. It offers colour presets, an ARGB colour picker and dark/light background previews. Status colours such as charging green and low-battery red keep the system RGB, with only transparency adjusted.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর StatColor APK download করে install করো।",
+        "LSPosed Manager-এ মডিউলটি enable করে scope-এ ‘System UI’ (com.android.systemui) বেছে নাও।",
+        "StatColor অ্যাপ খুলে root permission দাও, ‘Enable module’ চালু করে গাঢ় ও হালকা ব্যাকগ্রাউন্ডের দুই সেট রঙ সেট করো।",
+        "‘Save and apply’ চাপো — অ্যাপটি কনফিগারেশন সিঙ্ক করে SystemUI restart করতে চাইবে; auto-restart না হলে ফোন reboot করো।",
+        "অন্য অ্যাপে গিয়ে স্ট্যাটাস বারের রঙ বদলেছে কিনা দেখো; সমস্যা হলে LSPosed থেকে মডিউল disable করে reboot করলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the StatColor APK from the latest release at the Download Link.",
+        "Enable the module in LSPosed Manager and select ‘System UI’ (com.android.systemui) in its scope.",
+        "Open the StatColor app, grant root permission, turn on ‘Enable module’ and set the two colour sets for dark and light backgrounds.",
+        "Tap ‘Save and apply’ — the app syncs the configuration and asks to restart SystemUI; if the automatic restart fails, reboot the phone.",
+        "Switch to another app and check the status-bar colour changed; if anything goes wrong, disable the module in LSPosed and reboot to restore the original look."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Hdy08/StatColor",
+      "downloadUrl": "https://github.com/Hdy08/StatColor/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Hdy08",
+      "requirements": "Android 12+, root and LSPosed; made for ColorOS/OxygenOS and HyperOS (compatibility depends on the ROM's SystemUI)",
+      "social": {
+        "github": "https://github.com/Hdy08/StatColor",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperos-scroll-setter",
+      "name": "HyperOS Scroll Setter",
+      "shortName": "Scroll Setter",
+      "category": "Wallpaper",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS 3/4-এ স্ক্রিনের সাথে স্ক্রল হওয়া ওয়ালপেপার ফিরিয়ে আনা",
+      "purpose_en": "Bring back scrolling wallpapers on HyperOS 3/4",
+      "desc_bn": "HyperOS 3/4 Scroll Setter Xiaomi-র HyperOS 3/4 ডিভাইসে স্ক্রলিং ওয়ালপেপার ফিরিয়ে আনে, যা HyperOS 3-এর অফিসিয়াল ওয়ালপেপার সেটিংস থেকে সরিয়ে দেওয়া হয়েছিল এবং সফটওয়্যার পর্যায়ে বন্ধ করে রাখা হয়। এটি Root (LSPosed মডিউল) ও Shizuku — দুই মোডেই কাজ করে, HyperOS 3 ও 4-এর জন্য আলাদা করে মানানসই করা। হোম ও লকস্ক্রিন ওয়ালপেপার একসাথে স্ক্রল করানো যায়, লকস্ক্রিন এডিটের ক্রপ এড়ানো যায়, সিস্টেমের অটো-ডার্কেনিং আটকানো যায়, আর Root মোডে লাইট/ডার্ক মোডের আলাদা ওয়ালপেপার, ফ্রস্টেড গ্লাস ইফেক্ট ও তার ব্যাসার্ধ, ভিডিও ওয়ালপেপার এবং ডুয়াল ওয়ালপেপার সেট করা যায়।",
+      "desc_en": "HyperOS 3/4 Scroll Setter brings scrolling wallpapers back to Xiaomi HyperOS 3/4 devices, a feature HyperOS 3 removed from the official wallpaper settings and forces off at software level. It works in both Root (LSPosed module) and Shizuku modes, adapted separately for HyperOS 3 and 4. Home and lock-screen wallpapers can scroll together, the lock-screen edit crop can be bypassed, system auto-darkening of the wallpaper can be blocked, and in Root mode you also get separate light/dark wallpapers, frosted-glass effects with adjustable radius, video wallpapers and dual wallpapers.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর APK download করো — নিজের LSPosed API অনুযায়ী API102 বা API82 সংস্করণ নাও।",
+        "APK install করে LSPosed Manager-এ মডিউলটি enable করো এবং scope-এর সবগুলো (সাধারণত Wallpaper ও System UI) বেছে নাও।",
+        "ফোন reboot করো যাতে মডিউল সক্রিয় হয়।",
+        "অ্যাপ থেকে বা সিস্টেমের নিয়মে হোম/লকস্ক্রিন ওয়ালপেপার সেট করে ‘Scrolling’ চালু করো; দরকার হলে অ্যাপের এক-ট্যাপ ‘Restart Wallpaper’ ব্যবহার করো।",
+        "হোম স্ক্রিনে পেজ বদলে ওয়ালপেপার স্ক্রল হচ্ছে কিনা দেখো; সমস্যা হলে মডিউল disable করে reboot করলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download the APK from the latest release at the Download Link — pick the API102 or API82 build matching your LSPosed API.",
+        "Install the APK, enable the module in LSPosed Manager and select all of its scope (usually Wallpaper and System UI).",
+        "Reboot the phone so the module becomes active.",
+        "Set the home/lock-screen wallpaper from the app or the system way and turn on scrolling; use the app's one-tap ‘Restart Wallpaper’ if needed.",
+        "Swipe between home-screen pages to check the wallpaper scrolls; if anything goes wrong, disable the module and reboot to restore the original behaviour."
+      ],
+      "image": "https://opengraph.githubassets.com/1/BlizzardAn225/HyperOS3ScrollSetter",
+      "downloadUrl": "https://github.com/BlizzardAn225/HyperOS3ScrollSetter/releases",
+      "downloadLabel": "Download Link",
+      "developer": "BlizzardAn225",
+      "requirements": "Xiaomi HyperOS 3/4 device; Root with LSPosed for full features, or Shizuku for basic scrolling",
+      "social": {
+        "github": "https://github.com/BlizzardAn225/HyperOS3ScrollSetter",
         "telegram": "",
         "website": "",
         "x": "",
