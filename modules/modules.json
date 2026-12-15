@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797307728,
+ "updatedAt": 1797307900,
  "modules": [
   {
    "id": "kernelsu",
@@ -36606,6 +36606,80 @@
     "In its scope, select only the apps you want hidden from screenshots and recordings.",
     "Force-stop and reopen those apps (restart the phone if needed).",
     "Take a screenshot or screen recording to test — the selected app will be absent from the image while staying fully visible on the phone."
+   ]
+  },
+  {
+   "id": "transparent-screenshot",
+   "name": "Transparent Screenshot",
+   "shortName": "Transparent Screenshot",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "বাছাই করা app-কে screenshot, recording আর casting থেকে লুকানো বা উল্টোভাবে screenshot-এর অনুমতি দেওয়া",
+   "purpose_en": "Hide selected apps from screenshots, recordings and casting — or force-allow screenshots instead",
+   "desc_bn": "Transparent Screenshot হলো LSPosed module (Android 10+, Xposed API 102), যেটা app-এর window-এর জন্য পূর্ণ screenshot, screen recording আর casting সুরক্ষা দেয়। Default window hiding চালু করলে setSkipScreenshot দিয়ে system screenshot/recording-এ app-টা আসে না; আবার Force allow screenshots চালু করলে app-এর নিজের FLAG_SECURE সুরক্ষা সরিয়ে সবসময় screenshot নেওয়া যায়। এছাড়া window-এর shadow সরানো, recent tasks থেকে app লুকানো, window title বদলে system recorder-এর মতো দেখানো, এমনকি system framework level-এ window ও তার task-এর shadow/border লুকানোর ব্যবস্থাও আছে। নতুন version-এ module-এর ভেতর থেকেই dynamic scope যোগ/বাদ দেওয়া যায় আর libxposed 102 hot reload-এর কারণে setting বদলালেই সঙ্গে সঙ্গে কাজ করে, target app restart লাগে না।",
+   "desc_en": "Transparent Screenshot is an LSPosed module (Android 10+, Xposed API 102) that gives app windows comprehensive screenshot, screen-recording and casting protection. The default window hiding uses setSkipScreenshot so the app never appears in system screenshots or recordings, while Force allow screenshots does the opposite — it removes the app's own FLAG_SECURE protection so its windows are always capturable. It can also remove window shadows, hide the app from recent tasks, disguise the window title as a system recorder component, and even hide windows plus their task shadow/border at the system-framework level. Newer versions support dynamic scope from inside the module and libxposed 102 hot reload, so configuration changes apply immediately without restarting the target app.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.dszsu.tss",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.dszsu.tss/releases",
+   "downloadLabel": "Download Link",
+   "developer": "dszsu",
+   "requirements": "Android 10+; root; LSPosed framework (Xposed API 102)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.dszsu.tss",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ release APK download করে install করো।",
+    "LSPosed manager খুলে Transparent Screenshot module-টা enable করো।",
+    "Scope-এ যেসব app-এ কাজ করাতে চাও সেগুলো select করো — চাইলে module-এর ভেতরের add button দিয়েও dynamic scope যোগ করা যায়।",
+    "Module-এ target app-টায় tap করে তার configuration page খোলো আর দরকারি feature চালু করো (window hiding বা force allow screenshots)।",
+    "Setting বদলালে hot reload-এর কারণে সঙ্গে সঙ্গে কাজ করবে; screenshot বা recording নিয়ে পরীক্ষা করে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest release APK from the Download Link.",
+    "Open the LSPosed manager and enable the Transparent Screenshot module.",
+    "Select the target apps in its scope — you can also add scope dynamically with the add button inside the module.",
+    "In the module, tap a target app to open its configuration page and enable the features you want (window hiding or force allow screenshots).",
+    "Changes apply immediately via hot reload; take a screenshot or recording to test."
+   ]
+  },
+  {
+   "id": "youslide",
+   "name": "YouSlide",
+   "shortName": "YouSlide",
+   "category": "Media",
+   "type": "LSPosed",
+   "purpose_bn": "YouTube player-এ swipe gesture দিয়ে brightness, volume আর seek নিয়ন্ত্রণ করা",
+   "purpose_en": "Control brightness, volume and seeking in the YouTube player with swipe gestures",
+   "desc_bn": "YouSlide হলো হালকা LSPosed/Xposed module, যেটা YouTube app-এর video player-এ Bilibili-ধাঁচের swipe gesture যোগ করে। Screen-এর বাম দিকে উপর-নিচে slide করলে brightness, ডান দিকে উপর-নিচে slide করলে media volume, আর যেকোনো জায়গায় ডানে-বামে slide করলে video fast-forward/rewind হয়। Developer-এর তথ্য অনুযায়ী YouTube version 20.25.35 ও 21.22.165-এ এটি পরীক্ষা করা — অন্য version-এ কাজ নাও করতে পারে।",
+   "desc_en": "YouSlide is a lightweight LSPosed/Xposed module that adds Bilibili-like sweep gestures to the YouTube app's video player. Sliding vertically on the left side of the screen adjusts brightness, sliding vertically on the right side adjusts media volume, and sliding horizontally anywhere fast-forwards or rewinds the video. Per the developer it is tested on YouTube versions 20.25.35 and 21.22.165 — other versions may not work.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.fan.YouSlide",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.fan.YouSlide/releases",
+   "downloadLabel": "Download Link",
+   "developer": "fan",
+   "requirements": "Root; LSPosed / Xposed framework; YouTube 20.25.35 or 21.22.165 (tested versions)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.fan.YouSlide",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ release APK download করে install করো।",
+    "LSPosed খুলে YouSlide module-টা enable করো।",
+    "Scope-এ YouTube app-টা select করো।",
+    "YouTube force-stop করে আবার খোলো (দরকার হলে phone restart করো)।",
+    "Video চালিয়ে পরীক্ষা করো: বাম দিকে উপর-নিচে slide করলে brightness, ডান দিকে slide করলে volume, ডানে-বামে slide করলে seek হবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest release APK from the Download Link.",
+    "Open LSPosed and enable the YouSlide module.",
+    "Select the YouTube app in its scope.",
+    "Force-stop and reopen YouTube (restart the phone if needed).",
+    "Play a video and test: slide vertically on the left for brightness, on the right for volume, and horizontally to seek."
    ]
   }
  ]
