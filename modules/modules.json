@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797351809,
+  "updatedAt": 1797352298,
   "modules": [
     {
       "id": "kernelsu",
@@ -49363,6 +49363,117 @@
         "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
         "Tap Install from storage, select the zip, then reboot when done.",
         "After reboot, confirm the module is enabled in KernelSU Manager and test with a root-detecting app."
+      ]
+    },
+    {
+      "id": "ntfy-lsposed",
+      "name": "ntfy LSPosed",
+      "shortName": "ntfy LSPosed",
+      "category": "Notifications",
+      "type": "LSPosed",
+      "purpose_bn": "SystemUI-তে ntfy listener রেখে notification miss বন্ধ করা",
+      "purpose_en": "Keep the ntfy listener in SystemUI so notifications are never missed",
+      "desc_bn": "ntfy Android-এর LSPosed-enhanced সংস্করণ — WebSocket listener SystemUI প্রসেসে থাকে, তাই background kill হলেও বা reboot-এর পর app না খুললেও notification ঠিকমতো আসে, duplicate popup ছাড়া।",
+      "desc_en": "An LSPosed-enhanced edition of ntfy Android that keeps its WebSocket listener inside the SystemUI process, so notifications arrive reliably even when the app is killed in the background or never opened after reboot, without duplicate popups.",
+      "image": "https://opengraph.githubassets.com/1/starshadows/ntfy-android-lsposed",
+      "downloadUrl": "https://github.com/starshadows/ntfy-android-lsposed/releases",
+      "downloadLabel": "Download Link",
+      "developer": "starshadows",
+      "requirements": "LSPosed / Vector, ntfy server/topic",
+      "social": {
+        "github": "https://github.com/starshadows/ntfy-android-lsposed",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ ntfy LSPosed APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System UI (com.android.systemui) — অবশ্যই select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI restart করো)।",
+        "App-এ নিজের ntfy server/topic সেট করে test notification পাঠিয়ে যাচাই করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest ntfy LSPosed APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System UI (com.android.systemui) — required in the scope.",
+        "Reboot the phone (or restart the target app/SystemUI).",
+        "Set your ntfy server and topic in the app and verify with a test notification."
+      ]
+    },
+    {
+      "id": "m308-tweaks",
+      "name": "M308 Tweaks",
+      "shortName": "M308 Tweaks",
+      "category": "Device Tweaks",
+      "type": "Magisk",
+      "purpose_bn": "Oilsky M308 প্লেয়ারে dark panel, status bar ও button remap tweak",
+      "purpose_en": "Dark panels, status bar and button remap tweaks for the Oilsky M308 player",
+      "desc_bn": "Oilsky M308 Hi-Fi প্লেয়ারের (Android 9) জন্য Magisk tweak app — dark system panel, পরিষ্কার status bar, charge limit, CPU profile, button remapping আর Poweramp-এর জন্য Hi-Res output দেয়।",
+      "desc_en": "A Magisk tweak app for the Oilsky M308 Hi-Fi player (Android 9): dark system panels, a cleaner status bar, charge limit, CPU profiles, button remapping and Hi-Res output for Poweramp.",
+      "image": "https://opengraph.githubassets.com/1/JLEKAPb/m308-tweaks",
+      "downloadUrl": "https://github.com/JLEKAPb/m308-tweaks/releases",
+      "downloadLabel": "Download Link",
+      "developer": "JLEKAPb",
+      "requirements": "Magisk root, Oilsky M308 (Android 9) only",
+      "social": {
+        "github": "https://github.com/JLEKAPb/m308-tweaks",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে tweaks.apk download করে install করো।",
+        "Tweaks app খুলে Magisk-এ root permission দাও (Magisk → Superuser-এ enabled আছে কিনা দেখো)।",
+        "প্রথমবার Install module চাপো — Magisk module app-এর ভেতরেই আছে।",
+        "Hold-to-apply বোতামে reboot দাও; dark theme/status bar পরিবর্তন reboot-এর পর আসবে।",
+        "শুধু Oilsky M308-এই ব্যবহার করো, আগে full backup নাও।"
+      ],
+      "tutorial_en": [
+        "Download tweaks.apk from the Download Link and install it.",
+        "Open Tweaks and allow root access in Magisk (check Magisk → Superuser shows it enabled).",
+        "On first launch tap Install module — the Magisk module is inside the app.",
+        "Reboot with the hold-to-apply button; dark theme and status bar changes apply after reboot.",
+        "Use only on the Oilsky M308 and take a full backup first."
+      ]
+    },
+    {
+      "id": "hyperlockmusic",
+      "name": "HyperLockMusic",
+      "shortName": "HyperLockMusic",
+      "category": "Lockscreen Customization",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS 4 lockscreen/AOD-তে album art, cover ও synced lyrics",
+      "purpose_en": "Album art, covers and synced lyrics on the HyperOS 4 lock screen and AOD",
+      "desc_bn": "HyperOS 4-এর জন্য LSPosed lockscreen music module — lockscreen ও AOD-তে album-art wallpaper, বড়/immersive cover, synced lyrics আর বাড়তি media control দেখায়। MIUI বা পুরোনো HyperOS-এ চলবে না।",
+      "desc_en": "An LSPosed lock screen music module for HyperOS 4 that redraws the lock screen and AOD with album-art wallpapers, large or immersive covers, synced lyrics and expanded media controls. MIUI and older HyperOS are not supported.",
+      "image": "https://opengraph.githubassets.com/1/leowalk0613/HyperLockMusic",
+      "downloadUrl": "https://github.com/leowalk0613/HyperLockMusic/releases",
+      "downloadLabel": "Download Link",
+      "developer": "leowalk0613",
+      "requirements": "LSPosed (libxposed API 102+), HyperOS 4, root",
+      "social": {
+        "github": "https://github.com/leowalk0613/HyperLockMusic",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ HyperLockMusic APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System UI (com.android.systemui) অন্তত select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI restart করো)।",
+        "গান চালিয়ে lockscreen/AOD-তে cover ও lyrics ঠিকমতো আসছে কিনা যাচাই করো। শুধু HyperOS 4-এ ব্যবহার করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest HyperLockMusic APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select at least System UI (com.android.systemui) in the scope.",
+        "Reboot the phone (or restart the target app/SystemUI).",
+        "Play a song and check the cover and lyrics appear correctly on the lock screen/AOD. Use only on HyperOS 4."
       ]
     }
   ]
