@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797302036,
+ "updatedAt": 1797302536,
  "modules": [
   {
    "id": "kernelsu",
@@ -35108,6 +35108,230 @@
     "Force-stop Virtual Desktop and reopen it (restart the headset if needed).",
     "Set language, bitrate range and background music in the module settings — keep bitrate within your network bandwidth.",
     "If the app crashes or nothing changes, disable the module in LSPosed and reopen Virtual Desktop."
+   ]
+  },
+  {
+   "id": "mi-thermal-scheduler",
+   "name": "Mi Thermal Scheduler",
+   "shortName": "MiThermal",
+   "category": "Xiaomi / HyperOS",
+   "type": "KernelSU",
+   "purpose_bn": "Xiaomi/Redmi-তে তাপমাত্রা নিয়ন্ত্রণের profile নিজের মতো সাজানো ও per-app বদলানো",
+   "purpose_en": "Customise thermal-control profiles on Xiaomi/Redmi, with per-app switching",
+   "desc_bn": "Mi Thermal Scheduler হলো Xiaomi ও Redmi ডিভাইসের জন্য একটি KernelSU মডিউল (Rust backend, Material 3 WebUI) যা mi_thermald-এর configuration overlay দিয়ে ফোনের তাপমাত্রা নিয়ন্ত্রণ নিজের হাতে দেয়। একাধিক built-in thermal scheme আছে, app অনুযায়ী স্বয়ংক্রিয়ভাবে scheme বদলানো যায় এবং অতিরিক্ত গরম হলে overheat protection কাজ করে। শুধু Xiaomi/Redmi (arm64-v8a) ডিভাইসের জন্য — অন্য ব্র্যান্ডে কাজ করবে না।",
+   "desc_en": "Mi Thermal Scheduler is a KernelSU module for Xiaomi and Redmi devices (Rust backend, Material 3 WebUI) that takes over thermal control through mi_thermald configuration overlays. It ships several built-in thermal schemes, can switch schemes automatically per app, and includes overheat protection. Xiaomi/Redmi (arm64-v8a) only — it will not work on other brands.",
+   "image": "https://opengraph.githubassets.com/1/MiChongs/MiThermalScheduler",
+   "downloadUrl": "https://github.com/MiChongs/MiThermalScheduler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MiChongs",
+   "requirements": "Xiaomi/Redmi device (arm64-v8a); KernelSU with WebUI",
+   "social": {
+    "github": "https://github.com/MiChongs/MiThermalScheduler",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "KernelSU Manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "KernelSU Manager-এ module-এর WebUI খুলে thermal scheme বেছে নাও এবং দরকার হলে per-app নিয়ম সেট করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of KernelSU Manager.",
+    "Reboot the phone after installing.",
+    "Open the module WebUI in KernelSU Manager, pick a thermal scheme and set per-app rules if needed.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "pixel9-supercharger",
+   "name": "Pixel 9 Series Supercharger",
+   "shortName": "Pixel9 Supercharger",
+   "category": "Pixel Customization",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Pixel 9 সিরিজে performance, thermal ও maintenance tweak একসঙ্গে",
+   "purpose_en": "Performance, thermal and maintenance tweaks for the Pixel 9 series in one module",
+   "desc_bn": "Pixel 9 Series Supercharger হলো Google Pixel 9 সিরিজের (Tensor G4) জন্য একটি systemless performance, thermal ও maintenance মডিউল — Magisk, KernelSU ও APatch তিনটিতেই চলে। শুধু Pixel 9 সিরিজের জন্য তৈরি; অন্য ডিভাইসে install কোরো না।",
+   "desc_en": "Pixel 9 Series Supercharger is a systemless performance, thermal and maintenance module built for the Google Pixel 9 series (Tensor G4), compatible with Magisk, KernelSU and APatch. Made only for the Pixel 9 series — do not install it on other devices.",
+   "image": "https://opengraph.githubassets.com/1/Drizzy07x/Supercharger_Pixel_9_Series",
+   "downloadUrl": "https://github.com/Drizzy07x/Supercharger_Pixel_9_Series/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Drizzy07x",
+   "requirements": "Google Pixel 9 series (Tensor G4); Magisk, KernelSU or APatch",
+   "social": {
+    "github": "https://github.com/Drizzy07x/Supercharger_Pixel_9_Series",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "তোমার root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Reboot-এর পর module চালু আছে কিনা root manager-এ দেখে নাও; tweak-গুলো নিজে থেকেই apply হয়।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "After rebooting, check the module is enabled in your root manager; the tweaks apply automatically.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "wifi-force-country-code",
+   "name": "WiFi Force Country Code",
+   "shortName": "WiFi Country Code",
+   "category": "Network Customization",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "WiFi country code বদলে বন্ধ 5GHz/6GHz ও DFS channel খুলে দেওয়া",
+   "purpose_en": "Force the WiFi country code to unlock restricted 5 GHz, 6 GHz and DFS channels",
+   "desc_bn": "WiFi Force Country Code হলো একটি KernelSU/Magisk মডিউল যা ফোনের WiFi country code যেকোনো অঞ্চলে force করে, ফলে নিজের অঞ্চলে বন্ধ থাকা 5 GHz, 6 GHz (WiFi 6E/7) ও DFS channel ব্যবহার করা যায়। Linux wireless-regdb-এর ১৮১টি country code আছে এবং সব সেটিং built-in WebUI থেকে করা যায় — terminal লাগে না। নিজের দেশের radio নিয়ম মেনে ব্যবহার করো।",
+   "desc_en": "WiFi Force Country Code is a KernelSU/Magisk module that forces your phone's WiFi country code to any region, unlocking 5 GHz, 6 GHz (WiFi 6E/7) and DFS channels blocked in your own region. It includes all 181 country codes from the Linux wireless-regdb and is fully configurable from its built-in WebUI — no terminal needed. Use it within your local radio regulations.",
+   "image": "https://opengraph.githubassets.com/1/burakgon/KernelSU-WiFi-Country-Code",
+   "downloadUrl": "https://github.com/burakgon/KernelSU-WiFi-Country-Code/releases",
+   "downloadLabel": "Download Link",
+   "developer": "burakgon",
+   "requirements": "KernelSU or Magisk (WebUI for configuration)",
+   "social": {
+    "github": "https://github.com/burakgon/KernelSU-WiFi-Country-Code",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "তোমার root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager-এ module-এর WebUI খুলে পছন্দের country code search করে select ও apply করো, তারপর WiFi off/on করে channel মিলিয়ে দেখো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Open the module WebUI in your root manager, search for and apply your chosen country code, then toggle WiFi off/on and check the channels.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "trustanycert",
+   "name": "TrustAnyCert",
+   "shortName": "TrustAnyCert",
+   "category": "Privacy / Security",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "WebUI থেকে সহজে system CA certificate install করা",
+   "purpose_en": "Install system CA certificates easily from a WebUI",
+   "desc_bn": "TrustAnyCert হলো rooted Android-এর জন্য WebUI-চালিত system CA certificate installer। PEM/DER/CRT/CER/P7B/P7C ফাইল সরাসরি upload করা যায় — subject hash নিজে থেকে হিসাব হয়, PKCS#7 bundle ভেঙে প্রতিটি certificate আলাদা install হয়, আর Android 14+-এর APEX (com.android.conscrypt) cacerts bypass-ও আছে। Magisk, KernelSU, SukiSU ও APatch-এ চলে, Android 5.0+। শুধু নিজের বিশ্বাসের certificate install করো — অচেনা CA install করলে HTTPS traffic পড়া যেতে পারে।",
+   "desc_en": "TrustAnyCert is a WebUI-managed system CA certificate installer for rooted Android. Upload PEM/DER/CRT/CER/P7B/P7C files directly — the subject hash is computed for you, PKCS#7 bundles are unpacked and each certificate installed individually, and there is an APEX (com.android.conscrypt) cacerts bypass for Android 14+. Works with Magisk, KernelSU, SukiSU and APatch on Android 5.0+. Only install certificates you trust — an unknown CA can read your HTTPS traffic.",
+   "image": "https://opengraph.githubassets.com/1/gorkemgun/TrustAnyCert",
+   "downloadUrl": "https://github.com/gorkemgun/TrustAnyCert/releases",
+   "downloadLabel": "Download Link",
+   "developer": "gorkemgun",
+   "requirements": "Android 5.0+; Magisk, KernelSU, SukiSU or APatch (WebUI recommended)",
+   "social": {
+    "github": "https://github.com/gorkemgun/TrustAnyCert",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "তোমার root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager → Modules → TrustAnyCert → WebUI খুলে certificate ফাইল select করো, subject/issuer/validity যাচাই করে install করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Open root manager → Modules → TrustAnyCert → WebUI, select the certificate file, review subject/issuer/validity, then install.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "mi-bypass-charge",
+   "name": "MiBypassCharge",
+   "shortName": "MiBypassCharge",
+   "category": "Xiaomi / HyperOS",
+   "type": "KernelSU",
+   "purpose_bn": "নির্দিষ্ট charge-এ পৌঁছালে charging বন্ধ করে adapter থেকে সরাসরি power চালানো",
+   "purpose_en": "Stop charging at a set level and power the phone directly from the adapter (bypass charging)",
+   "desc_bn": "MiBypassCharge হলো একটি KernelSU মডিউল যা charger লাগানো অবস্থায় ব্যাটারি নির্দিষ্ট level-এ পৌঁছালে charging বন্ধ করে দেয়, ফলে ফোন adapter থেকে সরাসরি power নেয় (ব্যাটারি 0 W) — gaming-এর সময় গরম কমে ও ব্যাটারির ক্ষয় কমে। এটি Xiaomi charging driver-এর official smart_chg পথ ব্যবহার করে (Security Center-এর navigation charge-protection-এর মতোই)। শুধু Redmi K70 (HyperOS 2, Android 15)-এ developer নিজে test করেছেন; অন্য মডেলে unverified। শুধু KernelSU (WebUI window.ksu নির্ভর), Magisk/APatch নয়।",
+   "desc_en": "MiBypassCharge is a KernelSU module that stops charging once the battery reaches your set level while plugged in, so the phone runs directly from the adapter (battery at 0 W) — less heat and battery wear while gaming. It uses the Xiaomi charging driver's official smart_chg path (the same as Security Center's navigation charge protection). The developer has tested only on the Redmi K70 (HyperOS 2, Android 15); other models are unverified. KernelSU only (the WebUI depends on window.ksu), not Magisk/APatch.",
+   "image": "https://opengraph.githubassets.com/1/ChangXYZ-CPU/MiBypassCharge",
+   "downloadUrl": "https://github.com/ChangXYZ-CPU/MiBypassCharge/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ChangXYZ-CPU",
+   "requirements": "Redmi K70 tested (HyperOS 2 / Android 15); KernelSU only",
+   "social": {
+    "github": "https://github.com/ChangXYZ-CPU/MiBypassCharge",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MiBypassCharge zip download করো।",
+    "KernelSU Manager-এর Modules tab থেকে zip install করো — install-এর সময় volume key দিয়ে status-notification shell app নেবে কিনা বেছে নিতে পারো।",
+    "ফোন reboot করো।",
+    "KernelSU Manager-এ module-এর WebUI খুলে কোন charge level-এ charging বন্ধ হবে তা সেট করো।",
+    "Charger লাগিয়ে দেখো নির্দিষ্ট level-এ পৌঁছালে charging বন্ধ হয়ে ফোন adapter থেকে চলছে কিনা।",
+    "সরাতে module uninstall করে reboot করো — uninstall নিজে থেকে smart_chg reset করে দেয়।"
+   ],
+   "tutorial_en": [
+    "Download the latest MiBypassCharge zip from the Download Link.",
+    "Install the zip from the Modules tab of KernelSU Manager — during install you can use the volume keys to choose whether to include the status-notification shell app.",
+    "Reboot the phone.",
+    "Open the module WebUI in KernelSU Manager and set the charge level at which charging should stop.",
+    "Plug in the charger and confirm charging stops at that level while the phone runs from the adapter.",
+    "To remove it, uninstall the module and reboot — uninstall resets smart_chg by itself."
+   ]
+  },
+  {
+   "id": "vanadium-webview-manager",
+   "name": "Vanadium WebView Manager",
+   "shortName": "Vanadium Manager",
+   "category": "Privacy / Security",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "GrapheneOS-এর hardened Vanadium WebView ও Browser install/update করা",
+   "purpose_en": "Install and update GrapheneOS's hardened Vanadium WebView and Browser",
+   "desc_bn": "Vanadium WebView Manager হলো একটি Magisk/KernelSU/APatch মডিউল যা GrapheneOS-এর Vanadium WebView, Vanadium Browser ও Vanadium Config install ও update করে এবং Vanadium-কে active system WebView হিসেবে সেট করে। Vanadium হলো security/privacy-কেন্দ্রিক hardened Chromium browser ও WebView; Config প্যাকেজে feature flag ও content-filter list (EasyList/EasyPrivacy) থাকে। Built-in anti-bootloop protection-ও আছে এবং সব WebUI থেকে manage করা যায়।",
+   "desc_en": "Vanadium WebView Manager is a Magisk/KernelSU/APatch module that installs and updates GrapheneOS's Vanadium WebView, Vanadium Browser and Vanadium Config, and sets Vanadium as the active system WebView. Vanadium is a security- and privacy-focused hardened Chromium browser and WebView; the Config package carries feature flags and content-filter lists (EasyList/EasyPrivacy). It includes built-in anti-bootloop protection and everything is managed from a WebUI.",
+   "image": "https://opengraph.githubassets.com/1/LeanxModulostk/VanadiumWebviewManager",
+   "downloadUrl": "https://github.com/LeanxModulostk/VanadiumWebviewManager/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LeanxModulostk",
+   "requirements": "Magisk, KernelSU or APatch with WebUI",
+   "social": {
+    "github": "https://github.com/LeanxModulostk/VanadiumWebviewManager",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "তোমার root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager-এ module-এর WebUI খুলে Vanadium WebView/Browser install বা update করো এবং Vanadium active WebView হয়েছে কিনা যাচাই করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Open the module WebUI in your root manager to install or update Vanadium WebView/Browser and confirm Vanadium is the active WebView.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
    ]
   }
  ]
