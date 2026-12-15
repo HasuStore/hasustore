@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797343169,
+  "updatedAt": 1797343643,
   "modules": [
     {
       "id": "kernelsu",
@@ -45960,6 +45960,302 @@
       "requirements": "arm64 Android, root (Magisk / KernelSU / APatch); Built-in variant includes Python",
       "social": {
         "github": "https://github.com/FaaRamadhann/Faa-PyVim",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "firetv-voice-search",
+      "name": "Voice Search for Fire TV",
+      "shortName": "Fire TV Voice",
+      "category": "TV / Voice",
+      "type": "Magisk",
+      "purpose_bn": "Rooted Fire TV-তে voice button ধরে বললেই পছন্দের অ্যাপে সরাসরি search",
+      "purpose_en": "Hold the voice button on a rooted Fire TV and your chosen app opens straight on the result",
+      "desc_bn": "Voice Search for Fire TV rooted Fire TV Stick-এর voice button Alexa-র বদলে তোমার পছন্দের অ্যাপে পাঠায়: Stremio, Nuvio, WuPlay, TiviMate বা SmartTube-এ সরাসরি film/show/channel search খোলে, মাঝখানে Amazon-এর screen নেই। এটি Magisk দিয়ে system app install করে, নিজে update check করে (Install চাপলেই update হয়), viewing history upload করে না বলে developer জানিয়েছে। Fire TV Stick 4K Max (2nd gen), Fire OS 8.1.8.5-এ পরীক্ষিত; unofficial ও experimental, নিজের ঝুঁকিতে ব্যবহার করো।",
+      "desc_en": "Voice Search for Fire TV sends the voice button on a rooted Fire TV Stick to your chosen app instead of Alexa: say a film, show or channel and Stremio, Nuvio, WuPlay, TiviMate or SmartTube opens straight on the result, with no Amazon screen in between. It installs a system app through Magisk, checks for its own updates (installing only when you choose), and the developer states viewing history is not uploaded. Tested on a Fire TV Stick 4K Max (2nd gen) on Fire OS 8.1.8.5; unofficial and experimental, use at your own risk.",
+      "tutorial_bn": [
+        "Download Link থেকে VoiceSearch.apk download করে Fire TV-তে install করো।",
+        "Magisk 31.1+ হলে আগে Magisk-এর Superuser ট্যাবে Voice Search allow করো।",
+        "অ্যাপ খুলে on-screen setup শেষ করো — এটি stick check করে add-on এনে যাচাই করে।",
+        "Fire TV restart করো।",
+        "Voice button ধরে যা দেখতে চাও বলো; পছন্দের অ্যাপে result খুলবে।"
+      ],
+      "tutorial_en": [
+        "Download VoiceSearch.apk from the Download Link and install it on the Fire TV.",
+        "On Magisk 31.1+, first allow Voice Search in Magisk's Superuser tab.",
+        "Open the app and follow the setup screens — it checks the stick and fetches and verifies the add-on.",
+        "Restart the Fire TV.",
+        "Hold the voice button and say what you want to watch; your chosen app opens on the result."
+      ],
+      "image": "https://opengraph.githubassets.com/1/metaljay/firetv-voice-search",
+      "downloadUrl": "https://github.com/metaljay/firetv-voice-search/releases",
+      "downloadLabel": "Download Link",
+      "developer": "metaljay",
+      "requirements": "Rooted Fire TV Stick with Magisk; tested Fire TV Stick 4K Max (2nd gen), Fire OS 8.1.8.5",
+      "social": {
+        "github": "https://github.com/metaljay/firetv-voice-search",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "carrier-ims-for-pixel",
+      "name": "Carrier IMS for Pixel (Magisk)",
+      "shortName": "Carrier IMS",
+      "category": "Network / IMS",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "Pixel-এ VoLTE/VoWiFi/VoNR/5G carrier config জোর করে চালু করা",
+      "purpose_en": "Force VoLTE/VoWiFi/VoNR/5G carrier config on Pixel phones",
+      "desc_bn": "Carrier IMS for Pixel-এর Magisk/KernelSU সংস্করণ Shizuku ছাড়াই root হিসেবে CarrierConfig override করে: VoLTE, VoWiFi, video calling, VoNR, cross-SIM, 5G NR threshold ও icon/নাম সেটিং প্রয়োগ করে, boot-এ SIM ready হলে নিজে apply করে (ব্যর্থ হলে retry), module-এর Action বাটনে সঙ্গে সঙ্গে apply করা যায়, uninstall-এ override মুছে যায়। Android 13+ (কিছু 5G+/VoNR key Android 14+), Pixel-এ সবচেয়ে ভালো; developer নিজেই বলেছেন এটি vibe-coding project, Pixel 8 Pro-তে পরীক্ষিত — নিজের ঝুঁকিতে।",
+      "desc_en": "This Magisk/KernelSU edition of Carrier IMS for Pixel overrides CarrierConfig as root, without Shizuku: it applies VoLTE, VoWiFi, video calling, VoNR, cross-SIM, 5G NR thresholds and icon/name settings, applies itself after boot once the SIM is ready (retrying on failure), can be applied instantly from the module Action button, and removes the override on uninstall. Android 13+ (some 5G+/VoNR keys need Android 14+), best on Pixel; the developer calls it a vibe-coding project, tested on a Pixel 8 Pro — use at your own risk.",
+      "tutorial_bn": [
+        "Download Link থেকে carrier_ims_for_pixel-*.zip download করো।",
+        "Magisk/KernelSU manager-এর Modules থেকে ZIP install করে reboot করো।",
+        "Boot-এর পর SIM ready হলে মডিউল নিজে config apply করবে।",
+        "সঙ্গে সঙ্গে চাইলে মডিউলের Action/操作 বাটন চাপো।",
+        "VoLTE/VoWiFi icon ও call পরীক্ষা করে দেখো; সমস্যা হলে মডিউল uninstall করলে override মুছে যাবে।"
+      ],
+      "tutorial_en": [
+        "Download carrier_ims_for_pixel-*.zip from the Download Link.",
+        "Install the ZIP from the Magisk/KernelSU Modules tab and reboot.",
+        "After boot the module applies the config itself once the SIM is ready.",
+        "Tap the module's Action button to apply immediately if needed.",
+        "Check the VoLTE/VoWiFi icons and a call; uninstalling the module removes the override."
+      ],
+      "image": "https://opengraph.githubassets.com/1/MCUmbrella/carrier-ims-for-pixel-magisk",
+      "downloadUrl": "https://github.com/MCUmbrella/carrier-ims-for-pixel-magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "MCUmbrella",
+      "requirements": "Android 13+, Pixel recommended, root (Magisk / KernelSU)",
+      "social": {
+        "github": "https://github.com/MCUmbrella/carrier-ims-for-pixel-magisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "selfrc",
+      "name": "SelfRC",
+      "shortName": "SelfRC",
+      "category": "Remote Control",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "বাইরে থেকে বাড়ির Android ফোন browser/অ্যাপ দিয়ে দেখা ও control করা",
+      "purpose_en": "See and control the Android phone at home from a browser or app while you are out",
+      "desc_bn": "SelfRC একটি root মডিউল (root অ্যাপ হিসেবেও চলে) যার ভিতরে Tailscale ও scrcpy আছে: বাইরের ডিভাইস একই Tailscale account-এ login থাকলে browser বা control অ্যাপে বাড়ির ফোনের screen দেখে tap, swipe, typing, power/volume সব করা যায়। Public IP, domain বা নিজের server লাগে না, ফোনে Tailscale অ্যাপ বা VPN iconও লাগে না। পাঁচ ধাপের quality (120p–720p), screen বন্ধ রেখে control, install-এর পর reboot লাগে না, boot-এ নিজে online হয়। শুধু নিজের ডিভাইসে ব্যবহার করো।",
+      "desc_en": "SelfRC is a root module (also usable as a root app) with Tailscale and scrcpy built in: sign the outside device into the same Tailscale account and you can see the home phone's screen and tap, swipe, type and use power/volume from a browser or the controller app. No public IP, domain or your own server is needed, and the phone needs no Tailscale app or VPN icon. Five quality levels (120p–720p), control with the screen kept dark, no reboot after installing, and it comes back online by itself after boot. Only use it on your own devices.",
+      "tutorial_bn": [
+        "Download Link থেকে SelfRC-*.zip (মডিউল) download করো।",
+        "Root manager-এর Modules থেকে install করো; reboot ছাড়াই চালু হয়।",
+        "মডিউল/অ্যাপে নিজের Tailscale account login করো।",
+        "বাইরের ফোন/PC-তে একই Tailscale account login করে controller অ্যাপ বা browser খোলো।",
+        "Device list থেকে ফোন বেছে quality ঠিক করে control শুরু করো।"
+      ],
+      "tutorial_en": [
+        "Download the SelfRC-*.zip module from the Download Link.",
+        "Install it from your root manager's Modules tab; it starts without a reboot.",
+        "Sign in with your own Tailscale account in the module/app.",
+        "Sign the outside phone/PC into the same Tailscale account and open the controller app or browser.",
+        "Pick the phone from the device list, set the quality and start controlling."
+      ],
+      "image": "https://opengraph.githubassets.com/1/CiverAngel/selfrc",
+      "downloadUrl": "https://github.com/CiverAngel/selfrc/releases",
+      "downloadLabel": "Download Link",
+      "developer": "CiverAngel",
+      "requirements": "Root (Magisk / KernelSU / APatch), own Tailscale account on both devices",
+      "social": {
+        "github": "https://github.com/CiverAngel/selfrc",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "adguard-split-proxy",
+      "name": "AdGuard Split Proxy",
+      "shortName": "AdGuard Split",
+      "category": "Network / Proxy",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Wi-Fi আর mobile data-তে AdGuard proxy-র আলাদা app list",
+      "purpose_en": "Separate AdGuard outbound-proxy app lists for Wi-Fi and mobile data",
+      "desc_bn": "AdGuard Split Proxy একটি LSPosed মডিউল ও companion অ্যাপ যা AdGuard for Android-এর outbound proxy network অনুযায়ী ভাগ করে: Wi-Fi/Ethernet-এ শুধু বাছাই করা অ্যাপ proxy দিয়ে যায় (whitelist), mobile network-এ বাছাই করা ব্যতিক্রম ছাড়া সব proxy দিয়ে যায় (blacklist)। নতুন install করা অ্যাপ নিজে থেকে quarantine list-এ ঢোকে ও notification-এ quick choice আসে, Wi-Fi ↔ mobile বদলালে AdGuard-এর active proxy নিজে বদলে যায়। AdGuard for Android ও LSPosed লাগবে।",
+      "desc_en": "AdGuard Split Proxy is an LSPosed module and companion app that splits AdGuard for Android's outbound proxy by network type: on Wi-Fi/Ethernet only selected apps go through the proxy (whitelist), while on mobile data everything except selected exceptions does (blacklist). Newly installed apps are quarantined automatically with a quick-choice notification, and AdGuard's active proxy switches by itself when moving between Wi-Fi and mobile data. Needs AdGuard for Android and LSPosed.",
+      "tutorial_bn": [
+        "Download Link থেকে AdGuardSplitProxy APK download করে install করো।",
+        "LSPosed Manager-এ মডিউল enable করে AdGuard-কে scope-এ দাও।",
+        "AdGuard force-stop করে আবার খোলো (বা ফোন reboot করো)।",
+        "Companion অ্যাপে Wi-Fi whitelist আর mobile blacklist সাজাও।",
+        "Wi-Fi ও mobile data দুটোতেই proxy routing পরীক্ষা করে দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the AdGuardSplitProxy APK from the Download Link.",
+        "Enable the module in LSPosed Manager and put AdGuard in its scope.",
+        "Force-stop and reopen AdGuard (or reboot the phone).",
+        "Set up the Wi-Fi whitelist and mobile blacklist in the companion app.",
+        "Test the proxy routing on both Wi-Fi and mobile data."
+      ],
+      "image": "https://opengraph.githubassets.com/1/evil-raider/AdGuardSplitProxy",
+      "downloadUrl": "https://github.com/evil-raider/AdGuardSplitProxy/releases",
+      "downloadLabel": "Download Link",
+      "developer": "evil-raider",
+      "requirements": "AdGuard for Android, root, LSPosed / Vector",
+      "social": {
+        "github": "https://github.com/evil-raider/AdGuardSplitProxy",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "car-mic-router",
+      "name": "Car Mic Router",
+      "shortName": "Car Mic Router",
+      "category": "Audio / Car",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "গাড়ির Bluetooth mic দিয়ে ফোনের voice recording — দরকারের সময়ই চালু",
+      "purpose_en": "Record with the car's Bluetooth mic on demand, only while recording",
+      "desc_bn": "Car Mic Router গাড়ির সঙ্গে connect থাকা অবস্থায় WeChat/Telegram/Gemini বা keyboard voice input ফোনের mic-এর বদলে গাড়ির Bluetooth HFP/SCO mic ব্যবহার করায়। এটি event-driven root daemon, LSPosed hook লাগে না, idle অবস্থায় polling করে না; recording শুরু হলেই SCO চালু করে, থামলে ছেড়ে দেয়, ফলে গাড়ির music ও নিজের voice assistant আটকায় না। Install-এর সময় volume key দিয়ে paired car device বাছাই করা যায়।",
+      "desc_en": "Car Mic Router makes voice recording in apps like WeChat, Telegram, Gemini or keyboard voice input use the car's Bluetooth HFP/SCO microphone instead of the phone's mic while connected to the car. It is an event-driven root daemon with no LSPosed hooks and no idle polling; SCO starts only when recording begins and is released when it stops, so car music and the car's own voice assistant are not blocked. During installation you pick the paired car device with the volume keys.",
+      "tutorial_bn": [
+        "আগে ফোনের সঙ্গে গাড়ির Bluetooth pair করে রাখো।",
+        "Download Link থেকে car-mic-router-*.zip download করো।",
+        "Root manager-এর Modules থেকে install করো; installer-এ volume +/- দিয়ে গাড়ির device বেছে নাও।",
+        "ফোন reboot করো।",
+        "গাড়িতে connect করে voice message record করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Pair the phone with the car's Bluetooth first.",
+        "Download car-mic-router-*.zip from the Download Link.",
+        "Install it from your root manager's Modules tab; pick the car device with volume +/- in the installer.",
+        "Reboot the phone.",
+        "Connect to the car and test a voice-message recording."
+      ],
+      "image": "https://opengraph.githubassets.com/1/zilewang7/car-mic-router",
+      "downloadUrl": "https://github.com/zilewang7/car-mic-router/releases",
+      "downloadLabel": "Download Link",
+      "developer": "zilewang7",
+      "requirements": "Root (Magisk / KernelSU / APatch), paired car Bluetooth HFP device",
+      "social": {
+        "github": "https://github.com/zilewang7/car-mic-router",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "adb-helper",
+      "name": "ADB Helper",
+      "shortName": "ADB Helper",
+      "category": "Developer Tools",
+      "type": "KernelSU / Magisk / APatch",
+      "purpose_bn": "Boot-এই ADB over TCP (5555) চালু, WebUI দিয়ে on/off",
+      "purpose_en": "ADB over TCP (5555) from boot, switched from a WebUI",
+      "desc_bn": "ADB Helper boot-এর পর নিজে থেকে ADB over TCP port 5555 চালু করে, cable ছাড়াই connect করা যায়; প্রথম connection-এ 'allow' চাপতেও হয় না (ro.adb.secure শুধু memory-তে বন্ধ থাকে, reboot-এ ফিরে আসে)। Developer options বা adb_enabled switch বদলায় না, uninstall-এ সব আগের মতো হয়ে যায়। WebUI থেকে status, on/off, boot autostart ও log দেখা যায়; 'temporary on' reboot-এ নিজে বন্ধ হয়। সতর্কতা: একই Wi-Fi-র অন্যরা connect করতে পারবে, বিশ্বস্ত network-এই ব্যবহার করো।",
+      "desc_en": "ADB Helper enables ADB over TCP on port 5555 automatically after boot, so you can connect without a cable; the first connection needs no 'allow' tap (ro.adb.secure is disabled in memory only and returns on reboot). It does not change Developer options or the adb_enabled switch, and uninstalling restores everything. The WebUI shows status, on/off, boot autostart and logs; 'temporary on' switches itself off at reboot. Warning: others on the same Wi-Fi could connect, so use it only on trusted networks.",
+      "tutorial_bn": [
+        "Download Link থেকে ADB-Helper-*.zip download করো।",
+        "KernelSU-র Modules পেজ থেকে install করে ফোন reboot করো।",
+        "মডিউল কার্ডে tap করে WebUI খোলো।",
+        "Autostart on রাখো, বা দরকারমতো 'temporary on' ব্যবহার করো।",
+        "PC থেকে adb connect <ফোনের IP>:5555 দিয়ে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download ADB-Helper-*.zip from the Download Link.",
+        "Install it from KernelSU's Modules page and reboot the phone.",
+        "Tap the module card to open the WebUI.",
+        "Keep autostart on, or use 'temporary on' when needed.",
+        "Test from a PC with adb connect <phone IP>:5555."
+      ],
+      "image": "https://opengraph.githubassets.com/1/SemperCrescit/ADB-Helper",
+      "downloadUrl": "https://github.com/SemperCrescit/ADB-Helper/releases",
+      "downloadLabel": "Download Link",
+      "developer": "SemperCrescit",
+      "requirements": "Root (KernelSU / KernelSU Next / SukiSU / APatch for WebUI; Magisk without WebUI), Android 8+",
+      "social": {
+        "github": "https://github.com/SemperCrescit/ADB-Helper",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "acc-visual-control",
+      "name": "ACC Visual Control (WebUI)",
+      "shortName": "ACC Visual",
+      "category": "Battery / Charging",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "ACC charging control terminal ছাড়াই সুন্দর WebUI থেকে",
+      "purpose_en": "Control ACC charging from a clean WebUI instead of the terminal",
+      "desc_bn": "ACC Visual Control VR25-এর Advanced Charging Controller (ACC)-এর জন্য হালকা, offline, বহুভাষী WebUI: live battery ও acc -i status, charging limit/current/cooldown-এর মতো setting terminal command ছাড়াই বদলানো যায়। এতে শুধু webroot/index.html ও module metadata আছে — কোনো system overlay, Zygisk library, boot script বা daemon নেই, তাই Play Integrity-তে হাত পড়ে না বলে developer জানিয়েছে। আগে ACC মডিউল install থাকতে হবে।",
+      "desc_en": "ACC Visual Control is a lightweight, offline, multi-language WebUI for VR25's Advanced Charging Controller (ACC): live battery and acc -i status, and charging limit/current/cooldown settings without terminal commands. It contains only webroot/index.html and module metadata — no system overlays, Zygisk libraries, boot scripts or daemons — so the developer states Play Integrity stays untouched. The ACC module itself must be installed first.",
+      "tutorial_bn": [
+        "আগে VR25-এর ACC মডিউল install করে active রাখো।",
+        "Download Link থেকে ACC-Visual-Control-WebUI-*.zip download করো।",
+        "Root manager-এর Modules ট্যাব থেকে ZIP flash করো।",
+        "KernelSU/APatch-এ মডিউল কার্ড থেকে WebUI খোলো; Magisk-এ KsuWebUI Standalone বা MMRL ব্যবহার করো।",
+        "Status দেখে charging limit নিজের মতো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Install VR25's ACC module first and keep it active.",
+        "Download ACC-Visual-Control-WebUI-*.zip from the Download Link.",
+        "Flash the ZIP in your root manager's Modules tab.",
+        "Open the WebUI from the module card on KernelSU/APatch; on Magisk use KsuWebUI Standalone or MMRL.",
+        "Check the status and set the charging limit to your liking."
+      ],
+      "image": "https://opengraph.githubassets.com/1/levirbl/acc-visual-control",
+      "downloadUrl": "https://github.com/levirbl/acc-visual-control/releases",
+      "downloadLabel": "Download Link",
+      "developer": "levirbl",
+      "requirements": "Root (KernelSU Next / KernelSU / Magisk 20.4+ / APatch) plus VR25's ACC module installed",
+      "social": {
+        "github": "https://github.com/levirbl/acc-visual-control",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "pixelwatch-cn-enabler",
+      "name": "PixelWatchCnEnabler",
+      "shortName": "Pixel Watch CN",
+      "category": "Wearable",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Chinese ROM-এ Google Pixel Watch pair করার বাধা দূর করা",
+      "purpose_en": "Remove the block on pairing a Google Pixel Watch on Chinese ROMs",
+      "desc_bn": "PixelWatchCnEnabler একটি runtime LSPosed মডিউল যা HyperOS/MIUI, ColorOS, OriginOS-এর মতো Chinese ROM-এ Google Pixel Watch ও international Wear OS watch pair করার compatibility বাধা সরায়: cn.google feature declaration লুকায়, দরকারি GMS feature যোগ করে, কোনো system partition বদলায় না ও আলাদা GMS-unlock মডিউল লাগে না। LSPosed (API 93+), Google Play services ও Pixel Watch অ্যাপ লাগবে।",
+      "desc_en": "PixelWatchCnEnabler is a runtime LSPosed module that removes the compatibility blocks when pairing a Google Pixel Watch or international Wear OS watch on Chinese ROMs such as HyperOS/MIUI, ColorOS and OriginOS: it hides the cn.google feature declarations and adds the GMS features that are missing, without modifying any system partition or needing a separate GMS-unlock module. Needs LSPosed (API 93+), Google Play services and the Pixel Watch app.",
+      "tutorial_bn": [
+        "Download Link থেকে PixelWatchCnEnabler APK download করে install করো।",
+        "LSPosed Manager-এ মডিউল enable করো।",
+        "Scope-এ System Framework (android), Google Pixel Watch আর Google Play services tick দাও।",
+        "ফোন reboot করো।",
+        "Pixel Watch অ্যাপ খুলে watch pair করে দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the PixelWatchCnEnabler APK from the Download Link.",
+        "Enable the module in LSPosed Manager.",
+        "Tick System Framework (android), Google Pixel Watch and Google Play services in its scope.",
+        "Reboot the phone.",
+        "Open the Pixel Watch app and pair the watch."
+      ],
+      "image": "https://opengraph.githubassets.com/1/XZto502/PixelWatchCnEnabler",
+      "downloadUrl": "https://github.com/XZto502/PixelWatchCnEnabler/releases",
+      "downloadLabel": "Download Link",
+      "developer": "XZto502",
+      "requirements": "Root + LSPosed (API 93+), Google Play services, Pixel Watch app, Chinese ROM",
+      "social": {
+        "github": "https://github.com/XZto502/PixelWatchCnEnabler",
         "telegram": "",
         "website": "",
         "x": "",
