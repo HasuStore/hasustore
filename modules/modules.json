@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797293514,
+ "updatedAt": 1797293776,
  "modules": [
   {
    "id": "kernelsu",
@@ -32445,6 +32445,117 @@
     "Open the module's WebUI and add the package names of apps whose Play updates you want to block.",
     "Optionally manage the list in a terminal with ugctl list/add/remove; ugctl reload restarts the Play Store.",
     "Open the Play Store and confirm updates no longer appear for your chosen apps."
+   ]
+  },
+  {
+   "id": "smb-smart-sync",
+   "name": "SMB Smart Sync",
+   "shortName": "SMB Sync",
+   "category": "KernelSU / Photos",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "NAS/SMB server-এর ছবি নিজে থেকে ফোনে এনে Google Photos-এ backup করানো",
+   "purpose_en": "Automatically pull photos from an SMB server to the phone and back them up to Google Photos",
+   "desc_bn": "Magisk/KernelSU module যা SMB share (NAS ইত্যাদি) থেকে চলতি ও আগের মাসের folder-এর নতুন ছবি rclone দিয়ে ফোনে নামায়, তারপর screen জাগিয়ে Google Photos খুলে backup শেষ হওয়া পর্যন্ত নজর রেখে আবার screen lock করে — screen বন্ধ থাকলেও হাত না দিয়ে চলে। চলার সময় CPU frequency ও brightness কমিয়ে রাখে। Credential শুধু ফোনের config file-এ থাকে। এটি সাধারণ file-sync tool নয়, SMB ছবি → Google Photos backup-এর জন্যই বানানো।",
+   "desc_en": "A Magisk/KernelSU module that pulls new photos from an SMB share (such as a NAS) for this and last month's folders using rclone, then wakes the screen, opens Google Photos, watches until the backup finishes and locks the screen again — fully unattended with the screen off. It caps CPU frequency and dims brightness while running. Credentials live only in an on-device config file. It is purpose-built for the SMB-photos to Google Photos backup workflow, not general file sync.",
+   "image": "https://opengraph.githubassets.com/1/CharlesGool/SMB_Smart_Sync",
+   "downloadUrl": "https://github.com/CharlesGool/SMB_Smart_Sync/releases",
+   "downloadLabel": "Download Link",
+   "developer": "CharlesGool",
+   "requirements": "Magisk or KernelSU, reachable SMB server (e.g. NAS), Google Photos, rclone binary for your ABI (pre-built release zip bundles setup)",
+   "social": {
+    "github": "https://github.com/CharlesGool/SMB_Smart_Sync",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ SMB_Smart_Sync release zip download করো।",
+    "Magisk বা KernelSU-তে Modules → Install from storage থেকে zip install করে ফোন reboot করো।",
+    "Boot-এর কয়েক সেকেন্ড পর /storage/emulated/0/SMB_Smart_Sync/config.conf তৈরি হবে; সেখানে SMB_HOST, SMB_USER, SMB_PASS ও SMB_REMOTE_DIR বসাও।",
+    "Save করলেই হবে — reboot লাগবে না, module নিজে বদল টের পেয়ে পরের poll-এ sync শুরু করবে।",
+    "SMB folder-এর চলতি মাসের YYYY/M folder-এ নতুন ছবি রেখে দেখো ফোনে নেমে Google Photos backup হচ্ছে কি না; log দেখতে sync.log ফাইলটি খোলো।"
+   ],
+   "tutorial_en": [
+    "Download the latest SMB_Smart_Sync release zip from the Download Link.",
+    "In Magisk or KernelSU, open Modules → Install from storage, pick the zip and reboot.",
+    "A few seconds after boot, /storage/emulated/0/SMB_Smart_Sync/config.conf is generated; fill in SMB_HOST, SMB_USER, SMB_PASS and SMB_REMOTE_DIR.",
+    "Just save — no reboot needed; the module detects the change and starts syncing within one poll interval.",
+    "Drop a new photo into this month's YYYY/M folder on the SMB share and confirm it downloads and backs up in Google Photos; check sync.log for progress."
+   ]
+  },
+  {
+   "id": "unbound-dns",
+   "name": "Unbound DNS",
+   "shortName": "Unbound DNS",
+   "category": "KernelSU / Privacy",
+   "type": "KernelSU / Magisk / APatch",
+   "purpose_bn": "ফোনের সব app-এর জন্য নিজস্ব private DNS resolver, DNSSEC ও blocklist সহ",
+   "purpose_en": "Run your own private DNS resolver for every app, with DNSSEC and blocklists",
+   "desc_bn": "KernelSU module (Magisk ও APatch-এও চলে) যা ফোনেই Unbound চালিয়ে সব app-এর DNS নিজে resolve করে DNSSEC যাচাইসহ, অথবা Cloudflare, Quad9, ControlD বা নিজের server-এ DNS-over-TLS দিয়ে পাঠায়। Hosts/domain/adblock format-এর blocklist ও নিজের allowlist চলে, সব WebUI থেকে সামলানো যায়। Module চললে Android Private DNS বন্ধ থাকে, সরালে ফিরে আসে; Unbound থামলে ফোন স্বাভাবিক DNS-এ ফিরে যায়।",
+   "desc_en": "A KernelSU module (also works with Magisk and APatch) that runs Unbound on the phone as a private, DNSSEC-validating resolver for every app, or forwards over DNS-over-TLS to Cloudflare, Quad9, ControlD or your own servers. It supports blocklists in hosts, domain, adblock, dnsmasq or Unbound format plus your own allowlist, all managed from a WebUI. Android Private DNS is turned off while it runs and restored on removal; if Unbound stops, the phone falls back to normal DNS.",
+   "image": "https://opengraph.githubassets.com/1/corruptnova/Unbound-DNS-Module",
+   "downloadUrl": "https://github.com/corruptnova/Unbound-DNS-Module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "corruptnova",
+   "requirements": "KernelSU (also Magisk/APatch)",
+   "social": {
+    "github": "https://github.com/corruptnova/Unbound-DNS-Module",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Unbound DNS module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে ফোন reboot করো।",
+    "Root manager-এ module-এর WebUI খুলো।",
+    "নিজে resolve করা বা DNS-over-TLS forwarding — পছন্দের mode বেছে নাও এবং চাইলে blocklist যোগ করো।",
+    "কোনো website খুলে ও WebUI-র status দেখে নিশ্চিত হও DNS Unbound দিয়েই যাচ্ছে; সমস্যা হলে module disable করে reboot করলেই আগের DNS ফিরবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest Unbound DNS module zip from the Download Link.",
+    "Install the zip from your root manager's Modules tab and reboot.",
+    "Open the module's WebUI in your root manager.",
+    "Choose self-resolving or DNS-over-TLS forwarding, and add blocklists if you want them.",
+    "Open a website and check the WebUI status to confirm DNS goes through Unbound; if anything breaks, disable the module and reboot to restore normal DNS."
+   ]
+  },
+  {
+   "id": "ksu-adaptive-icon",
+   "name": "KSU Adaptive Icon Fix",
+   "shortName": "Adaptive Icon",
+   "category": "Icons / Customization",
+   "type": "KernelSU / Zygisk",
+   "purpose_bn": "Launcher-এ সাদা border ও ছোট দেখানো app icon নিজে থেকে ঠিক করা",
+   "purpose_en": "Automatically fix white-bordered and shrunken app icons in your launcher",
+   "desc_bn": "KernelSU + Zygisk + LSPlant module (LSPosed লাগে না, background-এ কিছু চলে না) যা Pixel Launcher ও অন্য launcher-এ রঙিন পটভূমির icon-এর সাদা border, সাদা পটভূমির দ্বৈত সাদা ring ও ছোট দেখানো icon চিনে 432×432 resolution-এ ঠিকমতো adaptive icon হিসেবে আবার বানায়। ঠিকঠাক native adaptive icon-এ হাত দেয় না। KernelSU WebUI থেকে প্রতিটি app-এর scale (0.65x–1.30x) বদলানো ও icon cache পরিষ্কার করে launcher restart করা যায়, সাজানো layout নষ্ট না করে।",
+   "desc_en": "A KernelSU + Zygisk + LSPlant module (no LSPosed, no resident process) that detects coloured-background icons with white borders, white-background icons with double white rings, and shrunken icons in Pixel Launcher and other launchers, then rebuilds them as proper adaptive icons at 432×432. Correct native adaptive icons are left untouched. The KernelSU WebUI lets you adjust each app's scale (0.65x–1.30x) and clear the icon cache and restart the launcher without disturbing your layout.",
+   "image": "https://opengraph.githubassets.com/1/CyberWei922/ksu-adaptive-icon",
+   "downloadUrl": "https://github.com/CyberWei922/ksu-adaptive-icon/releases",
+   "downloadLabel": "Download Link",
+   "developer": "CyberWei922",
+   "requirements": "KernelSU/KernelSU Next or Magisk + Zygisk, Android 12–17, arm64-v8a",
+   "social": {
+    "github": "https://github.com/CyberWei922/ksu-adaptive-icon",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ksu-adaptive-icon zip download করো।",
+    "KernelSU manager-এ Modules থেকে zip flash করে ফোন reboot করো; প্রথম install-এ পুরনো icon cache নিজে পরিষ্কার হবে।",
+    "Launcher খুলে দেখো সাদা border-ওয়ালা ও ছোট icon-গুলো ঠিক হয়েছে কি না।",
+    "কোনো app-এর icon আরও বড়/ছোট করতে KernelSU-তে module-এর WebUI (Open) খুলে scale বদলাও।",
+    "Save করে cache পরিষ্কার ও launcher restart-এর button চাপলেই বদল দেখা যাবে; layout ও folder আগের মতোই থাকবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest ksu-adaptive-icon zip from the Download Link.",
+    "Flash the zip in the KernelSU manager's Modules tab and reboot; the first install clears the old icon cache automatically.",
+    "Open your launcher and check that white-bordered and shrunken icons are fixed.",
+    "To fine-tune an app's icon size, open the module's WebUI in KernelSU and adjust its scale.",
+    "Save and tap the clear-cache and restart-launcher button to apply; your layout and folders stay untouched."
    ]
   }
  ]
