@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797330497,
+  "updatedAt": 1797330827,
   "modules": [
     {
       "id": "kernelsu",
@@ -43665,6 +43665,45 @@
         "After reboot, check whether the Galaxy AI features appear in Settings (Galaxy S21+ 5G / t2s only, One UI 7).",
         "If anything goes wrong, disable the module and reboot to revert."
       ]
+    },
+    {
+      "id": "signalnumbers",
+      "name": "SignalNumbers",
+      "shortName": "SignalNumbers",
+      "category": "Status Bar",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "স্ট্যাটাস বারে সিগন্যাল আইকনের বদলে আসল dBm সংখ্যা",
+      "purpose_en": "Real dBm signal numbers instead of status bar icons",
+      "desc_bn": "স্ট্যাটাস বারের মোবাইল ও Wi-Fi সিগন্যাল আইকন বদলে লাইভ dBm সংখ্যা (যেমন 5G -86, WiFi -44) দেখায় — SystemUI.apk না বদলে, কোনো overlay বা বারবার polling ছাড়াই। ডুয়াল SIM, 4G/5G NSA/SA সাপোর্ট, ফন্টের সাইজ/বোল্ড বদলানো যায়, রঙ সিস্টেমের আইকনের রঙের সঙ্গে মিলে যায়। মূলত HyperOS 3 / Android 16 (Xiaomi) আর ColorOS/OxygenOS/LineageOS Android 16-এ পরীক্ষা করা; অন্য সিস্টেমে নিশ্চয়তা নেই।",
+      "desc_en": "Replaces the status bar cellular and Wi-Fi signal icons with live dBm numbers (e.g. 5G -86, WiFi -44) at runtime — without modifying SystemUI.apk, overlays or frequent polling. Supports dual SIM and 4G/5G NSA/SA, adjustable font size/bold, and colours that follow the system icon tint. Mainly tested on HyperOS 3 / Android 16 (Xiaomi) and ColorOS/OxygenOS/LineageOS Android 16; other systems are not guaranteed.",
+      "tutorial_bn": [
+        "Download Link থেকে SignalNumbers-এর সর্বশেষ APK download করে install করো।",
+        "Vector/LSPosed Manager খুলে Modules list-এ SignalNumbers enable করো।",
+        "Scope-এ শুধু System UI (com.android.systemui) select করো — recommended scope থাকলে সেটাই রাখো।",
+        "SystemUI restart দাও অথবা ফোন reboot দাও।",
+        "SignalNumbers app খুলে ফন্টের সাইজ, বোল্ড আর dBm লেবেল নিজের মতো সাজাও; সেটিং সাধারণত সাথে সাথেই কাজ করে।",
+        "সমস্যা হলে app থেকে আসল আইকন ফিরিয়ে আনো, বা Vector-এ scope বন্ধ করে reboot দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the latest SignalNumbers APK from the Download Link.",
+        "Open Vector/LSPosed Manager and enable SignalNumbers in the Modules list.",
+        "Select only System UI (com.android.systemui) in scope — keep the recommended scope if offered.",
+        "Restart SystemUI or reboot the phone.",
+        "Open SignalNumbers to adjust font size, bold and the dBm label; settings usually apply immediately.",
+        "If anything goes wrong, restore the original icons in the app, or remove the scope in Vector and reboot."
+      ],
+      "image": "https://opengraph.githubassets.com/1/douxian-xzh/SignalNumbers",
+      "downloadUrl": "https://github.com/douxian-xzh/SignalNumbers/releases",
+      "downloadLabel": "Download Link",
+      "developer": "douxian-xzh",
+      "requirements": "Vector/LSPosed, Android 16 (HyperOS 3 / ColorOS / OxygenOS / LineageOS tested)",
+      "social": {
+        "github": "https://github.com/douxian-xzh",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
