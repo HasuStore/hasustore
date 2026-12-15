@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797341004,
+  "updatedAt": 1797341248,
   "modules": [
     {
       "id": "kernelsu",
@@ -45292,6 +45292,80 @@
       "requirements": "ARM64 Android 16+ (API 36+), root, Vector or another Xposed API 102 framework; only the two named trial builds",
       "social": {
         "github": "https://github.com/Android-Mods-Tools/legacy-game-tools",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "newcolorxpsc",
+      "name": "NewColorXPsc",
+      "shortName": "NewColorXPsc",
+      "category": "Customization / ColorOS",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "OnePlus ColorOS 17-এ AOD ও সিস্টেম সেটিংসের রূপ, ভাইব্রেশন আর ডিসপ্লে সাজানো",
+      "purpose_en": "Customise AOD and system-settings appearance, vibration and display options on OnePlus ColorOS 17",
+      "desc_bn": "NewColorXPsc হলো OnePlus ও ColorOS 17-এর জন্য একটি LSPosed মডিউল ও সেটিংস অ্যাপ। এটি Always-On Display (AOD) আর সিস্টেম সেটিংসের চেহারা বদলাতে, ভাইব্রেশন ও ডিসপ্লের প্যারামিটার সাজাতে দেয়। অ্যাপের ভেতর থেকেই GitHub release থেকে আপডেট ডাউনলোড করা যায় (SHA-256 যাচাইসহ), আর boot বা SystemUI সমস্যা হলে Module safe mode চালু করে পরের start-এ hook বন্ধ রাখা যায়। শুধু ColorOS 17 / OnePlus ডিভাইসের জন্য; অন্য ROM-এ কাজ নাও করতে পারে।",
+      "desc_en": "NewColorXPsc is an LSPosed module with a settings app for OnePlus and ColorOS 17. It lets you change the appearance of the Always-On Display (AOD) and system settings, and tune vibration and display parameters. Updates can be downloaded in-app from the GitHub releases with SHA-256 verification, and a Module safe mode can skip hook installation on the next start if a boot or SystemUI problem appears. Made for ColorOS 17 / OnePlus devices only; it may not work on other ROMs.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর NewColorXPsc.apk download করে install করো।",
+        "LSPosed/Vector Manager-এ NewColorXPsc enable করো এবং প্রস্তাবিত scope (SystemUI ও Settings) select করো।",
+        "ফোন reboot দাও, যাতে hook গুলো চালু হয়।",
+        "NewColorXPsc অ্যাপ খুলে AOD, সেটিংসের রূপ, ভাইব্রেশন আর ডিসপ্লে অপশন নিজের মতো সাজাও।",
+        "সমস্যা হলে অ্যাপে Module safe mode ON করে reboot দাও — পরের start-এ hook বন্ধ থাকবে।"
+      ],
+      "tutorial_en": [
+        "Download and install NewColorXPsc.apk from the latest release at the Download Link.",
+        "Enable NewColorXPsc in the LSPosed/Vector manager and select the suggested scope (SystemUI and Settings).",
+        "Reboot the phone so the hooks load.",
+        "Open the NewColorXPsc app and set up the AOD, settings appearance, vibration and display options.",
+        "If something breaks, turn on Module safe mode in the app and reboot — hooks are skipped on the next start."
+      ],
+      "image": "https://opengraph.githubassets.com/1/kernel-boy/NewColorXPsc",
+      "downloadUrl": "https://github.com/kernel-boy/NewColorXPsc/releases",
+      "downloadLabel": "Download Link",
+      "developer": "kernel-boy",
+      "requirements": "OnePlus / ColorOS 17, root, LSPosed or a compatible libxposed framework",
+      "social": {
+        "github": "https://github.com/kernel-boy/NewColorXPsc",
+        "telegram": "https://t.me/NewColorXPsc",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "ohealthbridge",
+      "name": "OHealthBridge",
+      "shortName": "OHealthBridge",
+      "category": "Wearable / Watch Sync",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "OPPO/OnePlus ঘড়িকে অন্য ব্র্যান্ডের ফোনে Do Not Disturb ও অ্যালার্ম সিঙ্ক করা",
+      "purpose_en": "Sync Do Not Disturb and alarms between an OPPO/OnePlus watch and a non-OPPO phone",
+      "desc_bn": "OHealthBridge একটি LSPosed মডিউল যা OPPO/OnePlus স্মার্টওয়াচকে Xiaomi HyperOS, Honor MagicOS, Samsung One UI বা স্টক Android ফোনেও ঠিকমতো কাজ করায় — OPPO Health অ্যাপ না বদলেই। ফোনে Do Not Disturb চালু করলে ঘড়িতেও চালু হয় (উল্টোটাও), ফোনের অ্যালার্ম ঘড়িতে বাজে এবং ঘড়ি থেকে বন্ধ/snooze করা যায়। আরও আছে ঘড়ি থেকে ফোনের ক্যামেরা remote viewfinder, ফোন full charge হলে ঘড়িতে জানানো, আর Bilibili-র মতো অ্যাপের media control ঘড়িতে চালু করা। OPPO Health 6.7.x–6.11.10 সাপোর্ট করে।",
+      "desc_en": "OHealthBridge is an LSPosed module that makes an OPPO/OnePlus smartwatch work properly with Xiaomi HyperOS, Honor MagicOS, Samsung One UI or stock Android phones, without modifying the OPPO Health app. Do Not Disturb syncs both ways between phone and watch, phone alarms ring on the watch and can be dismissed or snoozed from it. It also adds a watch remote viewfinder for the phone camera, a full-charge notice on the watch, and watch media control for apps such as Bilibili. Supports OPPO Health 6.7.x–6.11.10.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর OHealthBridge APK download করে install করো।",
+        "LSPosed Manager-এ মডিউল enable করে scope-এ OPPO Health (com.heytap.health) select করো; ক্যামেরা ফিচার চাইলে Camera-ও select করো।",
+        "ফোন reboot দাও, অথবা OPPO Health force-stop করে আবার খোলো।",
+        "OHealthBridge অ্যাপে Do Not Disturb access grant করো, আর সিস্টেম সেটিংসে OPPO Health-কে notification access দাও।",
+        "ঘড়ির Bluetooth একবার disconnect করে আবার connect করো, যাতে linkage আবার register হয়।"
+      ],
+      "tutorial_en": [
+        "Download and install the OHealthBridge APK from the latest release at the Download Link.",
+        "Enable the module in the LSPosed manager and select OPPO Health (com.heytap.health) in its scope; also select Camera if you want the camera feature.",
+        "Reboot the phone, or force-stop and reopen OPPO Health.",
+        "Grant Do Not Disturb access in the OHealthBridge app, and give OPPO Health notification access in system settings.",
+        "Disconnect and reconnect the watch Bluetooth once so the linkage registers again."
+      ],
+      "image": "https://opengraph.githubassets.com/1/18wake/OHealthBridge",
+      "downloadUrl": "https://github.com/18wake/OHealthBridge/releases",
+      "downloadLabel": "Download Link",
+      "developer": "18wake",
+      "requirements": "Android 8.0+, root, LSPosed or a compatible libxposed framework, OPPO Health 6.7.x–6.11.10",
+      "social": {
+        "github": "https://github.com/18wake/OHealthBridge",
         "telegram": "",
         "website": "",
         "x": "",
