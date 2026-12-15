@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797297563,
+ "updatedAt": 1797297978,
  "modules": [
   {
    "id": "kernelsu",
@@ -33622,6 +33622,154 @@
     "Tap Reboot when flashing finishes.",
     "After reboot, configure it from the module WebUI/settings if it provides one.",
     "If anything goes wrong, disable/remove the module in your root manager and reboot to revert."
+   ]
+  },
+  {
+   "id": "app-time-limiter",
+   "name": "App Time Limiter (Time Stop)",
+   "shortName": "Time Stop",
+   "category": "App Control",
+   "type": "LSPosed",
+   "purpose_bn": "সিস্টেমের Screen Time-এর চেয়ে সূক্ষ্মভাবে প্রতিটি app-এর ব্যবহারের সময় নিয়ন্ত্রণ করা",
+   "purpose_en": "Control each app's usage time more finely than the system Screen Time",
+   "desc_bn": "Time Stop একটি LSPosed app-time ম্যানেজার: প্রতিটি app বা group-এর জন্য দৈনিক quota, schedule, একটানা ব্যবহারের allowance ও cooldown, PIN-সুরক্ষিত restriction এবং আধা-ঘণ্টা অন্তর usage reminder সেট করা যায়। সীমা শেষ হলে app-এর ভেতরেই blocking panel আসে (floating/split window-তেও), আর বিশ্রাম নিলে allowance আবার শুরু হয়।",
+   "desc_en": "Time Stop is an LSPosed app-time manager: set daily quotas, schedules, continuous-use allowances with cooldowns, PIN-protected restrictions and half-hourly usage reminders per app or group. When a limit ends, a blocking panel appears inside the app (including floating/split windows), and the allowance restarts after a genuine rest.",
+   "image": "https://opengraph.githubassets.com/1/TACPR/com.liuml.apptimelimiter",
+   "downloadUrl": "https://github.com/TACPR/com.liuml.apptimelimiter/releases",
+   "downloadLabel": "Download Link",
+   "developer": "TACPR",
+   "requirements": "Root + LSPosed (or Root/Shizuku for basic protection)",
+   "social": {
+    "github": "https://github.com/TACPR/com.liuml.apptimelimiter",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ app-time-limiter APK download করে install করো।",
+    "LSPosed Manager-এ Time Stop module enable করে যেসব app নিয়ন্ত্রণ করতে চাও সেগুলো scope-এ যোগ করো।",
+    "নিয়ন্ত্রিত app-গুলো force-stop করে আবার খোলো, যাতে নতুন Hook load হয়।",
+    "Time Stop app খুলে প্রতিটি app/group-এর দৈনিক quota, schedule, cooldown ও PIN সেট করো।",
+    "Reminder ও extension option নিজের মতো সাজিয়ে নাও; সীমা শেষ হলে blocking panel নিজে থেকেই আসবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest app-time-limiter APK from the Download Link and install it.",
+    "Enable the Time Stop module in LSPosed Manager and add the apps you want to control to its scope.",
+    "Force-stop and reopen the managed apps so the new Hook loads.",
+    "Open Time Stop and set the daily quota, schedule, cooldown and PIN for each app or group.",
+    "Adjust reminders and extension options to taste; the blocking panel appears automatically when a limit ends."
+   ]
+  },
+  {
+   "id": "mirage-location",
+   "name": "Mirage",
+   "shortName": "Mirage",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "নির্বাচিত app-এর কাছে ভুয়া GPS অবস্থানকে আসল বলে দেখানো",
+   "purpose_en": "Make a fake GPS location look real to selected apps",
+   "desc_bn": "Mirage একটি LSPosed location-simulation module (Android 10+, libxposed API 101)। এটি শুধু coordinate বদলায় না — accuracy, altitude, timestamp, GNSS satellite অবস্থা ও NMEA, map SDK-র নিজস্ব লোকেশন, এমনকি accelerometer/gyroscope/magnetometer এবং Wi-Fi/cell/Bluetooth পরিবেশ পর্যন্ত একে অপরের সঙ্গে মিলিয়ে দেয়, যাতে cross-check-এ ধরা না পড়ে। Floating joystick দিয়েলাইভ coordinate নাড়ানো বা route ধরে নিজে নিজে চলাও যায়।",
+   "desc_en": "Mirage is an LSPosed location-simulation module (Android 10+, libxposed API 101). It does not just swap coordinates — accuracy, altitude, timestamps, GNSS satellite state and NMEA, map-SDK location calls, even accelerometer/gyroscope/magnetometer readings and the Wi-Fi/cell/Bluetooth environment are kept consistent so cross-checks do not catch it. A floating joystick can move the coordinate live or follow a route automatically.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.fcowyies.mirage",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.fcowyies.mirage/releases",
+   "downloadLabel": "Download Link",
+   "developer": "fcowyies",
+   "requirements": "LSPosed (libxposed API 101), Android 10+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.fcowyies.mirage",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Mirage APK download করে install করো।",
+    "LSPosed-এ Mirage enable করো এবং scope-এ System Framework (system), Phone service (com.android.phone) ও যে app-গুলোতে অবস্থান বদলাতে চাও সেগুলো রাখো।",
+    "Mirage app খুলে Target apps-এ পছন্দের app ঠিক আছে কিনা যাচাই করো।",
+    "Map-এ একটি জায়গায় tap করো অথবা latitude/longitude নিজে লিখে Start চাপো।",
+    "দরকার হলে floating joystick দিয়ে coordinate নাড়াও, route সেট করো, আর map app-এর জন্য map-SDK interception layer-টাও চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Mirage APK from the Download Link and install it.",
+    "Enable Mirage in LSPosed with System Framework (system), Phone service (com.android.phone) and the target apps in scope.",
+    "Open Mirage and confirm the chosen apps under Target apps.",
+    "Tap a place on the map or enter latitude/longitude manually, then press Start.",
+    "Use the floating joystick to move the coordinate or set a route, and enable the map-SDK interception layer for map apps if needed."
+   ]
+  },
+  {
+   "id": "hide-my-device",
+   "name": "Hide My Device",
+   "shortName": "Hide My Device",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Tracking করা app-গুলোর কাছে আসল device identifier লুকিয়ে ভুয়া মান দেখানো",
+   "purpose_en": "Hide real device identifiers from tracking apps by showing spoofed values",
+   "desc_bn": "Hide My Device একটি open-source Xposed module (Android 8.1+) যা IMEI, Android ID, MAC address, advertising ID, SIM তথ্যসহ ২৯টি identifier আটটি group-এ spoof করে। প্রতিটি মান নিজে edit করা বা এক tap-এ realistic random মান (সঠিক Luhn check digit-সহ IMEI/ICCID) বসানো যায়। শুধু LSPosed scope-এ tick করা app-গুলোই ভুয়া মান দেখে, বাকি সব স্বাভাবিক থাকে।",
+   "desc_en": "Hide My Device is an open-source Xposed module (Android 8.1+) that spoofs 29 identifiers across eight groups, including IMEI, Android ID, MAC addresses, advertising ID and SIM details. Edit each value yourself or randomise everything with realistic values (IMEI/ICCID with valid Luhn check digits) in one tap. Only apps ticked in the LSPosed scope see spoofed values; everything else stays normal.",
+   "image": "https://opengraph.githubassets.com/1/imkamaran/HideMyDevice",
+   "downloadUrl": "https://github.com/imkamaran/HideMyDevice/releases",
+   "downloadLabel": "Download Link",
+   "developer": "imkamaran",
+   "requirements": "LSPosed, Android 8.1+",
+   "social": {
+    "github": "https://github.com/imkamaran/HideMyDevice",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HideMyDevice release APK (debug নয়) download করে install করো।",
+    "LSPosed Manager-এ Hide My Device enable করে শুধু যেসব app-এর কাছে identifier লুকাতে চাও সেগুলো scope-এ tick করো।",
+    "Hide My Device app খুলে প্রতিটি identifier নিজে বসাও অথবা Randomise all দিয়ে একবারে সব বদলে দাও।",
+    "Scope-এর app-গুলো force-stop করে আবার খোলো, যাতে নতুন মান কার্যকর হয়।",
+    "কোনো app-এ সমস্যা হলে সেটিকে scope থেকে সরিয়ে force-stop করলেই আসল মান ফিরে আসবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest HideMyDevice release APK (not the debug one) from the Download Link and install it.",
+    "Enable Hide My Device in LSPosed Manager and tick only the apps you want to hide identifiers from in its scope.",
+    "Open Hide My Device and set each identifier yourself, or tap Randomise all to change everything at once.",
+    "Force-stop and reopen the scoped apps so the new values take effect.",
+    "If an app misbehaves, remove it from the scope and force-stop it to restore real values."
+   ]
+  },
+  {
+   "id": "tauxiliary",
+   "name": "TAuxiliary",
+   "shortName": "TAuxiliary",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Telegram-এ অনেক অতিরিক্ত feature ও customization যোগ করা",
+   "purpose_en": "Add many extra features and customizations to Telegram",
+   "desc_bn": "TAuxiliary একটি LSPosed module যা অফিসিয়াল Telegram (12.9.0+, web/Google/Plus/Beta client)-এ প্রচুর option যোগ করে: anti-recall, copy/save restriction সরানো, message ID ও সেকেন্ডসহ সময় দেখানো, sponsored message block, chat list ও input box customization, upload/download tweak ইত্যাদি। Setting পাওয়া যায় Telegram-এর ভেতরেই — main page-এর উপরের menu বা Settings থেকে TAuxiliary entry-তে।",
+   "desc_en": "TAuxiliary is an LSPosed module that adds a large set of options to official Telegram (12.9.0+, web/Google/Plus/Beta clients): anti-recall, removing copy/save restrictions, showing message IDs and time with seconds, blocking sponsored messages, chat-list and input-box customization, upload/download tweaks and more. Settings live inside Telegram itself, via the TAuxiliary entry in the main-page menu or Settings.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/org.telegram.auxiliary",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/org.telegram.auxiliary/releases",
+   "downloadLabel": "Download Link",
+   "developer": "TGAuxiliary",
+   "requirements": "LSPosed, Telegram 12.9.0+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/org.telegram.auxiliary",
+    "telegram": "https://t.me/TGAuxiliary",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ TAuxiliary APK download করে install করো (Telegram 12.9.0 বা তার বেশি লাগবে)।",
+    "LSPosed Manager-এ TAuxiliary enable করে scope-এ তোমার Telegram client-টি tick করো।",
+    "Telegram force-stop করে আবার খোলো।",
+    "Telegram-এর main page-এর উপরের ডানদিকের menu অথবা Settings থেকে TAuxiliary entry খোলো।",
+    "Feature switch ও account switch আলাদাভাবে নিজের পছন্দমতো on/off করে নাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest TAuxiliary APK from the Download Link and install it (Telegram 12.9.0 or newer required).",
+    "Enable TAuxiliary in LSPosed Manager and tick your Telegram client in its scope.",
+    "Force-stop and reopen Telegram.",
+    "Open the TAuxiliary entry from Telegram's top-right main-page menu or from Settings.",
+    "Turn feature switches and account switches on or off to your liking."
    ]
   }
  ]
