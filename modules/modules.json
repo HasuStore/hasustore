@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797324814,
+  "updatedAt": 1797325327,
   "modules": [
     {
       "id": "kernelsu",
@@ -42664,6 +42664,117 @@
         "Force-stop NSG and reopen it.",
         "Use the switches at the bottom of NSG → Settings → Experiments to toggle features."
       ]
+    },
+    {
+      "id": "gallery-memories",
+      "name": "Gallery Memories",
+      "shortName": "Gallery Memories",
+      "category": "Widgets / Gallery / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "Xiaomi Gallery Memories widget-এ নিজের ছবি cycle করা",
+      "purpose_en": "Cycle your own photos in the Xiaomi Gallery Memories widget",
+      "desc_bn": "LSPosed module যা Xiaomi Gallery-র Memories widget-এ তোমার বেছে দেওয়া folder বা Favorites-এর ছবি একের পর এক দেখায়। Redmi Note 14 Pro 4G, HyperOS Global-এ tested।",
+      "desc_en": "An LSPosed module that cycles through photos from a folder you choose, or your Favorites, in the Xiaomi Gallery Memories widget. Tested on Redmi Note 14 Pro 4G with HyperOS Global.",
+      "tutorial_bn": [
+        "Download Link থেকে Gallery Memories APK download করে install করো।",
+        "LSPosed Manager-এ module enable করো।",
+        "Scope-এ শুধু com.mi.globalminusscreen select করো।",
+        "ফোন reboot করো।",
+        "Xiaomi widget feed-এ Gallery → Memories widget যোগ করে folder বা Favorites বেছে দাও, permission আবার দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the Gallery Memories APK from the Download Link.",
+        "Enable the module in LSPosed Manager.",
+        "Select only com.mi.globalminusscreen in the scope.",
+        "Reboot the phone.",
+        "Add the Gallery → Memories widget in the Xiaomi widget feed, choose a folder or Favorites, and grant the permissions again."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.gallerymemories",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.gallerymemories/releases",
+      "downloadLabel": "Download Link",
+      "developer": "mchipta (HyperOS Lab)",
+      "requirements": "Xiaomi HyperOS, LSPosed",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.gallerymemories",
+        "telegram": "https://t.me/hyperoslab_mods",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperos-jiggle",
+      "name": "HyperOS Jiggle",
+      "shortName": "HyperOS Jiggle",
+      "category": "Launcher / Icons / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "Home Screen edit mode-এ icon গুলো wiggle করা",
+      "purpose_en": "Icons wiggle while you edit the Home Screen",
+      "desc_bn": "LSPosed module যা Xiaomi HyperOS launcher-এ Home Screen edit mode-এ ঢুকলে app icon গুলোকে হালকা wiggle/jiggle animation দেয়। Redmi Note 14 Pro 4G, HyperOS Global-এ tested।",
+      "desc_en": "An LSPosed module that makes app icons wiggle with a gentle jiggle animation while you edit the Home Screen on the Xiaomi HyperOS launcher. Tested on Redmi Note 14 Pro 4G with HyperOS Global.",
+      "tutorial_bn": [
+        "Download Link থেকে HyperOS Jiggle APK download করে install করো।",
+        "LSPosed Manager-এ module enable করো।",
+        "Scope-এ শুধু com.miui.home select করো।",
+        "Launcher restart করো বা ফোন reboot করো।",
+        "Home Screen pinch করে edit mode-এ ঢোকো — icon গুলো wiggle করবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the HyperOS Jiggle APK from the Download Link.",
+        "Enable the module in LSPosed Manager.",
+        "Select only com.miui.home in the scope.",
+        "Restart the launcher or reboot the phone.",
+        "Pinch the Home Screen to enter edit mode — the icons will wiggle."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.iosjiggle",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.iosjiggle/releases",
+      "downloadLabel": "Download Link",
+      "developer": "mchipta (HyperOS Lab)",
+      "requirements": "Xiaomi HyperOS (MiuiHome), LSPosed",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.iosjiggle",
+        "telegram": "https://t.me/hyperoslab_mods",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hypervolumedeck",
+      "name": "HyperVolumeDeck",
+      "shortName": "HyperVolumeDeck",
+      "category": "Sound / Volume Panel / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS volume panel-এ earphone mode আর per-app volume",
+      "purpose_en": "Earphone mode switching and per-app volume in the HyperOS volume panel",
+      "desc_bn": "LSPosed module যা Xiaomi HyperOS-এর system volume panel-এ earphone-এর ANC/transparency/off mode switch আর per-app volume panel-এর entry যোগ করে। Component long-press/drag করে সাজানো যায়, panel-এর vertical position ও auto-collapse time adjust করা যায়। Xiaomi 14, Android 17 / HyperOS OS4-এ tested; libxposed API 102 লাগবে।",
+      "desc_en": "An LSPosed module that adds earphone ANC/transparency/off mode switching and a per-app volume entry to the Xiaomi HyperOS system volume panel. Components can be reordered by long-press or dragging, and the panel's vertical position and auto-collapse time are adjustable. Tested on Xiaomi 14 with Android 17 / HyperOS OS4; needs libxposed API 102.",
+      "tutorial_bn": [
+        "Download Link থেকে HyperVolumeDeck APK download করে install করো।",
+        "LSPosed Manager-এ module enable করো।",
+        "Scope-এ com.android.systemui, com.xiaomi.bluetooth আর com.miui.misound select করো।",
+        "App-এর উপরের entry দিয়ে scope restart করো (root লাগবে)।",
+        "Volume button চেপে panel-এ earphone mode আর per-app volume entry দেখো; app-এ order/position সাজিয়ে নাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the HyperVolumeDeck APK from the Download Link.",
+        "Enable the module in LSPosed Manager.",
+        "Select com.android.systemui, com.xiaomi.bluetooth and com.miui.misound in the scope.",
+        "Restart the scope from the entry at the top of the app (root needed).",
+        "Press a volume button to see the earphone mode and per-app volume entries; arrange order and position in the app."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck/releases",
+      "downloadLabel": "Download Link",
+      "developer": "lmk26",
+      "requirements": "Xiaomi HyperOS, LSPosed (libxposed API 102), root",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
