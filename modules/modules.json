@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797293776,
+ "updatedAt": 1797294018,
  "modules": [
   {
    "id": "kernelsu",
@@ -32556,6 +32556,43 @@
     "Open your launcher and check that white-bordered and shrunken icons are fixed.",
     "To fine-tune an app's icon size, open the module's WebUI in KernelSU and adjust its scale.",
     "Save and tap the clear-cache and restart-launcher button to apply; your layout and folders stay untouched."
+   ]
+  },
+  {
+   "id": "lhdc-a2dp-enabler",
+   "name": "LHDC A2DP Enabler",
+   "shortName": "LHDC Enabler",
+   "category": "Sound / Bluetooth",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Android 17-এ LHDC headphone যুক্ত হলেও শব্দ না এলে তা ঠিক করা",
+   "purpose_en": "Fix silent audio when an LHDC headphone connects on Android 17",
+   "desc_bn": "Android 17-এর Magisk/KernelSU/APatch module যা headphone LHDC-তে যুক্ত হলেও A2DP audio একদম নীরব থাকার সমস্যা ঠিক করে। এটি AOSP Bluetooth stack ও Qualcomm PAL audio HAL-ওয়ালা মিশ্র architecture-এর ফোনের জন্য: A2DP-কে নষ্ট Qualcomm offload পথ থেকে AOSP software encoding পথে সরিয়ে system-এর নিজস্ব LHDC encoder ব্যবহার করতে দেয়। Module নিজে LHDC encoder দেয় না, শুধু audio policy routing ঠিক করে; install-এর সময় শর্ত না মিললে install থেমে কারণ জানিয়ে দেয়।",
+   "desc_en": "A Magisk/KernelSU/APatch module for Android 17 that fixes completely silent A2DP audio even though the headphone negotiated LHDC. It targets hybrid devices with the AOSP Bluetooth stack plus Qualcomm PAL audio HAL: it moves A2DP off the broken Qualcomm offload path onto the AOSP software-encoding path so the system's built-in LHDC encoder can be used. The module only adjusts audio policy routing and does not provide an LHDC encoder; if the install-time checks fail, installation stops and explains why.",
+   "image": "https://opengraph.githubassets.com/1/Makuro-Arisaka/android17-lhdc-a2dp-universal",
+   "downloadUrl": "https://github.com/Makuro-Arisaka/android17-lhdc-a2dp-universal/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Makuro-Arisaka",
+   "requirements": "Android 17+ (SDK 37+), Magisk/KernelSU/APatch, AOSP Bluetooth stack with Qualcomm PAL audio HAL and a system LHDC encoder",
+   "social": {
+    "github": "https://github.com/Makuro-Arisaka/android17-lhdc-a2dp-universal",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ android17-lhdc-a2dp-universal.zip download করো।",
+    "Magisk, KernelSU বা APatch-এর Modules tab থেকে zip install করো এবং install console-এর check ফলাফল দেখো — শর্ত না মিললে install নিজে থেমে যাবে।",
+    "ফোন reboot করো, যাতে audioserver শুরুর আগেই audio policy প্রয়োগ হয়।",
+    "LHDC headphone যুক্ত করে গান চালিয়ে দেখো শব্দ আসছে কি না এবং Bluetooth settings-এ codec LHDC দেখাচ্ছে কি না।",
+    "সমস্যা হলে root manager থেকে module সরিয়ে reboot করলেই আগের অবস্থা ফিরবে; backup /sdcard/lhdc-a2dp-backup/-এ থাকে।"
+   ],
+   "tutorial_en": [
+    "Download the latest android17-lhdc-a2dp-universal.zip from the Download Link.",
+    "Install the zip from the Modules tab of Magisk, KernelSU or APatch and watch the install-console checks — installation stops by itself if the requirements are not met.",
+    "Reboot the phone so the audio policy is applied before audioserver starts.",
+    "Connect your LHDC headphone, play music, and confirm sound plays and Bluetooth settings show the LHDC codec.",
+    "If anything is wrong, remove the module in your root manager and reboot to restore the original state; a backup is kept in /sdcard/lhdc-a2dp-backup/."
    ]
   }
  ]
