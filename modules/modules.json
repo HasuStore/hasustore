@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797301807,
+ "updatedAt": 1797302036,
  "modules": [
   {
    "id": "kernelsu",
@@ -34991,6 +34991,123 @@
     "Force-stop Galaxy Store and Good Lock, then reopen them — a one-time data cleanup on first launch is expected.",
     "Open Good Lock and check whether its modules (LockStar, QuickStar, etc.) now appear; if not, a region/server restriction may still apply.",
     "To turn it off, disable the module in LSPosed and force-stop Good Lock and Galaxy Store."
+   ]
+  },
+  {
+   "id": "sleepstore-oneui",
+   "name": "SleepStore",
+   "shortName": "SleepStore",
+   "category": "Samsung One UI",
+   "type": "Vector",
+   "purpose_bn": "Deep sleep-এ থাকা app-ও Play Store/Galaxy Store-এ update check-এ দেখানো",
+   "purpose_en": "Show deep-sleeping apps in Play Store / Galaxy Store update checks on Samsung Galaxy",
+   "desc_bn": "SleepStore হলো Samsung Galaxy-র জন্য একটি Vector (Xposed API 102) মডিউল যা deep sleep-এ রাখা app-গুলোকে Google Play Store ও Galaxy Store-এর update তালিকা থেকে হারিয়ে যেতে দেয় না — Samsung-এর background restriction ও manually disable করা app-এর অবস্থা ঠিক রেখেই শুধু বেছে নেওয়া store-গুলোর ভেতরে ওই app-গুলো দেখায়। Aurora Store/Obtainium-এর মতো অন্য store/update app-ও scope-এ দেওয়া যায়। Android 15/16/17 Galaxy (arm64-v8a, Samsung auto-disable API সহ) supported; SystemUI বা Device Care hook করে না, reboot লাগে না। একই store process পরপর ৩ বার crash করলে CrashGuard নিজে থেকে hook বন্ধ করে দেয়। Android 17-এ update-এর পর deep-sleep তালিকায় থেকে যাওয়া app ঠিক করার root repair option-ও আছে।",
+   "desc_en": "SleepStore is a Vector (Xposed API 102) module for Samsung Galaxy phones that stops deep-sleeping apps from disappearing from Google Play Store and Galaxy Store update checks — it shows those apps only inside the stores you select, while keeping Samsung's background restrictions and manually disabled apps exactly as they are. Other store/updater apps such as Aurora Store and Obtainium can also be scoped. Supported on Android 15/16/17 Galaxy devices (arm64-v8a with Samsung's auto-disable API); it does not hook SystemUI or Device Care and needs no reboot. A CrashGuard automatically stops hooking a store process that crashes three times in a row, and on Android 17 there is a root repair option for apps left enabled while still listed in deep sleep after an update.",
+   "image": "https://opengraph.githubassets.com/1/OneUI-Mods/SleepStore",
+   "downloadUrl": "https://github.com/OneUI-Mods/SleepStore/releases",
+   "downloadLabel": "Download Link",
+   "developer": "OneUI-Mods",
+   "requirements": "Samsung Galaxy, Android 15/16/17, arm64-v8a; Vector or another Xposed API 102 framework (root)",
+   "social": {
+    "github": "https://github.com/OneUI-Mods/SleepStore",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ SleepStore release APK download করে install করো।",
+    "Vector manager খুলে Modules-এ SleepStore enable করো।",
+    "Scope-এ তুমি যে store ব্যবহার করো (Google Play Store / Galaxy Store) সেগুলো tick দাও; একাধিক profile থাকলে প্রতিটিতে আলাদা করে সেট করো।",
+    "ওই store-গুলো একবার force-stop করে আবার খোলো — reboot লাগবে না।",
+    "Store-এ update check করে দেখো deep sleep-এ থাকা app-গুলোও এখন তালিকায় আসছে কিনা।",
+    "বন্ধ করতে Vector-এ module disable করে store force-stop করে আবার খোলো।"
+   ],
+   "tutorial_en": [
+    "Download the latest SleepStore release APK from the Download Link and install it.",
+    "Open the Vector manager and enable SleepStore under Modules.",
+    "In its scope, tick the stores you use (Google Play Store / Galaxy Store); set it per profile if you use multiple profiles.",
+    "Force-stop those stores once and reopen them — no reboot needed.",
+    "Check for updates in the store and confirm deep-sleeping apps now appear in the list.",
+    "To turn it off, disable the module in Vector, then force-stop and reopen the store."
+   ]
+  },
+  {
+   "id": "originos5-hidden-features",
+   "name": "OriginOS 5 Hidden Features Unlock",
+   "shortName": "OriginOS5 Hidden",
+   "category": "OriginOS Customization",
+   "type": "KernelSU / Magisk / APatch",
+   "purpose_bn": "vivo/iQOO OriginOS 5-এর ৫২টি hidden feature ও tweak WebUI থেকে unlock করা",
+   "purpose_en": "Unlock 52 hidden features and tweaks on vivo/iQOO OriginOS 5 from a WebUI",
+   "desc_bn": "OriginOS 5 Hidden Features Unlock হলো vivo/iQOO ফোনের (OriginOS 5, Android 15) জন্য একটি all-in-one hybrid মডিউল — KernelSU/SukiSU/APatch module-এর সঙ্গে companion LSPosed APK, আর OriginOS Settings-এর মতো দেখতে দুই-স্তরের WebUI যেখান থেকে ৫২টি hidden feature ও গভীর tweak আলাদা আলাদা switch দিয়ে চালু করা যায়: notification/background (FCM fix, force-stop-এর পরও message/call), Origin Island ও interface (সব app-এ island, floating window সীমা ২ থেকে ১২, split-screen জোর করে চালু), charge limit/bypass charge, full AOD-সহ আরও অনেক কিছু। নতুন install-এ সব feature default OFF থাকে — নিজে WebUI থেকে যেটা দরকার সেটাই চালু করতে হয়; /system বা /vendor mount করে না, background daemon চালায় না, সম্পূর্ণ offline। শুধু vivo/iQOO OriginOS 5-এর জন্য — অন্য ফোনে কাজ করবে না।",
+   "desc_en": "OriginOS 5 Hidden Features Unlock is an all-in-one hybrid module for vivo/iQOO phones on OriginOS 5 (Android 15) — a KernelSU/SukiSU/APatch module plus a companion LSPosed APK, with a two-level WebUI styled like OriginOS Settings where 52 hidden features and deep tweaks can be switched on individually: notifications/background (FCM fix, messages/calls after force-stop), Origin Island and interface (island for every app, floating-window limit raised from 2 to 12, forced split-screen), charge limit/bypass charge, full AOD and more. On a fresh install every feature is OFF by default — you enable only what you want in the WebUI; it does not mount /system or /vendor, runs no background daemon and works fully offline. vivo/iQOO OriginOS 5 only — it will not work on other phones.",
+   "image": "https://opengraph.githubassets.com/1/Haicu256/originos5-hidden-features",
+   "downloadUrl": "https://github.com/Haicu256/originos5-hidden-features/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Haicu256",
+   "requirements": "vivo/iQOO on OriginOS 5 (Android 15); KernelSU/SukiSU/APatch + LSPosed companion APK",
+   "social": {
+    "github": "https://github.com/Haicu256/originos5-hidden-features",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ OriginOS5_Hidden_Features zip download করো।",
+    "Root manager (KernelSU/SukiSU/APatch)-এর Modules tab থেকে zip-টি install করো; সঙ্গে থাকা companion APK-টিও install করো।",
+    "LSPosed-এ companion module enable করে developer-এর সাজেস্ট করা system app-গুলোই শুধু scope-এ দাও (GMS tick দিও না)।",
+    "ফোন reboot করো, তারপর root manager থেকে module-এর WebUI খোলো।",
+    "সব feature default OFF থাকে — WebUI-তে যেটা দরকার শুধু সেটার switch ON করো, একবারে সব চালু কোরো না।",
+    "কোনো feature সমস্যা করলে WebUI-তে সেটা OFF করো; পুরোপুরি সরাতে module uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest OriginOS5_Hidden_Features zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager (KernelSU/SukiSU/APatch), and install the bundled companion APK too.",
+    "Enable the companion module in LSPosed and scope only the system apps the developer recommends (do not tick GMS).",
+    "Reboot the phone, then open the module's WebUI from your root manager.",
+    "Every feature is OFF by default — switch on only what you need in the WebUI, not everything at once.",
+    "If a feature misbehaves, turn it OFF in the WebUI; to remove everything, uninstall the module and reboot."
+   ]
+  },
+  {
+   "id": "vdextra",
+   "name": "VDExtra (Virtual Desktop Extra)",
+   "shortName": "VDExtra",
+   "category": "Per-App Customization",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Virtual Desktop (VR)-এ UI translation, বেশি bitrate ও custom background music যোগ করা",
+   "purpose_en": "Add UI translation, extended bitrate and custom background music to Virtual Desktop (VR)",
+   "desc_bn": "VDExtra হলো Virtual Desktop (VR streaming app)-এর জন্য একটি Xposed/LSPosed মডিউল যা app-টিতে extra feature যোগ করে: interface-এর ভাষা অনুবাদ, PC-র সঙ্গে connection-এ সর্বোচ্চ bitrate-এর সীমা বাড়ানো ও internal bitrate cap সরানো, আর connected না থাকলে custom background music। এটি Virtual Desktop-এর license requirement bypass করে না — app-টি legitimately কেনা থাকতে হবে। Early-stage project: developer শুধু নিজের Quest 3 (arm64-v8a, libxposed API 102, Virtual Desktop 1.34.x)-এ test করেছেন; অন্য device/version-এ কাজ নাও করতে পারে বা app crash করতে পারে।",
+   "desc_en": "VDExtra is an Xposed/LSPosed module for Virtual Desktop (the VR streaming app) that adds extra features: interface language translation, a raised maximum bitrate for the connection to your PC with the internal bitrate cap removed, and custom background music while not connected. It does not circumvent Virtual Desktop's license requirement — you must own the app legitimately. Early-stage project: the developer has tested only on their own Quest 3 (arm64-v8a, libxposed API 102, Virtual Desktop 1.34.x); other devices/versions may not work or may crash the app.",
+   "image": "https://opengraph.githubassets.com/1/git-morin/io.github.git_morin.vdextra",
+   "downloadUrl": "https://github.com/git-morin/io.github.git_morin.vdextra/releases",
+   "downloadLabel": "Download Link",
+   "developer": "git-morin",
+   "requirements": "Virtual Desktop (licensed) on arm64-v8a (tested Quest 3); LSPosed/Vector with libxposed API 102",
+   "social": {
+    "github": "https://github.com/git-morin/io.github.git_morin.vdextra",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ vdextra APK download করে install করো।",
+    "LSPosed/Vector manager খুলে Modules-এ VDExtra enable করো।",
+    "Scope-এ শুধু Virtual Desktop app-টি tick দাও।",
+    "Virtual Desktop force-stop করে আবার খোলো (দরকার হলে headset restart করো)।",
+    "Module-এর settings-এ language, bitrate range ও background music নিজের মতো সেট করো — bitrate নিজের network bandwidth-এর মধ্যে রাখো।",
+    "App crash করলে বা কাজ না করলে LSPosed-এ module disable করে Virtual Desktop আবার খোলো।"
+   ],
+   "tutorial_en": [
+    "Download the latest vdextra APK from the Download Link and install it.",
+    "Open the LSPosed/Vector manager and enable VDExtra under Modules.",
+    "In its scope, tick only the Virtual Desktop app.",
+    "Force-stop Virtual Desktop and reopen it (restart the headset if needed).",
+    "Set language, bitrate range and background music in the module settings — keep bitrate within your network bandwidth.",
+    "If the app crashes or nothing changes, disable the module in LSPosed and reopen Virtual Desktop."
    ]
   }
  ]
