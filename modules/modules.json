@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797320070,
+ "updatedAt": 1797320378,
  "modules": [
   {
    "id": "kernelsu",
@@ -41249,6 +41249,117 @@
    "requirements": "Magisk/KernelSU/APatch, Android 12-17, ARM64",
    "social": {
     "github": "https://github.com/Hafiezanarman/CJ7_TWEAK",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "galaxy-codec-tools",
+   "name": "Galaxy Codec Tools",
+   "shortName": "Galaxy Codec Tools",
+   "category": "Samsung One UI / Sound",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Snapdragon Galaxy-তে বন্ধ Bluetooth codec খুলে দেওয়া",
+   "purpose_en": "Unlock blocked Bluetooth codecs on Snapdragon Galaxy phones",
+   "desc_bn": "Snapdragon Samsung Galaxy-র জন্য Vector (libxposed API 102) module: aptX HD, LHDC v5 আর Opus (A2DP)-সহ ফোনের ভেতরে থাকা সব ৮টি codec ব্যবহারযোগ্য করা, aptX HD/AAC/LDAC-এর ADSP hardware offload, codec priority preset ও custom order, Developer Options-এ পুরো codec list, আর earphone-এ পাঠানোর পাশাপাশি Galaxy-কেই Bluetooth audio receiver (A2DP Sink, SBC/AAC/Opus) বানানো। aptX Adaptive/Lossless আলাদা companion module দিয়ে।",
+   "desc_en": "A Vector (libxposed API 102) module for Snapdragon Samsung Galaxy phones: unlock all 8 built-in A2DP codecs including aptX HD, LHDC v5 and Opus, ADSP hardware offload for aptX HD/AAC/LDAC, codec priority presets and custom ordering, the full codec list in Developer Options, and using the Galaxy itself as a Bluetooth audio receiver (A2DP Sink, SBC/AAC/Opus) while still sending to earphones. aptX Adaptive/Lossless comes via a companion module.",
+   "tutorial_bn": [
+    "Snapdragon Samsung Galaxy আর libxposed API 102-সহ Vector লাগবে।",
+    "Download Link থেকে সর্বশেষ GalaxyCodecTools APK download করে install করো (aptX Adaptive চাইলে companion ZIP-ও নাও)।",
+    "Vector-এ module enable করে Bluetooth ও Settings scope দাও।",
+    "ফোন reboot করে Bluetooth earphone connect করো।",
+    "App থেকে codec priority সাজাও; Developer Options-এ Bluetooth audio codec list-এ সব codec দেখা যাবে। LDAC offload default বন্ধ রাখাই ভালো।"
+   ],
+   "tutorial_en": [
+    "You need a Snapdragon Samsung Galaxy and Vector with libxposed API 102 support.",
+    "Download and install the latest GalaxyCodecTools APK from the Download Link (take the companion ZIP too if you want aptX Adaptive).",
+    "Enable the module in Vector with the Bluetooth and Settings scopes.",
+    "Reboot and connect your Bluetooth earphones.",
+    "Set codec priorities in the app; the full codec list appears under Developer Options, Bluetooth audio codec. Keep LDAC offload off, as recommended."
+   ],
+   "image": "https://opengraph.githubassets.com/1/OneUI-Mods/GalaxyCodecTools",
+   "downloadUrl": "https://github.com/OneUI-Mods/GalaxyCodecTools/releases",
+   "downloadLabel": "Download Link",
+   "developer": "OneUI-Mods",
+   "requirements": "Snapdragon Samsung Galaxy, Vector libxposed API 102",
+   "social": {
+    "github": "https://github.com/OneUI-Mods/GalaxyCodecTools",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "galaxy-game-monitor",
+   "name": "Galaxy Game Monitor",
+   "shortName": "Galaxy Game Monitor",
+   "category": "Samsung One UI / Gaming",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Game Booster-এ আসল CPU/GPU মান আর performance control",
+   "purpose_en": "Real CPU/GPU readings and performance control in Game Booster",
+   "desc_bn": "Samsung Game Booster-এ CPU ও GPU-র আসল measured মান, game-এর memory ব্যবহার আর GPU/CPU/NPU performance control যোগ করা Vector module। GOS-এর GPU/CPU/NPU সীমা দেখা ও তোলা, SDHMS-এর temperature control দেখা যায়। কোনো app বারবার crash করলে শুধু সেটির hook নিজে থেকে বন্ধ হয়ে যায় (CrashGuard)। Android 16/One UI 8-এ system monitor, performance control Android 17 থেকে।",
+   "desc_en": "A Vector module that adds measured CPU and GPU readings, game memory usage, and GPU/CPU/NPU performance control to Samsung Game Booster. It can show and lift GOS GPU/CPU/NPU limits and show SDHMS temperature controls. If an app keeps crashing, only its hooks are disabled automatically (CrashGuard). The system monitor works on Android 16/One UI 8; performance control targets Android 17 and later.",
+   "tutorial_bn": [
+    "Android 16+ Galaxy (arm64-v8a) আর libxposed API 102-সহ Vector লাগবে।",
+    "Download Link থেকে সর্বশেষ GalaxyGameMonitor APK download করে install করো।",
+    "Vector-এ module enable করে দরকার অনুযায়ী scope দাও: monitor-এর জন্য Game Booster, সীমা তোলার জন্য Game Optimizing Service, temperature-এর জন্য Samsung Device Health Manager।",
+    "Scope-এর app পরেরবার চালু হলেই কাজ শুরু; Game Booster reload option-ও app-এ আছে (root লাগে)।",
+    "Galaxy Game Monitor app বা Game Booster settings থেকে কোন মান দেখাবে সাজাও।"
+   ],
+   "tutorial_en": [
+    "You need a Galaxy on Android 16+ (arm64-v8a) and Vector with libxposed API 102 support.",
+    "Download and install the latest GalaxyGameMonitor APK from the Download Link.",
+    "Enable the module in Vector and pick scopes: Game Booster for the monitor, Game Optimizing Service for lifting limits, Samsung Device Health Manager for temperatures.",
+    "It applies when each scoped app next starts; the app also has a Game Booster reload option (needs root).",
+    "Choose which readings to show in the Galaxy Game Monitor app or Game Booster settings."
+   ],
+   "image": "https://opengraph.githubassets.com/1/OneUI-Mods/GalaxyGameMonitor",
+   "downloadUrl": "https://github.com/OneUI-Mods/GalaxyGameMonitor/releases",
+   "downloadLabel": "Download Link",
+   "developer": "OneUI-Mods",
+   "requirements": "Samsung Galaxy Android 16+ arm64, Vector libxposed API 102",
+   "social": {
+    "github": "https://github.com/OneUI-Mods/GalaxyGameMonitor",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "speaker-sound-tools",
+   "name": "Speaker Sound Tools",
+   "shortName": "Speaker Sound Tools",
+   "category": "Sound / Dolby",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "ফোনের speaker-এও Dolby Atmos on/off করা",
+   "purpose_en": "Toggle Dolby Atmos even on the phone speaker",
+   "desc_bn": "সমর্থিত arrows ফোনে built-in speaker ব্যবহারের সময়ও আসল Dolby Atmos settings থেকে audio effect on/off করতে দেওয়া Xposed module। Custom profile ধরে রাখা যায়, profile edit আসল Dolby settings-এই হয়। Dolby app বারবার crash করলে hook নিজে থেকে বন্ধ হয়ে সতর্কবার্তা দেখায়। Android 16+ আর libxposed API 102 লাগবে।",
+   "desc_en": "An Xposed module that lets supported arrows phones toggle Dolby Atmos audio effects in the stock Dolby settings even while using the built-in speaker. Custom profiles are kept, and profiles are still edited in the stock Dolby settings. If the Dolby app keeps crashing, hooks stop automatically with a warning. Needs Android 16+ and libxposed API 102.",
+   "tutorial_bn": [
+    "সমর্থিত arrows ফোন, Android 16+ আর Vector-এর মতো libxposed API 102 environment লাগবে।",
+    "Download Link থেকে সর্বশেষ SpeakerSoundTools APK download করে install করো।",
+    "Vector-এ module enable করে Dolby Atmos settings app (com.motorola.dolby.dolbyui) scope-এ যোগ করো, তারপর Dolby app আবার খোলো।",
+    "Speaker Sound Tools-এ speaker-এ Dolby toggle allow করার option on করো।",
+    "এরপর আসল Dolby Atmos settings থেকেই speaker-এ Dolby on/off করো।"
+   ],
+   "tutorial_en": [
+    "You need a supported arrows phone, Android 16+, and a libxposed API 102 environment such as Vector.",
+    "Download and install the latest SpeakerSoundTools APK from the Download Link.",
+    "Enable the module in Vector, add the Dolby Atmos settings app (com.motorola.dolby.dolbyui) to its scope, then reopen the Dolby app.",
+    "Turn on the option allowing Dolby toggling on the speaker in Speaker Sound Tools.",
+    "Then toggle Dolby on the speaker from the stock Dolby Atmos settings."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Android-Mods-Tools/SpeakerSoundTools",
+   "downloadUrl": "https://github.com/Android-Mods-Tools/SpeakerSoundTools/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Android-Mods-Tools",
+   "requirements": "Supported arrows phone, Android 16+, Vector libxposed API 102",
+   "social": {
+    "github": "https://github.com/Android-Mods-Tools/SpeakerSoundTools",
     "telegram": "",
     "website": "",
     "x": "",
