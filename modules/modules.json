@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797309278,
+ "updatedAt": 1797309572,
  "modules": [
   {
    "id": "kernelsu",
@@ -37716,6 +37716,265 @@
     "Select the HyperOS/MIUI Camera app in the scope.",
     "Reboot the phone (or force-stop the target app).",
     "Force-stop and reopen the Camera app, take a photo and check the quality and LIVE/LOOK copies."
+   ]
+  },
+  {
+   "id": "enable-screenshot-disable-flagsecure",
+   "name": "Enable Screenshot (Disable FLAG_SECURE)",
+   "shortName": "Enable Screenshot (Disable FLAG_SECURE)",
+   "category": "Screenshot/Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "যেসব app-এ screenshot নেওয়া যায় না, সেখানে screenshot চালু করা",
+   "purpose_en": "Enable screenshots in apps that normally block them",
+   "desc_bn": "LSPosed team-এর পরিচিত module (আগের নাম Disable FLAG_SECURE): যেসব app screenshot আটকে দেয় সেখানে screenshot নেওয়া যায়, আর Android 14+ এ screenshot detection ও Android 15+ এ screen-record detection বন্ধ করা যায়। Android 12–16 সমর্থিত, unofficial LSPosed version সমর্থিত নয়।",
+   "desc_en": "The well-known module by the LSPosed team (formerly Disable FLAG_SECURE): take screenshots in apps that normally block them, and disable screenshot detection (Android 14+) and screen-record detection (Android 15+). Supports Android 12–16; unofficial LSPosed versions are not supported.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.lsposed.disableflagsecure",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.lsposed.disableflagsecure/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LSPosed",
+   "requirements": "LSPosed / Vector, Android 12–16",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.lsposed.disableflagsecure",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Enable Screenshot (Disable FLAG_SECURE) APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework ও যেসব app-এ screenshot চাও select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Screenshot আটকানো একটি app খুলে screenshot নিয়ে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Enable Screenshot (Disable FLAG_SECURE) APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework and the apps where you want screenshots in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open an app that blocks screenshots and test taking one."
+   ]
+  },
+  {
+   "id": "hyperos-miui-notify-icon",
+   "name": "HyperOS/MIUI Stock Notification Icon",
+   "shortName": "HyperOS/MIUI Stock Notification Icon",
+   "category": "Notifications",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS/MIUI-তে আসল (stock) notification icon দেখানো",
+   "purpose_en": "Show stock notification icons on HyperOS/MIUI",
+   "desc_bn": "fankes-এর জনপ্রিয় module: HyperOS/MIUI-র status bar-এ app-এর নিজের আসল notification icon দেখায়, system-এর বদলে দেওয়া একঘেয়ে icon-এর বদলে — কোন app থেকে notification এসেছে এক নজরেই বোঝা যায়।",
+   "desc_en": "A popular module by fankes that shows each app's real stock notification icon in the HyperOS/MIUI status bar instead of the system's generic replacement, so you can tell at a glance which app a notification came from.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.fankes.miui.notify",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.fankes.miui.notify/releases",
+   "downloadLabel": "Download Link",
+   "developer": "fankes",
+   "requirements": "LSPosed / Vector, HyperOS / MIUI",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.fankes.miui.notify",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperOS/MIUI Stock Notification Icon APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ SystemUI (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "নিজেকে একটি test notification পাঠিয়ে status bar-এ আসল icon এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperOS/MIUI Stock Notification Icon APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select SystemUI (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Send yourself a test notification and check the real icon appears in the status bar."
+   ]
+  },
+  {
+   "id": "statusbar-icon-relocator",
+   "name": "Statusbar Icon Relocator",
+   "shortName": "Statusbar Icon Relocator",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "Notification icon status bar-এর বাম থেকে ডান দিকে সরানো",
+   "purpose_en": "Move notification icons to the right side of the status bar",
+   "desc_bn": "পছন্দের notification icon status bar-এর বাম দিক থেকে ডান দিকে — যেখানে system status icon থাকে — সরিয়ে নেওয়া যায়। চাইলে সংশ্লিষ্ট notification notification panel থেকেও সরিয়ে দেওয়া যায়।",
+   "desc_en": "Move selected notification icons from the left side of the status bar to the right side, where the system status icons normally live. The corresponding notifications can optionally also be removed from the notification panel.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/net.lonelytransistor.notificationinsystem",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/net.lonelytransistor.notificationinsystem/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lonelytransistor",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/net.lonelytransistor.notificationinsystem",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Statusbar Icon Relocator APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ SystemUI select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Module settings-এ কোন app-এর icon সরাবে বেছে status bar-এ ফল দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Statusbar Icon Relocator APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select SystemUI in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Pick which apps' icons to relocate in the module settings and check the status bar."
+   ]
+  },
+  {
+   "id": "pixel-taskbar-enabler",
+   "name": "Pixel Taskbar Enabler",
+   "shortName": "Pixel Taskbar Enabler",
+   "category": "Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel ফোনে taskbar চালু করা",
+   "purpose_en": "Enable the taskbar on Pixel phones",
+   "desc_bn": "Pixel Launcher-এ tablet-ধাঁচের taskbar চালু করে দেয়, যাতে নিচে app shortcut-এর সারি থেকে দ্রুত app বদলানো যায়। বিস্তারিত ও সমর্থিত version developer-এর official page-এ আছে।",
+   "desc_en": "Enables the tablet-style taskbar in Pixel Launcher, giving a row of app shortcuts at the bottom for quick app switching. See the developer's official page for details and supported versions.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/dev.beyman.pixeltaskbarenabler",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/dev.beyman.pixeltaskbarenabler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "beyman",
+   "requirements": "LSPosed / Vector, Pixel Launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/dev.beyman.pixeltaskbarenabler",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Taskbar Enabler APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Pixel Launcher / SystemUI (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Home screen-এ গিয়ে নিচে taskbar এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Taskbar Enabler APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Pixel Launcher / SystemUI (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Go to the home screen and check the taskbar appears at the bottom."
+   ]
+  },
+  {
+   "id": "pixel-launcher-double-tap-sleep",
+   "name": "Pixel Launcher Double Tap to Sleep",
+   "shortName": "Pixel Launcher Double Tap to Sleep",
+   "category": "Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel Launcher-এ double tap করে screen বন্ধ করা",
+   "purpose_en": "Double tap to sleep on Pixel Launcher",
+   "desc_bn": "Pixel Launcher-এর home screen-এ double tap করলেই screen বন্ধ (sleep) হয়ে যায় — power button চাপতে হয় না। সব Pixel Launcher version-এ চলার কথা, developer পরীক্ষা করেছেন।",
+   "desc_en": "Double-tap on the Pixel Launcher home screen to turn the screen off (sleep), without pressing the power button. It is meant to work on every Pixel Launcher version and was tested by the developer.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.uragiristereo.pldt2s",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.uragiristereo.pldt2s/releases",
+   "downloadLabel": "Download Link",
+   "developer": "uragiristereo",
+   "requirements": "LSPosed / Vector, Pixel Launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.uragiristereo.pldt2s",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Launcher Double Tap to Sleep APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Pixel Launcher select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Home screen-এর খালি জায়গায় double tap করে screen বন্ধ হয় কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Launcher Double Tap to Sleep APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Pixel Launcher in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Double-tap an empty area of the home screen and check the screen turns off."
+   ]
+  },
+  {
+   "id": "pixel-launcher-folders",
+   "name": "Pixel Launcher Folders",
+   "shortName": "Pixel Launcher Folders",
+   "category": "Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel Launcher app drawer-এ folder তৈরি করা",
+   "purpose_en": "Create folders in the Pixel Launcher app drawer",
+   "desc_bn": "Pixel Launcher-এর app drawer-এ customizable folder যোগ করে: folder সাধারণ app-drawer cell-এর মতো সাজানো যায়, ভিতরের app ও চার-icon preview alphabet অনুযায়ী sort হয়, আর পছন্দের app বেছে folder-এ রাখা যায়।",
+   "desc_en": "Adds customisable folders to the Pixel Launcher app drawer: folders can be arranged like normal app-drawer cells, their contents and four-icon previews sort alphabetically, and you pick which apps go in each folder.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.lixingchi.pixellauncherfolder",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.lixingchi.pixellauncherfolder/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lixingchi",
+   "requirements": "LSPosed / Vector, Pixel Launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.lixingchi.pixellauncherfolder",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Launcher Folders APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Pixel Launcher select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "App drawer খুলে একটি folder বানিয়ে app যোগ করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Launcher Folders APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Pixel Launcher in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open the app drawer, create a folder, add apps and test it."
+   ]
+  },
+  {
+   "id": "recents-clear-all",
+   "name": "Recents Clear All",
+   "shortName": "Recents Clear All",
+   "category": "Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "Pixel Launcher Overview-তে সবসময় দেখা যায় এমন Clear all বাটন",
+   "purpose_en": "Always-visible Clear all button in Pixel Launcher Overview",
+   "desc_bn": "Pixel Launcher-এর Overview (recents) screen খুললেই Clear all বাটন সামনে থাকে — সব task পেরিয়ে শেষ page পর্যন্ত scroll করতে হয় না। ফোনে বাটনটি Screenshot/Select সারিতে, tablet/foldable-এ carousel-এর পাশে floating থাকে, আর stock বাটনের মতোই দেখতে হয়।",
+   "desc_en": "Puts an always-visible Clear all button in the Pixel Launcher Overview (recents) screen, so you no longer scroll past every task to reach it. On phones it sits in the Screenshot/Select row, on tablets and unfolded foldables it floats beside the carousel, copying the stock buttons' appearance.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/fyi.rtrdd.clearall",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/fyi.rtrdd.clearall/releases",
+   "downloadLabel": "Download Link",
+   "developer": "rtrdd",
+   "requirements": "LSPosed / Vector, Pixel Launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/fyi.rtrdd.clearall",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Recents Clear All APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Pixel Launcher select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Overview খুলে Clear all বাটন সঙ্গে সঙ্গে দেখা যাচ্ছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Recents Clear All APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Pixel Launcher in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open Overview and check the Clear all button is visible immediately."
    ]
   }
  ]
