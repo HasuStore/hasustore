@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797339104,
+  "updatedAt": 1797339594,
   "modules": [
     {
       "id": "kernelsu",
@@ -44961,6 +44961,80 @@
         "github": "https://github.com/BlizzardAn225/HyperOS3ScrollSetter",
         "telegram": "",
         "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "re-televip",
+      "name": "Re: TeleVIP",
+      "shortName": "TeleVIP",
+      "category": "Telegram",
+      "type": "LSPosed",
+      "purpose_bn": "Telegram-এ প্রাইভেসি, বিজ্ঞাপন বন্ধ ও বাড়তি সুবিধা যোগ করা",
+      "purpose_en": "Add privacy, ad blocking and quality-of-life features to Telegram",
+      "desc_bn": "Re: TeleVIP একটি Vector/Xposed মডিউল যা Telegram ও তার fork অ্যাপগুলোর ভিতরে কাজ করে। Ghost Mode, story view লুকানো, ফোন নম্বর সুরক্ষা, বিজ্ঞাপন ব্লক, মুছে ফেলা মেসেজ ও edit history দেখা, restricted চ্যাটে সেভ আনলক, protected story ও voice message সেভ, user/message ID ও read time দেখানো, liquid glass লুকসহ অনেক অপশন Telegram-এর নিজের Settings-এর উপরে ‘Re: TeleVIP Settings’ হিসেবে বসে যায় — 22টি ভাষায়। বেশিরভাগ ফিচার ফ্রি; self-destructing media সেভ, auto-translate, chat export-এর মতো কিছু ফিচার Premium (পেইড)। নতুন Xposed API 102 ব্যবহার করে, তাই Vector 2.2+ লাগবে — পুরনো LSPosed 1.9.x-এ চলবে না।",
+      "desc_en": "Re: TeleVIP is a Vector/Xposed module that works inside Telegram and its forks. Ghost Mode, hiding story views, phone-number protection, ad blocking, showing deleted messages and edit history, unlocking saving in restricted chats, saving protected stories and voice messages, showing user/message IDs and read times, and a liquid-glass look all sit at the top of Telegram's own Settings as ‘Re: TeleVIP Settings’, in 22 languages. Most features are free; a few such as saving self-destructing media, auto-translate and chat export are Premium (paid). It uses the new Xposed API 102, so Vector 2.2+ is required — old LSPosed 1.9.x cannot run it.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর TeleVip APK download করে install করো।",
+        "Vector/LSPosed Manager-এ Re: TeleVIP মডিউল enable করে scope-এ Telegram (বা তোমার fork অ্যাপ) বেছে নাও।",
+        "Telegram force-stop করে আবার খোলো; Settings-এর একদম উপরে ‘Re: TeleVIP Settings’ দেখা যাবে।",
+        "সেখানে পছন্দের অপশনগুলো (Ghost Mode, ad block, deleted messages ইত্যাদি) একে একে চালু করো।",
+        "কোনো সমস্যা হলে মডিউল disable করে Telegram force-stop করলেই আগের অবস্থা ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the TeleVip APK from the latest release at the Download Link.",
+        "Enable the Re: TeleVIP module in Vector/LSPosed Manager and select Telegram (or your fork) in its scope.",
+        "Force-stop and reopen Telegram; ‘Re: TeleVIP Settings’ appears at the top of Settings.",
+        "Turn on the options you want (Ghost Mode, ad block, deleted messages and so on) one by one.",
+        "If anything goes wrong, disable the module and force-stop Telegram to return to normal."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Dream1Works/Re-TeleVIP",
+      "downloadUrl": "https://github.com/Dream1Works/Re-TeleVIP/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Dream1Works",
+      "requirements": "Android 8.1+, Vector 2.2+ (Xposed API 102) with root (Magisk/KernelSU/APatch); Telegram or a supported fork",
+      "social": {
+        "github": "https://github.com/Dream1Works/Re-TeleVIP",
+        "telegram": "https://t.me/Revived_TeleVIP",
+        "website": "https://re-televip.cc",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "faa-python",
+      "name": "Faa Python3",
+      "shortName": "FaaPython",
+      "category": "Developer",
+      "type": "Magisk",
+      "purpose_bn": "Termux ছাড়াই ফোনে সরাসরি Python ও pip চালানো",
+      "purpose_en": "Run Python and pip directly on the phone without Termux",
+      "desc_bn": "Faa Python3 একটি Magisk/KernelSU/APatch মডিউল যা CPython 3.15.3 ও pip সিস্টেমে বসিয়ে দেয় — Termux লাগে না, Python চালাতে su-ও লাগে না। মডিউলটি /system/bin-এ python, py, python3 ও pip কমান্ড যোগ করে, তাই যেকোনো terminal অ্যাপ থেকে সরাসরি স্ক্রিপ্ট চালানো ও প্যাকেজ install করা যায়। শুধু arm64-v8a ডিভাইসের জন্য। সতর্কতা: একই ডেভেলপারের পুরনো Magisk-Python (Python 3.14.7) মডিউলের সঙ্গে একসাথে বসানো যাবে না — দুটোই একই কমান্ড দেয়, তাই পুরনোটা আগে uninstall করে reboot দিয়ে তারপর এটা বসাতে হবে।",
+      "desc_en": "Faa Python3 is a Magisk/KernelSU/APatch module that installs CPython 3.15.3 and pip system-wide — no Termux needed, and no su needed to run Python. It adds the python, py, python3 and pip commands to /system/bin, so scripts and package installs work directly from any terminal app. For arm64-v8a devices only. Warning: do not install it together with the same developer's older Magisk-Python (Python 3.14.7) module — both provide the same commands, so uninstall the old one and reboot before installing this.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর faapython Magisk zip download করো (arm64)।",
+        "আগে Magisk-Python মডিউল থাকলে সেটা uninstall করে ফোন reboot দাও।",
+        "Root manager (Magisk/KernelSU/APatch)-এর Modules ট্যাব থেকে zip-টি install করো।",
+        "Install শেষ হলে ফোন reboot দাও।",
+        "যেকোনো terminal অ্যাপে ‘python3 --version’ ও ‘pip --version’ চালিয়ে যাচাই করো; এখন সরাসরি স্ক্রিপ্ট চালাতে পারবে।"
+      ],
+      "tutorial_en": [
+        "Download the faapython Magisk zip (arm64) from the latest release at the Download Link.",
+        "If the older Magisk-Python module is installed, uninstall it first and reboot.",
+        "Install the zip from the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+        "Reboot the phone when installation finishes.",
+        "Verify in any terminal app with ‘python3 --version’ and ‘pip --version’; you can now run scripts directly."
+      ],
+      "image": "https://opengraph.githubassets.com/1/FaaRamadhann/Faa-Python",
+      "downloadUrl": "https://github.com/FaaRamadhann/Faa-Python/releases",
+      "downloadLabel": "Download Link",
+      "developer": "FaaRamadhann",
+      "requirements": "arm64-v8a device, Magisk/KernelSU/APatch; do not combine with Magisk-Python module",
+      "social": {
+        "github": "https://github.com/FaaRamadhann/Faa-Python",
+        "telegram": "",
+        "website": "https://faapython.vercel.app",
         "x": "",
         "youtube": ""
       }
