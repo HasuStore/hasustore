@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797350153,
+  "updatedAt": 1797350535,
   "modules": [
     {
       "id": "kernelsu",
@@ -48707,6 +48707,117 @@
       "requirements": "Root, LSPosed, Hide My AppList module already working",
       "social": {
         "github": "https://github.com/Xposed-Modules-Repo/cc.meteormc.hmapro",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "sammihealthsync",
+      "name": "SamMiHealthSync",
+      "shortName": "SamMiHealthSync",
+      "category": "Health / Sync",
+      "type": "LSPosed",
+      "purpose_bn": "Samsung Health আর Mi Health-এর মধ্যে health data দুই দিকেই sync করা",
+      "purpose_en": "Sync health data both ways between Samsung Health and Mi Health",
+      "desc_bn": "SamMiHealthSync হলো LSPosed module, যা Samsung Health ও Mi Health (Xiaomi)-এর মধ্যে data type অনুযায়ী দুই দিকেই sync করে — কোনো network permission নেই, পুরোপুরি local ও offline। প্রতিটি data type-এর জন্য আলাদা direction বেছে নেওয়া যায় (বন্ধ / Samsung থেকে Mi / Mi থেকে Samsung / দুই দিকেই; default সব বন্ধ): step ও calorie, heart rate, blood oxygen, stress, sleep ও তার stage, activity/standing/floor, ওজন ও body composition। Mi Health-এ virtual Galaxy Watch data source দেখানো যায় (নাম বদলানো যায়)। দুই দিকের loop আটকানো ও duplicate বাদ দেওয়া হয়, dark mode ও Monet dynamic colour আছে, চাইলে নির্দিষ্ট সময় পরপর auto sync-ও চালু করা যায়।",
+      "desc_en": "SamMiHealthSync is an LSPosed module that syncs data between Samsung Health and Mi Health (Xiaomi) in both directions, per data type — with no network permission, fully local and offline. Each data type gets its own direction (off, Samsung to Mi, Mi to Samsung, or both; everything is off by default): steps and calories, heart rate, blood oxygen, stress, sleep and its stages, activity/standing/floors, and weight and body composition. Mi Health can show a virtual Galaxy Watch data source with a custom name. Loop prevention and de-duplication stop repeat syncs from creating duplicates, and there is dark mode with Monet dynamic colour plus optional scheduled auto-sync.",
+      "tutorial_bn": [
+        "Root পরিবেশে LSPosed চালু রাখো এবং Samsung Health ও Mi Health দুটোই install থাকতে হবে।",
+        "Download Link থেকে সর্বশেষ SamMiHealthSync APK download করে install করো।",
+        "LSPosed-এ module enable করো (scope: Samsung Health, Mi Health ও module নিজে), তারপর দুটি health app restart করো।",
+        "KernelSU/Magisk-এ SamMiHealthSync app-কে root permission দাও।",
+        "App খুলে প্রতিটি data type-এর sync direction বেছে নাও, তারপর channel check করে sync চালাও।"
+      ],
+      "tutorial_en": [
+        "Have LSPosed working in your root setup, with both Samsung Health and Mi Health installed.",
+        "Download and install the latest SamMiHealthSync APK from the Download Link.",
+        "Enable the module in LSPosed (scope: Samsung Health, Mi Health and the module itself), then restart both health apps.",
+        "Grant the SamMiHealthSync app root permission in KernelSU/Magisk.",
+        "Open the app, choose a sync direction for each data type, then check the channels and run the sync."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.aragamiz.sammihealthsync",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.aragamiz.sammihealthsync/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Aragamiz",
+      "requirements": "Root, LSPosed, Samsung Health and Mi Health",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.aragamiz.sammihealthsync",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "newpipe-landscape",
+      "name": "NewPipe Landscape",
+      "shortName": "NewPipe Landscape",
+      "category": "Media / Video",
+      "type": "LSPosed",
+      "purpose_bn": "NewPipe-এ video চলার সময় ফোন কাত করলেই auto fullscreen",
+      "purpose_en": "Turn the phone sideways during a NewPipe video and it goes fullscreen automatically",
+      "desc_bn": "NewPipe Landscape হলো ছোট্ট LSPosed/Vector module: NewPipe-এ video দেখার সময় ফোন landscape করলেই নিজে থেকে fullscreen হয়ে যায় — system-এর auto-rotate বন্ধ থাকলেও কাজ করে, system setting বদলাতে হয় না। কোনো আলাদা desktop entry নেই, network permission চায় না, system auto-rotate switch-ও বদলায় না। NewPipe 0.29.3-এ পরীক্ষিত (Pixel 5, Android 13, Vector 2.2); সর্বনিম্ন Android 9, Xposed API 82।",
+      "desc_en": "NewPipe Landscape is a small LSPosed/Vector module: while watching a video in NewPipe, turning the phone to landscape enters fullscreen automatically — it works even when system auto-rotate is off, with no system setting to change. It has no desktop entry, asks for no network permission and does not touch the system auto-rotate switch. Tested on NewPipe 0.29.3 (Pixel 5, Android 13, Vector 2.2); minimum Android 9, Xposed API 82.",
+      "tutorial_bn": [
+        "Root পরিবেশে LSPosed/Vector চালু রাখো এবং NewPipe install থাকতে হবে; পুরনো local version থাকলে আগে বন্ধ করো।",
+        "Download Link থেকে সর্বশেষ NewPipeLandscape APK download করে install করো।",
+        "LSPosed/Vector-এ module enable করে scope-এ শুধু NewPipe (org.schabi.newpipe) tick করো।",
+        "System app info থেকে NewPipe force-stop করে আবার খোলো।",
+        "Video চালিয়ে ফোন landscape করলেই fullscreen হয়ে যাবে — আলাদা কোনো setting নেই।"
+      ],
+      "tutorial_en": [
+        "Have LSPosed/Vector working in your root setup with NewPipe installed; disable any old local version first.",
+        "Download and install the latest NewPipeLandscape APK from the Download Link.",
+        "Enable the module in LSPosed/Vector and tick only NewPipe (org.schabi.newpipe) in the scope.",
+        "Force-stop NewPipe from system app info, then reopen it.",
+        "Play a video and turn the phone to landscape for fullscreen — there is no separate setting."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.wuhua0871.newpipelandscape",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.wuhua0871.newpipelandscape/releases",
+      "downloadLabel": "Download Link",
+      "developer": "wuhua0871",
+      "requirements": "Root, LSPosed/Vector (Xposed API 82), NewPipe, Android 9+",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.wuhua0871.newpipelandscape",
+        "telegram": "",
+        "website": "https://wuhua0871.com",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "vtmusic",
+      "name": "VTMUSIC",
+      "shortName": "VTMUSIC",
+      "category": "Customization / OriginOS",
+      "type": "LSPosed",
+      "purpose_bn": "OriginOS-এর Atomic Island ও music widget-এ QQ Music-এর গান, cover আর lyrics",
+      "purpose_en": "Show QQ Music songs, cover art and lyrics in OriginOS Atomic Island and the music widget",
+      "desc_bn": "VTMUSIC vivo-র OriginOS-এ QQ Music Lite-এর গান Atomic music widget ও Atomic Island-এ দেখায় — গানের নাম, cover, playback progress, scrolling lyrics, আর favourite অবস্থাও sync হয়। দুটি island একসাথে থাকলে পাশের গোল album cover চাপলেই music card বড় হয়। Android 17 পরিবেশে যাচাই করা; system বা player update হলে ভেতরের interface বদলে কাজ নাও করতে পারে। পুরনো OriginFreeMusic module থাকলে আগে বন্ধ করতে হবে, নাহলে দুই hook একসাথে চলবে।",
+      "desc_en": "VTMUSIC shows QQ Music Lite playback in vivo OriginOS's Atomic music widget and Atomic Island — song title, cover art, playback progress and scrolling lyrics, with favourite state kept in sync. When two island tasks share the screen, tapping the round album cover beside the main island expands the music card. Verified on an Android 17 setup; system or player updates may change the internal interfaces and break it. Disable the old OriginFreeMusic module first if you use it, so two hooks do not run together.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোনে vivo OriginOS, rootসহ Vector/LSPosed আর QQ Music Lite আছে; পুরনো OriginFreeMusic থাকলে বন্ধ করো।",
+        "Download Link থেকে সর্বশেষ VTMUSIC APK download করে install করো।",
+        "Vector/LSPosed-এ module enable করে scope-এ QQ Music Lite, Atomic music widget ও vivo SystemUI plugin tick করো।",
+        "Atomic music widget-এর source management-এ QQ Music Lite দেখানোর অনুমতি দাও এবং Atomic Island music switch চালু করো; সংশ্লিষ্ট process reload হতে দাও।",
+        "একটি গান চালিয়ে home-এ ফিরে music cover চেপে নাম ও progress মিলছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone runs vivo OriginOS with root, Vector/LSPosed and QQ Music Lite; disable the old OriginFreeMusic module if present.",
+        "Download and install the latest VTMUSIC APK from the Download Link.",
+        "Enable the module in Vector/LSPosed and tick QQ Music Lite, the Atomic music widget and the vivo SystemUI plugin in the scope.",
+        "Allow QQ Music Lite in the Atomic music widget's source management and turn on the Atomic Island music switch; let the affected processes reload.",
+        "Play a song, go back home and tap the music cover to check the title and progress update with playback."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.xkkabishou.vtmusic",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.xkkabishou.vtmusic/releases",
+      "downloadLabel": "Download Link",
+      "developer": "xkkabishou",
+      "requirements": "Root, vivo OriginOS, Vector/LSPosed, QQ Music Lite",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.xkkabishou.vtmusic",
         "telegram": "",
         "website": "",
         "x": "",
