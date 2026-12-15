@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797348329,
+  "updatedAt": 1797348563,
   "modules": [
     {
       "id": "kernelsu",
@@ -48268,6 +48268,117 @@
         "Select any app from the list to see which LSPosed modules target it.",
         "Check module updates in the update section and update individually or in a batch as needed."
       ]
+    },
+    {
+      "id": "encore",
+      "name": "Encore",
+      "shortName": "Encore",
+      "category": "Performance",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Gaming ও heavy কাজের জন্য phone-এর performance profile tune করে",
+      "purpose_en": "Tunes performance profiles for gaming and heavy workloads",
+      "desc_bn": "Encore একটি performance module: game বা heavy app চলার সময় CPU/GPU scheduling ও performance profile এমনভাবে tune করে যাতে frame rate স্থির থাকে এবং lag কমে, আবার সাধারণ ব্যবহারে battery-র উপর চাপ কম রাখে। Developer-এর নিজের website-এ বিস্তারিত তথ্য আছে।",
+      "desc_en": "Encore is a performance module that tunes CPU/GPU scheduling and performance profiles while games or heavy apps run, keeping frame rates steadier with less lag, while staying gentler on battery during normal use. Details are on the developer's own website.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Encore module zip download করো।",
+        "Magisk / KernelSU / APatch app খুলে Modules tab-এ যাও।",
+        "Install from storage থেকে download করা zip select করে flash করো।",
+        "Flash শেষ হলে phone reboot করো।",
+        "Reboot-এর পর module list-এ enabled আছে কিনা দেখে নাও, তারপর দরকার হলে module-এর WebUI/settings থেকে configure করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Encore module zip from the Download Link.",
+        "Open the Magisk / KernelSU / APatch app and go to the Modules tab.",
+        "Choose Install from storage and select the downloaded zip to flash it.",
+        "Reboot the phone after flashing finishes.",
+        "After reboot, confirm the module shows as enabled, then configure it from its WebUI/settings if needed."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Rem01Gaming/encore",
+      "downloadUrl": "https://github.com/Rem01Gaming/encore/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Rem01Gaming",
+      "requirements": "Magisk / KernelSU / APatch (root)",
+      "social": {
+        "github": "https://github.com/Rem01Gaming/encore",
+        "telegram": "",
+        "website": "https://encore.rem01gaming.dev/",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "playcurlnext",
+      "name": "PlayCurlNEXT",
+      "shortName": "PlayCurlNEXT",
+      "category": "Play Integrity",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "প্রতি boot-এ working Play Integrity fingerprint auto-download করে",
+      "purpose_en": "Auto-downloads a working Play Integrity fingerprint at every boot",
+      "desc_bn": "PlayCurlNEXT একটি Magisk module যা প্রতি boot-এ একটি working Play Integrity fingerprint download করে apply করে, ফলে root করা phone-এ Play Integrity check pass করার সুযোগ বাড়ে। Fingerprint নষ্ট হয়ে গেলে পরের boot-এ নিজে থেকেই নতুনটা নিয়ে নেয়।",
+      "desc_en": "PlayCurlNEXT is a Magisk module that downloads and applies a working Play Integrity fingerprint at every boot, improving the chance of passing Play Integrity checks on a rooted phone. If a fingerprint stops working, it fetches a fresh one on the next boot.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ PlayCurlNEXT module zip download করো।",
+        "Magisk / KernelSU / APatch app খুলে Modules tab-এ যাও।",
+        "Install from storage থেকে download করা zip select করে flash করো।",
+        "Flash শেষ হলে phone reboot করো।",
+        "Reboot-এর পর module list-এ enabled আছে কিনা দেখে নাও, তারপর দরকার হলে module-এর WebUI/settings থেকে configure করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest PlayCurlNEXT module zip from the Download Link.",
+        "Open the Magisk / KernelSU / APatch app and go to the Modules tab.",
+        "Choose Install from storage and select the downloaded zip to flash it.",
+        "Reboot the phone after flashing finishes.",
+        "After reboot, confirm the module shows as enabled, then configure it from its WebUI/settings if needed."
+      ],
+      "image": "https://opengraph.githubassets.com/1/daboynb/playcurlNEXT",
+      "downloadUrl": "https://github.com/daboynb/playcurlNEXT/releases",
+      "downloadLabel": "Download Link",
+      "developer": "daboynb",
+      "requirements": "Magisk / KernelSU / APatch (root); Play Integrity setup (e.g. PIF) as per developer instructions",
+      "social": {
+        "github": "https://github.com/daboynb/playcurlNEXT",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "crdroid-colorful-volume-bar",
+      "name": "crDroid Colorful Volume Bar",
+      "shortName": "Colorful Volume Bar",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "crDroid-এ volume bar-এর gradient colour নিজের মতো বদলানো যায়",
+      "purpose_en": "Lets you set custom gradient colours for the volume bar on crDroid",
+      "desc_bn": "এই Xposed/LSPosed module SystemUI-তে volume bar-এর gradient যেখানে draw হয় সেখানে hook করে, ফলে crDroid ROM-এ volume bar-এর রঙ নিজের পছন্দমতো আরও বেশি colour দিয়ে সাজানো যায়। মূলত crDroid ব্যবহারকারীদের জন্য।",
+      "desc_en": "This Xposed/LSPosed module hooks where SystemUI draws the volume bar gradient, unlocking more colours you can set for the volume bar on crDroid ROMs. Mainly for crDroid users.",
+      "tutorial_bn": [
+        "Download Link থেকে module APK download করে install করো।",
+        "LSPosed app খুলে Modules list-এ এই module enable করো।",
+        "Scope-এ SystemUI select করো।",
+        "Phone reboot করো, অথবা SystemUI force-stop করে আবার চালু হতে দাও।",
+        "Module app খুলে volume bar-এর পছন্দের gradient colour set করো, তারপর volume button চেপে preview দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the module APK from the Download Link.",
+        "Open the LSPosed app and enable this module in the Modules list.",
+        "Select SystemUI in its scope.",
+        "Reboot the phone, or force-stop SystemUI and let it restart.",
+        "Open the module app, set your preferred volume bar gradient colours, then press a volume button to preview."
+      ],
+      "image": "https://opengraph.githubassets.com/1/tamsamas/crDroid-colorful-volume-bar",
+      "downloadUrl": "https://github.com/tamsamas/crDroid-colorful-volume-bar/releases",
+      "downloadLabel": "Download Link",
+      "developer": "tamsamas",
+      "requirements": "LSPosed / Vector; crDroid ROM (SystemUI scope)",
+      "social": {
+        "github": "https://github.com/tamsamas/crDroid-colorful-volume-bar",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
