@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797321303,
+ "updatedAt": 1797321592,
  "modules": [
   {
    "id": "kernelsu",
@@ -41582,6 +41582,228 @@
    "requirements": "Android 9+, LSPosed API 102, Douyin 40.6–41.3",
    "social": {
     "github": "https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "glassmic",
+   "name": "GlassMic",
+   "shortName": "GlassMic",
+   "category": "Audio / Virtual Mic",
+   "type": "KernelSU / Zygisk",
+   "purpose_bn": "KernelSU module-এর ভেতর virtual microphone — file-এর শব্দ mic হিসেবে বাজানো",
+   "purpose_en": "A virtual microphone inside a KernelSU module — play a file as mic input",
+   "desc_bn": "KernelSU module (arm64, Android 10+, আলাদা Zygisk implementation লাগবে, module-এ Zygisk runtime নেই): WebUI থেকে WAV/MP3/FLAC import করে বাছাই করা app-এর recording-এ সেই শব্দই mic input হিসেবে যায়, speaker-এ বাজে না। Play/pause/seek/loop, real mic ও mute toggle, -24 থেকে +12 dB gain, soft limiter, 0.5–2x speed, system TTS দিয়ে WAV বানানো, control-centre card আর per-app whitelist আছে। Reboot-এর পর real mic-এ ফিরে যায়, আবার play চাপতে হয়।",
+   "desc_en": "A KernelSU module (arm64, Android 10+, needs a separate Zygisk implementation — none is bundled): import WAV/MP3/FLAC in its WebUI and chosen apps receive that audio as microphone input while recording, without it playing through the speaker. Play/pause/seek/loop, real-mic and mute toggles, -24 to +12 dB gain, a soft limiter, 0.5–2x speed, system-TTS-to-WAV, a control-centre card and a per-app whitelist are included. After a reboot it returns to the real mic until you press play again.",
+   "tutorial_bn": [
+    "arm64 phone, Android 10+, KernelSU আর আলাদা Zygisk (যেমন Zygisk Next) লাগবে।",
+    "Download Link থেকে module ZIP download করে KernelSU-এর Modules tab থেকে install করো, তারপর reboot করো।",
+    "Module list থেকে GlassMic-এর WebUI খোলো; পুরোনো LSPosed GlassMic থাকলে target app থেকে সেটা uncheck করো।",
+    "Settings → Effective apps-এ target app বেছে save করো, তারপর Import audio দিয়ে WAV/MP3/FLAC যোগ করো।",
+    "Audio বেছে play চাপো; target app recording শুরু করলে সেই শব্দই পাবে, Mic button-এ real mic-এ ফেরা যায়।"
+   ],
+   "tutorial_en": [
+    "You need an arm64 phone, Android 10+, KernelSU and a separate Zygisk implementation such as Zygisk Next.",
+    "Download the module ZIP from the Download Link, install it from KernelSU's Modules tab, then reboot.",
+    "Open GlassMic's WebUI from the module list; if the old LSPosed GlassMic is installed, uncheck it for the target app.",
+    "Pick target apps under Settings → Effective apps and save, then use Import audio to add WAV/MP3/FLAC files.",
+    "Select an audio file and press play; the target app receives it when recording, and the Mic button returns to the real microphone."
+   ],
+   "image": "https://opengraph.githubassets.com/1/lm060719/glassmic-module",
+   "downloadUrl": "https://github.com/lm060719/glassmic-module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lm060719",
+   "requirements": "KernelSU, Zygisk, arm64, Android 10+",
+   "social": {
+    "github": "https://github.com/lm060719/glassmic-module",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "hide-app-content",
+   "name": "Hide App Content",
+   "shortName": "HideContent",
+   "category": "Recents / Privacy",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Motorola recents-এ app-এর content লুকিয়ে রাখা, OnePlus-এর মতো",
+   "purpose_en": "Hide an app's content in Motorola recents, like on OnePlus",
+   "desc_bn": "Motorola launcher-এর Overview (recent apps)-এ প্রতিটি app menu-তে Hide content option যোগ করে: card-এ screen-এর বদলে eye-off icon আর 'App content hidden' দেখায়, live tile-ও লুকানো থাকে, screenshot-এ secure app-এর মতো 'not allowed' আসে আর split screen-এ শুধু icon animate হয়। Per app ও per user save থাকে, reboot-এর পরও থাকে, placeholder system light/dark theme মানে। Moto Launcher3 QuickStep hook করে; Razr Fold 2026 (Android 16)-এ tested, অন্য launcher চলবে না।",
+   "desc_en": "Adds a Hide content option to each app's menu in the Motorola launcher's Overview (recent apps): the card shows an eye-off icon and 'App content hidden' instead of the screen, the live tile is hidden too, screenshots get the same 'not allowed' message as secure apps, and split screen animates only the icon. The choice is saved per app and per user across reboots, and the placeholder follows the system light/dark theme. It hooks Moto's Launcher3 QuickStep, tested on a Razr Fold 2026 (Android 16); other launchers are not supported.",
+   "tutorial_bn": [
+    "LSPosed বা Vector (libxposed API 102+) লাগবে, সাথে Motorola launcher (com.motorola.launcher3)।",
+    "Download Link থেকে সর্বশেষ Hide App Content APK download করে install করো।",
+    "LSPosed/Vector-এ Hide App Content enable করে scope-এ Motorola launcher (com.motorola.launcher3) tick করো।",
+    "Launcher force-stop করে আবার খোলো, অথবা phone reboot করো।",
+    "Overview-এ app menu (icon-এর পাশের arrow) খুলে Hide content চাপো; Show content দিয়ে ফেরানো যায়।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed or Vector (libxposed API 102+) and the Motorola launcher (com.motorola.launcher3).",
+    "Download and install the latest Hide App Content APK from the Download Link.",
+    "Enable Hide App Content in LSPosed/Vector and tick the Motorola launcher (com.motorola.launcher3) in its scope.",
+    "Force-stop and reopen the launcher, or reboot the phone.",
+    "In Overview, open an app's menu (the arrow next to its icon) and tap Hide content; Show content undoes it."
+   ],
+   "image": "https://opengraph.githubassets.com/1/htryban/hide-app-content",
+   "downloadUrl": "https://github.com/htryban/hide-app-content/releases",
+   "downloadLabel": "Download Link",
+   "developer": "htryban",
+   "requirements": "LSPosed/Vector API 102+, Motorola launcher",
+   "social": {
+    "github": "https://github.com/htryban/hide-app-content",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "stacked-recents-moto",
+   "name": "Stacked Recents (Motorola)",
+   "shortName": "StackedRecents",
+   "category": "Recents / Customization",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Motorola recents-কে OnePlus-এর মতো stacked card করা",
+   "purpose_en": "OnePlus-style stacked cards for Motorola recents",
+   "desc_bn": "Motorola launcher-এর Overview-কে stacked card করে: সামনের card মাঝখানে, পুরোনোগুলো বাঁয়ে ছোট হয়ে পেছনে, নতুনটা ডানে ওপরে overlap করে — একসাথে প্রায় তিনটি দেখা যায়। App থেকে Overview খুললে আগের app সামনে আসে যাতে এক tap-এ ফেরা যায়, OnePlus-style card header (icon + নাম, menu arrow ছাড়া), app pair-এর দুই icon, Clear all-এর ওপরে RAM readout, আর smooth swipe-to-dismiss ও quick-switch আছে। শুধু phone layout বদলায়, tablet grid stock থাকে।",
+   "desc_en": "Turns the Motorola launcher's Overview into stacked cards: the front card is centred, older apps tuck in smaller behind it on the left (about three visible at once), and the newer app overlaps on top to the right. Opening Overview from an app puts the previous app in front for one-tap switching, with a OnePlus-style card header (icon plus name, no menu arrow), both icons for app pairs, a RAM readout above Clear all, and smooth swipe-to-dismiss and quick switch. Only the phone layout changes; the tablet grid stays stock.",
+   "tutorial_bn": [
+    "LSPosed বা Vector (libxposed API 102+) লাগবে, সাথে Motorola launcher (com.motorola.launcher3)।",
+    "Download Link থেকে সর্বশেষ Stacked Recents APK download করে install করো।",
+    "LSPosed/Vector-এ Stacked Recents enable করে scope-এ Motorola launcher (com.motorola.launcher3) tick করো।",
+    "Launcher force-stop করে আবার খোলো, অথবা phone reboot করো।",
+    "Overview খুললেই stacked card দেখা যাবে; card-এর icon চাপলে app menu খুলবে।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed or Vector (libxposed API 102+) and the Motorola launcher (com.motorola.launcher3).",
+    "Download and install the latest Stacked Recents APK from the Download Link.",
+    "Enable Stacked Recents in LSPosed/Vector and tick the Motorola launcher (com.motorola.launcher3) in its scope.",
+    "Force-stop and reopen the launcher, or reboot the phone.",
+    "Open Overview to see the stacked cards; tap a card's icon to open that app's menu."
+   ],
+   "image": "https://opengraph.githubassets.com/1/htryban/stacked-recents",
+   "downloadUrl": "https://github.com/htryban/stacked-recents/releases",
+   "downloadLabel": "Download Link",
+   "developer": "htryban",
+   "requirements": "LSPosed/Vector API 102+, Motorola launcher",
+   "social": {
+    "github": "https://github.com/htryban/stacked-recents",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "recents-grabber",
+   "name": "Recents Grabber",
+   "shortName": "RecentsGrabber",
+   "category": "Recents / Pixel Features",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "LineageOS recents-এ Pixel-এর Select — text, image, QR ধরা",
+   "purpose_en": "Pixel-style recents Select for LineageOS — grab text, images and QR codes",
+   "desc_bn": "Pixel Launcher-এর recents Select LineageOS (Launcher3/Trebuchet)-এ আনে, Android System Intelligence দিয়ে card পড়ে: long-press-এ জায়গাতেই word/image/QR select, drag করে বাড়ানো, address/phone-এর smart selection, Select button-এ সব highlight, text-এর copy/share/search/translate আর image-এর copy/share/save/Lens, QR-এর copy/share/open। সাথে customizable bottom bar — Screenshot, Select, Pin, Clear all যেকোনো order-এ; Pin করা app Clear all-এ থাকে। Material 3 settings, change সাথে সাথে apply হয়।",
+   "desc_en": "Brings Pixel Launcher's recents Select to LineageOS (Launcher3/Trebuchet), reading cards through Android System Intelligence: long-press selects a word, image or QR code in place and dragging extends it, with smart selection for addresses and phone numbers, a Select button that highlights everything, copy/share/search/translate for text, copy/share/save/Lens for images, and copy/share/open for QR codes. A customisable bottom bar offers Screenshot, Select, Pin and Clear all in any order, and pinned apps survive Clear all. Material 3 settings apply instantly.",
+   "tutorial_bn": [
+    "LSPosed/Vector, LineageOS Launcher3/Trebuchet আর Android System Intelligence লাগবে।",
+    "Download Link থেকে সর্বশেষ RecentsGrabber APK download করে install করো।",
+    "LSPosed/Vector-এ Recents Grabber enable করে scope-এ launcher tick করো।",
+    "Launcher force-stop করে খোলো, module app-এ status check-এ সব ready কিনা দেখো।",
+    "Recents-এ card long-press করে text/image/QR ধরো, settings থেকে bottom bar সাজাও।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed/Vector, LineageOS Launcher3/Trebuchet and Android System Intelligence.",
+    "Download and install the latest RecentsGrabber APK from the Download Link.",
+    "Enable Recents Grabber in LSPosed/Vector and tick the launcher in its scope.",
+    "Force-stop and reopen the launcher, then check the module app's status screen shows everything ready.",
+    "Long-press a recents card to grab text, images or QR codes, and arrange the bottom bar in settings."
+   ],
+   "image": "https://opengraph.githubassets.com/1/znbaboy/RecentsGrabber",
+   "downloadUrl": "https://github.com/znbaboy/RecentsGrabber/releases",
+   "downloadLabel": "Download Link",
+   "developer": "znbaboy",
+   "requirements": "LSPosed/Vector, LineageOS Launcher3/Trebuchet, Android System Intelligence",
+   "social": {
+    "github": "https://github.com/znbaboy/RecentsGrabber",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "elking-stackrecents",
+   "name": "ElKing StackRecents",
+   "shortName": "ElKingRecents",
+   "category": "Recents / Customization",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Android 12–16-এ iOS-style stacked recent apps",
+   "purpose_en": "iOS-style stacked recent apps for Android 12–16",
+   "desc_bn": "LSPosed/Vector module (API 93+, Android 12–16) recent apps (multitasking) screen-কে iOS-style overlapping stacked card করে, smooth transition আর automatic launcher detection সহ। Public beta — বেশি launcher-এ compatibility যাচাই চলছে, সমস্যা হলে app থেকে bug report পাঠানো যায়। Developer ElKing Tech Solutions।",
+   "desc_en": "An LSPosed/Vector module (API 93+, Android 12–16) that turns the recent apps (multitasking) screen into iOS-style overlapping stacked cards, with smooth transitions and automatic launcher detection. It is a public beta while compatibility with more launchers is tested, and bugs can be reported from inside the app. By ElKing Tech Solutions.",
+   "tutorial_bn": [
+    "Android 12–16 আর LSPosed/Vector (API 93+) লাগবে।",
+    "Download Link থেকে সর্বশেষ ElKing StackRecents APK download করে install করো।",
+    "LSPosed/Vector-এ module enable করে scope-এ তোমার launcher tick করো।",
+    "Launcher force-stop করে খোলো অথবা reboot করো, তারপর recents খুলে stacked card দেখো।",
+    "Launcher-এ ঠিকমতো না চললে app-এর bug report button দিয়ে জানাও।"
+   ],
+   "tutorial_en": [
+    "You need Android 12–16 and LSPosed/Vector (API 93+).",
+    "Download and install the latest ElKing StackRecents APK from the Download Link.",
+    "Enable the module in LSPosed/Vector and tick your launcher in its scope.",
+    "Force-stop and reopen the launcher or reboot, then open recents to see the stacked cards.",
+    "If it does not behave on your launcher, report it with the in-app bug report button."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Elkin151123/ElKingTech-StackRecents-TempRoot",
+   "downloadUrl": "https://github.com/Elkin151123/ElKingTech-StackRecents-TempRoot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Elkin151123 (ElKing Tech Solutions)",
+   "requirements": "Android 12–16, LSPosed/Vector API 93+",
+   "social": {
+    "github": "https://github.com/Elkin151123/ElKingTech-StackRecents-TempRoot",
+    "telegram": "https://t.me/ElKingTechSolutions",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "cr-voice-match-fix",
+   "name": "CR Voice Match Fix",
+   "shortName": "CRVoiceFix",
+   "category": "Audio / Call Recording",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Call recording-এর সময় Hey Google বন্ধ রেখে silent recording ঠেকানো",
+   "purpose_en": "Pause Hey Google during calls so call recordings are not silent",
+   "desc_bn": "Magisk/APatch/KernelSU root module (Android 10–16, Zygisk বা LSPosed লাগে না): অনেক custom ROM-এ Google Voice Match mic ধরে রাখায় call recorder silent recording দেয়। Module event-driven daemon দিয়ে call screen এলে সাময়িকভাবে Google app-এর ASSISTANT role সরিয়ে mic ছেড়ে দেয়, call শেষ হলে নিজে থেকেই ফিরিয়ে দেয়। Cellular dialer আর VoIP app দুটোতেই কাজ করে, battery drain প্রায় নেই।",
+   "desc_en": "A Magisk/APatch/KernelSU root module (Android 10–16, no Zygisk or LSPosed needed): on many custom ROMs Google Voice Match holds the microphone, leaving call recorders with silent recordings. An event-driven daemon temporarily revokes the Google app's ASSISTANT role when a call screen appears, freeing the mic, and restores it automatically when the call ends. It works with cellular dialers and VoIP apps, with effectively no battery drain.",
+   "tutorial_bn": [
+    "Magisk 20.4+, APatch বা KernelSU root লাগবে, Android 10–16।",
+    "Download Link থেকে সর্বশেষ cr_gsa_fix ZIP download করো।",
+    "Root manager-এর Modules tab থেকে ZIP install করো।",
+    "Phone reboot করো।",
+    "Call করে recording পরীক্ষা করো; call শেষে Hey Google নিজে থেকেই ফিরে আসবে।"
+   ],
+   "tutorial_en": [
+    "You need Magisk 20.4+, APatch or KernelSU root on Android 10–16.",
+    "Download the latest cr_gsa_fix ZIP from the Download Link.",
+    "Install the ZIP from your root manager's Modules tab.",
+    "Reboot the phone.",
+    "Make a call and check the recording; Hey Google returns by itself after the call."
+   ],
+   "image": "https://opengraph.githubassets.com/1/shekanya23/CR-Voice-Match-Fix",
+   "downloadUrl": "https://github.com/shekanya23/CR-Voice-Match-Fix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "shekanya23",
+   "requirements": "Magisk 20.4+ / APatch / KernelSU, Android 10–16",
+   "social": {
+    "github": "https://github.com/shekanya23/CR-Voice-Match-Fix",
     "telegram": "",
     "website": "",
     "x": "",
