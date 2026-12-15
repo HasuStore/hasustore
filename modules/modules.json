@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797347381,
+  "updatedAt": 1797347934,
   "modules": [
     {
       "id": "kernelsu",
@@ -48086,6 +48086,117 @@
         "Select the TIM app in the scope.",
         "Reboot the phone (or force-stop the target app).",
         "Open TIM to see the new Material 3 / Miuix UI; switch styles from the module settings."
+      ]
+    },
+    {
+      "id": "colorduo",
+      "name": "ColorDuo",
+      "shortName": "ColorDuo",
+      "category": "Status Bar / ColorOS",
+      "type": "LSPosed",
+      "purpose_bn": "ColorOS-এ battery, Wi-Fi আর dual-SIM signal এক configurable Duo icon-এ সাজায়",
+      "purpose_en": "Combines battery, Wi-Fi and dual-SIM signal into one configurable Duo status-bar icon on ColorOS",
+      "desc_bn": "ColorDuo ColorOS 15–17-এর জন্য iPhone Duo-ধাঁচের status bar module: battery ring, Wi-Fi, dual-SIM signal আর network type-এর layout ও রঙ নিজের মতো সাজানো যায়, component-এর priority, ring-এর বাইরে signal, charging power আর battery temperature-ও দেখানো যায়। Setting সঙ্গে সঙ্গে কার্যকর হয়। libxposed API 102 framework-এর জন্য modern, পুরনো Xposed API-র জন্য legacy version — দুটোই একই package ও signature।",
+      "desc_en": "ColorDuo is an iPhone Duo-style status bar module for ColorOS 15-17: customise the layout and colours of the battery ring, Wi-Fi, dual-SIM signal and network type, with component priority, signal outside the ring, charging power and battery temperature. Settings apply live. Choose modern for libxposed API 102 frameworks or legacy for the traditional Xposed API; both share the same package and signature.",
+      "image": "https://opengraph.githubassets.com/1/chorusfruit-233/ColorDuo",
+      "downloadUrl": "https://github.com/chorusfruit-233/ColorDuo/releases",
+      "downloadLabel": "Download Link",
+      "developer": "chorusfruit-233",
+      "requirements": "Root, LSPosed (modern: libxposed API 102 / legacy: Xposed API 82+), ColorOS 15-17",
+      "social": {
+        "github": "https://github.com/chorusfruit-233/ColorDuo",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ ColorDuo APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System UI (com.android.systemui) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "SystemUI বা ফোন reboot করে module-এর drawing page থেকে দরকারি component যোগ করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest ColorDuo APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System UI (com.android.systemui) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Reboot SystemUI or the phone, then add the components you want from the module drawing page."
+      ]
+    },
+    {
+      "id": "splashscreen-advanced",
+      "name": "SplashScreenAdvanced",
+      "shortName": "SplashScreenAdvanced",
+      "category": "Splash Screen / Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Android-এর native splash screen-এর icon, background আর display নিজের মতো সাজায়",
+      "purpose_en": "Customises the Android native splash screen icon, background and display",
+      "desc_bn": "SplashScreenAdvanced Android-এর native Splash Screen customize করে: জোর করে native splash ব্যবহার, icon launcher/icon pack অনুসরণ, icon-এর shape, size, corner, blur background, background colour, per-app setting, display duration আর bottom branding — বেশিরভাগ setting hot-reload-এ সঙ্গে সঙ্গে কার্যকর হয়। Android 14+, libxposed API 101+ framework লাগবে (API 102-তে hot reload)।",
+      "desc_en": "SplashScreenAdvanced customises the Android native Splash Screen: force the native splash, follow launcher or icon-pack icons, set icon shape, size, corners and blurred backing, background colour, per-app settings, display duration and bottom branding, with most options hot-reloading instantly. Needs Android 14+ and a libxposed API 101+ framework (API 102 adds hot reload).",
+      "image": "https://opengraph.githubassets.com/1/jichuo1/SplashScreenAdvanced",
+      "downloadUrl": "https://github.com/jichuo1/SplashScreenAdvanced/releases",
+      "downloadLabel": "Download Link",
+      "developer": "jichuo1",
+      "requirements": "LSPosed / libxposed API 101+, Android 14+",
+      "social": {
+        "github": "https://github.com/jichuo1/SplashScreenAdvanced",
+        "telegram": "https://t.me/SplashScreenAdvanced",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ SplashScreenAdvanced APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework / System UI (module-এর home page-এ scope দেখানো থাকে) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module খুলে icon, background আর display page থেকে পছন্দমতো সাজাও; বেশিরভাগ change reboot ছাড়াই কার্যকর হয়।"
+      ],
+      "tutorial_en": [
+        "Download the latest SplashScreenAdvanced APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework / System UI (the module home page shows the scope) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module and set the icon, background and display pages; most changes apply without a reboot."
+      ]
+    },
+    {
+      "id": "lspdoze",
+      "name": "LSPDoze",
+      "shortName": "LSPDoze",
+      "category": "Battery / AOD",
+      "type": "LSPosed",
+      "purpose_bn": "Screen off হলে deep Doze-এ গিয়ে standby battery খরচ কমায়, OPPO/OnePlus-এ full-screen AOD-ও চালু করে",
+      "purpose_en": "Enters deep Doze after screen-off to cut standby drain, and enables full-screen AOD on OPPO/OnePlus",
+      "desc_bn": "LSPDoze screen off-এর পর ফোনকে deep Doze mode-এ নিয়ে standby battery খরচ কমায় (default delay 60 second, বদলানো যায়)। OPPO/OnePlus/Realme-তে DeepSleep mode আর Android 16+-এ জোর করে full-screen always-on AOD চালু করার option-ও আছে; call, navigation, hotspot-এর মতো scene-এ নিজে থেকে skip করে। Android 12+, libxposed API 102 framework লাগবে।",
+      "desc_en": "LSPDoze puts the phone into deep Doze after the screen turns off to reduce standby battery drain (60-second default delay, adjustable). OPPO, OnePlus and Realme devices also get a DeepSleep mode and, on Android 16+, a forced full-screen always-on AOD option; it automatically skips scenes such as calls, navigation and hotspot. Needs Android 12+ and a libxposed API 102 framework.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.op.lspdoze",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ItosEO",
+      "requirements": "LSPosed / libxposed API 102, Android 12+",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ LSPDoze APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework (DeepDoze); AOD-এর জন্য AOD + System UI select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module-এর UI থেকে delay আর feature গুলো configure করো, তারপর screen off করে standby পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest LSPDoze APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework (DeepDoze); AOD + System UI for the AOD feature in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Configure the delay and features in the module UI, then turn the screen off and check standby drain."
       ]
     }
   ]
