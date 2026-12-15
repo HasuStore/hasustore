@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797337321,
+  "updatedAt": 1797337683,
   "modules": [
     {
       "id": "kernelsu",
@@ -44661,6 +44661,43 @@
       "requirements": "Android 14–17; KernelSU/KernelSU Next (built-in WebUI) or Magisk with MMRL/WebUI X; built for OnePlus/OxygenOS 16, tested on OnePlus 12; internet for the Online tab and updates",
       "social": {
         "github": "https://github.com/tugaia56/Bootanimation-Manager",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "monopan",
+      "name": "MonoPan (AppVolume-Monopan)",
+      "shortName": "MonoPan",
+      "category": "Sound / Equalizer",
+      "type": "Magisk",
+      "purpose_bn": "Stereo sound-কে mono করে দুই কানেই একই শব্দ শোনা, বাম-ডান channel-এর gain আলাদা করে ঠিক করা",
+      "purpose_en": "Merge stereo audio into mono so both ears hear the same sound, with independent left/right channel gain",
+      "desc_bn": "MonoPan একটি Magisk module যা custom AudioEffect বসিয়ে যেকোনো app-এর stereo sound-কে mono করে দেয় — (L+R)/2 দুই channel-এই যায়, ফলে শুধু এক কানে আসা শব্দ (যেমন একদিকের dialogue বা এক কানের earbud) দুই কানেই শোনা যায়। বাম ও ডান channel-এর gain আলাদাভাবে 0.01 dB ধাপে ঠিক করা যায়, আর effect-টা শুধু বেছে দেওয়া app/session-এই লাগে, বাকি সব untouched থাকে। সঙ্গী AppVolume app দিয়ে কোন app-এ চালু হবে তা বেছে দেওয়া হয় (Shizuku লাগে)। সতর্কতা দুটো: (১) module-টি default-এ সিস্টেমের Dolby Atmos effect-এর registration সরিয়ে দেয় — speaker/earphone/Bluetooth-এ Dolby আর থাকবে না, module uninstall করলে ফিরে আসে; (২) developer শুধু একটি Lenovo tablet-এ (Android 13) পরীক্ষা করেছেন, অন্য ফোনে audio config মিল নাও হতে পারে।",
+      "desc_en": "MonoPan is a Magisk module that injects a custom AudioEffect to merge any app's stereo audio into mono — (L+R)/2 goes to both channels, so sound that only plays on one side (one-sided dialogue, or listening with a single earbud) reaches both ears. Left and right channel gain can be adjusted independently in 0.01 dB steps, and the effect attaches only to the audio sessions you pick, leaving everything else untouched. The companion AppVolume app chooses which apps it applies to (Shizuku required). Two warnings: (1) by default the module removes the system's Dolby Atmos effect registration — no Dolby on speaker, earphones or Bluetooth until you uninstall the module; (2) the developer verified it on one Lenovo tablet (Android 13), and other phones' audio configuration may not match.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর MonoPanEffect ZIP আর AppVolume APK — দুটোই download করো (দুটো একসঙ্গে লাগে)।",
+        "Magisk-এর Modules tab থেকে 'Install from storage' দিয়ে MonoPanEffect ZIP flash করে ফোন reboot করো।",
+        "Shizuku চালু করে AppVolume APK install করো এবং Shizuku permission দাও।",
+        "AppVolume-এ যে app-এর sound mono করতে চাও সেটা বেছে 'merge channels' চালু করো, দরকার হলে বাম-ডান gain ঠিক করো।",
+        "মনে রেখো এই module Dolby Atmos সরিয়ে দেয়; আগের অবস্থায় ফিরতে Magisk থেকে module disable/uninstall করে reboot করলেই হবে।"
+      ],
+      "tutorial_en": [
+        "From the Download Link, download both files from the latest release: the MonoPanEffect ZIP and the AppVolume APK — they work together.",
+        "Flash the MonoPanEffect ZIP from Magisk's Modules tab using 'Install from storage', then reboot.",
+        "Start Shizuku, install the AppVolume APK and grant it Shizuku permission.",
+        "In AppVolume, pick the app whose audio you want in mono, turn on channel merging and adjust the left/right gain if needed.",
+        "Remember this module removes Dolby Atmos; to go back, disable or uninstall the module in Magisk and reboot."
+      ],
+      "image": "https://opengraph.githubassets.com/1/EOOK-ZORE/AppVolume-Monopan",
+      "downloadUrl": "https://github.com/EOOK-ZORE/AppVolume-Monopan/releases",
+      "downloadLabel": "Download Link",
+      "developer": "EOOK-ZORE",
+      "requirements": "Android 10+; Magisk; Shizuku and the companion AppVolume app; verified only on a Lenovo TB-9707F tablet (Android 13) — other devices may need audio config adaptation; removes Dolby Atmos registration by default",
+      "social": {
+        "github": "https://github.com/EOOK-ZORE/AppVolume-Monopan",
         "telegram": "",
         "website": "",
         "x": "",
