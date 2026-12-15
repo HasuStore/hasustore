@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797337683,
+  "updatedAt": 1797337956,
   "modules": [
     {
       "id": "kernelsu",
@@ -44698,6 +44698,43 @@
       "requirements": "Android 10+; Magisk; Shizuku and the companion AppVolume app; verified only on a Lenovo TB-9707F tablet (Android 13) — other devices may need audio config adaptation; removes Dolby Atmos registration by default",
       "social": {
         "github": "https://github.com/EOOK-ZORE/AppVolume-Monopan",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "eta-ai-agent",
+      "name": "Eta (System AI Agent)",
+      "shortName": "Eta",
+      "category": "AI Assistant / System Agent",
+      "type": "LSPosed / Root",
+      "purpose_bn": "ফোনের ভেতরেই system-level AI agent — নিজের API key দিয়ে screen দেখে কাজ করা, terminal/Linux, scheduled task আর personal data খুঁজে উত্তর দেওয়া",
+      "purpose_en": "A system-level AI agent on the phone — bring your own API key; it can act on screen, run a terminal/Linux environment, scheduled tasks and search your personal data",
+      "desc_bn": "Eta একটি open-source Android AI agent যা ফোনের system-এর গভীরে ঢুকে কাজ করে: notification, calendar, SMS code, call, gallery (OCR ও ছবি দিয়ে search), clipboard ইত্যাদি personal context খুঁজে উত্তর দেয়, brightness/volume/Wi-Fi-এর মতো system switch নিয়ন্ত্রণ করে, আর accessibility দিয়ে অন্য app-এ GUI কাজও করতে পারে। ভেতরে আছে concurrent subagent, scheduled/cron task, touch PTY terminal ও পুরো Linux environment (root ছাড়া PRoot, root থাকলে chroot), web browsing, AI image generation, long-term memory, Skills ও MCP support। Model নিজের পছন্দ: নিজের API key (OpenAI/Anthropic/Gemini সহ ১২টি provider) অথবা Codex (ChatGPT)/Grok subscription login — কোনো বাঁধা model নেই। Root ছাড়াই basic feature চলে; Root/LSPosed থাকলে background virtual screen-এ নীরবে cross-app কাজ, গভীর personal context আর power-button assistant entry-এর মতো বাড়তি ক্ষমতা খোলে (ColorOS/HyperOS-এ সবচেয়ে গভীর integration)। সতর্কতা: এটি খুব শক্তিশালী agent — personal data ও root shell-এ access পায়, তাই শুধু official release ব্যবহার করো এবং permission বুঝে দাও।",
+      "desc_en": "Eta is an open-source Android AI agent that works deep inside the phone system: it searches your personal context — notifications, calendar, SMS codes, calls, gallery (OCR and image search), clipboard — controls system switches like brightness, volume and Wi-Fi, and can perform GUI tasks in other apps via accessibility. Inside are concurrent subagents, scheduled/cron tasks, a touch PTY terminal with a full Linux environment (PRoot without root, chroot with root), web browsing, AI image generation, long-term memory, Skills and MCP support. The model is your choice: your own API key (12 providers including OpenAI, Anthropic and Gemini) or a Codex (ChatGPT)/Grok subscription login — no locked-in model. Basic features work without root; Root/LSPosed unlock background virtual-screen cross-app work, deeper personal context and power-button assistant entry (deepest integration on ColorOS/HyperOS). Warning: this is a very powerful agent with access to personal data and a root shell — use only the official release and grant permissions deliberately.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর Eta APK download করে install করো (Android 14+ লাগবে)।",
+        "App খুলে নিজের API key বসাও (OpenAI/Anthropic/Gemini ইত্যাদি) অথবা Codex/Grok subscription দিয়ে login করো — key ছাড়া AI চলবে না।",
+        "যে permission চায় (notification, calendar, accessibility ইত্যাদি) বুঝে-শুনে দাও; যত বেশি দেবে, তত বেশি কাজ করতে পারবে।",
+        "বাড়তি ক্ষমতার জন্য root থাকলে Eta-কে root permission দাও, আর LSPosed-এ Eta module enable করে developer-এর নির্দেশমতো scope দিয়ে ফোন reboot করো।",
+        "চাইলে Settings থেকে Eta-কে default digital assistant বানাও — তাহলে power button চেপে ধরে screen দেখে প্রশ্ন করা যাবে।"
+      ],
+      "tutorial_en": [
+        "Download the Eta APK from the latest release at the Download Link and install it (Android 14+ required).",
+        "Open the app and add your own API key (OpenAI, Anthropic, Gemini, etc.) or log in with a Codex/Grok subscription — the AI does not run without one.",
+        "Grant the permissions it asks for (notifications, calendar, accessibility, etc.) deliberately; the more you grant, the more it can do.",
+        "For the extra powers, grant Eta root if you have it, and enable the Eta module in LSPosed with the scope the developer specifies, then reboot.",
+        "Optionally set Eta as the default digital assistant in Settings so long-pressing the power button wakes it with screen context."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Mangi-11/Eta",
+      "downloadUrl": "https://github.com/Mangi-11/Eta/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Mangi-11",
+      "requirements": "Android 14+ (minSdk 34); basic features work without root; Root and/or LSPosed unlock virtual-screen background work and deeper system access; bring your own API key or Codex/Grok subscription; deepest ROM integration on ColorOS/HyperOS",
+      "social": {
+        "github": "https://github.com/Mangi-11/Eta",
         "telegram": "",
         "website": "",
         "x": "",
