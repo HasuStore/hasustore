@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797297978,
+ "updatedAt": 1797298165,
  "modules": [
   {
    "id": "kernelsu",
@@ -33770,6 +33770,80 @@
     "Force-stop and reopen Telegram.",
     "Open the TAuxiliary entry from Telegram's top-right main-page menu or from Settings.",
     "Turn feature switches and account switches on or off to your liking."
+   ]
+  },
+  {
+   "id": "gisoev",
+   "name": "GISOev",
+   "shortName": "GISOev",
+   "category": "Gaming / Spoofing",
+   "type": "Zygisk",
+   "purpose_bn": "প্রতিটি app-এর জন্য আলাদাভাবে device, GPU, CPU ও bootloader তথ্য spoof করা",
+   "purpose_en": "Spoof device, GPU, CPU and bootloader info separately for each app",
+   "desc_bn": "GISOev একটি হালকা native Zygisk runtime spoofer (Android 11–17, arm64) যা প্রতি app অনুযায়ী Build তথ্য, GPU (OpenGL ES/EGL/Vulkan), CPU, security patch ও verified-boot অবস্থা বদলে দেখায় — system property আসলে না বদলেই। Cockpit WebUI-তে Unlock FPS, Stealth, Full Flagship-এর মতো one-tap template আছে, serial randomizer ও USB/ADB debug লুকানোর optionসহ।",
+   "desc_en": "GISOev is a lightweight native Zygisk runtime spoofer (Android 11–17, arm64) that changes Build info, GPU (OpenGL ES/EGL/Vulkan), CPU, security patch and verified-boot state per app, without actually changing global system properties. Its Cockpit WebUI offers one-tap templates such as Unlock FPS, Stealth and Full Flagship, plus a serial randomizer and USB/ADB-debug hiding.",
+   "image": "https://opengraph.githubassets.com/1/veLbin67/GISOev",
+   "downloadUrl": "https://github.com/veLbin67/GISOev/releases",
+   "downloadLabel": "Download Link",
+   "developer": "veL",
+   "requirements": "KernelSU/Magisk/APatch + Zygisk (Zygisk Next/ReZygisk/NeoZygisk), Android 11–17, arm64-v8a",
+   "social": {
+    "github": "https://github.com/veLbin67/GISOev",
+    "telegram": "https://t.me/vlbin67",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ GISOev zip download করো।",
+    "Root manager (KernelSU/Magisk/APatch)-এর Modules tab থেকে zip-টি install করো; Zygisk চালু আছে কিনা নিশ্চিত করো।",
+    "ফোন reboot করো।",
+    "Module-এর WebUI (Cockpit) খুলে target app বেছে template (Unlock FPS/Stealth/Full Flagship) অথবা নিজের profile সেট করো।",
+    "Target app force-stop করে আবার খোলো; GPU বদলালে প্রয়োজনে app-এর shader cache clear করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest GISOev zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager (KernelSU/Magisk/APatch) and make sure Zygisk is enabled.",
+    "Reboot the phone.",
+    "Open the module WebUI (Cockpit), pick the target app and choose a template (Unlock FPS/Stealth/Full Flagship) or set your own profile.",
+    "Force-stop and reopen the target app; clear its shader cache if needed after changing GPU."
+   ]
+  },
+  {
+   "id": "unigl-spoofer",
+   "name": "UniGL Spoofer",
+   "shortName": "UniGL Spoofer",
+   "category": "Gaming / Spoofing",
+   "type": "Zygisk",
+   "purpose_bn": "Game-এ বেশি graphics setting পেতে GPU ও device তথ্য বদলে দেখানো",
+   "purpose_en": "Change the GPU and device info games see to unlock higher graphics settings",
+   "desc_bn": "UniGL Spoofer একটি Zygisk module যা app-এর দেখা GPU (OpenGL ES/Vulkan) ও device তথ্য বদলে দেয়, যাতে নির্দিষ্ট device-এর জন্য সীমাবদ্ধ graphics setting অন্য ফোনেও পাওয়া যায়। Minimal ও Full profile আছে (flagship device-গুলোর তৈরি profileসহ), নিজের custom profile-ও বানানো যায় WebUI থেকে। Android 8.0+, arm64-v8a ও x86_64 সমর্থিত।",
+   "desc_en": "UniGL Spoofer is a Zygisk module that changes the GPU (OpenGL ES/Vulkan) and device info an app sees, so graphics settings normally limited to specific devices can be offered on other phones. It has Minimal and Full profiles (including ready-made flagship profiles) and custom profiles via its WebUI. Android 8.0+, arm64-v8a and x86_64 are supported.",
+   "image": "https://opengraph.githubassets.com/1/xhamon1/UniGL-Spoofer",
+   "downloadUrl": "https://github.com/xhamon1/UniGL-Spoofer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "xhamon1",
+   "requirements": "Zygisk (any), Android 8.0+, arm64-v8a/x86_64; WebUI via KernelSU/APatch or WebUI-X on Magisk",
+   "social": {
+    "github": "https://github.com/xhamon1/UniGL-Spoofer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ UniGL-Spoofer zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি flash/install করে reboot করো।",
+    "Module-এর WebUI খোলো (KernelSU/APatch, অথবা Magisk-এ WebUI-X)।",
+    "Target app-এর package name যোগ করে একটি profile বেছে নাও; app-টি denylist/unmount list-এ রাখবে না।",
+    "App force-stop করে আবার খুললেই নতুন GPU/device তথ্য কার্যকর হবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest UniGL-Spoofer zip from the Download Link.",
+    "Flash/install the zip from your root manager's Modules tab and reboot.",
+    "Open the module WebUI (KernelSU/APatch, or WebUI-X on Magisk).",
+    "Add the target app's package name and choose a profile; do not put the app on a denylist or unmount list.",
+    "Force-stop and reopen the app for the new GPU/device info to take effect."
    ]
   }
  ]
