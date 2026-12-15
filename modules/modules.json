@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797323757,
+  "updatedAt": 1797323959,
   "modules": [
     {
       "id": "kernelsu",
@@ -42291,6 +42291,82 @@
         "Reboot the phone or restart SystemUI; enter your PIN for the first unlock.",
         "Open the 2D Face Unlock app and look at the screen to enrol your face.",
         "After that, the lock screen unlocks when it recognises your face."
+      ]
+    },
+    {
+      "id": "quick-share-tap-to-share-enabler",
+      "name": "Quick Share Tap to Share Enabler",
+      "shortName": "Tap to Share",
+      "category": "Samsung One UI / Sharing",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "Samsung Galaxy-তে Quick Share-এর Tap to share (NFC ট্যাপে শেয়ার) চালু করা",
+      "purpose_en": "Enable Quick Share Tap to share (NFC tap sharing) on Samsung Galaxy phones",
+      "desc_bn": "KernelSU/Magisk module যা officially সুবিধা না পাওয়া rooted Samsung Galaxy ফোনে Quick Share-এর Tap to share চালু করে — দুটি ফোন NFC দিয়ে ঠেকালেই শেয়ার শুরু হয়। /system-এ কিছু লেখে না, সব in-memory mount বা app data-তে থাকে, আর boot-এর পর প্রতি ১০ মিনিটে re-check করে update-এ reset হলে আবার apply করে। Galaxy S25 Ultra ও A17-তে tested; ধীর ফোনে Wi-Fi Direct setup-এ সময় লাগলে share fail হতে পারে।",
+      "desc_en": "A KernelSU/Magisk module that turns on Quick Share Tap to share — sharing by tapping two phones together over NFC — on rooted Samsung Galaxy phones that do not officially get it. Nothing is written to /system; everything is mounted in memory or kept in app data, and after boot it re-checks every 10 minutes and re-applies if an update reset anything. Tested on Galaxy S25 Ultra and A17; slow phones may fail the Wi-Fi Direct setup after the tap.",
+      "image": "https://opengraph.githubassets.com/1/Nessuno6/TapToShare-Enabler",
+      "downloadUrl": "https://github.com/Nessuno6/TapToShare-Enabler/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Nessuno6",
+      "requirements": "Root (KernelSU or Magisk), Samsung Galaxy with NFC, Quick Share 13.9.02.22 APK in Download folder",
+      "social": {
+        "github": "https://github.com/Nessuno6/TapToShare-Enabler",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "আগে Quick Share (com.samsung.android.app.sharelive) version 13.9.02.22 APK Download ফোল্ডারে রাখো — installer শুধু এই exact build নেবে।",
+        "Download Link থেকে সর্বশেষ TapToShare zip download করো।",
+        "KernelSU বা Magisk-এর Modules tab থেকে zip install করো।",
+        "ফোন reboot করো।",
+        "NFC on করো, তারপর Quick Share settings থেকে Tap to share চালু করো।",
+        "সমস্যা হলে KernelSU-তে module-এর Action button চাপলে সব আবার apply হয়ে result দেখাবে।"
+      ],
+      "tutorial_en": [
+        "First put the Quick Share (com.samsung.android.app.sharelive) version 13.9.02.22 APK in your Download folder — the installer only accepts that exact build.",
+        "Download the latest TapToShare zip from the Download Link.",
+        "Install the zip from the Modules tab in KernelSU or Magisk.",
+        "Reboot the phone.",
+        "Turn on NFC, then enable Tap to share in Quick Share settings.",
+        "If something resets, press the module Action button in KernelSU to re-apply everything and see the result."
+      ]
+    },
+    {
+      "id": "galaxy-multiuser",
+      "name": "Galaxy Multiuser",
+      "shortName": "Galaxy Multiuser",
+      "category": "Samsung One UI / Multi-user",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "Samsung Galaxy-তে Android multi-user চালু করা",
+      "purpose_en": "Enable Android multi-user on Samsung Galaxy devices",
+      "desc_bn": "Magisk/KernelSU module যা Samsung Galaxy ডিভাইসে Android multi-user properties চালু করে, ফলে এক ফোনে আলাদা user profile ব্যবহার করা যায়। Stability-র জন্য user limit 4 রাখা হয়েছে; চাইলে service.sh ও system.prop edit করে limit বদলে আবার zip করা যায়।",
+      "desc_en": "A Magisk/KernelSU module that enables Android multi-user properties on Samsung Galaxy devices, so separate user profiles can be used on one phone. The user limit is set to 4 for stability; it can be changed by editing service.sh and system.prop and re-zipping the module.",
+      "image": "https://opengraph.githubassets.com/1/Elvex10/galaxy-multiuser",
+      "downloadUrl": "https://github.com/Elvex10/galaxy-multiuser/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Elvex10",
+      "requirements": "Root (Magisk or KernelSU), Samsung Galaxy device",
+      "social": {
+        "github": "https://github.com/Elvex10/galaxy-multiuser",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে galaxy-multiuser.zip download করো।",
+        "Magisk বা KernelSU manager খুলে Modules tab-এ যাও।",
+        "Install from storage বেছে download করা zip select করো।",
+        "Install শেষ হলে reboot করো।",
+        "Reboot-এর পর Settings-এ multi-user / Users অপশন থেকে নতুন user যোগ করো।"
+      ],
+      "tutorial_en": [
+        "Download galaxy-multiuser.zip from the Download Link.",
+        "Open the Magisk or KernelSU manager and go to the Modules tab.",
+        "Choose Install from storage and select the downloaded zip.",
+        "Reboot when prompted after installation.",
+        "After reboot, add a new user from the multi-user / Users option in Settings."
       ]
     }
   ]
