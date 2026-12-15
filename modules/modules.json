@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797299123,
+ "updatedAt": 1797299379,
  "modules": [
   {
    "id": "kernelsu",
@@ -34140,6 +34140,43 @@
     "Reboot the phone after installation.",
     "After rebooting, check that Settings and notification text now use the Google Sans font.",
     "If anything goes wrong, disable the module and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "global-icon-pack",
+   "name": "Global Icon Pack",
+   "shortName": "Global Icon",
+   "category": "Icons / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Icon pack পুরো system-এ সব জায়গায় apply করা",
+   "purpose_en": "Apply an icon pack globally across the whole system",
+   "desc_bn": "অনেক launcher icon pack support করলেও Settings বা Recent Apps-এ পুরনো icon থেকে যায়। Global Icon Pack সেই icon pack-কে পুরো system জুড়ে ছড়িয়ে দেয় — launcher, Settings, recents সব জায়গায় একই icon। LSPosed-এ যেসব app-এ apply করতে চাও select করে module app থেকে icon pack বেছে নিলেই হয়। কিছু feature-এর জন্য AOSP-ধাঁচের OS লাগে।",
+   "desc_en": "Many launchers support icon packs, but Settings and Recent Apps often keep the default icons. Global Icon Pack extends your chosen icon pack throughout the entire system — launcher, Settings and recents all match. Select the apps in LSPosed, then pick an icon pack inside the module app. Some features require an AOSP-like OS.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.richardluo.globalIconPack",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.richardluo.globalIconPack/releases",
+   "downloadLabel": "Download Link",
+   "developer": "RichardLuo0",
+   "requirements": "Root + LSPosed; Android 8.1+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.richardluo.globalIconPack",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে যেসব app/launcher-এ icon বদলাতে চাও সেগুলো select করো।",
+    "ফোন reboot করো (বা developer বললে SystemUI restart করো)।",
+    "Global Icon Pack app খুলে icon pack বেছে নাও, তারপর তিন-dot menu থেকে প্রতিটি Restart অপশনে tap করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the apps/launchers whose icons you want to change as its scope.",
+    "Reboot the phone (or restart SystemUI if the developer says so).",
+    "Open Global Icon Pack, choose an icon pack, then tap each Restart option in the three-dot menu.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
    ]
   }
  ]
