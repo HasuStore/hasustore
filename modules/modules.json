@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797302937,
+ "updatedAt": 1797303468,
  "modules": [
   {
    "id": "kernelsu",
@@ -35488,6 +35488,123 @@
     "In the app, go to Tools → Updates and tap Update everything.",
     "Pick an engine and strategy in Settings → Engine (or run Blockcheck to find a working strategy).",
     "Tap the orb on Home to start it and check that blocked sites open."
+   ]
+  },
+  {
+   "id": "swiftkey-whisper",
+   "name": "SwiftKeyWhisper",
+   "shortName": "SwiftKeyWhisper",
+   "category": "Keyboard / Voice Typing",
+   "type": "LSPosed",
+   "purpose_bn": "SwiftKey-র voice typing-এ Groq Whisper AI দিয়ে দ্রুত ও নির্ভুল dictation",
+   "purpose_en": "Fast, accurate dictation in SwiftKey voice typing powered by Groq Whisper AI",
+   "desc_bn": "SwiftKeyWhisper হলো LSPosed মডিউল যা Microsoft SwiftKey-র ভেতরের voice input-কে Groq Cloud-এ চলা OpenAI Whisper Large v3 দিয়ে বদলে দেয় — SwiftKey-র নিজের fluency, prediction, haptic ও animation সবই থাকে, শুধু শোনা-বোঝার কাজটা Whisper করে, ফলে dictation অনেক দ্রুত ও নির্ভুল হয়। Audio TLS দিয়ে সরাসরি Groq-তে যায়, ফোনে file save হয় না। Android 7–16, LSPosed, SwiftKey keyboard এবং নিজের free Groq API key লাগবে।",
+   "desc_en": "SwiftKeyWhisper is an LSPosed module that replaces Microsoft SwiftKey's built-in voice input with OpenAI Whisper Large v3 running on Groq Cloud — SwiftKey's own fluency, prediction, haptics and animations all stay, only the listening is done by Whisper, making dictation much faster and more accurate. Audio goes directly to Groq over TLS and is never saved as a file on the phone. It needs Android 7–16, LSPosed, the SwiftKey keyboard and your own free Groq API key.",
+   "image": "https://opengraph.githubassets.com/1/MematiBas42/swiftkey-whisper",
+   "downloadUrl": "https://github.com/MematiBas42/swiftkey-whisper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MematiBas42",
+   "requirements": "Android 7.0–16; root with LSPosed; Microsoft SwiftKey; free Groq Cloud API key",
+   "social": {
+    "github": "https://github.com/MematiBas42/swiftkey-whisper",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed/Vector Manager-এ module চালু করে scope-এ Microsoft SwiftKey (com.touchtype.swiftkey) টিক দাও।",
+    "ফোন reboot করো।",
+    "SwiftKeyWhisper companion app খুলে নিজের Groq API key বসাও, language ও silence timeout পছন্দমতো সাজিয়ে Save Settings চাপো।",
+    "যেকোনো app-এ SwiftKey তুলে microphone icon চাপ দিয়ে কথা বললেই লেখা উঠবে।",
+    "সমস্যা হলে LSPosed/Vector-এ module বন্ধ করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in LSPosed/Vector Manager and tick Microsoft SwiftKey (com.touchtype.swiftkey) in its scope.",
+    "Reboot the phone.",
+    "Open the SwiftKeyWhisper companion app, enter your Groq API key, set language and silence timeout, then tap Save Settings.",
+    "Bring up SwiftKey in any app, tap the microphone icon and speak — your words appear as text.",
+    "If anything misbehaves, disable the module in LSPosed/Vector and reboot."
+   ]
+  },
+  {
+   "id": "kasumi-proxy",
+   "name": "Kasumi Proxy",
+   "shortName": "Kasumi Proxy",
+   "category": "Network / Proxy",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "VPN slot ব্যবহার না করে পুরো ফোনের traffic Xray/sing-box proxy দিয়ে চালানো",
+   "purpose_en": "Route all phone traffic through an Xray/sing-box proxy without using the VPN slot",
+   "desc_bn": "Kasumi Proxy হলো Magisk/KernelSU/APatch মডিউল যা Xray-core বা sing-box-কে root daemon হিসেবে চালিয়ে iptables দিয়ে পুরো system-এর traffic transparent proxy করে — Android-এর VPN slot খালি থাকে। VLESS, VMess, Trojan, Shadowsocks, SOCKS, HTTP, WireGuard, Hysteria2, TUIC ইত্যাদি protocol, profile অনুযায়ী core বাছাই ও WebUI আছে। এটি Magic_V2Ray-এর fork; developer নিজেই বলেছেন বেশিরভাগ code AI দিয়ে লেখা — বিশ্বাস করার আগে নিজে যাচাই করে নাও। নিজের দেশের নিয়ম মেনে ব্যবহার করো।",
+   "desc_en": "Kasumi Proxy is a Magisk/KernelSU/APatch module that runs Xray-core or sing-box as a root daemon and transparently proxies all system traffic with iptables — Android's VPN slot stays free. It supports VLESS, VMess, Trojan, Shadowsocks, SOCKS, HTTP, WireGuard, Hysteria2, TUIC and more, with per-profile core choice and a WebUI. It is a fork of Magic_V2Ray; the developer notes most of the code was written by AI, so review it before trusting it. Use it within your local regulations.",
+   "image": "https://opengraph.githubassets.com/1/loss-and-quick/Kasumi-Proxy",
+   "downloadUrl": "https://github.com/loss-and-quick/Kasumi-Proxy/releases",
+   "downloadLabel": "Download Link",
+   "developer": "loss-and-quick",
+   "requirements": "Magisk, KernelSU or APatch; your own proxy server/profile (VLESS/VMess/Trojan/Shadowsocks/WireGuard etc.)",
+   "social": {
+    "github": "https://github.com/loss-and-quick/Kasumi-Proxy",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Download Link থেকে kasumi-proxy-module zip-টি নাও (linux/windows portable নয়)।",
+    "Root manager থেকে module-এর WebUI খুলে নিজের proxy profile যোগ করে core (Xray বা sing-box) বেছে চালু করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest module zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "From the Download Link take the kasumi-proxy-module zip (not the Linux/Windows portable builds).",
+    "Open the module WebUI from your root manager, add your proxy profile, pick a core (Xray or sing-box) and start it.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "voidzmount",
+   "name": "VoidZMount",
+   "shortName": "VoidZMount",
+   "category": "KernelSU Metamodule",
+   "type": "KernelSU",
+   "purpose_bn": "Mount ছাড়াই kernel level-এ file/path redirect করে module-এর file দেখানো",
+   "purpose_en": "Expose module files by kernel-level path redirection, without any mounts",
+   "desc_bn": "VoidZMount হলো KernelSU metamodule যা OverlayFS, bind mount বা mount namespace ছাড়াই kernel-এর VFS level-এ path redirect করে অন্য module-এর file সঠিক জায়গায় দেখায় — mount পরীক্ষা করা tool কিছুই দেখতে পায় না। সতর্কতা: এটি experimental; VFS engine live kernel operation-এ hook করে এবং boot-এ প্রভাব ফেলতে পারে, মাত্র একটি arm64 ফোনে basic mounting নিশ্চিত হয়েছে, APatch adapter unverified। Test করার আগে recovery access হাতে রাখো।",
+   "desc_en": "VoidZMount is a KernelSU metamodule that exposes other modules' files at the right paths by redirecting paths at the kernel VFS level — no OverlayFS, bind mounts or mount namespaces, so tools that inspect mounts see nothing. Warning: it is experimental; the VFS engine hooks live kernel operations and can affect boot, basic mounting is confirmed on only one arm64 phone, and the APatch adapter is unverified. Keep recovery access available before testing.",
+   "image": "https://opengraph.githubassets.com/1/ditzabcd/VoidZMount",
+   "downloadUrl": "https://github.com/ditzabcd/VoidZMount/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ditzabcd",
+   "requirements": "KernelSU (arm64); experimental — keep recovery access ready before testing",
+   "social": {
+    "github": "https://github.com/ditzabcd/VoidZMount",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "আগে নিশ্চিত হও recovery থেকে module disable করার উপায় জানো — bootloop হলে সেটাই ভরসা।",
+    "Reboot-এর পর অন্য module-গুলোর file কাজ করছে কিনা একে একে পরীক্ষা করো; কোনো module ভাঙলে VoidZMount disable করে reboot করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest module zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "First make sure you know how to disable modules from recovery — that is your safety net if it bootloops.",
+    "After rebooting, check your other modules one by one; if any breaks, disable VoidZMount and reboot.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
    ]
   }
  ]
