@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797293198,
+ "updatedAt": 1797293514,
  "modules": [
   {
    "id": "kernelsu",
@@ -32260,6 +32260,191 @@
     "Enable TikMod in LSPosed Manager and tick TikTok in its scope.",
     "Force-stop TikTok and open it again.",
     "Open the TikMod app to configure downloads, LIVE, stories, chat and feed; changes reach TikTok instantly."
+   ]
+  },
+  {
+   "id": "huafeng-font-hyperos",
+   "name": "Huafeng Font HyperOS",
+   "shortName": "Huafeng Font",
+   "category": "Fonts / HyperOS",
+   "type": "Magisk",
+   "purpose_bn": "HyperOS/MIUI-তে হাতে-লেখা Huafeng font Settings ও third-party app-এও চালু করা",
+   "purpose_en": "Apply the Huafeng handwritten font across HyperOS/MIUI, including Settings and third-party apps",
+   "desc_bn": "Magisk font module যা Huafeng marker হাতে-লেখা font-কে HyperOS 1–4 / MIUI 12.5+ (Android 13–17)-এর জন্য সাজিয়ে দেয়, যাতে Settings, WeChat, QQ-সহ third-party app-এও font কাজ করে। Font ফাইল অপরিবর্তিত, শুধু নতুন system-এর font chain অনুযায়ী packaging; font-এর copyright মূল লেখকের। Xiaomi 14, HyperOS 3, Android 16-তে test করা।",
+   "desc_en": "A Magisk font module that packages the Huafeng marker handwritten font for HyperOS 1–4 / MIUI 12.5+ (Android 13–17), so it also applies in Settings and third-party apps such as WeChat and QQ. The font files are unmodified; only the packaging follows the newer system font chain, and the font copyright stays with its original author. Tested on a Xiaomi 14 with HyperOS 3 and Android 16.",
+   "image": "https://opengraph.githubassets.com/1/wwb051221/huafeng-font-hyperos",
+   "downloadUrl": "https://github.com/wwb051221/huafeng-font-hyperos/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wwb051221",
+   "requirements": "Magisk 20.4+, HyperOS 1–4 / MIUI 12.5+ (Android 13–17)",
+   "social": {
+    "github": "https://github.com/wwb051221/huafeng-font-hyperos",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ huafeng font module zip download করো।",
+    "Magisk খুলে Modules → Install from storage থেকে zip-টি বেছে install করো।",
+    "ফোন reboot করো।",
+    "Settings ও কোনো third-party app খুলে দেখো হাতে-লেখা font সব জায়গায় এসেছে কি না।",
+    "Font সরাতে চাইলে Magisk-এ module disable বা remove করে reboot করলেই আগের font ফিরবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest Huafeng font module zip from the Download Link.",
+    "In Magisk, open Modules → Install from storage and pick the zip.",
+    "Reboot the phone.",
+    "Open Settings and a third-party app to check the handwritten font applies everywhere.",
+    "To remove it, disable or remove the module in Magisk and reboot to restore the previous font."
+   ]
+  },
+  {
+   "id": "mitm-ca-system",
+   "name": "MITM CA System Trust",
+   "shortName": "MITM CA",
+   "category": "KernelSU / Developer",
+   "type": "KernelSU",
+   "purpose_bn": "Proxy-র CA certificate পুরো system-এ trust করানো, app না বদলে",
+   "purpose_en": "Trust your interception proxy's CA certificate system-wide without modifying apps",
+   "desc_bn": "KernelSU module যা Proxyman, Charles, Burp Suite, mitmproxy ইত্যাদি proxy-র CA certificate system-wide trust করায়। প্রতি boot-এ Android 14+-এর দুটি trust store-ই (/apex/com.android.conscrypt/cacerts ও /system/etc/security/cacerts) নিজ নিজ stock certificate-এর সঙ্গে merge করে নতুন করে বানায়। KernelSU-তে intercept করা app-এর profile-এ Umount modules চালু থাকলে CA কাজ করবে না।",
+   "desc_en": "A KernelSU module that trusts your interception proxy's CA certificate system-wide, for Proxyman, Charles, Burp Suite, mitmproxy and friends, with no app modifications. At every boot it rebuilds both trust stores Android 14+ consults (/apex/com.android.conscrypt/cacerts and /system/etc/security/cacerts), each merged from its own stock certificates. On KernelSU, intercepted apps must not have Umount modules set in their App Profile.",
+   "image": "https://opengraph.githubassets.com/1/FlyPhantomFly/mitm-ca-system",
+   "downloadUrl": "https://github.com/FlyPhantomFly/mitm-ca-system/releases",
+   "downloadLabel": "Download Link",
+   "developer": "FlyPhantomFly",
+   "requirements": "KernelSU, Android 14+",
+   "social": {
+    "github": "https://github.com/FlyPhantomFly/mitm-ca-system",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে mitm-ca-system zip download করো।",
+    "KernelSU manager-এ Modules → Install from storage থেকে zip বেছে install করে reboot করো; কোনো metamodule লাগবে না।",
+    "নিজের proxy CA যোগ করো: cert ফাইল /sdcard/mitm-certs/-এ রেখে module-এর Action button ব্যবহার করো, অথবা developer-এর laptop helper দিয়ে personal zip বানাও।",
+    "যে app intercept করবে তার KernelSU App Profile-এ Umount modules বন্ধ আছে কি না নিশ্চিত করো।",
+    "Proxy চালু করে app খুলে দেখো traffic decrypt হচ্ছে কি না; personal CA-ওয়ালা zip কখনো publish কোরো না।"
+   ],
+   "tutorial_en": [
+    "Download the mitm-ca-system zip from the Download Link.",
+    "In the KernelSU manager, open Modules → Install from storage, pick the zip and reboot; no metamodule is required.",
+    "Add your proxy CA: put the cert file in /sdcard/mitm-certs/ and use the module's Action button, or build a personal zip with the developer's laptop helper.",
+    "Make sure Umount modules is off in the KernelSU App Profile of each app you intercept.",
+    "Start your proxy and open the app to confirm traffic decrypts; never publish a zip containing your personal CA."
+   ]
+  },
+  {
+   "id": "snaptune",
+   "name": "SnapTune",
+   "shortName": "SnapTune",
+   "category": "Performance / Customization",
+   "type": "KernelSU / Magisk",
+   "purpose_bn": "Snapdragon ফোনে frame rate, CPU, GPU ও thermal এক WebUI panel থেকে নিয়ন্ত্রণ",
+   "purpose_en": "Control frame rate, CPU, GPU and thermals on Snapdragon phones from one WebUI panel",
+   "desc_bn": "শুধু Qualcomm Snapdragon device-এর জন্য KernelSU/Magisk performance module: global ও per-app frame rate lock (60–144Hz), তিন cluster-এর CPU frequency ও চারটি preset, GPU frequency range, আর এক tap-এ thermal protection বন্ধ/চালু — সব WebUI panel থেকে। Thermal protection তুলে দিলে hardware অতিরিক্ত গরমে ক্ষতিগ্রস্ত হতে পারে; শক্ত cooler ছাড়া extreme setting ব্যবহার কোরো না।",
+   "desc_en": "A KernelSU/Magisk performance module for Qualcomm Snapdragon devices only: global and per-app frame-rate locking (60–144Hz), per-cluster CPU frequencies with four presets, GPU frequency range, and one-tap thermal protection on/off, all from a WebUI panel. Disabling thermal protection can overheat and damage hardware; do not use extreme settings without strong cooling.",
+   "image": "https://opengraph.githubassets.com/1/nantian522/SnapTune",
+   "downloadUrl": "https://github.com/nantian522/SnapTune/releases",
+   "downloadLabel": "Download Link",
+   "developer": "nantian522",
+   "requirements": "KernelSU or Magisk, Qualcomm Snapdragon device only",
+   "social": {
+    "github": "https://github.com/nantian522/SnapTune",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "আগে নিশ্চিত হও তোমার ফোন Qualcomm Snapdragon; অন্য chipset-এ এই module ব্যবহার কোরো না।",
+    "Download Link থেকে SnapTune zip download করে root manager-এর Modules tab থেকে install করে reboot করো।",
+    "Root manager-এ module-এর WebUI খুলো।",
+    "প্রথমে Balanced preset দিয়ে শুরু করো; frame rate, CPU ও GPU setting ধীরে ধীরে বদলাও।",
+    "Thermal protection বন্ধ করলে temperature নজরে রাখো এবং cooler ব্যবহার করো; গরম বেশি হলে সঙ্গে সঙ্গে আগের setting-এ ফিরে যাও।"
+   ],
+   "tutorial_en": [
+    "First confirm your phone is Qualcomm Snapdragon; never use this module on other chipsets.",
+    "Download the SnapTune zip from the Download Link, install it from your root manager's Modules tab and reboot.",
+    "Open the module's WebUI in your root manager.",
+    "Start with the Balanced preset and change frame rate, CPU and GPU settings gradually.",
+    "If you disable thermal protection, watch temperatures and use a cooler; revert immediately if the phone gets too hot."
+   ]
+  },
+  {
+   "id": "hyperos-ui-skipper",
+   "name": "HyperOS UI Skipper",
+   "shortName": "UI Skipper",
+   "category": "HyperOS / Customization",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "HyperOS security warning screen-এর জোর করে 10-second countdown বাদ দেওয়া",
+   "purpose_en": "Skip the artificial 10-second countdown on Xiaomi HyperOS and MIUI security warning screens",
+   "desc_bn": "HyperOS 1/2/3 ও MIUI-এর security warning screen-এ (com.miui.securitycenter) Developer Options, USB debugging, accessibility বা unknown-app install-এর মতো setting চালু করতে যে 10-second countdown অপেক্ষা করায়, এই LSPosed/Vector module সেটা বাদ দেয় এবং confirmation dialog-এর আচরণ বেছে নিতে দেয়। Module zip-এর installer hook APK নিজে install করে scope-ও সাজিয়ে দেয়, reboot লাগে না।",
+   "desc_en": "An LSPosed/Vector module that removes the artificial 10-second countdown on Xiaomi HyperOS 1/2/3 and MIUI security warning screens (com.miui.securitycenter) when enabling settings such as Developer Options, USB debugging, accessibility or unknown-app installs, with selectable confirmation-dialog behaviour. The module zip's installer sets up the bundled hook APK and its scope automatically, with no reboot required.",
+   "image": "https://opengraph.githubassets.com/1/Hengen42/hyperos-ui-skipper",
+   "downloadUrl": "https://github.com/Hengen42/hyperos-ui-skipper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Hengen",
+   "requirements": "Root (KernelSU/KernelSU-Next/APatch/Magisk), Zygisk, Vector or LSPosed (Xposed API 93+), HyperOS 1/2/3 or MIUI",
+   "social": {
+    "github": "https://github.com/Hengen42/hyperos-ui-skipper",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperOS-UI-Skipper zip download করো; আলাদা APK install করতে হবে না।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো — installer hook APK install করে Vector/LSPosed-এ enable ও scope নিজেই সাজিয়ে দেবে।",
+    "Reboot লাগবে না; root manager-এ module-এর WebUI খুলো।",
+    "Confirmation dialog কেমন আচরণ করবে তা WebUI থেকে বেছে নাও।",
+    "Security warning screen-এ গিয়ে দেখো countdown ছাড়াই সঙ্গে সঙ্গে confirm করা যাচ্ছে কি না।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperOS-UI-Skipper zip from the Download Link; no separate APK install is needed.",
+    "Install the zip from your root manager's Modules tab — the installer sets up the hook APK, enables it in Vector/LSPosed and configures the scope.",
+    "No reboot is required; open the module's WebUI in your root manager.",
+    "Choose how confirmation dialogs should behave in the WebUI.",
+    "Open a security warning screen and confirm you can proceed immediately with no countdown."
+   ]
+  },
+  {
+   "id": "updguard",
+   "name": "UpdGuard",
+   "shortName": "UpdGuard",
+   "category": "Zygisk / Privacy",
+   "type": "Zygisk",
+   "purpose_bn": "বাছাই করা app-এর Google Play auto-update বন্ধ রাখা",
+   "purpose_en": "Block Google Play updates for apps you choose",
+   "desc_bn": "Zygisk module যা বাছাই করা app-এর Google Play update আটকে দেয়: শুধু Play Store process-এর ভেতর Binder call intercept করে বেশি version number দেখায় ও install session block করে। WebUI বা ugctl CLI দিয়ে guarded app-এর তালিকা সামলানো যায়। Android 11–17-তে কাজ করার কথা; developer এটিকে ব্যক্তিগত ব্যবহারের project বলেছেন, নিয়মিত update নাও আসতে পারে।",
+   "desc_en": "A Zygisk module that blocks Google Play updates for apps you choose: inside the Play Store process only, it intercepts Binder calls, reports a higher version number and blocks install sessions. Manage the guarded list through the WebUI or the ugctl CLI. It is expected to work on Android 11–17; the developer calls it a personal-use project, so regular updates may not come.",
+   "image": "https://opengraph.githubassets.com/1/ZQZCC/zygisk-updguard",
+   "downloadUrl": "https://github.com/ZQZCC/zygisk-updguard/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ZQZCC",
+   "requirements": "Magisk/KernelSU/APatch with Zygisk, Android 11–17, arm64",
+   "social": {
+    "github": "https://github.com/ZQZCC/zygisk-updguard",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে UpdGuard module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip install করে ফোন reboot করো।",
+    "Module-এর WebUI খুলে যে app-গুলোর Play update আটকাতে চাও সেগুলোর package name যোগ করো।",
+    "চাইলে terminal-এ ugctl list/add/remove দিয়ে তালিকা সামলাও; ugctl reload দিলে Play Store restart হবে।",
+    "Play Store-এ গিয়ে দেখো বাছাই করা app-এর update আর আসছে না।"
+   ],
+   "tutorial_en": [
+    "Download the UpdGuard module zip from the Download Link.",
+    "Install the zip from your root manager's Modules tab and reboot.",
+    "Open the module's WebUI and add the package names of apps whose Play updates you want to block.",
+    "Optionally manage the list in a terminal with ugctl list/add/remove; ugctl reload restarts the Play Store.",
+    "Open the Play Store and confirm updates no longer appear for your chosen apps."
    ]
   }
  ]
