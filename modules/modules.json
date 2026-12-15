@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797294894,
+ "updatedAt": 1797295112,
  "modules": [
   {
    "id": "kernelsu",
@@ -32809,6 +32809,146 @@
     "Enable the module in LSPosed and add System UI to its scope.",
     "Reboot the phone (or restart System UI).",
     "Edit the Quick Settings panel to add the Volume tile, and toggle the status bar tap/swipe features in the app."
+   ]
+  },
+  {
+   "id": "betteroriginos",
+   "name": "BetterOriginOS",
+   "shortName": "BetterOriginOS",
+   "category": "vivo OriginOS Customization",
+   "type": "LSPosed",
+   "purpose_bn": "vivo OriginOS/Funtouch OS-এর notification, media card, camera shutter আর desktop animation সুন্দর করা",
+   "purpose_en": "Beautify notifications, media card, camera shutter and desktop animations on vivo OriginOS/Funtouch OS",
+   "desc_bn": "BetterOriginOS একটি LSPosed module যা vivo OriginOS/Funtouch OS-এর system interface-কে native-এর মতো সুন্দর করে: notification bar-এর geometry ও floating clear-all, notification centre-এ তিন ধরনের media card style (Android 11 native, OS5, Material You), camera shutter button-এর OS5 ring style, desktop open/exit animation ফিরিয়ে আনা, photo picker-এ সব album দেখানো আর file manager-এ rename length limit তোলা। System file বদলায় না, যেকোনো সময় বন্ধ করা যায়।",
+   "desc_en": "BetterOriginOS is an LSPosed module that gives vivo OriginOS/Funtouch OS a near-native look and feel: refined notification geometry with a floating clear-all, three notification-centre media card styles (Android 11 native, OS5, Material You), an OS5 ring-style camera shutter button, restored desktop open/exit animations, all albums shown in the photo picker, and the file-manager rename length limit removed. It does not replace system files and can be disabled at any time.",
+   "image": "https://opengraph.githubassets.com/1/MengWanYu/BetterOriginOS",
+   "downloadUrl": "https://github.com/MengWanYu/BetterOriginOS/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MengWanYu",
+   "requirements": "LSPosed / Vector, vivo OriginOS / Funtouch OS",
+   "social": {
+    "github": "https://github.com/MengWanYu/BetterOriginOS",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ BetterOriginOS APK download করে install করো।",
+    "LSPosed/Vector-এ module enable করে প্রয়োজনীয় scope (SystemUI, launcher, camera ইত্যাদি) tick করো।",
+    "সংশ্লিষ্ট system process (SystemUI/launcher) restart করো অথবা ফোন reboot করো।",
+    "Module app খুলে পছন্দমতো feature ও option চালু করো; desktop animation বদলালে launcher restart লাগবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest BetterOriginOS APK from the Download Link and install it.",
+    "Enable the module in LSPosed/Vector and tick the required scopes (SystemUI, launcher, camera, etc.).",
+    "Restart the relevant system processes (SystemUI/launcher) or reboot the phone.",
+    "Open the module app and turn on the features you want; desktop animation changes need a launcher restart."
+   ]
+  },
+  {
+   "id": "sound-volume-manager",
+   "name": "Sound Volume Manager",
+   "shortName": "Sound Volume",
+   "category": "System Sound Customization",
+   "type": "Magisk",
+   "purpose_bn": "Charging, tap, keyboard, lock/unlock-এর system UI sound-এর volume বাড়ানো-কমানো",
+   "purpose_en": "Raise or lower the volume of charging, tap, keyboard and lock/unlock system UI sounds",
+   "desc_bn": "Sound Volume Manager একটি Magisk module যা Android-এর system UI sound-এর volume dB offset দিয়ে (যেমন +6, -3) বদলাতে দেয় — বেশিরভাগ sound-এর জন্য full reboot ছাড়াই। Charging, Taps/Keyboard, Lock/Unlock group ধরে বা আলাদা আলাদা sound edit করা যায়, original backup থেকে reset করা যায়, আর SystemUI restart করলেই বেশিরভাগ পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়।",
+   "desc_en": "Sound Volume Manager is a Magisk module that changes Android system UI sound volumes by a dB offset (for example +6 or -3), without a full reboot for most sounds. You can edit by group (Charging, Taps/Keyboard, Lock/Unlock) or per individual sound, reset to the original backup at any time, and apply most changes instantly by restarting SystemUI.",
+   "image": "https://opengraph.githubassets.com/1/anglezz-awp/SoundVolumeManager",
+   "downloadUrl": "https://github.com/anglezz-awp/SoundVolumeManager/releases",
+   "downloadLabel": "Download Link",
+   "developer": "anglezz-awp",
+   "requirements": "Magisk 24+, Termux (F-Droid/GitHub) with ffmpeg, root",
+   "social": {
+    "github": "https://github.com/anglezz-awp/SoundVolumeManager",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "আগে Termux (F-Droid বা GitHub version) install করে তার ভিতরে ffmpeg install করো: pkg install ffmpeg।",
+    "Download Link থেকে sound_volume_manager.zip download করে Magisk-এর Modules tab থেকে install করো, তারপর reboot করো।",
+    "Termux-এ su দিয়ে module-এর menu script চালাও: sh /data/adb/modules/sound_volume_manager/system/product/media/audio/ui/menu.sh",
+    "Menu থেকে category বা আলাদা sound বেছে dB মান দাও, তারপর Restart SystemUI করো; charging sound-এর জন্য full reboot লাগতে পারে।"
+   ],
+   "tutorial_en": [
+    "First install Termux (F-Droid or GitHub version) and install ffmpeg inside it: pkg install ffmpeg.",
+    "Download sound_volume_manager.zip from the Download Link, install it from Magisk's Modules tab, then reboot.",
+    "In Termux, run su and then the module menu script: sh /data/adb/modules/sound_volume_manager/system/product/media/audio/ui/menu.sh",
+    "Pick a category or individual sound in the menu, enter a dB value, then restart SystemUI; charging sounds may need a full reboot."
+   ]
+  },
+  {
+   "id": "camera-refresh-fix",
+   "name": "CameraRefreshFix",
+   "shortName": "CameraRefreshFix",
+   "category": "Camera / Refresh Rate",
+   "type": "LSPosed",
+   "purpose_bn": "Floating camera window থাকলেও screen-এর full refresh rate ধরে রাখা",
+   "purpose_en": "Keep the full screen refresh rate even when a floating camera window is open",
+   "desc_bn": "CameraRefreshFix একটি Xposed module যা floating camera window (যেমন video call-এর ছোট preview) খোলা থাকলে Android যে refresh rate কমিয়ে দেয়, সেটা আটকে full refresh rate ধরে রাখে। Modern libxposed API 101 module, System Framework (system_server) scope-এ চলে, default setting-এই কাজ করে — settings screen optional।",
+   "desc_en": "CameraRefreshFix is an Xposed module that stops Android from capping the refresh rate when a floating camera window (such as a video-call preview) is open, keeping the display at full refresh rate. It is a modern libxposed API 101 module scoped to the System Framework (system_server) and works with its defaults right away; the settings screen is optional.",
+   "image": "https://opengraph.githubassets.com/1/etcherfx/CameraRefreshFix",
+   "downloadUrl": "https://github.com/etcherfx/CameraRefreshFix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "etcherfx",
+   "requirements": "Android 12+, libxposed API 101+ framework (e.g. Vector 2.1+; LSPosed 1.9.x not supported)",
+   "social": {
+    "github": "https://github.com/etcherfx/CameraRefreshFix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ CameraRefreshFix APK download করে install করো।",
+    "Xposed manager-এ module enable করে System Framework scope-এ আছে কিনা নিশ্চিত করো।",
+    "ফোন reboot করো — framework শুধু boot-এর সময় system_server-এ module load করে।",
+    "Default setting-এই কাজ শুরু হবে; চাইলে Xposed manager-এর module entry থেকে settings খুলে বদলাতে পারো (launcher icon নেই)।"
+   ],
+   "tutorial_en": [
+    "Download the latest CameraRefreshFix APK from the Download Link and install it.",
+    "Enable the module in your Xposed manager and make sure System Framework is in its scope.",
+    "Reboot the phone — the framework only loads modules into system_server at boot.",
+    "It works with defaults right away; optionally open settings from the module's entry in your Xposed manager (there is no launcher icon)."
+   ]
+  },
+  {
+   "id": "liquidframe",
+   "name": "LiquidFrame",
+   "shortName": "LiquidFrame",
+   "category": "Camera Watermark Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi Camera-র watermark বদলে liquid-glass capsule style করা",
+   "purpose_en": "Replace the Xiaomi Camera watermark with a liquid-glass capsule style",
+   "desc_bn": "LiquidFrame একটি LSPosed module যা supported Xiaomi Camera output-এর stock watermark বদলে liquid-glass capsule বসায়। Capture record থেকে device, time, exposure আর location data পড়ে watermark-এ দেখায়, আর companion app-এ material preview ও settings আছে। Camera version অনুযায়ী compatibility আলাদা হতে পারে।",
+   "desc_en": "LiquidFrame is an LSPosed module that replaces the stock watermark on supported Xiaomi Camera output paths with a liquid-glass capsule. It reads device, time, exposure and location data from the current capture record for the watermark, and its companion app provides a material preview and settings. Compatibility varies by camera version.",
+   "image": "https://opengraph.githubassets.com/1/mouya-q/LiquidFrame",
+   "downloadUrl": "https://github.com/mouya-q/LiquidFrame/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mouya-q",
+   "requirements": "LSPosed, Xiaomi Camera (supported versions)",
+   "social": {
+    "github": "https://github.com/mouya-q/LiquidFrame",
+    "telegram": "https://t.me/+4OPxhYOr3RgwMzUx",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ LiquidFrame APK download করে install করো।",
+    "LSPosed-এ LiquidFrame enable করে ফোনে থাকা Xiaomi Camera package scope-এ বেছে নাও।",
+    "Camera force-stop করে আবার খোলো, তারপর module settings-এ watermark সাজাও।",
+    "একটি test photo তুলে দেখো watermark ঠিকমতো বদলেছে কিনা; camera অদ্ভুত আচরণ করলে module disable করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest LiquidFrame APK from the Download Link and install it.",
+    "Enable LiquidFrame in LSPosed and select the Xiaomi Camera package installed on the device.",
+    "Force-stop the camera, reopen it, and adjust the watermark in the module settings.",
+    "Take a test photo to confirm the watermark changed; disable the module if the camera behaves unexpectedly."
    ]
   }
  ]
