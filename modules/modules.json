@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797349773,
+  "updatedAt": 1797350153,
   "modules": [
     {
       "id": "kernelsu",
@@ -48596,6 +48596,117 @@
       "requirements": "Root, LSPosed, international Bilibili app (com.bilibili.app.in) 6.3.0–6.9.0 tested",
       "social": {
         "github": "https://github.com/Xposed-Modules-Repo/com.tamer.bili",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "fucsuperx",
+      "name": "FucSuperX",
+      "shortName": "FucSuperX",
+      "category": "Customization / OriginOS",
+      "type": "LSPosed",
+      "purpose_bn": "OriginOS 7-এ Atomic Island, liquid glass, notification centre আর status bar সাজানো",
+      "purpose_en": "Customise the Atomic Island, liquid glass, notification centre and status bar on OriginOS 7",
+      "desc_bn": "FucSuperX হলো শুধু OriginOS 7-এর জন্য LSPosed module — অন্য system/version-এ কাজ নাও করতে পারে, এমনকি System UI-তে সমস্যাও হতে পারে। Atomic Island-এ pure-black liquid glass, transparency, Monet রঙের glow, capsule বাড়ানো, live notification whitelist আর সাধারণ notification island-এ তোলা যায়। System liquid glass-এ control centre, notification centre ও notification-এর glass material আর background blur বদলানো যায়; notification centre-এ মাঝখানে বড় clock, custom clock font, landscape split আর background বদলানো যায়। Status bar-এ network speed, battery temperature, battery/signal ring, dual-SIM signal stacking আর icon size 10–35 dp পর্যন্ত সাজানো যায়। Settings-এর home page-এর উপরে entry, share code দিয়ে parameter import/export আর এক tap-এ SystemUI restart আছে।",
+      "desc_en": "FucSuperX is an LSPosed module made only for OriginOS 7 — on other systems or versions it may not work and could even break the System UI. The Atomic Island gets pure-black liquid glass with adjustable transparency, Monet-coloured glow, capsule extension, a live-notification whitelist and ordinary notifications raised onto the island. System liquid glass controls let you tune the glass material and background blur of the control centre, notification centre and notifications; the notification centre gains a centred large clock, custom clock font, landscape split view and background replacement. The status bar can show network speed, battery temperature and a battery/signal ring, with dual-SIM signal stacking and icon sizes from 10–35 dp. There is an entry at the top of Settings home, parameter import/export by share code and one-tap SystemUI restart.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোনে OriginOS 7, root আর libxposed API 101+ সমর্থন করা LSPosed আছে।",
+        "Download Link থেকে সর্বশেষ FucSuperX APK download করে install করো।",
+        "LSPosed-এ module enable করে System UI, vivo SystemUI plugin আর Settings scope-এ tick করো; দরকার অনুযায়ী system framework, launcher ও HiBoard-ও যোগ করো।",
+        "ফোন reboot বা soft-reboot করো।",
+        "Settings-এর উপরের entry বা LSPosed module settings থেকে island, glass, notification centre আর status bar সাজাও।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone runs OriginOS 7 with root and an LSPosed that supports libxposed API 101+.",
+        "Download and install the latest FucSuperX APK from the Download Link.",
+        "Enable the module in LSPosed and tick System UI, the vivo SystemUI plugin and Settings in the scope; add the system framework, launcher and HiBoard if you need those features.",
+        "Reboot or soft-reboot the phone.",
+        "Open the entry at the top of Settings or the LSPosed module settings and customise the island, glass, notification centre and status bar."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.luze0y.fucsuperx",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.luze0y.fucsuperx/releases",
+      "downloadLabel": "Download Link",
+      "developer": "LuZe0y",
+      "requirements": "Root, OriginOS 7 only, LSPosed with libxposed API 101+",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.luze0y.fucsuperx",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "iqoo-direct-charge",
+      "name": "iQOO Direct Charge",
+      "shortName": "iQOO Direct Charge",
+      "category": "Gaming / Charging",
+      "type": "LSPosed",
+      "purpose_bn": "iQOO/vivo ফোনে game বা বেছে নেওয়া app-এ factory direct-drive charging চালু করে",
+      "purpose_en": "Triggers factory direct-drive charging for games or chosen apps on iQOO/vivo phones",
+      "desc_bn": "iQOO Direct Charge সমর্থিত iQOO/vivo device-এ factory Game Cube-এর direct-drive power supply linkage দেয় — default-এ Game Cube চেনা game অনুসরণ করে, আবার নিজে যেকোনো foreground app বেছে নেওয়া যায়, আর সর্বনিম্ন battery level 20%–100% সেট করা যায়। এটি default-এ বন্ধ থাকে, battery reporting, thermal control বা নিচের power policy বদলায় না; শর্ত মিললে factory-কে request পাঠায়, চালু করা না-করা factory confirmation আর system protection-এর হাতে। শুধু Game Cube process-এ inject হয়। LSPosed Modern API 102 আর সমর্থিত Game Cube version (15.0.07.02_de, 15.0.08.01_de, 15.0.08.02_de যাচাই করা) লাগে; বর্তমান release test-signed pre-release, তাই signature মিললেই কেবল পুরনো test package-এর উপর install হবে।",
+      "desc_en": "iQOO Direct Charge brings the factory Game Cube direct-drive power supply linkage to supported iQOO/vivo devices — by default it follows games Game Cube recognises, or you can pick any foreground app yourself, with a minimum battery level adjustable from 20% to 100%. It is off by default and does not change battery reporting, thermal control or low-level power policy; when conditions match it sends a request to the factory service, and the factory confirmation and system protections decide whether it actually turns on. It injects only into the Game Cube process. It needs LSPosed Modern API 102 and a supported Game Cube version (15.0.07.02_de, 15.0.08.01_de and 15.0.08.02_de verified); the current release is a test-signed pre-release, so it only installs over an older test package with the same signature.",
+      "tutorial_bn": [
+        "নিশ্চিত করো device direct-drive charging সমর্থন করে, rootসহ LSPosed Modern API 102 আছে, আর Game Cube version সমর্থিত।",
+        "Download Link থেকে APK download করে install করো — source repo থেকে নিজে build কোরো না।",
+        "LSPosed-এ module enable করে scope-এ শুধু Game Cube (com.vivo.gamecube) tick করো।",
+        "Module app খুলে master switch নিজে চালু করো, linkage range আর battery threshold বেছে নাও।",
+        "Reboot-এর পর কাজ না করলে একবার factory Game Cube খুলে তার daemon চালু করে তারপর target app-এ ঢোকো।"
+      ],
+      "tutorial_en": [
+        "Make sure the device supports direct-drive charging, with root, LSPosed Modern API 102 and a supported Game Cube version.",
+        "Download and install the APK from the Download Link — do not build it yourself from the source repo.",
+        "Enable the module in LSPosed and tick only Game Cube (com.vivo.gamecube) in the scope.",
+        "Open the module app, turn the master switch on yourself, and choose the linkage range and battery threshold.",
+        "If it does not trigger after a reboot, open the factory Game Cube once to start its daemon, then enter the target app."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.ykl03.iqoo_direct_charge",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.ykl03.iqoo_direct_charge/releases",
+      "downloadLabel": "Download Link",
+      "developer": "ykl03",
+      "requirements": "Root, LSPosed Modern API 102, supported iQOO/vivo device and Game Cube version",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.ykl03.iqoo_direct_charge",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hma-addon",
+      "name": "HMA-Addon",
+      "shortName": "HMA-Addon",
+      "category": "Privacy / App List",
+      "type": "LSPosed",
+      "purpose_bn": "Hide My AppList module-কে নতুন UI, preset আর system settings hiding দিয়ে বাড়ায়",
+      "purpose_en": "Extends the Hide My AppList module with a new UI, presets and system-settings hiding",
+      "desc_bn": "HMA-Addon হলো Hide My AppList (HMA)-এর add-on, যা HMA-কে আরও সুবিধাজনক করে: Miuix-style নতুন UI, তৈরি preset ব্যবহারের সুবিধা, আর system settings থেকে app লুকানোর feature যোগ করে। এটি নিজে app লুকায় না — মূল Hide My AppList module আগে থেকে চালু থাকতে হবে, তার উপরেই এই add-on কাজ করে।",
+      "desc_en": "HMA-Addon is an add-on for Hide My AppList (HMA) that makes HMA easier to use: a new Miuix-style UI, ready-made presets, and a feature to hide apps from system settings as well. It does not hide apps by itself — the main Hide My AppList module must already be running, and this add-on works on top of it.",
+      "tutorial_bn": [
+        "আগে Hide My AppList module install ও LSPosed-এ enable করে ঠিকমতো চালু আছে কিনা নিশ্চিত করো।",
+        "Download Link থেকে সর্বশেষ HMA-Addon APK download করে install করো।",
+        "LSPosed Manager-এ HMA-Addon enable করে এর recommended scope tick করো।",
+        "ফোন reboot করো, অথবা সংশ্লিষ্ট process restart করো।",
+        "HMA-Addon খুলে preset বেছে নাও আর system settings hiding দরকারমতো চালু করো।"
+      ],
+      "tutorial_en": [
+        "First make sure the Hide My AppList module is installed, enabled in LSPosed and working.",
+        "Download and install the latest HMA-Addon APK from the Download Link.",
+        "Enable HMA-Addon in LSPosed Manager and tick its recommended scope.",
+        "Reboot the phone, or restart the affected processes.",
+        "Open HMA-Addon, pick a preset and turn on system-settings hiding as needed."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/cc.meteormc.hmapro",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/cc.meteormc.hmapro/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Meteor2333",
+      "requirements": "Root, LSPosed, Hide My AppList module already working",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/cc.meteormc.hmapro",
         "telegram": "",
         "website": "",
         "x": "",
