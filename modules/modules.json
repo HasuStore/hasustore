@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797294018,
+ "updatedAt": 1797294293,
  "modules": [
   {
    "id": "kernelsu",
@@ -32593,6 +32593,150 @@
     "Reboot the phone so the audio policy is applied before audioserver starts.",
     "Connect your LHDC headphone, play music, and confirm sound plays and Bluetooth settings show the LHDC codec.",
     "If anything is wrong, remove the module in your root manager and reboot to restore the original state; a backup is kept in /sdcard/lhdc-a2dp-backup/."
+   ]
+  },
+  {
+   "id": "keyboard-bar",
+   "name": "Keyboard bar",
+   "shortName": "Keyboard bar",
+   "category": "Keyboard / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "যেকোনো keyboard-এর নিচে shortcut, cursor slide, clipboard history ও ঘন ঘন ব্যবহৃত বাক্যের bar যোগ করা",
+   "purpose_en": "Add a bar under any keyboard with shortcuts, cursor slide, clipboard history and frequent phrases",
+   "desc_bn": "Keyboard bar একটি LSPosed module যা যেকোনো keyboard-এর key-এর নিচে একটি অতিরিক্ত bar যোগ করে: shortcut button, আঙুল স্লাইড করে cursor সরানো, clipboard history এবং ঘন ঘন ব্যবহৃত বাক্য। বাম বা ডান button long-press করে তার shortcut বেছে নেওয়া যায়। Android 11 বা তার নতুন সংস্করণ এবং নিজের navigation bar আঁকে এমন keyboard (gesture navigation) দরকার।",
+   "desc_en": "Keyboard bar is an LSPosed module that adds a bar under the keys of any keyboard: shortcut buttons, cursor movement by sliding, clipboard history and frequent phrases. Long-press the left or right button to choose its shortcut. It needs Android 11 or newer and a keyboard that draws its own navigation bar (gesture navigation).",
+   "image": "https://opengraph.githubassets.com/1/lazyspam/ime-bar",
+   "downloadUrl": "https://github.com/lazyspam/ime-bar/releases",
+   "downloadLabel": "Download Link",
+   "developer": "lazyspam",
+   "requirements": "Android 11+, LSPosed, gesture navigation keyboard (Gboard, SwiftKey, etc.)",
+   "social": {
+    "github": "https://github.com/lazyspam/ime-bar",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ImeBar APK download করে install করো।",
+    "LSPosed-এ Keyboard bar enable করো এবং নিজের keyboard (Gboard, SwiftKey ইত্যাদি) scope-এ যোগ করো।",
+    "Keyboard app force stop করো, অথবা ফোন reboot করো।",
+    "Keyboard খুলে key-এর নিচের bar ব্যবহার করো; বাম বা ডান button long-press করে shortcut বদলাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest ImeBar APK from the Download Link and install it.",
+    "Enable Keyboard bar in LSPosed and add your keyboard (Gboard, SwiftKey, etc.) to its scope.",
+    "Force stop the keyboard app, or reboot the phone.",
+    "Open the keyboard and use the bar under the keys; long-press the left or right button to change its shortcut."
+   ]
+  },
+  {
+   "id": "notyisfolded",
+   "name": "NotyIsFolded",
+   "shortName": "NotyIsFolded",
+   "category": "Notifications / HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ app ও notification category অনুযায়ী notification 'More notifications'-এ fold করা বা মূল তালিকায় ফেরানো",
+   "purpose_en": "On HyperOS, fold notifications into More notifications or move them back, per app and category",
+   "desc_bn": "NotyIsFolded HyperOS-এর জন্য একটি LSPosed module। App ও notification category অনুযায়ী নিয়ম ঠিক করে notification 'More notifications' অংশে fold করা বা মূল তালিকায় ফেরানো যায়, notification-এর আসল গুরুত্ব অপরিবর্তিত থাকে। HyperOS 4-এ পরীক্ষিত, HyperOS 1–3 পরীক্ষামূলক। নিয়ম save করলেই সঙ্গে সঙ্গে কার্যকর হয়; settings থেকে reset করে সব notification আগের system আচরণে ফেরানো যায়।",
+   "desc_en": "NotyIsFolded is an LSPosed module for HyperOS. Set rules by app and notification category to fold notifications into More notifications or move them back to the main list, keeping their original importance unchanged. Verified on HyperOS 4; HyperOS 1–3 are experimental. Rules take effect as soon as they are saved, and a reset in settings restores the system behaviour for all notifications.",
+   "image": "https://opengraph.githubassets.com/1/Gitucc/NotyIsFolded",
+   "downloadUrl": "https://github.com/Gitucc/NotyIsFolded/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Gitucc",
+   "requirements": "Android 14+, HyperOS with More notifications, LSPosed with libxposed API 102",
+   "social": {
+    "github": "https://github.com/Gitucc/NotyIsFolded",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ NotyIsFolded APK download করে install করো।",
+    "LSPosed-এ module enable করে System UI (com.android.systemui) scope-এ যোগ করো।",
+    "System UI একবার restart করো (বা ফোন reboot করো)।",
+    "App খুলে app ও notification category বেছে 'Fold', 'Unfold' বা 'Follow system' ঠিক করো — save করলেই নিয়ম কার্যকর হবে।",
+    "সব আগের মতো করতে settings থেকে rules reset করো, অথবা scope সরিয়ে System UI restart করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest NotyIsFolded APK from the Download Link and install it.",
+    "Enable the module in LSPosed and add System UI (com.android.systemui) to its scope.",
+    "Restart System UI once (or reboot the phone).",
+    "Open the app, pick an app and notification category, then choose Fold, Unfold or Follow system — rules apply as soon as they are saved.",
+    "To restore everything, reset the rules in settings, or remove the scope and restart System UI."
+   ]
+  },
+  {
+   "id": "clipboard-whitelist",
+   "name": "ClipboardWhitelist",
+   "shortName": "ClipboardWhitelist",
+   "category": "Clipboard / Privacy",
+   "type": "LSPosed / Xposed",
+   "purpose_bn": "Android 10+ এ clipboard whitelist চালু করে পছন্দের app-কে clipboard ব্যবহারের অনুমতি দেওয়া",
+   "purpose_en": "Enable a clipboard whitelist on Android 10+ so chosen apps can use the clipboard",
+   "desc_bn": "ClipboardWhitelist একটি Xposed/LSPosed module যা Android 10 ও তার পরের সংস্করণে clipboard whitelist চালু করে। Android 10 থেকে background app-এর clipboard পড়া সীমিত; এই module দিয়ে নির্দিষ্ট app-কে whitelist করে সেই সীমাবদ্ধতা থেকে ছাড় দেওয়া যায়, যাতে দরকারি app ঠিকমতো copy-paste করতে পারে।",
+   "desc_en": "ClipboardWhitelist is an Xposed/LSPosed module that enables a clipboard whitelist on Android 10 and later. Since Android 10, background apps are restricted from reading the clipboard; this module lets specific apps be whitelisted past that restriction so the apps you need can copy and paste properly.",
+   "image": "https://opengraph.githubassets.com/1/fei-ke/ClipboardWhitelist",
+   "downloadUrl": "https://github.com/fei-ke/ClipboardWhitelist/releases",
+   "downloadLabel": "Download Link",
+   "developer": "fei-ke",
+   "requirements": "Android 10+, LSPosed / Xposed",
+   "social": {
+    "github": "https://github.com/fei-ke/ClipboardWhitelist",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে তোমার Android সংস্করণ অনুযায়ী সর্বশেষ ClipboardWhitelist APK download করে install করো।",
+    "LSPosed-এ module enable করো এবং System Framework scope-এ রাখো।",
+    "ফোন reboot করো।",
+    "Module-এর settings-এ যেসব app-কে clipboard ব্যবহারের অনুমতি দিতে চাও সেগুলো whitelist-এ যোগ করো।"
+   ],
+   "tutorial_en": [
+    "Download the ClipboardWhitelist APK matching your Android version from the Download Link and install it.",
+    "Enable the module in LSPosed with System Framework in its scope.",
+    "Reboot the phone.",
+    "In the module settings, add the apps you want to allow clipboard access to the whitelist."
+   ]
+  },
+  {
+   "id": "pushawake-hyperos4",
+   "name": "PushAwake",
+   "shortName": "PushAwake",
+   "category": "Notifications / HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS 4-এ lock screen ও standby-তে Google FCM notification দেরি বা না আসার সমস্যা ঠিক করা",
+   "purpose_en": "Fix delayed or missing Google FCM notifications during lock screen and standby on HyperOS 4",
+   "desc_bn": "PushAwake Xiaomi HyperOS 4 / Android 17-এর জন্য একটি LSPosed module যা Google FCM push-এর পুরো পথ ঠিক করে: GMS long connection রক্ষা করা, নির্দিষ্ট app-কে FCM দিয়ে জাগানো এবং lock screen/standby-তে জমে থাকা notification-এর দেরি কমানো। এটি শুধু FCM channel-এর জন্য, কোনো proxy বা VPN দেয় না — ফোনে আগে থেকেই Google FCM-এ পৌঁছানোর ব্যবস্থা থাকতে হবে। কোন app জাগবে তা নিজে বেছে নেওয়া যায়, সব app-কে সারাক্ষণ background-এ চালাতে হয় না।",
+   "desc_en": "PushAwake is an LSPosed module for Xiaomi HyperOS 4 / Android 17 that fixes the whole Google FCM push path: protecting the GMS long connection, waking chosen apps for FCM delivery, and reducing notification delay while the phone is locked or in standby. It only covers the FCM channel and provides no proxy or VPN — the phone must already be able to reach Google FCM. You choose which apps may wake, so not every app has to run in the background all the time.",
+   "image": "https://opengraph.githubassets.com/1/VirgoooooX/HyperOS4-PushAwake",
+   "downloadUrl": "https://github.com/VirgoooooX/HyperOS4-PushAwake/releases",
+   "downloadLabel": "Download Link",
+   "developer": "VirgoooooX",
+   "requirements": "HyperOS 4 / Android 17, LSPosed with LibXposed API 102, working Google FCM access",
+   "social": {
+    "github": "https://github.com/VirgoooooX/HyperOS4-PushAwake",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ PushAwake APK download করে install করো; অন্য কোনো FCM fix module থাকলে আগে disable করো।",
+    "LSPosed-এ PushAwake enable করে scope-এ System Framework, com.miui.powerkeeper ও com.google.android.gms আছে কি না নিশ্চিত করো।",
+    "ফোন স্বাভাবিকভাবে reboot করো।",
+    "Module-এর management screen খুলে কোন app notification পাবে সেই তালিকা, Night Freeze ও MCS switch ঠিক করো।",
+    "Status check দিয়ে module ঠিকমতো লেগেছে কি না দেখো এবং lock screen-এ আসল notification পরীক্ষা করে তারপর স্থায়ী settings রাখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest PushAwake APK from the Download Link and install it; disable any other FCM fix module first.",
+    "Enable PushAwake in LSPosed and confirm the scope includes System Framework, com.miui.powerkeeper and com.google.android.gms.",
+    "Reboot the phone normally.",
+    "Open the module management screen and configure the app list, Night Freeze and the MCS switch.",
+    "Use the status check to confirm the hooks are active, test a real lock-screen notification, then keep your long-term settings."
    ]
   }
  ]
