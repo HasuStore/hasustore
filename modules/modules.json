@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797350535,
+  "updatedAt": 1797350937,
   "modules": [
     {
       "id": "kernelsu",
@@ -48818,6 +48818,43 @@
       "requirements": "Root, vivo OriginOS, Vector/LSPosed, QQ Music Lite",
       "social": {
         "github": "https://github.com/Xposed-Modules-Repo/io.github.xkkabishou.vtmusic",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "mirafix",
+      "name": "Mirafix",
+      "shortName": "Mirafix",
+      "category": "Fix / HyperOS",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "HyperOS থেকে non-Xiaomi display-তে stock Miracast cast-এর error 1008 ঠিক করা",
+      "purpose_en": "Fix stock Miracast casting from HyperOS to non-Xiaomi displays (error 1008)",
+      "desc_bn": "Mirafix Xiaomi/HyperOS-এর stock Miracast/WFD cast non-Xiaomi wireless display-তে (Newlink, EZCast ইত্যাদি) connect হয়েই error 1008 দিয়ে fail হওয়ার সমস্যা ঠিক করে। কারণ surfaceflinger-এর ভেতরে: display output buffer-এ protected flag যোগ হয়ে secure heap-এ চলে যায়, অথচ encoder non-secure buffer চায়। HyperCeiler-এর 'যেকোনো app-এ screenshot' ধরনের switch এই bug-এর পরিচিত trigger। Mirafix install-এর সময় ফোনের নিজের libsurfaceflinger.so পড়ে নির্দিষ্ট instruction খুঁজে patch করে, যাতে output buffer কখনো protected না হয় — switch চালু থাকলেও cast চলবে। Magisk, KernelSU বা ReZukisu root লাগে; সব HyperOS device-এর জন্য তৈরি, model whitelist নেই।",
+      "desc_en": "Mirafix fixes stock Miracast/WFD casting from Xiaomi/HyperOS to non-Xiaomi wireless displays (Newlink, EZCast and similar) failing with error 1008 right after connecting. The cause sits inside surfaceflinger: the display output buffer gets a protected flag and lands on the secure heap, while the encoder requires non-secure buffers. HyperCeiler's 'allow screenshots in any app' style switches are a known trigger. At install time Mirafix reads the phone's own libsurfaceflinger.so, locates the exact instruction and patches it so output buffers are never protected — casting then works whether that switch is on or not. It needs Magisk, KernelSU or ReZukisu root and is designed for every HyperOS device, with no model whitelist.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোনে HyperOS আর Magisk/KernelSU/ReZukisu root আছে।",
+        "Download Link থেকে সর্বশেষ Mirafix zip download করো।",
+        "Root manager-এর Modules tab থেকে zip-টি install করো; install-এর সময় module নিজে ফোনের libsurfaceflinger.so যাচাই করে patch বসাবে।",
+        "ফোন reboot করো।",
+        "Stock cast দিয়ে non-Xiaomi display-তে connect করে দেখো ছবি আসছে কিনা (error 1008 আর আসার কথা নয়)।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone runs HyperOS with Magisk, KernelSU or ReZukisu root.",
+        "Download the latest Mirafix zip from the Download Link.",
+        "Install the zip from your root manager's Modules tab; during installation the module checks the phone's own libsurfaceflinger.so and applies the patch.",
+        "Reboot the phone.",
+        "Cast with the stock casting app to a non-Xiaomi display and check the picture appears instead of error 1008."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Petittux1/Mirafix",
+      "downloadUrl": "https://github.com/Petittux1/Mirafix/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Petittux1",
+      "requirements": "Root (Magisk, KernelSU or ReZukisu), Xiaomi HyperOS",
+      "social": {
+        "github": "https://github.com/Petittux1/Mirafix",
         "telegram": "",
         "website": "",
         "x": "",
