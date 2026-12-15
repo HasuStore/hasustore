@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797318111,
+ "updatedAt": 1797318452,
  "modules": [
   {
    "id": "kernelsu",
@@ -40770,6 +40770,80 @@
     "github": "https://github.com/dikeckaan/u30p-boot-video",
     "telegram": "",
     "website": "https://kaandikec.com/u30p-boot-video/",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "flux-oneui-blur",
+   "name": "Flux",
+   "shortName": "Flux",
+   "category": "Quick Settings",
+   "type": "LSPosed / Vector + Magisk / KernelSU",
+   "purpose_bn": "Samsung One UI Quick Panel-এ AOSP live blur ও smooth spring animation আনা",
+   "purpose_en": "Bring AOSP live blur and smooth spring animations to Samsung One UI's Quick Panel",
+   "desc_bn": "Samsung One UI-এর জন্য Xposed (Vector/LSPosed) module যা Quick Panel-এ AOSP live blur চালু করে এবং notification shade ও Quick Settings-কে মিলিয়ে blur সহ আরও smooth spring-driven animation দেয়। One UI 8.5-এ tested, One UI 7+ এ চলার কথা। সঙ্গে একটি props module (flux-props.zip) root manager দিয়ে flash করতে হয়, তারপর APK install করে System UI scope-এ enable করতে হয়।",
+   "desc_en": "An Xposed module (Vector/LSPosed) for Samsung One UI that enables AOSP live blur in the Quick Panel and gives the notification shade and Quick Settings a smoother spring-driven animation with a matching blur. Tested on One UI 8.5 and should work on One UI 7+. A companion props module (flux-props.zip) is flashed from the root manager first, then the APK is installed and enabled with the System UI scope.",
+   "tutorial_bn": [
+    "Rooted Samsung ফোনে One UI 7+ (8.5-এ tested), Magisk/KernelSU আর Vector/LSPosed থাকতে হবে।",
+    "Download Link থেকে flux-props.zip ও Flux APK দুটোই download করো।",
+    "Root manager app-এ Modules → Install from storage থেকে flux-props.zip flash করে ফোন reboot করো।",
+    "Flux APK install করো।",
+    "Vector/LSPosed-এ Flux enable করে scope-এ System UI select করো, তারপর System UI restart করো অথবা reboot করো।"
+   ],
+   "tutorial_en": [
+    "You need a rooted Samsung phone on One UI 7+ (tested on 8.5) with Magisk/KernelSU and Vector/LSPosed.",
+    "Download both flux-props.zip and the Flux APK from the Download Link.",
+    "Flash flux-props.zip from your root manager under Modules, Install from storage, then reboot.",
+    "Install the Flux APK.",
+    "Enable Flux in Vector/LSPosed with the System UI scope, then restart System UI or reboot."
+   ],
+   "image": "https://opengraph.githubassets.com/1/H33CKER/Flux",
+   "downloadUrl": "https://github.com/H33CKER/Flux/releases",
+   "downloadLabel": "Download Link",
+   "developer": "H33CKER",
+   "requirements": "Samsung One UI 7+ (tested on 8.5); Magisk/KernelSU for the props module; Vector/LSPosed",
+   "social": {
+    "github": "https://github.com/H33CKER/Flux",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "recentskeeper",
+   "name": "RecentsKeeper",
+   "shortName": "RecentsKeeper",
+   "category": "System Tweaks",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS/realme UI-তে Recent card সরালেও পছন্দের app-এর process বাঁচিয়ে রাখা",
+   "purpose_en": "Keep chosen apps' processes alive on ColorOS/realme UI even after their Recents card is swiped away",
+   "desc_bn": "ColorOS / realme UI-র (ColorOS 16, Android 16-এ tested) জন্য LSPosed module: Recent থেকে card swipe করে সরালে বা one-key cleaner চালালে কোন app-এর process শেষ হবে আর কোনটা বাঁচবে তা app অনুযায়ী বেছে নেওয়া যায় — card ঠিকই disappears, শুধু process kill আটকানো হয়। Reverse mode-এ unchecked app-গুলো protect করা যায়। কোনো INTERNET permission নেই, config শুধু ফোনেই থাকে, আর save করলেই সর্বোচ্চ 3 সেকেন্ডে কার্যকর হয়, reboot লাগে না।",
+   "desc_en": "An LSPosed module for ColorOS / realme UI (tested on ColorOS 16, Android 16): choose per app whether swiping its Recents card away or running the one-key cleaner kills its process — the card still disappears, only the process kill is suppressed. A reverse mode protects the unchecked apps instead. It requests no INTERNET permission, keeps its config on-device, and saved changes take effect within about 3 seconds with no reboot.",
+   "tutorial_bn": [
+    "Rooted ColorOS/realme UI ফোনে LSPosed থাকতে হবে (ColorOS 16-এ tested)।",
+    "Download Link থেকে সর্বশেষ RecentsKeeper APK download করে install করো।",
+    "LSPosed-এ RecentsKeeper enable করে scope-এ System Framework (system) অবশ্যই রাখো; com.android.launcher-ও select করা ভালো, নাহলে card disappear নাও হতে পারে।",
+    "ফোন reboot করো, কারণ system_server শুধু boot-এর সময় inject হয়।",
+    "App-কে Modify system settings (WRITE_SETTINGS) permission দাও, তারপর app খুলে যেসব app বাঁচিয়ে রাখতে চাও সেগুলো tick করে save করো — সঙ্গে সঙ্গে কার্যকর হবে।"
+   ],
+   "tutorial_en": [
+    "You need a rooted ColorOS/realme UI phone with LSPosed (tested on ColorOS 16).",
+    "Download and install the latest RecentsKeeper APK from the Download Link.",
+    "Enable RecentsKeeper in LSPosed and make sure System Framework (system) is in the scope; also tick com.android.launcher, otherwise cards may not disappear.",
+    "Reboot, because system_server is only injected at boot.",
+    "Grant the Modify system settings (WRITE_SETTINGS) permission, then open the app, tick the apps to protect and save — it takes effect immediately."
+   ],
+   "image": "https://opengraph.githubassets.com/1/VWV2005/recents-keeper",
+   "downloadUrl": "https://github.com/VWV2005/recents-keeper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "VWV2005",
+   "requirements": "Rooted ColorOS / realme UI (tested on ColorOS 16, Android 16); LSPosed",
+   "social": {
+    "github": "https://github.com/VWV2005/recents-keeper",
+    "telegram": "",
+    "website": "",
     "x": "",
     "youtube": ""
    }
