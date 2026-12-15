@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797315599,
+ "updatedAt": 1797315915,
  "modules": [
   {
    "id": "kernelsu",
@@ -40361,6 +40361,43 @@
    "requirements": "Root; LSPosed; Telegram",
    "social": {
     "github": "https://github.com/Xposed-Modules-Repo/io.github.lsposed.disabletgscreenshot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "fold-app-layout",
+   "name": "Fold App Layout",
+   "shortName": "Fold App Layout",
+   "category": "Per-App Customization / Foldable",
+   "type": "LSPosed",
+   "purpose_bn": "Foldable ফোনে DPI না বদলে app-এর বড়-screen layout আগেভাগে চালু করা",
+   "purpose_en": "Trigger large-screen app layouts early on foldables without changing DPI",
+   "desc_bn": "Experimental Xposed module — foldable-এর ভেতরের screen-এ যেসব app 840dp-তে বড়-screen (দুই কলাম) layout দেয়, সেগুলোকে 600dp থেকেই সেই layout দিতে বাধ্য করে; আসল DPI, font scale আর window size অপরিবর্তিত থাকে। App list, search, আলাদা on/off switch আর rule মিলেছে কিনা তার status আছে। Developer-এর test: MIX Fold 2, LineageOS 24 / Android 17, Vector 2.2; অন্য পরিবেশে যাচাই হয়নি, তাই সব app-এ কাজ নাও করতে পারে।",
+   "desc_en": "An experimental Xposed module — apps that switch to a large-screen (two-column) layout at 840dp are made to use that layout from 600dp on a foldable's inner screen, while real DPI, font scale and window size stay unchanged. It has an app list, search, per-app switches and rule-match status. Developer-tested on a MIX Fold 2, LineageOS 24 / Android 17, Vector 2.2; other setups are unverified, so it may not work in every app.",
+   "tutorial_bn": [
+    "Root করা foldable ফোনে Android 14+ আর Vector / LSPosed থাকতে হবে।",
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed / Vector-এ module enable করে যেসব app বদলাতে চাও সেগুলো scope-এ দাও।",
+    "Fold App Layout খুলে search করে সেই appগুলোতে tick দাও।",
+    "Target app আবার খোলো — বড়-screen layout এলে কাজ করছে; tick তুলে দিলে আগের নিয়মে ফিরবে।"
+   ],
+   "tutorial_en": [
+    "You need Android 14+ and Vector / LSPosed on a rooted foldable phone.",
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in LSPosed / Vector and add the apps you want to adjust to its scope.",
+    "Open Fold App Layout, search and tick those apps.",
+    "Reopen the target app — if the large-screen layout appears it is working; unticking restores the original rule."
+   ],
+   "image": "https://opengraph.githubassets.com/1/wzuivcsyuiopas-cmd/FoldAppLayout",
+   "downloadUrl": "https://github.com/wzuivcsyuiopas-cmd/FoldAppLayout/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wzuivcsyuiopas-cmd",
+   "requirements": "Root; Android 14+; Vector / LSPosed; foldable phone",
+   "social": {
+    "github": "https://github.com/wzuivcsyuiopas-cmd/FoldAppLayout",
     "telegram": "",
     "website": "",
     "x": "",
