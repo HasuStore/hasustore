@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797299730,
+ "updatedAt": 1797300003,
  "modules": [
   {
    "id": "kernelsu",
@@ -34436,6 +34436,115 @@
     "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
     "Restart the launcher, open Recents and check the new layout.",
     "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "notification-guard",
+   "name": "NotificationGuard",
+   "shortName": "NotificationGuard",
+   "category": "Notifications / Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "Notification channel অনুযায়ী block করা, status bar icon লুকানো আর notification-এর হিসাব রাখা",
+   "purpose_en": "Block notifications by channel, hide their status bar icons and keep notification statistics",
+   "desc_bn": "NotificationGuard একটি LSPosed notification-channel manager — user space, app ও channel অনুযায়ী block rule বসানো যায়, notification long-press করে সরাসরি channel block করা যায়, আর notification shade-এ রেখেই শুধু status bar icon লুকানো যায়। আজ/৭ দিন/৩০ দিনের হিসাব (পাঠানোর চেষ্টা, module-এর block, update) দেখায়, এক tap-এ সব app-এর notification চালু করার সুবিধা আছে backup-সহ, এবং notification-এর title/body সংরক্ষণ বা online analysis করে না। এটি প্রথম experimental (alpha) version, তাই সাবধানে ব্যবহার করো।",
+   "desc_en": "NotificationGuard is an LSPosed notification channel manager — set blocking rules by user space, app and channel, block a channel straight from a long-pressed notification, and hide only the status bar icon while keeping the notification in the shade. It shows today/7-day/30-day statistics (send attempts, module blocks, updates), can enable notifications for all apps in one tap with a backup, and never stores notification titles or bodies or analyses them online. This is a first experimental alpha, so use it carefully.",
+   "image": "https://opengraph.githubassets.com/1/SlightNekoQAQ/notification-guard",
+   "downloadUrl": "https://github.com/SlightNekoQAQ/notification-guard/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SlightNekoQAQ",
+   "requirements": "Root + LSPosed with libxposed API 102 support",
+   "social": {
+    "github": "https://github.com/SlightNekoQAQ/notification-guard",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে android এবং com.android.systemui select করো।",
+    "ফোন reboot করো যাতে hook ঠিকভাবে load হয়।",
+    "Module app-এর Settings-এ system notification service ও SystemUI-এর অবস্থা যাচাই করে channel refresh করো, তারপর channel page-এ rule বসাও বা notification long-press করে block করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select android and com.android.systemui as its scope.",
+    "Reboot the phone so the hooks load properly.",
+    "Check the system notification service and SystemUI status in the module Settings, refresh channels, then set rules on the channel page or long-press a notification to block it.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "force-status-bar",
+   "name": "Force Status Bar",
+   "shortName": "Force Status Bar",
+   "category": "Status Bar / Fullscreen",
+   "type": "LSPosed",
+   "purpose_bn": "Game ও fullscreen app-এও status bar সবসময় দেখানো",
+   "purpose_en": "Always show the status bar, even in games and fullscreen apps",
+   "desc_bn": "Force Status Bar বেছে নেওয়া app গুলোতে status bar জোর করে দেখায়, যাতে game বা fullscreen app সেটা লুকাতে না পারে — সময়, battery ও notification icon সবসময় চোখে থাকে। কিছু game-এর নিজস্ব fullscreen detection থাকলে পুরোপুরি কাজ নাও করতে পারে, আর কিছু app-এ touch সামান্য নিচে সরে যাওয়ার bug developer জানিয়েছেন।",
+   "desc_en": "Force Status Bar forces the status bar to stay visible in chosen apps so games and fullscreen apps cannot hide it — the clock, battery and notification icons stay in view. Some games have their own fullscreen detection and may not fully obey, and the developer notes a touch-offset bug in some apps.",
+   "image": "https://opengraph.githubassets.com/1/sxhw2021/ForceStatusBar",
+   "downloadUrl": "https://github.com/sxhw2021/ForceStatusBar/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sxhw2021",
+   "requirements": "Root + LSPosed; Android 8.0+",
+   "social": {
+    "github": "https://github.com/sxhw2021/ForceStatusBar",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে target game/app গুলো (ভালো compatibility-র জন্য System Framework-ও) select করো।",
+    "ফোন reboot করো যাতে hook ঠিকভাবে load হয়।",
+    "Target app খুলে দেখো status bar উপরে সবসময় দেখাচ্ছে কিনা; না দেখালে System Framework scope-ও চালু করে reboot করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the target games/apps (plus System Framework for better compatibility) as its scope.",
+    "Reboot the phone so the hooks load properly.",
+    "Open a target app and check the status bar stays at the top; if not, also enable the System Framework scope and reboot.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "rmpifprops",
+   "name": "RmPIFProps",
+   "shortName": "RmPIFProps",
+   "category": "Play Integrity / Custom ROM",
+   "type": "Magisk",
+   "purpose_bn": "Custom ROM-এ গুঁজে দেওয়া PlayIntegrityFix/PixelProps-এর property একবারে মুছে ফেলা",
+   "purpose_en": "Remove baked-in PlayIntegrityFix/PixelProps properties from a custom ROM in one go",
+   "desc_bn": "RmPIFProps একটি single-use Magisk module — যেসব custom AOSP ROM Play Integrity পাস করাতে PlayIntegrityFix, PixelProps বা PiHooks system-এর ভেতরে গুঁজে দেয়, সেগুলোর রেখে যাওয়া property মানগুলো এটি মুছে ফেলে, কারণ ওই fingerprint গুলোই উল্টো unofficial ROM হিসেবে ধরা পড়ার কারণ হয়। প্রতি boot-এ বারবার মোছার দরকার হলে developer-এর RmProps module দেখো।",
+   "desc_en": "RmPIFProps is a single-use Magisk module that removes the property values left behind by PlayIntegrityFix, PixelProps or PiHooks components baked into some custom AOSP ROMs — those very fingerprints are what give unofficial ROMs away. If you need the properties removed on every boot instead, see the developer's RmProps module.",
+   "image": "https://opengraph.githubassets.com/1/Astoritin/RmPIFProps",
+   "downloadUrl": "https://github.com/Astoritin/RmPIFProps/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Astoritin",
+   "requirements": "Magisk (or compatible root manager); custom AOSP ROM with baked-in PIF/PixelProps",
+   "social": {
+    "github": "https://github.com/Astoritin/RmPIFProps",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "Root manager (Magisk/KernelSU/APatch) app-এর Modules tab-এ গিয়ে Install from storage থেকে zip-টি select করে install করো।",
+    "ফোন reboot করো — module-টি একবারই কাজ করে property গুলো মুছে দেয়।",
+    "Reboot-এর পর banking/Play Integrity নির্ভর app গুলো যাচাই করো; দরকার হলে module-টি Modules tab থেকে remove করে আবার reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "In your root manager (Magisk/KernelSU/APatch), open the Modules tab, choose Install from storage and select the zip.",
+    "Reboot the phone — the module runs once and removes the properties.",
+    "After rebooting, check your banking and Play Integrity dependent apps; remove the module from the Modules tab and reboot again if needed."
    ]
   }
  ]
