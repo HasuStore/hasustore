@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797341903,
+  "updatedAt": 1797342207,
   "modules": [
     {
       "id": "kernelsu",
@@ -45477,6 +45477,154 @@
       "requirements": "ColorOS 17 (may work on 16), root, LSPosed/Xposed framework",
       "social": {
         "github": "https://github.com/LSDog/NoFlashMemory",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "relax-rakuten-link",
+      "name": "ReLaX",
+      "shortName": "ReLaX",
+      "category": "Per-App / Rakuten Link",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Rakuten Link অ্যাপের ট্যাব, বিজ্ঞাপন আর কল রেকর্ডিং নিজের মতো সাজানো",
+      "purpose_en": "Customise Rakuten Link tabs, ads and call recording",
+      "desc_bn": "ReLaX একটি অনানুষ্ঠানিক LSPosed মডিউল যা Rakuten Link (jp.co.rakuten.mobile.rcs) কাস্টমাইজ করে: নিচের ট্যাবগুলো (মেসেজ, কল, হোম, E-Care, ওয়ালেট) দেখানো-লুকানো, তালিকার বিজ্ঞাপন ও পয়েন্ট ব্যানার বন্ধ, Rakuten AI আর অফিসিয়াল অ্যাকাউন্টের সারি লুকানো যায়। কল রেকর্ডিংয়ে নিজের মাইক আর অপর পাশের শব্দ একটাই WAV ফাইলে মিক্স হয়ে সেভ হয়, ফাইলের নামে তারিখ ও নম্বর থাকে এবং সেভের ফোল্ডার নিজে বেছে নেওয়া যায়; সেটিংস ও রেকর্ডিং ফোনের বাইরে কোথাও পাঠানো হয় না। Android 8.0+, নতুন libxposed API 102 (Vector-জাতীয়) লাগবে; Rakuten Link 4.0.1-এ পরীক্ষিত। কল রেকর্ডিংয়ের আগে স্থানীয় আইন ও অপর পাশের সম্মতির বিষয়টা মেনে চলো।",
+      "desc_en": "ReLaX is an unofficial LSPosed module that customises Rakuten Link (jp.co.rakuten.mobile.rcs): show or hide the bottom tabs (messages, calls, home, E-Care, wallet), disable ads and points banners in lists, and hide the Rakuten AI and official-account rows. Call recording mixes your microphone and the other side into a single WAV file named with the date and number, saved to a folder you choose; settings and recordings are never sent off the device. Needs Android 8.0+ and a libxposed API 102 framework such as Vector; verified on Rakuten Link 4.0.1. Follow local law and consent rules before recording calls.",
+      "tutorial_bn": [
+        "Download Link থেকে ReLaX APK download করে install করো।",
+        "Vector/LSPosed Manager-এ ReLaX enable করে scope-এ Rakuten Link select করো।",
+        "Rakuten Link restart করো।",
+        "Rakuten Link-এর Home > Settings > ReLaX Settings খোলো।",
+        "প্রথমবার সেটিংস ও রেকর্ডিং সেভের ফোল্ডার বেছে নাও, তারপর ট্যাব, বিজ্ঞাপন আর রেকর্ডিংয়ের অপশন নিজের মতো সাজাও; বদলের পর restart চাইলে 'এখনই restart' দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the ReLaX APK from the Download Link.",
+        "Enable ReLaX in Vector/LSPosed and select Rakuten Link in its scope.",
+        "Restart Rakuten Link.",
+        "Open Home > Settings > ReLaX Settings inside Rakuten Link.",
+        "Choose the folder for settings and recordings the first time, then set the tab, ad and recording options; restart when prompted after changes."
+      ],
+      "image": "https://opengraph.githubassets.com/1/hkzr428/ReLaX",
+      "downloadUrl": "https://github.com/hkzr428/ReLaX/releases",
+      "downloadLabel": "Download Link",
+      "developer": "hkzr428",
+      "requirements": "Android 8.0+, root, Vector/LSPosed with libxposed API 102, Rakuten Link app",
+      "social": {
+        "github": "https://github.com/hkzr428/ReLaX",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "saltsplit",
+      "name": "SaltSplit",
+      "shortName": "SaltSplit",
+      "category": "Per-App / Music",
+      "type": "LSPosed / Xposed",
+      "purpose_bn": "Salt Player-এ গানের শিল্পীদের নিজের বেছে দেওয়া চিহ্ন দিয়ে আলাদা করা",
+      "purpose_en": "Split Salt Player artists with your own custom separators",
+      "desc_bn": "SaltSplit একটি Xposed মডিউল যা Salt Player (椒盐音乐, com.salt.music)-এ শিল্পীর নাম আলাদা করার জন্য নিজের পছন্দের বিভাজক চিহ্ন (separator) ব্যবহার করতে দেয় — যেমন কোনো গানে একাধিক শিল্পীর নাম অদ্ভুত চিহ্ন দিয়ে জোড়া থাকলে সেগুলো আলাদা আলাদা শিল্পী হিসেবে দেখাবে। সেভ করলে মডিউল Salt Player-এর ক্যাশ করা শিল্পী ডাটাবেস পরিষ্কার করার চেষ্টা করে; গানের তথ্য বদলায় না বা হারায় না, শুধু অ্যাপ restart করে মিউজিক লাইব্রেরি refresh করলেই নতুন ভাগ কার্যকর হয়। তত্ত্বগতভাবে সব সংস্করণে চলার কথা, সাম্প্রতিক internal preview-তে পরীক্ষিত।",
+      "desc_en": "SaltSplit is an Xposed module that lets Salt Player (com.salt.music) split artist names using separator characters you choose — handy when a track joins several artists with an unusual symbol, so each artist appears separately. Saving tries to clear Salt Player's cached artist database; song information is not changed or lost, and restarting the app and refreshing the music library applies the new splitting. It should work on all versions in theory and was tested on a recent internal preview.",
+      "tutorial_bn": [
+        "Download Link থেকে SaltSplit APK download করে install করো।",
+        "LSPosed Manager-এ SaltSplit enable করে scope-এ Salt Player (com.salt.music) select করো।",
+        "SaltSplit অ্যাপ খুলে নিজের বিভাজক চিহ্নগুলো লিখে সেভ করো।",
+        "Salt Player restart করো।",
+        "Salt Player-এ মিউজিক লাইব্রেরি refresh করলেই শিল্পীরা নতুন নিয়মে আলাদা দেখাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the SaltSplit APK from the Download Link.",
+        "Enable SaltSplit in the LSPosed manager and select Salt Player (com.salt.music) in its scope.",
+        "Open SaltSplit, enter your separator characters and save.",
+        "Restart Salt Player.",
+        "Refresh the music library in Salt Player so artists appear split by the new rule."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Kwensiu/SaltSplit",
+      "downloadUrl": "https://github.com/Kwensiu/SaltSplit/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Kwensiu",
+      "requirements": "Root, LSPosed/Xposed framework, Salt Player (com.salt.music)",
+      "social": {
+        "github": "https://github.com/Kwensiu/SaltSplit",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "omnicam-x9s-pro",
+      "name": "OmniCam X9s Pro",
+      "shortName": "OmniCam X9s Pro",
+      "category": "Camera / ColorOS",
+      "type": "KernelSU + LSPosed",
+      "purpose_bn": "OPPO Find X9s Pro-র ক্যামেরা ও গ্যালারিতে 25MP, ফিল্ম কালার আর বাড়তি মোড যোগ করা",
+      "purpose_en": "Add 25MP, film colour science and extra modes to the OPPO Find X9s Pro camera and gallery",
+      "desc_bn": "OmniCam X9s Pro শুধু OPPO Find X9s Pro (PME110, ColorOS 17)-এর জন্য বানানো KernelSU + LSPosed (libxposed API 102) ক্যামেরা ও গ্যালারি এনহ্যান্সমেন্ট: সাধারণ মোডে 25MP ছবি (5780×4352) সরাসরি তোলা, সাতটি ফিল্ম-ধাঁচের কালার লুক (Hasselblad HNCS, Leica M9, Panasonic Neo, Canon R5, AgX Film, Portra 400, 50D Cinema) সব ফিল্টার গ্রুপে, Ricoh GR মোড, realme-ধাঁচের vibe টোন, POP Polaroid ফ্রেম, সামনের ক্যামেরায় 0.8x–4x ফ্রি জুম, AI কম্পোজিশন আর XPAN লাইভ ফটো সাপোর্ট। সঙ্গে HDR ডিসপ্লে ব্যালান্স, প্রো মোডে AF পিকিং, 4K/60fps ভিডিও ফিল্টার আনলক, কাস্টম ওয়াটারমার্ক, শাটার শব্দ বদল, গ্যালারিতে সব ওয়াটারমার্ক আনলক আর লাইভ ফটোর 60 সেকেন্ড export সীমা। KernelSU মডিউল ZIP (সিস্টেম রিসোর্স) আর LSPosed APK — দুটোই লাগে।",
+      "desc_en": "OmniCam X9s Pro is a KernelSU + LSPosed (libxposed API 102) camera and gallery enhancement made only for the OPPO Find X9s Pro (PME110, ColorOS 17): direct 25MP photos (5780x4352) in normal mode, seven film-style colour looks (Hasselblad HNCS, Leica M9, Panasonic Neo, Canon R5, AgX Film, Portra 400, 50D Cinema) injected into every filter group, a Ricoh GR mode, realme-style vibe tones, POP Polaroid frames, 0.8x-4x free front-camera zoom, AI composition and XPAN live-photo support. It also adds HDR display balancing, AF peaking in Pro mode, 4K/60fps video filter unlock, custom watermarks, shutter-sound switching, all gallery watermarks unlocked and a 60-second live-photo export limit. Both parts are needed: the KernelSU module ZIP for system resources and the LSPosed APK.",
+      "tutorial_bn": [
+        "Download Link থেকে OmniCam-X9sPro KSU Module ZIP আর APK — দুটোই download করো।",
+        "KernelSU Manager-এর Modules ট্যাব থেকে ZIP-টা install করো, কিন্তু এখনই reboot দিও না।",
+        "APK install করে LSPosed/Vector-এ OmniCam enable করো এবং scope-এ ক্যামেরা ও গ্যালারি অ্যাপ select করো।",
+        "ফোন reboot দাও, যাতে KernelSU মডিউল আর hook দুটোই লোড হয়।",
+        "OmniCam অ্যাপ খুলে 25MP, কালার লুক, GR মোডসহ পছন্দের অপশনগুলো ON করো, তারপর ক্যামেরা খুলে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download both files from the Download Link: the OmniCam-X9sPro KSU module ZIP and the APK.",
+        "Install the ZIP from the Modules tab of the KernelSU manager, but do not reboot yet.",
+        "Install the APK, enable OmniCam in LSPosed/Vector and select the camera and gallery apps in its scope.",
+        "Reboot the phone so both the KernelSU module and the hooks load.",
+        "Open the OmniCam app and turn on the options you want, such as 25MP, colour looks and GR mode, then test in the camera."
+      ],
+      "image": "https://opengraph.githubassets.com/1/KharisJack/OmniCam-X9sPro",
+      "downloadUrl": "https://github.com/KharisJack/OmniCam-X9sPro/releases",
+      "downloadLabel": "Download Link",
+      "developer": "KharisJack",
+      "requirements": "OPPO Find X9s Pro (PME110) on ColorOS 17 only, KernelSU root, LSPosed/Vector with libxposed API 102",
+      "social": {
+        "github": "https://github.com/KharisJack/OmniCam-X9sPro",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "oplus-camera-fido",
+      "name": "OPlus Camera Passkey",
+      "shortName": "OPlus Camera Passkey",
+      "category": "Camera / ColorOS",
+      "type": "Vector / LSPosed",
+      "purpose_bn": "ColorOS ক্যামেরা দিয়ে স্ক্যান করা Passkey QR সরাসরি Google Play services-এ পাঠানো",
+      "purpose_en": "Route Passkey QR codes scanned by the ColorOS camera straight to Google Play services",
+      "desc_bn": "OPlus Camera Passkey একটি ছোট্ট (প্রায় 20 KB, কোনো permission বা ডেস্কটপ আইকন নেই) Vector/LSPosed মডিউল যা ColorOS/OnePlus-এর নিজের ক্যামেরা (com.oplus.camera) ও স্ক্যানার (com.coloros.ocrscanner) দিয়ে অন্য ডিভাইসের Passkey QR (FIDO:/...) স্ক্যান করলে সেটা OPPO-র নিজের পাসওয়ার্ড অ্যাপে আটকে না গিয়ে সরাসরি Google Play services-এর Credential Manager-এ পাঠায় — ফলে Google Password Manager, Enpass বা Bitwarden দিয়ে ক্রস-ডিভাইস সাইন-ইন কাজ করে। Google Play services না থাকলে বা বন্ধ থাকলে মডিউল নিজে থেকে সিস্টেমের আগের আচরণে ফিরে যায়, আর সাধারণ QR স্ক্যানে কোনো বদল হয় না।",
+      "desc_en": "OPlus Camera Passkey is a tiny (about 20 KB, no permissions, no launcher icon) Vector/LSPosed module that routes cross-device Passkey QR codes (FIDO:/...) scanned with the ColorOS/OnePlus stock camera (com.oplus.camera) or scanner (com.coloros.ocrscanner) straight to Google Play services' Credential Manager instead of OPPO's own password app — so cross-device sign-in with Google Password Manager, Enpass or Bitwarden works. If Google Play services is missing or disabled it falls back to the stock behaviour, and ordinary QR scans are untouched.",
+      "tutorial_bn": [
+        "Download Link থেকে OPlusCameraFido APK download করে install করো।",
+        "Vector/LSPosed Manager-এ OPlus Camera Passkey enable করো।",
+        "Scope-এ ক্যামেরা (com.oplus.camera, অবশ্যই) আর স্ক্যানার (com.coloros.ocrscanner, সুপারিশ করা) select করো।",
+        "ক্যামেরা ও স্ক্যানার অ্যাপ force-stop করো (শুধু recent থেকে সরালে ColorOS-এ ক্যামেরা প্রসেস বন্ধ হয় না)।",
+        "নিজের ক্যামেরার সাধারণ Photo মোডে কম্পিউটারের Passkey QR-এর দিকে ধরো এবং 'Passkey' লেখায় ট্যাপ করলেই ডিভাইস যাচাইয়ের পপআপ আসবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the OPlusCameraFido APK from the Download Link.",
+        "Enable OPlus Camera Passkey in the Vector/LSPosed manager.",
+        "Select the camera (com.oplus.camera, required) and scanner (com.coloros.ocrscanner, recommended) in its scope.",
+        "Force-stop the camera and scanner apps (swiping them from recents does not kill the ColorOS camera process).",
+        "Point the stock camera in normal Photo mode at a Passkey QR on your computer and tap the Passkey prompt to get the device verification popup."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Youngv/OPlusCameraFido",
+      "downloadUrl": "https://github.com/Youngv/OPlusCameraFido/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Youngv",
+      "requirements": "ColorOS/OnePlus stock camera, root, Vector/LSPosed framework, Google Play services for Passkey sign-in",
+      "social": {
+        "github": "https://github.com/Youngv/OPlusCameraFido",
         "telegram": "",
         "website": "",
         "x": "",
