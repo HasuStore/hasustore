@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797345358,
+  "updatedAt": 1797345585,
   "modules": [
     {
       "id": "kernelsu",
@@ -47033,6 +47033,115 @@
         "Install the ZIP from the Modules tab in KernelSU Manager.",
         "Reboot the phone.",
         "Open KernelSU Manager → Modules → MemNexus → Open to view status and adjust settings in the WebUI."
+      ]
+    },
+    {
+      "id": "android-auto-xlauncher-unlocked",
+      "name": "Android Auto XLauncher Unlocked",
+      "shortName": "AAXLU",
+      "category": "Android Auto",
+      "type": "LSPosed",
+      "purpose_bn": "Android Auto-তে custom launcher ও বাড়তি feature unlock করা",
+      "purpose_en": "Unlock a custom launcher and extra features in Android Auto",
+      "desc_bn": "LSPosed module যা Android Auto-র launcher unlock করে custom launch option ও বাড়তি feature ব্যবহারের সুযোগ দেয় — পরের বার ব্যবহৃত launch option default করা-সহ নানা tweak। Developer-এর নির্দেশ অনুযায়ী Magisk-এ Zygisk চালু, DenyList-এ Android Auto unchecked, আর LSPosed (Zygisk) + Shamiko লাগবে।",
+      "desc_en": "An LSPosed module that unlocks Android Auto's launcher for custom launch options and extra features, including making the next-used launch option the default. Per the developer it needs Zygisk enabled in Magisk, Android Auto left unchecked in the DenyList, and LSPosed (Zygisk) with Shamiko.",
+      "image": "https://opengraph.githubassets.com/1/Rikj000/Android-Auto-XLauncher-Unlocked",
+      "downloadUrl": "https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Rikj000",
+      "requirements": "Magisk + Zygisk, LSPosed (Zygisk) + Shamiko, Android Auto",
+      "social": {
+        "github": "https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Magisk Settings-এ Zygisk চালু করো, আর DenyList-এ Android Auto unchecked রাখো (default)।",
+        "LSPosed (Zygisk) ও Shamiko install করো।",
+        "Download Link থেকে সর্বশেষ Android Auto XLauncher Unlocked APK download করে install করো (developer KingInstaller ব্যবহারের পরামর্শ দিয়েছেন)।",
+        "LSPosed Manager-এ module enable করে scope-এ Android Auto select করো।",
+        "ফোন reboot করে Android Auto খুলে feature-গুলো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Enable Zygisk in Magisk Settings and leave Android Auto unchecked in the DenyList (the default).",
+        "Install LSPosed (Zygisk) and Shamiko.",
+        "Download the latest Android Auto XLauncher Unlocked APK from the Download Link and install it (the developer suggests KingInstaller).",
+        "Enable the module in LSPosed Manager and select Android Auto in the scope.",
+        "Reboot the phone, then open Android Auto and set up the features."
+      ]
+    },
+    {
+      "id": "mochibun",
+      "name": "Mochibun",
+      "shortName": "Mochibun",
+      "category": "Launcher Customization",
+      "type": "LSPosed",
+      "purpose_bn": "Keypad flip phone-এর জন্য pastel launcher, T9 keyboard ও theme",
+      "purpose_en": "Pastel launcher, T9 keyboard and themes for keypad flip phones",
+      "desc_bn": "Physical keypad ও D-pad flip phone-এর জন্য তৈরি হালকা pastel Android launcher — T9 search ও Keitai keyboard, kaomoji wheel, scrapbook widget page ও custom theme। Root ছাড়াও চলে; Magisk + LSPosed থাকলে pastel SystemUI theming, সব app-এ key remapping ও lid LED-এর মতো বাড়তি feature চালু হয়।",
+      "desc_en": "A lightweight pastel Android launcher built for physical-keypad and D-pad flip phones, with T9 search and a Keitai keyboard, a kaomoji wheel, a scrapbook widgets page and custom themes. It runs without root; with Magisk + LSPosed it adds pastel SystemUI theming, key remapping in every app and lid-LED extras.",
+      "image": "https://opengraph.githubassets.com/1/smolstinkyprincess/Mochibun",
+      "downloadUrl": "https://github.com/smolstinkyprincess/Mochibun/releases",
+      "downloadLabel": "Download Link",
+      "developer": "smolstinkyprincess",
+      "requirements": "Keypad/D-pad flip phone; root optional (Magisk + LSPosed for extras)",
+      "social": {
+        "github": "https://github.com/smolstinkyprincess/Mochibun",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Mochibun APK download করে install করো।",
+        "Mochibun-কে default launcher হিসেবে set করো।",
+        "Root থাকলে LSPosed/Vector Manager-এ Mochibun module enable করে developer-এর Setup নির্দেশ অনুযায়ী scope দাও।",
+        "ফোন reboot করো (root feature-এর জন্য)।",
+        "Mochibun settings-এ theme, T9 keyboard ও key mapping নিজের মতো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest Mochibun APK from the Download Link and install it.",
+        "Set Mochibun as the default launcher.",
+        "If rooted, enable the Mochibun module in LSPosed/Vector Manager and set the scope as in the developer's Setup guide.",
+        "Reboot the phone (for the root features).",
+        "Adjust themes, the T9 keyboard and key mapping in Mochibun settings."
+      ]
+    },
+    {
+      "id": "flux-tweaks",
+      "name": "Flux-Tweaks",
+      "shortName": "Flux-Tweaks",
+      "category": "Performance",
+      "type": "Magisk / KernelSU",
+      "purpose_bn": "UI smoothness, CPU scheduling ও battery efficiency বাড়ানো",
+      "purpose_en": "Improve UI smoothness, CPU scheduling and battery efficiency",
+      "desc_bn": "Magisk/KernelSU module যা process cgroup পুনর্গঠন, critical UI component-এর latency কমানো, memory ও I/O tuning এবং scheduler fine-tune করে UI performance, CPU scheduling ও battery efficiency বাড়ায় — display pipeline-এ surfaceflinger-কে priority দেয়। Android 8.0+, Qualcomm device-এ সবচেয়ে ভালো।",
+      "desc_en": "A Magisk/KernelSU module that reorganises process cgroups, reduces latency for critical UI components, and tunes memory, I/O and the scheduler to improve UI performance, CPU scheduling and battery efficiency, prioritising surfaceflinger in the display pipeline. Android 8.0+, best on Qualcomm devices.",
+      "image": "https://opengraph.githubassets.com/1/irqshake/Flux-Tweaks",
+      "downloadUrl": "https://github.com/irqshake/Flux-Tweaks/releases",
+      "downloadLabel": "Download Link",
+      "developer": "irqshake",
+      "requirements": "Magisk or KernelSU, Android 8.0+ (best on Qualcomm)",
+      "social": {
+        "github": "https://github.com/irqshake/Flux-Tweaks",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Flux-Tweaks module ZIP download করো।",
+        "Magisk বা KernelSU Manager-এর Modules tab থেকে ZIP-টি install/flash করো।",
+        "ফোন reboot করো।",
+        "কয়েকদিন ব্যবহার করে smoothness ও battery লক্ষ্য করো; সমস্যা হলে module disable করে reboot করলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest Flux-Tweaks module ZIP from the Download Link.",
+        "Install/flash the ZIP from the Modules tab in Magisk or KernelSU Manager.",
+        "Reboot the phone.",
+        "Use it for a few days and watch smoothness and battery; if anything misbehaves, disable the module and reboot to revert."
       ]
     }
   ]
