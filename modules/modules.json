@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797309572,
+ "updatedAt": 1797309889,
  "modules": [
   {
    "id": "kernelsu",
@@ -37975,6 +37975,337 @@
     "Select Pixel Launcher in the scope.",
     "Reboot the phone (or force-stop/restart the target app/SystemUI).",
     "Open Overview and check the Clear all button is visible immediately."
+   ]
+  },
+  {
+   "id": "simple-flag-secure",
+   "name": "Simple Flag Secure",
+   "shortName": "Simple Flag Secure",
+   "category": "Screenshot/Privacy",
+   "type": "Zygisk",
+   "purpose_bn": "যেসব app-এ screenshot বন্ধ, সেখানে screenshot ও screen recording চালু করা",
+   "purpose_en": "Enable screenshots and screen recording in restricted apps",
+   "desc_bn": "হালকা root module যা FLAG_SECURE বন্ধ করে দেয়: screenshot আটকানো app-এ screenshot ও screen recording করা যায়, screenshot detection লুকানো হয় ও screen-share warning বন্ধ থাকে। চাইলে privacy mode চালু করে পুরো ফোনে screenshot বন্ধও করা যায়। Standalone, Zygisk ও non-root (LSPatch) — তিনটি edition আছে।",
+   "desc_en": "A lightweight root module that disables FLAG_SECURE, enabling screenshots and screen recording in restricted apps. It hides screenshot detection, suppresses screen-share warnings, and includes a toggleable privacy mode to block screenshots system-wide. Available in Standalone, Zygisk and non-root (LSPatch) editions.",
+   "image": "https://opengraph.githubassets.com/1/ShivamXD6/Simple-Flag-Secure",
+   "downloadUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ShivamXD6",
+   "requirements": "Root (Magisk/KernelSU/APatch) / Zygisk, or LSPatch",
+   "social": {
+    "github": "https://github.com/ShivamXD6/Simple-Flag-Secure",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Simple Flag Secure module ZIP download করো।",
+    "KernelSU/Magisk/APatch Manager-এর Modules tab থেকে ZIP install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Module settings-এ নিজের পছন্দ সাজিয়ে screenshot আটকানো app-এ পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Simple Flag Secure module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of KernelSU/Magisk/APatch Manager.",
+    "Reboot the phone after installation.",
+    "Set your preferences in the module settings and test in an app that blocks screenshots."
+   ]
+  },
+  {
+   "id": "privacy-space",
+   "name": "Privacy Space",
+   "shortName": "Privacy Space",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "পছন্দের app লুকিয়ে MIUI-র Second Space-এর মতো আলাদা জায়গা",
+   "purpose_en": "Hide chosen apps, like MIUI's Second Space",
+   "desc_bn": "Xposed module যা app 'লুকিয়ে' রাখে — MIUI-র Second Space-এর মতো সুবিধা। অন্য app যেন তোমার install করা app-এর তালিকা জানতে না পারে, auto-update আটকাতে বা কোনো app অন্য app খুলে দেওয়া বন্ধ করতে কাজে লাগে। লুকানো app Privacy Space-এর home page থেকে চালানো যায়; system app লুকালে সাবধান, ফোন boot নাও হতে পারে।",
+   "desc_en": "An Xposed module that 'hides' apps, giving a MIUI Second Space-like feature. Useful so other apps cannot see your installed-app list, to stop auto-updates, or to prevent one app opening another. Hidden apps launch from the Privacy Space home page; be careful hiding system apps, as the phone may fail to boot.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/cn.geektang.privacyspace",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/cn.geektang.privacyspace/releases",
+   "downloadLabel": "Download Link",
+   "developer": "GeekTR",
+   "requirements": "LSPosed / Vector, root",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/cn.geektang.privacyspace",
+    "telegram": "https://t.me/PrivacySpaceAlpha",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Privacy Space APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Privacy Space app-এ কোন app লুকাবে বেছে reboot করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Privacy Space APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Choose which apps to hide in the Privacy Space app, reboot and test."
+   ]
+  },
+  {
+   "id": "geergit",
+   "name": "Geergit",
+   "shortName": "Geergit",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "ফোনের নানা ID (IMEI, MAC ইত্যাদি) app-এর কাছে mask করা",
+   "purpose_en": "Mask phone IDs (IMEI, MAC and more) from apps",
+   "desc_bn": "Privacy রক্ষার Xposed module: কোনো app ফোনের ID পড়তে গেলে আসল মানের বদলে তোমার দেওয়া মান দেখায় — IMEI, hardware serial, Bluetooth/Wi-Fi MAC, Wi-Fi SSID, mobile number, advertising ID ইত্যাদি। আসল মান ফোনে অক্ষতই থাকে। কিছু feature paid tier-এ আছে।",
+   "desc_en": "A privacy Xposed module that masks the phone's IDs: when an app reads them, it sees values you provide instead of the real ones — IMEI, hardware serial, Bluetooth/Wi-Fi MAC, Wi-Fi SSID, mobile number, advertising ID and more. The original values stay intact on the device. Some features are in paid tiers.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.pyshivam.geergit",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.pyshivam.geergit/releases",
+   "downloadLabel": "Download Link",
+   "developer": "pyshivam",
+   "requirements": "LSPosed / Vector, root",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.pyshivam.geergit",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Geergit APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework ও যেসব app-এ mask চাও select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Geergit app-এ নিজের মান সাজিয়ে সংশ্লিষ্ট app খুলে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Geergit APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework and the apps you want masked in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Set your values in the Geergit app and test in the target app."
+   ]
+  },
+  {
+   "id": "privacy-kit",
+   "name": "Privacy Kit",
+   "shortName": "Privacy Kit",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "প্রতি app-এর জন্য আলাদা ভুয়া device identity",
+   "purpose_en": "A separate fake device identity for each app",
+   "desc_bn": "LSPosed module যা বেছে নেওয়া প্রতিটি app-কে নিজস্ব ভুয়া device identity দেয় — পুরো ফোনের identifier বদলায় না। যেসব app stable device ID পড়ে, তারা আসল ফোনের বদলে বানানো device দেখে। তবে এটি পুরোপুরি anonymous করে না; login, IP ইত্যাদি দিয়ে track করা তবু সম্ভব।",
+   "desc_en": "An LSPosed module that gives each app you pick its own fake device identity, instead of changing identifiers for the whole phone. Apps that read stable device IDs see a made-up device, not your real one. It does not make you anonymous — login, IP address and network metadata can still track you.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.sal.privacykit",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.sal.privacykit/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sal",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.sal.privacykit",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Privacy Kit APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ যেসব app-এ ভুয়া identity চাও select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Privacy Kit app-এ app বেছে identity সাজিয়ে সেই app restart করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Privacy Kit APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The apps you want a fake identity for in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Pick apps and set identities in Privacy Kit, restart those apps and test."
+   ]
+  },
+  {
+   "id": "fuck-miui-gesture",
+   "name": "Fuck MIUI Gesture",
+   "shortName": "Fuck MIUI Gesture",
+   "category": "Gestures",
+   "type": "LSPosed",
+   "purpose_bn": "Third-party launcher ব্যবহারেও MIUI system gesture চালু রাখা",
+   "purpose_en": "Keep MIUI system gestures with a third-party launcher",
+   "desc_bn": "এই module চালু করলে third-party launcher ব্যবহার করার সময়ও system gesture navigation সেট করা যায়। Strong Mode-এ setting যাই হোক, সবসময় gesture জোর করে চালু থাকে। Back gesture-এর জন্য আলাদা tool লাগতে পারে বলে developer জানিয়েছেন।",
+   "desc_en": "Enabling this module lets you set system gesture navigation while using a third-party launcher. Strong Mode forces gestures all the time, regardless of the setting. The developer notes you may still need a separate tool for the back gesture.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.hcgstudio.miui.fuck.gesture",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.hcgstudio.miui.fuck.gesture/releases",
+   "downloadLabel": "Download Link",
+   "developer": "hcgstudio",
+   "requirements": "LSPosed / Vector, MIUI / HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.hcgstudio.miui.fuck.gesture",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Fuck MIUI Gesture APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework / MIUI SystemUI (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Gesture navigation সেট করে third-party launcher-এ gesture পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Fuck MIUI Gesture APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework / MIUI SystemUI (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Set gesture navigation and test the gestures in your third-party launcher."
+   ]
+  },
+  {
+   "id": "watranschat",
+   "name": "WATransChat",
+   "shortName": "WATransChat",
+   "category": "WhatsApp",
+   "type": "LSPosed",
+   "purpose_bn": "WhatsApp-এ real-time auto translation",
+   "purpose_en": "Real-time auto translation inside WhatsApp",
+   "desc_bn": "WhatsApp-এর ভিতরে real-time auto translation: input box-এ নিজের ভাষায় লিখলে অপর পক্ষ তার ভাষায় message পায়, আর chat-এর অন্য ভাষার message-ও সঙ্গে সঙ্গে অনুবাদ হয়ে দেখায় — অন্য ভাষার মানুষের সঙ্গে কথা বলা সহজ হয়।",
+   "desc_en": "Real-time auto translation inside WhatsApp: type in your own language in the input box and the other person receives it in their language, while messages in other languages in the chat are translated instantly — making cross-language chats easier.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.wmods.watranschat",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.wmods.watranschat/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wmods",
+   "requirements": "LSPosed / Vector, WhatsApp",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.wmods.watranschat",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ WATransChat APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ WhatsApp select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "WhatsApp খুলে একটি chat-এ translation চালু করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest WATransChat APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select WhatsApp in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Open WhatsApp, enable translation in a chat and test it."
+   ]
+  },
+  {
+   "id": "whatsapp-glass",
+   "name": "WhatsApp Glass",
+   "shortName": "WhatsApp Glass",
+   "category": "WhatsApp",
+   "type": "LSPosed",
+   "purpose_bn": "WhatsApp-এর ভিতরে liquid glass floating bar design",
+   "purpose_en": "Liquid glass floating bar design inside WhatsApp",
+   "desc_bn": "WhatsApp-এ premium liquid glass design: chat, updates ও communities capsule আকারের আসল glass floating bar-এর নিচ দিয়ে scroll হয়, ধারে আলো বাঁকানো lens effect, light/dark theme WhatsApp-এর theme অনুযায়ী, scroll-এ bar ছোট হয়। Blur, tint, size সব live preview-সহ সাজানো যায়; দুটি style — HyperOS (Miuix) ও Material 3 Expressive। Android 13+, root ও LSPosed/Vector (API 102) লাগে।",
+   "desc_en": "A premium liquid glass design inside WhatsApp: chats, updates and communities scroll under a capsule of real glass with a light-bending lens effect at the edges, light/dark themes matching WhatsApp, and a bar that shrinks while scrolling. Blur, tint and size are tunable with a live preview, in two styles — HyperOS (Miuix) or Material 3 Expressive. Needs Android 13+, root and LSPosed/Vector (API 102).",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.sandip_mods.whatsappglass",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.sandip_mods.whatsappglass/releases",
+   "downloadLabel": "Download Link",
+   "developer": "sandip-mods",
+   "requirements": "LSPosed / Vector (API 102), Android 13+, root, WhatsApp",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.sandip_mods.whatsappglass",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ WhatsApp Glass APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ WhatsApp select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "WhatsApp restart করে নতুন glass bar দেখো, settings-এ নিজের মতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the latest WhatsApp Glass APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select WhatsApp in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Restart WhatsApp, check the new glass bar, and tune it in the settings."
+   ]
+  },
+  {
+   "id": "quick-pay",
+   "name": "Quick Pay",
+   "shortName": "Quick Pay",
+   "category": "Power Menu",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi HyperOS-এ power button double-press করে Google Wallet/payment app খোলা",
+   "purpose_en": "Double-press the power button to open Google Wallet or payment apps on Xiaomi HyperOS",
+   "desc_bn": "Built-in settings UI-সহ LSPosed module: Xiaomi HyperOS ফোনে power button double-press করলেই Google Wallet, যেকোনো banking/NFC payment app বা system App Shortcut খুলে যায় — payment-এর সময় app খুঁজতে হয় না।",
+   "desc_en": "An LSPosed module with a built-in settings UI: double-pressing the power button on Xiaomi HyperOS launches Google Wallet, any banking/NFC payment app, or system App Shortcuts — no hunting for the app when paying.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mrsamagm",
+   "requirements": "LSPosed / Vector, Xiaomi HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Quick Pay APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework / SystemUI (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Module settings-এ কোন app খুলবে বেছে power button double-press করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Quick Pay APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework / SystemUI (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Choose which app opens in the module settings and test with a double-press of the power button."
+   ]
+  },
+  {
+   "id": "doubletap-camera-coloros",
+   "name": "Double-Tap Power Camera (ColorOS)",
+   "shortName": "Double-Tap Power Camera (ColorOS)",
+   "category": "Camera",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS-এ power button double-press করলে wallet-এর বদলে সরাসরি camera",
+   "purpose_en": "Double-press power opens the camera instead of the wallet on ColorOS",
+   "desc_bn": "ColorOS / OnePlus ফোনে power button double-press-এর default লক্ষ্য 'wallet' থেকে বদলে 'camera' করে দেয়। Developer OnePlus Ace 5 Pro-তে (ColorOS 16 / Android 16) পরীক্ষা করেছেন।",
+   "desc_en": "Changes the double-press power button target on ColorOS / OnePlus phones from the wallet to the camera. Tested by the developer on a OnePlus Ace 5 Pro (ColorOS 16 / Android 16).",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.haperwu.doubletapcamera",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.haperwu.doubletapcamera/releases",
+   "downloadLabel": "Download Link",
+   "developer": "haperwu",
+   "requirements": "LSPosed / Vector, ColorOS / OnePlus",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.haperwu.doubletapcamera",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Double-Tap Power Camera (ColorOS) APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app/SystemUI force-stop/restart করো)।",
+    "Power button double-press করে সরাসরি camera খোলে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Double-Tap Power Camera (ColorOS) APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework (default scope) in the scope.",
+    "Reboot the phone (or force-stop/restart the target app/SystemUI).",
+    "Double-press the power button and check the camera opens directly."
    ]
   }
  ]
