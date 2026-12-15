@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797344347,
+  "updatedAt": 1797344761,
   "modules": [
     {
       "id": "kernelsu",
@@ -46624,6 +46624,191 @@
       "requirements": "Magisk, Android 7.x custom ROM with ui_night_mode (tested j3xlte)",
       "social": {
         "github": "https://github.com/anemia004/DarkModeBoot",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "now-lyrics",
+      "name": "Now Lyrics",
+      "shortName": "Now Lyrics",
+      "category": "Status Bar / Music",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "স্ট্যাটাস বারের ঘড়ির জায়গায় চলমান গানের সিঙ্ক করা লাইন দেখানো",
+      "purpose_en": "Show the synced lyric line of the playing song in the status-bar clock",
+      "desc_bn": "Now Lyrics চলমান গানের সিঙ্ক করা লিরিক্স দেখায় — অ্যাপের ভেতরে তো বটেই, রুট করা ফোনে Vector দিয়ে স্ট্যাটাস বারের নিজস্ব ঘড়ির জায়গাতেও বর্তমান লাইনটা দেখা যায়। এটি Android media session থেকে গান ও পজিশন পড়ে (Spotify, YouTube Music, Apple Music-এর মতো অ্যাপ তথ্য দিলে কাজ করে), LRCLIB থেকে সময়মিলানো লিরিক্স এনে লোকালি ক্যাশ করে। লম্বা লাইন একবার স্ক্রল হয়, গান থামলে বা লাইন না থাকলে ঘড়ি ফিরে আসে। Bar টগল আর ডায়াগনস্টিক প্যানেল আছে। LineageOS-ভিত্তিক ROM-এ পরীক্ষিত; Samsung One UI-তে ঘড়ির hook পরীক্ষামূলক শাখায় নিশ্চিত হলেও v2 বিল্ডের Galaxy যাচাই বাকি, Pixel/AOSP-তে legacy hook পরীক্ষিত।",
+      "desc_en": "Now Lyrics shows synchronised lyrics for the track playing on Android — in the app, and on a rooted device with Vector, as the current line inside the native status-bar clock. It reads the track and playback position from Android media sessions (Spotify, YouTube Music and Apple Music can work when they expose this), finds timed lyrics through LRCLIB and caches them locally. Long lines scroll once, and the clock returns when playback pauses or no timed line is available. It includes a Bar toggle and a diagnostics panel. Tested on LineageOS-based ROMs; the Samsung One UI clock hook was confirmed on an experimental branch with Galaxy validation of the v2 build still pending, and the legacy hook was tested on Pixel/AOSP.",
+      "tutorial_bn": [
+        "Download Link থেকে Now Lyrics APK download করে install করো (Android 8.0+)।",
+        "Now Lyrics খুলে notification access দাও, যাতে চলমান গানের তথ্য পড়তে পারে।",
+        "গান চালিয়ে অ্যাপে লিরিক্স মিলছে কিনা দেখো।",
+        "স্ট্যাটাস বারের জন্য Vector-এ (modern Xposed API 101) Now Lyrics enable করে scope-এ System UI (com.android.systemui) select করো।",
+        "SystemUI restart করো বা ফোন reboot দাও, তারপর Now Lyrics-এ Bar টগল ON করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the Now Lyrics APK from the Download Link (Android 8.0+).",
+        "Open Now Lyrics and grant notification access so it can read the active media session.",
+        "Play a track and check the lyrics follow along in the app.",
+        "For status-bar lyrics, enable Now Lyrics in Vector (modern Xposed API 101) and set its scope to System UI (com.android.systemui).",
+        "Restart SystemUI or reboot, then turn on the Bar toggle in Now Lyrics."
+      ],
+      "image": "https://opengraph.githubassets.com/1/AnjanaMadu/StatusbarLyrics",
+      "downloadUrl": "https://github.com/AnjanaMadu/StatusbarLyrics/releases",
+      "downloadLabel": "Download Link",
+      "developer": "AnjanaMadu",
+      "requirements": "Android 8.0+, notification access; status-bar lyrics need root with Vector (modern Xposed API 101), scope System UI",
+      "social": {
+        "github": "https://github.com/AnjanaMadu/StatusbarLyrics",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "open-vcam",
+      "name": "Open-Vcam",
+      "shortName": "Open-Vcam",
+      "category": "Camera / Virtual Camera",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "বেছে নেওয়া ছবি বা MP4-কে ক্যামেরার ভিডিও হিসেবে অন্য অ্যাপে দেওয়া",
+      "purpose_en": "Supply a chosen image or MP4 as camera video to other apps",
+      "desc_bn": "Open-Vcam একটি ওপেন-সোর্স Android ভার্চুয়াল ক্যামেরা ও আধুনিক LSPosed/Vector মডিউল: scope-এ থাকা সামঞ্জস্যপূর্ণ অ্যাপগুলোকে বেছে নেওয়া লোকাল ছবি বা MP4 ক্যামেরার ভিডিও হিসেবে দেয় — টেস্ট, ইন্টারফেস ডেমো আর নিয়ন্ত্রিত QR স্ক্যান পরীক্ষার জন্য। Studio-তে drag/pinch zoom (0–300%), ঘোরানো, mirror ও aspect ratio সাজানো যায়; MP4-তে play/pause, seek, loop ও 0.5×–2× গতি আছে। PC থেকে USB/ADB দিয়ে live stream, floating controller, Camera2/CameraX/Camera1 পথ আর QR স্ক্যানারের জন্য YUV output সমর্থিত। শুধু নিজের অনুমোদিত ডিভাইস ও অ্যাপে, সম্মতি নিয়ে ব্যবহার করো — পরিচয় যাচাই বা নিরাপত্তা নিয়ম ফাঁকি দিতে নয়।",
+      "desc_en": "Open-Vcam is an open-source Android virtual camera and modern LSPosed/Vector module: it supplies a selected local image or MP4 as camera video to compatible apps in its scope, for test fixtures, interface demos and controlled QR scanning tests. Studio lets you drag to pan, pinch to zoom (0-300%), rotate, mirror and pick an aspect ratio; MP4 playback has play/pause, seek, loop and 0.5x-2x speed. It also supports PC live stream over USB/ADB, a floating controller, Camera2/CameraX/Camera1 paths and YUV output for QR scanners. Use it only on devices and apps you are authorised to test, with consent — not to circumvent identity checks or security controls.",
+      "tutorial_bn": [
+        "Download Link থেকে Open-Vcam APK ও SHA256SUMS.txt download করে hash মিলিয়ে install করো (Android 8.0+)।",
+        "LSPosed/Vector Manager-এ OpenVCam enable করে শুধু যে ক্যামেরা অ্যাপগুলো পরীক্ষা করবে সেগুলো scope-এ দাও।",
+        "টার্গেট অ্যাপ force-stop করো।",
+        "Open-Vcam > Studio > Change media থেকে ছবি বা MP4 বেছে নাও এবং main toggle ON আছে নিশ্চিত করো।",
+        "ফ্রেমিং সাজিয়ে টার্গেট অ্যাপের ক্যামেরা খোলো; চাইলে Floating controller চালু করো।"
+      ],
+      "tutorial_en": [
+        "Download the Open-Vcam APK and SHA256SUMS.txt from the Download Link, verify the hash, then install it (Android 8.0+).",
+        "Enable OpenVCam in the LSPosed/Vector manager and scope it only to the camera apps you want to test.",
+        "Force-stop the target app.",
+        "In Open-Vcam > Studio > Change media, choose an image or MP4 and confirm the main toggle is on.",
+        "Adjust the framing and open the target app's camera; enable the Floating controller if wanted."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Berkwe/Open-Vcam",
+      "downloadUrl": "https://github.com/Berkwe/Open-Vcam/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Berkwe",
+      "requirements": "Android 8.0+ (API 26+), root, modern LSPosed/Vector; scope only the camera apps to test",
+      "social": {
+        "github": "https://github.com/Berkwe/Open-Vcam",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "multiface",
+      "name": "MultiFace",
+      "shortName": "MultiFace",
+      "category": "Lock Screen / Face Unlock",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "AOSP Settings-এ একটার বদলে সর্বোচ্চ ৫টা মুখ ফেস আনলকের জন্য রাখা",
+      "purpose_en": "Enrol up to 5 faces for face unlock in AOSP Settings instead of one",
+      "desc_bn": "MultiFace AOSP Settings-কে বাড়িয়ে দেয় যেসব ডিভাইসের Face-HAL একাধিক enrollment template সমর্থন করে: একটার বদলে সর্বোচ্চ ৫টা মুখ সেভ, নাম বদল আর আলাদা করে মুছে ফেলা যায়। 'Add face' অপশনটা মুখ থাকলেও দেখা যায়, Settings > Security > Device unlock > Face-এ তালিকা থাকে, আর মেনুতে '2 faces added'-এর মতো সারসংক্ষেপ দেখায়। কোনো সিস্টেম ফাইল প্যাচ হয় না — সব systemless। Nothing Phone (A015), VoltageOS Android 17-তে পরীক্ষিত; Face-HAL-কে সত্যিই একাধিক মুখ সমর্থন করতে হবে, মডিউল হার্ডওয়্যারের ঘাটতি পূরণ করতে পারে না। মনে রেখো, যোগ করা প্রতিটা মুখই ফোন খুলতে পারবে।",
+      "desc_en": "MultiFace extends AOSP Settings on devices whose Face HAL supports multiple enrolment templates: instead of one face you can store up to 5, rename them and delete them individually. The 'Add face' entry stays visible even when a face exists, the list lives under Settings > Security > Device unlock > Face, and the menu summary updates, for example '2 faces added'. No system files are patched — everything is systemless. Tested on a Nothing Phone (A015) with VoltageOS on Android 17; the Face HAL must genuinely support multiple faces, as the module cannot add missing hardware capability. Remember that every enrolled face can unlock the device.",
+      "tutorial_bn": [
+        "Download Link থেকে MultiFace APK download করে install করো।",
+        "Vector/LSPosed-এ MultiFace enable করো।",
+        "Scope-এ com.android.settings (User 0) select করো।",
+        "Settings অ্যাপ force-stop করো বা ফোন reboot দাও।",
+        "Settings > Security > Device unlock > Face খুলে মুখ যোগ, নাম বদল বা মুছে ফেলো।"
+      ],
+      "tutorial_en": [
+        "Download and install the MultiFace APK from the Download Link.",
+        "Enable MultiFace in Vector/LSPosed.",
+        "Set its scope to com.android.settings (User 0).",
+        "Force-stop the Settings app or reboot the phone.",
+        "Open Settings > Security > Device unlock > Face to add, rename or delete faces."
+      ],
+      "image": "https://opengraph.githubassets.com/1/grosserknallkopf/multiface",
+      "downloadUrl": "https://github.com/grosserknallkopf/multiface/releases",
+      "downloadLabel": "Download Link",
+      "developer": "grosserknallkopf",
+      "requirements": "Root (KernelSU/Magisk/APatch) with Zygisk, Vector or LSPosed, AOSP-style Settings, Face HAL supporting multiple templates; tested on Android 17 VoltageOS",
+      "social": {
+        "github": "https://github.com/grosserknallkopf/multiface",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "launcher-injector",
+      "name": "Launcher Injector",
+      "shortName": "Launcher Injector",
+      "category": "Launcher / App Drawer",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "লুকানো সিস্টেম অ্যাপের পেজকে অ্যাপ ড্রয়ারে আসল আইকনসহ দেখানো",
+      "purpose_en": "Show hidden system-app screens in the app drawer with their real icon",
+      "desc_bn": "Launcher Injector একটি Xposed মডিউল (LSPosed/Vector) যা যেকোনো Android activity-কে — সিস্টেম অ্যাপের activity-ও — লঞ্চারের অ্যাপ ড্রয়ারে দেখায়, APK প্যাচ বা signature ভাঙা ছাড়াই। অনেক সিস্টেম অ্যাপের LAUNCHER entry থাকে না বলে সেগুলো শুধু Settings বা deep link থেকে খোলে; এই মডিউল system_server-এর ভেতরে package manager-এর উত্তরে বেছে নেওয়া activity যোগ করে দেয়, ফলে লঞ্চারের কাছে মনে হয় সেগুলোর LAUNCHER ঘোষণা ছিলই। সিস্টেমে কিছু লেখা হয় না, পুরোপুরি ফেরানো যায়, আর ড্রয়ারে টার্গেটের নিজের আইকন ও নামই দেখায়। শুধু exported activity লঞ্চার থেকে চালু করা যায়।",
+      "desc_en": "Launcher Injector is an Xposed module (LSPosed/Vector) that makes any Android activity, including activities of system apps, show up in the launcher's app drawer — with no APK patching and no broken signatures. Many system apps declare no LAUNCHER entry, so they can only be reached from Settings or a deep link; this module adds the selected activities to the package manager's answer inside system_server, so to the launcher they look as if they had declared LAUNCHER all along. Nothing is written to the system, it is fully reversible, and the drawer shows the target's own icon and label. Only exported activities can be started by a launcher.",
+      "tutorial_bn": [
+        "Download Link থেকে Launcher Injector APK download করে install করো।",
+        "LSPosed/Vector > Modules-এ Launcher Injector enable করো।",
+        "Scope-এ System Framework (android) আর Launcher Injector নিজে — দুটোই select করো।",
+        "ফোন reboot দাও।",
+        "Launcher Injector খুলে 'Add an activity' থেকে অ্যাপ ও activity বেছে নাও, তারপর reboot বা লঞ্চার restart করলেই ড্রয়ারে দেখা যাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the Launcher Injector APK from the Download Link.",
+        "Enable Launcher Injector under Modules in LSPosed/Vector.",
+        "In its scope, check both System Framework (android) and Launcher Injector itself.",
+        "Reboot the phone.",
+        "Open Launcher Injector, use 'Add an activity' to pick the app and activity, then reboot or restart your launcher so it appears in the drawer."
+      ],
+      "image": "https://opengraph.githubassets.com/1/1992Ade/launcher-injector",
+      "downloadUrl": "https://github.com/1992Ade/launcher-injector/releases",
+      "downloadLabel": "Download Link",
+      "developer": "1992Ade",
+      "requirements": "Android 9+ for the hook (app installs on 8.0+), root, Vector (all versions) or LSPosed (all versions)",
+      "social": {
+        "github": "https://github.com/1992Ade/launcher-injector",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "launcher3-recents-mod",
+      "name": "Launcher3 Recents Mod",
+      "shortName": "Launcher3 Recents",
+      "category": "Launcher / Recents",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Pixel Launcher / Launcher3-এর Recents-এ Flip, Stack আর Grid লেআউট যোগ করা",
+      "purpose_en": "Add Flip, Stack and Grid layouts to Pixel Launcher / Launcher3 Recents",
+      "desc_bn": "Launcher3 Recents Mod একটি Xposed/Vector মডিউল যা Launcher3 ও Pixel Launcher-এ বিকল্প Recents লেআউট যোগ করে: Stock (আসল carousel), Flip (3D cover flow), Stack (ওভারল্যাপ করা কার্ডের স্তূপ) আর Grid (দুই কলামের স্ক্রলযোগ্য গ্রিড, কার্ড পাশে টেনে সরানো যায়)। Screenshot বোতামের নিচের selector দিয়ে Stock > Flip > Stack > Grid বদলানো যায়। Evolution X-এর জন্য বানানো, Pixel Launcher v17 ও Android 17 (SDK 37)-তে পরীক্ষিত; টার্গেট com.google.android.apps.nexuslauncher ও com.android.launcher3, অন্য Launcher3 বিল্ডে private method আলাদা হতে পারে।",
+      "desc_en": "Launcher3 Recents Mod is an Xposed/Vector module that adds alternative Recents layouts to Launcher3 and Pixel Launcher: Stock (the original carousel), Flip (3D cover flow), Stack (overlapping card stack) and Grid (a two-column scrollable grid where cards can be swiped away). The selector under the Screenshot button cycles Stock, Flip, Stack and Grid. Developed for Evolution X and tested with Pixel Launcher v17 on Android 17 (SDK 37); it targets com.google.android.apps.nexuslauncher and com.android.launcher3, and other Launcher3 builds may differ in private methods and layout behaviour.",
+      "tutorial_bn": [
+        "Download Link থেকে Launcher3 Recents Mod APK download করে install করো।",
+        "Vector-এ Launcher3Mod Stacking enable করো।",
+        "Scope-এ Pixel Launcher (com.google.android.apps.nexuslauncher) select করো; দরকার হলে scope picker-এ system apps দেখানো চালু করো।",
+        "লঞ্চার force-stop করো বা ফোন reboot দাও।",
+        "Recents খুলে Screenshot বোতামের নিচের selector দিয়ে Stock, Flip, Stack বা Grid বেছে নাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the Launcher3 Recents Mod APK from the Download Link.",
+        "Enable Launcher3Mod Stacking in Vector.",
+        "Include Pixel Launcher (com.google.android.apps.nexuslauncher) in its scope, enabling system apps in the scope picker if needed.",
+        "Force-stop the launcher or reboot the phone.",
+        "Open Recents and use the selector under the Screenshot button to choose Stock, Flip, Stack or Grid."
+      ],
+      "image": "https://opengraph.githubassets.com/1/evolutec/launcher3RecentsMod",
+      "downloadUrl": "https://github.com/evolutec/launcher3RecentsMod/releases",
+      "downloadLabel": "Download Link",
+      "developer": "evolutec",
+      "requirements": "Android 17 / SDK 37 for the tested build, root, Vector or another Xposed framework, Pixel Launcher or Launcher3",
+      "social": {
+        "github": "https://github.com/evolutec/launcher3RecentsMod",
         "telegram": "",
         "website": "",
         "x": "",
