@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797318452,
+ "updatedAt": 1797318675,
  "modules": [
   {
    "id": "kernelsu",
@@ -40843,6 +40843,80 @@
    "social": {
     "github": "https://github.com/VWV2005/recents-keeper",
     "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "astral-hub-core",
+   "name": "Astral Hub Core",
+   "shortName": "Astral Hub",
+   "category": "Performance / Gaming",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Liquid-glass WebUI দিয়ে performance tweak ও per-game profile নিয়ন্ত্রণ",
+   "purpose_en": "Control performance tweaks and per-game profiles from a liquid-glass WebUI",
+   "desc_bn": "Crimson liquid-glass WebUI module: এক জায়গা থেকে background app restrict, display/network/memory/kernel performance tweak, per-game profile (refresh rate, resolution downscale, DND, priority), device info ও spoofing নিয়ন্ত্রণ করা যায়। Install-এর পর সবকিছু OFF থাকে — WebUI-তে নিজে ON করে Apply না করলে কিছুই বদলায় না। KernelSU/SukiSU/APatch/Magisk-এ root mode, AxManager+ShizukuNext দিয়ে non-root mode-ও চলে।",
+   "desc_en": "A crimson liquid-glass WebUI module that controls background-app restrictions, display/network/memory/kernel performance tweaks, per-game profiles (refresh rate, resolution downscaling, DND, priority), device info and spoofing from one place. Everything is OFF after install — nothing changes until you turn it on in the WebUI and tap Apply. Root mode on KernelSU/SukiSU/APatch/Magisk, with a non-root mode via AxManager + ShizukuNext.",
+   "tutorial_bn": [
+    "KernelSU/SukiSU/APatch/Magisk rooted ফোন লাগবে (অথবা non-root-এর জন্য AxManager + ShizukuNext)।",
+    "Download Link থেকে সর্বশেষ Astral Hub Core ZIP download করো।",
+    "Root manager app-এ Modules → Install from storage থেকে ZIP flash করে ফোন reboot করো।",
+    "Root manager-এ module-এর WebUI খোলো — install-এর পর সব tweak OFF থাকে।",
+    "যেসব tweak বা game profile চাও সেগুলো ON করে Apply tap করলেই কার্যকর হবে।"
+   ],
+   "tutorial_en": [
+    "You need a phone rooted with KernelSU/SukiSU/APatch/Magisk (or AxManager + ShizukuNext for non-root mode).",
+    "Download the latest Astral Hub Core ZIP from the Download Link.",
+    "Flash the ZIP from your root manager under Modules, Install from storage, then reboot.",
+    "Open the module's WebUI in your root manager — every tweak is OFF after install.",
+    "Turn on the tweaks or game profiles you want and tap Apply to activate them."
+   ],
+   "image": "https://opengraph.githubassets.com/1/OfficialCurtyyy/Astral-Hub-Core",
+   "downloadUrl": "https://github.com/OfficialCurtyyy/Astral-Hub-Core/releases",
+   "downloadLabel": "Download Link",
+   "developer": "OfficialCurtyyy",
+   "requirements": "KernelSU/SukiSU/KernelSU Next/APatch/Magisk, or AxManager + ShizukuNext (non-root)",
+   "social": {
+    "github": "https://github.com/OfficialCurtyyy/Astral-Hub-Core",
+    "telegram": "https://t.me/curtyyytweaks",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "audio-safe-volume-disabler",
+   "name": "Audio Safe Volume Disabler",
+   "shortName": "ASVD",
+   "category": "Sound",
+   "type": "Magisk",
+   "purpose_bn": "Android-এর safe-volume / Sound Dose সতর্কতা boot-এর পর বন্ধ বা দেরি করা",
+   "purpose_en": "Disable or delay Android's safe-volume / Sound Dose warning after boot",
+   "desc_bn": "ছোট ও সাবধানী Magisk module যা boot-এর পর Android-এর safe-volume / Sound Dose warning আচরণ বন্ধ বা delay করে দেয় — বারবার volume warning-এ বিরক্তি শেষ। কোনো resident daemon, polling loop, wakelock বা network access নেই; boot-এর পর একবার apply করে verify করে, দরকার হলে একবার আবার apply করে বেরিয়ে যায়। Pixel 10 Pro XL, Android 16/17-এ verified।",
+   "desc_en": "A small, conservative Magisk module that disables or delays Android's safe-volume / Sound Dose warning behaviour after boot, ending the repeated volume-warning interruptions. No resident daemon, polling loop, wakelock or network access — it applies once after boot, verifies, reapplies once if Android rewrites the values, then exits. Verified on Pixel 10 Pro XL with Android 16/17.",
+   "tutorial_bn": [
+    "Magisk rooted ফোন লাগবে (Pixel 10 Pro XL, Android 16/17-এ verified; অন্য ROM-এ ফল ভিন্ন হতে পারে)।",
+    "Download Link থেকে সর্বশেষ ASVD ZIP (ASVD-vX.X.X.zip) download করো — এটি সাধারণ APK নয়।",
+    "Magisk app-এ Modules → Install from storage থেকে ZIP flash করো।",
+    "ফোন reboot করো — boot-এর পর module নিজে safe-volume warning বন্ধ করে দেবে।",
+    "কাজ করেছে কিনা যাচাই করতে চাইলে developer-এর verify.sh script চালিয়ে RESULT লাইন দেখতে পারো।"
+   ],
+   "tutorial_en": [
+    "You need a Magisk-rooted phone (verified on Pixel 10 Pro XL, Android 16/17; other ROMs may differ).",
+    "Download the latest ASVD ZIP (ASVD-vX.X.X.zip) from the Download Link — it is not a normal APK.",
+    "Flash the ZIP in the Magisk app under Modules, Install from storage.",
+    "Reboot — the module disables the safe-volume warning by itself after boot.",
+    "To verify, you can run the developer's verify.sh script and check the RESULT line."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Lycidias93/audio-safe-volume-battery-aware",
+   "downloadUrl": "https://github.com/Lycidias93/audio-safe-volume-battery-aware/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Lycidias93",
+   "requirements": "Magisk; verified on Pixel 10 Pro XL, Android 16/17",
+   "social": {
+    "github": "https://github.com/Lycidias93/audio-safe-volume-battery-aware",
+    "telegram": "https://t.me/lycidias93",
     "website": "",
     "x": "",
     "youtube": ""
