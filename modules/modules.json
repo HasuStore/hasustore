@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797337956,
+  "updatedAt": 1797338220,
   "modules": [
     {
       "id": "kernelsu",
@@ -44735,6 +44735,45 @@
       "requirements": "Android 14+ (minSdk 34); basic features work without root; Root and/or LSPosed unlock virtual-screen background work and deeper system access; bring your own API key or Codex/Grok subscription; deepest ROM integration on ColorOS/HyperOS",
       "social": {
         "github": "https://github.com/Mangi-11/Eta",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "battery-power-overlay",
+      "name": "BatteryPowerOverlay",
+      "shortName": "BatteryPowerOverlay",
+      "category": "Status Bar / Battery",
+      "type": "LSPosed / Root",
+      "purpose_bn": "স্ট্যাটাস বারে বা floating capsule-এ live ব্যাটারি power (W), current, voltage ও তাপমাত্রা দেখা",
+      "purpose_en": "Live battery power (W), current, voltage and temperature in the status bar or a floating capsule",
+      "desc_bn": "BatteryPowerOverlay দুইভাবে live ব্যাটারি power দেখায়: (১) ডেস্কটপ floating capsule — পাঁচটি style (frosted glass, dark grey, white, outline, transparent), drag করে যেকোনো জায়গায় রাখা, edge snap, position lock, font size ও রঙ বদলানো যায়; (২) LSPosed দিয়ে SystemUI-এর status-bar clock-এর পাশে native-ভাবে বসানো power text, যা clock-এর font ও রঙ নিজে থেকে মিলিয়ে নেয় এবং reboot/rotation-এ জায়গা হারায় না। Refresh rate 500ms থেকে 3000ms পর্যন্ত পাঁচ ধাপে বেছে নেওয়া যায়, সেটিং বদলালে restart ছাড়াই সঙ্গে সঙ্গে কার্যকর হয়। Dual-cell fast-charge-এর জন্য power multiplier, current-এর μA/mA auto-detect, polarity calibration আর kernel power-supply node খোঁজার built-in diagnostic terminal-ও আছে। Floating mode-এ root (KernelSU/APatch/Magisk) লাগে; status-bar mode-এ LSPosed-এ SystemUI scope লাগে।",
+      "desc_en": "BatteryPowerOverlay shows live battery power two ways: (1) a desktop floating capsule in five styles (frosted glass, dark grey, white, outline, transparent) that you can drag anywhere, with edge snapping, position lock, and adjustable font size and colour; (2) an LSPosed hook that embeds the power text natively beside the status-bar clock in SystemUI, matching the clock font and colour automatically and keeping its place across reboots and rotation. Refresh rate has five steps from 500ms to 3000ms, and setting changes apply instantly without a restart. It also has a dual-cell fast-charge power multiplier, automatic μA/mA current detection, polarity calibration, and a built-in diagnostic terminal for kernel power-supply nodes. Floating mode needs root (KernelSU/APatch/Magisk); status-bar mode needs LSPosed with the SystemUI scope.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর app-release.apk download করে install করো।",
+        "App খুলে floating window (overlay) permission দাও; floating capsule চালু করলে root permission চাইলে KernelSU/APatch/Magisk-এ Allow দাও।",
+        "Status-bar mode চাইলে LSPosed Manager-এ BatteryPowerOverlay enable করে scope-এ SystemUI (system interface) tick দাও।",
+        "App-এর ভেতর থেকে Restart SystemUI চাপো (বা ফোন reboot করো) — তাহলে clock-এর পাশে power text বসবে।",
+        "App-এ style, position, font size, রঙ আর refresh rate নিজের পছন্দমতো সাজাও; বদল সঙ্গে সঙ্গে কার্যকর হবে, restart লাগবে না।",
+        "Power ভুল দেখালে app-এর hardware/diagnostic অংশ থেকে dual-cell multiplier, polarity আর node detection পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download app-release.apk from the latest release at the Download Link and install it.",
+        "Open the app and grant the floating-window (overlay) permission; when you turn the capsule on, allow the root request in KernelSU/APatch/Magisk.",
+        "For status-bar mode, enable BatteryPowerOverlay in the LSPosed Manager and tick SystemUI in its scope.",
+        "Tap Restart SystemUI inside the app (or reboot) so the power text sits beside the clock.",
+        "Adjust style, position, font size, colour and refresh rate in the app; changes apply instantly with no restart.",
+        "If the power reading looks wrong, check the dual-cell multiplier, polarity and node detection in the app's hardware/diagnostic section."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Jakliuyuy/BatteryPowerOverlay",
+      "downloadUrl": "https://github.com/Jakliuyuy/BatteryPowerOverlay/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Jakliuyuy",
+      "requirements": "Root (KernelSU/APatch/Magisk) for the floating capsule; LSPosed with SystemUI scope for status-bar embedding; overlay permission",
+      "social": {
+        "github": "https://github.com/Jakliuyuy/BatteryPowerOverlay",
         "telegram": "",
         "website": "",
         "x": "",
