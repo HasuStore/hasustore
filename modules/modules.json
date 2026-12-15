@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797345585,
+  "updatedAt": 1797345867,
   "modules": [
     {
       "id": "kernelsu",
@@ -47142,6 +47142,298 @@
         "Install/flash the ZIP from the Modules tab in Magisk or KernelSU Manager.",
         "Reboot the phone.",
         "Use it for a few days and watch smoothness and battery; if anything misbehaves, disable the module and reboot to revert."
+      ]
+    },
+    {
+      "id": "oneplus-dialer-universal",
+      "name": "OnePlus Dialer Universal",
+      "shortName": "OnePlus Dialer Universal",
+      "category": "Phone / Dialer",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "OxygenOS 16-এ OnePlus Phone, Dialer, Messages ও call recording চালু করা",
+      "purpose_en": "Enable OnePlus Phone, Dialer, Messages and call recording on OxygenOS 16",
+      "desc_bn": "OxygenOS 16-এর ROM-এ থাকা কিন্তু বন্ধ করে রাখা OnePlus Phone/Dialer আবার চালু করে, Messages app যোগ করে এবং OnePlus Dialer ও Google Phone — দুটোতেই call recording unlock করে (recording prompt-এর শব্দও বন্ধ করে)। Default phone/SMS/contacts app-ও OnePlus-এরগুলোতে set করে দেয়।",
+      "desc_en": "Re-enables the OnePlus Phone and Dialer that OxygenOS 16 ships but switches off, adds the Messages app, and unlocks call recording in both the OnePlus dialer and Google Phone while silencing the recording prompts. It also points the default phone, SMS and contacts apps at the OnePlus ones.",
+      "image": "https://opengraph.githubassets.com/1/Bouteillepleine/OnePlus_Dialer_Universal",
+      "downloadUrl": "https://github.com/Bouteillepleine/OnePlus_Dialer_Universal/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Bouteillepleine",
+      "requirements": "KernelSU / Magisk, OxygenOS 16 (Android 16)",
+      "social": {
+        "github": "https://github.com/Bouteillepleine/OnePlus_Dialer_Universal",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OnePlus Dialer Universal ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab থেকে ZIP install/flash করো।",
+        "ফোন reboot করো।",
+        "কোনো app সমস্যা করলে module-এর Action button একবার tap করে reboot করো — cache clear হয়ে config আবার apply হবে।"
+      ],
+      "tutorial_en": [
+        "Download the latest OnePlus Dialer Universal ZIP from the Download Link.",
+        "Install/flash the ZIP from the Modules tab of KernelSU/Magisk Manager.",
+        "Reboot the phone.",
+        "If an app misbehaves, tap the module's Action button once and reboot — it clears caches and re-applies the configs."
+      ]
+    },
+    {
+      "id": "oplus-hans-policy",
+      "name": "Oplus Hans Policy",
+      "shortName": "Oplus Hans Policy",
+      "category": "System Tools",
+      "type": "LSPosed",
+      "purpose_bn": "OPPO/OnePlus/realme-তে প্রতি app-এর background freeze policy নিয়ন্ত্রণ",
+      "purpose_en": "Per-app background freeze policy control on OPPO/OnePlus/realme",
+      "desc_bn": "Oplus Hans/OFreezer-এর জন্য LSPosed module — প্রতি app অনুযায়ী background freeze-এর নিয়ম বদলানো যায়, frozen app-এর packet wake allow/throttle/block করা যায়। সতর্কতা: এটি system_server-এ private framework API hook করে এবং নির্দিষ্ট ROM version-এর সঙ্গে locked; incompatible OTA-তে boot সমস্যা হতে পারে, তাই master switch বন্ধ রেখে test করো।",
+      "desc_en": "An LSPosed module for Oplus Hans/OFreezer that overrides background-freeze policy per app and can allow, throttle or block packet wakes for frozen apps. Warning: it hooks private framework APIs in system_server and is locked to a specific ROM version; an incompatible OTA can cause boot instability, so test with the master switch off.",
+      "image": "https://opengraph.githubassets.com/1/whitewhale0612/Oplus-Hans-Policy",
+      "downloadUrl": "https://github.com/whitewhale0612/Oplus-Hans-Policy/releases",
+      "downloadLabel": "Download Link",
+      "developer": "whitewhale0612",
+      "requirements": "LSPosed / Vector, Oplus ColorOS (Android 16, version-locked ROM)",
+      "social": {
+        "github": "https://github.com/whitewhale0612/Oplus-Hans-Policy",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Oplus Hans Policy APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework (system_server) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module app খুলে master switch বন্ধ রেখে প্রথমে প্রতি app-এর freeze rule সাজাও, তারপর চালু করে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Oplus Hans Policy APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework (system_server) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module app, set per-app freeze rules with the master switch off first, then enable and test."
+      ]
+    },
+    {
+      "id": "antifraudblock",
+      "name": "AntiFraudBlock",
+      "shortName": "AntiFraudBlock",
+      "category": "Privacy",
+      "type": "LSPosed",
+      "purpose_bn": "ColorOS Phone Manager-এর anti-fraud telemetry ও cloud reporting বন্ধ করা",
+      "purpose_en": "Block ColorOS Phone Manager anti-fraud telemetry and cloud reporting",
+      "desc_bn": "ColorOS-এর Phone Manager যে anti-fraud telemetry ও cloud reporting পাঠায়, তা block করার focused LSPosed module — privacy-র জন্য।",
+      "desc_en": "A focused LSPosed module that blocks the anti-fraud telemetry and cloud reporting sent by the ColorOS Phone Manager, for privacy.",
+      "image": "https://opengraph.githubassets.com/1/lthe697/AntiFraudBlock",
+      "downloadUrl": "https://github.com/lthe697/AntiFraudBlock/releases",
+      "downloadLabel": "Download Link",
+      "developer": "lthe697",
+      "requirements": "LSPosed / Vector, ColorOS",
+      "social": {
+        "github": "https://github.com/lthe697/AntiFraudBlock",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ AntiFraudBlock APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ ColorOS Phone Manager select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Reboot-এর পর Phone Manager খুলে দেখো সব ঠিকঠাক চলছে কিনা।"
+      ],
+      "tutorial_en": [
+        "Download the latest AntiFraudBlock APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the ColorOS Phone Manager in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "After rebooting, open Phone Manager and check everything still works normally."
+      ]
+    },
+    {
+      "id": "appstart-confirm",
+      "name": "AppStart Confirm",
+      "shortName": "AppStart Confirm",
+      "category": "Customization",
+      "type": "LSPosed",
+      "purpose_bn": "ColorOS-এ app-থেকে-app খোলার confirmation-এ 'Always allow' button ফিরিয়ে আনা",
+      "purpose_en": "Restore the 'Always allow' button in ColorOS app-jump confirmations",
+      "desc_bn": "ColorOS-এর app-jump (এক app থেকে আরেক app খোলা) confirmation dialog-এ হারিয়ে যাওয়া 'Always allow to open' checkbox ফিরিয়ে আনে — মাত্র 10.3KB-এর হালকা LSPosed module, সত্যিই কাজ করে।",
+      "desc_en": "Restores the missing 'Always allow to open' checkbox in ColorOS app-jump confirmation dialogs — a tiny 10.3KB LSPosed module that actually works.",
+      "image": "https://opengraph.githubassets.com/1/Kepsilent/appstart-confirm-module",
+      "downloadUrl": "https://github.com/Kepsilent/appstart-confirm-module/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Kepsilent",
+      "requirements": "LSPosed / Vector, ColorOS",
+      "social": {
+        "github": "https://github.com/Kepsilent/appstart-confirm-module",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ AppStart Confirm APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "এক app থেকে আরেক app খুলে confirmation dialog-এ 'Always allow' checkbox এসেছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Download the latest AppStart Confirm APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open one app from another and check the confirmation dialog now shows the 'Always allow' checkbox."
+      ]
+    },
+    {
+      "id": "oplus-antidizzy",
+      "name": "Oplus AntiDizzy",
+      "shortName": "Oplus AntiDizzy",
+      "category": "Accessibility",
+      "type": "KernelSU + LSPosed",
+      "purpose_bn": "OPPO/OnePlus/realme-তে গাড়িতে চলার সময় motion-sickness কমানোর dot display চালু করা",
+      "purpose_en": "Enable the motion-sickness dot display on OPPO/OnePlus/realme phones",
+      "desc_bn": "যেসব OPPO/OnePlus/realme ColorOS ফোনে native 'AntiDizzy' (晕动舒缓显示) feature whitelist দিয়ে বন্ধ, সেগুলোতে তা চালু করে — গাড়ির নড়াচড়ার বিপরীতে screen-এর দুই পাশে dot সরে, যাতে চলন্ত গাড়িতে screen দেখলে মাথা ঘোরা কমে। Original AntiDizzyView দিয়েই আঁকা হয়; module শুধু feature switch খুলে দেয় ও ফোনের sensor দিয়ে data জোগায়।",
+      "desc_en": "Enables the native AntiDizzy motion-sickness display on OPPO/OnePlus/realme ColorOS phones where it is whitelist-locked: dots along both screen edges move against the vehicle's motion to reduce dizziness when looking at the screen in a moving car. Rendering uses the original AntiDizzyView; the module only unlocks the feature switch and feeds it phone sensor data.",
+      "image": "https://opengraph.githubassets.com/1/MieAiiii/oplus-antidizzy-module",
+      "downloadUrl": "https://github.com/MieAiiii/oplus-antidizzy-module/releases",
+      "downloadLabel": "Download Link",
+      "developer": "MieAiiii",
+      "requirements": "KernelSU + LSPosed / Vector, ColorOS 16 (OPPO/OnePlus/realme)",
+      "social": {
+        "github": "https://github.com/MieAiiii/oplus-antidizzy-module",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Oplus AntiDizzy ZIP download করো।",
+        "KernelSU/Magisk Manager-এর Modules tab থেকে ZIP install/flash করো।",
+        "ফোন reboot করো।",
+        "LSPosed-এ AntiDizzy Bridge module enable করে scope-এ শুধু System Framework দাও, তারপর Settings → Accessibility থেকে AntiDizzy চালু করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Oplus AntiDizzy ZIP from the Download Link.",
+        "Install/flash the ZIP from the Modules tab of KernelSU/Magisk Manager.",
+        "Reboot the phone.",
+        "Enable the AntiDizzy Bridge module in LSPosed with only System Framework in scope, then turn AntiDizzy on in Settings, Accessibility."
+      ]
+    },
+    {
+      "id": "homemode4miui",
+      "name": "HomeMode4Miui",
+      "shortName": "HomeMode4Miui",
+      "category": "Launcher",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS launcher-এ চতুর্থ native home mode (GraceLauncher UI) যোগ করা",
+      "purpose_en": "Add a fourth native home mode (GraceLauncher UI) to the HyperOS launcher",
+      "desc_bn": "Xiaomi-র HyperOS launcher (com.miui.home)-এ Classic/App drawer/Minimal-এর পাশাপাশি চতুর্থ native launcher mode যোগ করে, যার ভেতরে GraceLauncher-এর UI (clock, favourites, agenda, weather, app list, global search) host process-এর ভেতরেই চলে — আলাদা launcher বদলাতে হয় না।",
+      "desc_en": "Adds a fourth native launcher mode alongside Classic, App drawer and Minimal in Xiaomi's HyperOS launcher (com.miui.home), with the GraceLauncher UI (clock, favourites, agenda, weather, app list and global search) running inside the host process — no need to switch launchers.",
+      "image": "https://opengraph.githubassets.com/1/adaozi/HomeMode4Miui",
+      "downloadUrl": "https://github.com/adaozi/HomeMode4Miui/releases",
+      "downloadLabel": "Download Link",
+      "developer": "adaozi",
+      "requirements": "LSPosed / Vector, HyperOS (MIUI Home OS2/OS3)",
+      "social": {
+        "github": "https://github.com/adaozi/HomeMode4Miui",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ HomeMode4Miui APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ Xiaomi System Launcher (com.miui.home) select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Launcher settings-এ গিয়ে নতুন চতুর্থ home mode select করে home screen সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest HomeMode4Miui APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the Xiaomi System Launcher (com.miui.home) in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Go to launcher settings, select the new fourth home mode and set up your home screen."
+      ]
+    },
+    {
+      "id": "watchtap",
+      "name": "WatchTap",
+      "shortName": "WatchTap",
+      "category": "Per-App Customization",
+      "type": "LSPosed",
+      "purpose_bn": "OPPO Watch-এর sleep mode থেকে HyperOS-এ Do Not Disturb চালু করা",
+      "purpose_en": "Link OPPO Watch sleep mode to Do Not Disturb on HyperOS",
+      "desc_bn": "OPPO Health watch-এর BLE traffic intercept করে watch-এর sleep-mode-এর সঙ্গে HyperOS ফোনের Do Not Disturb (DND) linkage কাজ করায় — ঘুমের সময় watch sleep mode-এ গেলেই ফোনও চুপ হয়ে যায়।",
+      "desc_en": "Intercepts OPPO Health watch BLE traffic so the watch's sleep mode drives Do Not Disturb on a HyperOS phone — when the watch enters sleep mode, the phone goes quiet too.",
+      "image": "https://opengraph.githubassets.com/1/T-rabbit/WatchTap",
+      "downloadUrl": "https://github.com/T-rabbit/WatchTap/releases",
+      "downloadLabel": "Download Link",
+      "developer": "T-rabbit",
+      "requirements": "LSPosed / Vector (libxposed API 102), HyperOS, OPPO Watch",
+      "social": {
+        "github": "https://github.com/T-rabbit/WatchTap",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ WatchTap APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ OPPO Health app ও System Framework select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module app খুলে watch connect করে sleep-mode → DND linkage চালু করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest WatchTap APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select the OPPO Health app and System Framework in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module app, connect the watch and enable the sleep-mode to DND linkage."
+      ]
+    },
+    {
+      "id": "otaguard",
+      "name": "OTAGuard",
+      "shortName": "OTAGuard",
+      "category": "System Tools",
+      "type": "LSPosed",
+      "purpose_bn": "Rooted OnePlus/ColorOS ফোনে OTA update জোর করে বন্ধ রাখা",
+      "purpose_en": "Force-block OTA updates on rooted OnePlus/ColorOS phones",
+      "desc_bn": "Rooted OnePlus/ColorOS ফোনের জন্য dual-layer OTA blocker — root-powered monitoring app আর LSPosed hook মিলে system-কে চুপিচুপি OTA service আবার চালু করা থেকে আটকায়, যাতে update তোমার root/module setup ভেঙে না দেয়।",
+      "desc_en": "A dual-layer OTA update blocker for rooted OnePlus/ColorOS devices, combining a root-powered monitoring app with an LSPosed hook to stop the system silently re-enabling OTA services, so an update cannot break your root and module setup.",
+      "image": "https://opengraph.githubassets.com/1/IceCokei/OTAGuard",
+      "downloadUrl": "https://github.com/IceCokei/OTAGuard/releases",
+      "downloadLabel": "Download Link",
+      "developer": "IceCokei",
+      "requirements": "Root + LSPosed / Vector, OnePlus / ColorOS",
+      "social": {
+        "github": "https://github.com/IceCokei/OTAGuard",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ OTAGuard APK download করো।",
+        "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ System Framework ও Settings select করো।",
+        "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+        "Module app খুলে OTA blocking চালু আছে কিনা যাচাই করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest OTAGuard APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed/Vector Manager.",
+        "Select System Framework and Settings in the scope.",
+        "Reboot the phone (or force-stop the target app).",
+        "Open the module app and confirm OTA blocking is active."
       ]
     }
   ]
