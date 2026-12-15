@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797350937,
+  "updatedAt": 1797351241,
   "modules": [
     {
       "id": "kernelsu",
@@ -48860,6 +48860,154 @@
         "x": "",
         "youtube": ""
       }
+    },
+    {
+      "id": "virtualregion",
+      "name": "VirtualRegion",
+      "shortName": "VirtualRegion",
+      "category": "Privacy / Testing",
+      "type": "LSPosed",
+      "purpose_bn": "এক ফোনেই location, Wi-Fi, cell, Bluetooth, SIM আর camera-র test scenario বানিয়ে বারবার চালানো",
+      "purpose_en": "Reproduce location, Wi-Fi, cell, Bluetooth, SIM and camera test scenarios on one phone",
+      "desc_bn": "VirtualRegion LSPosed-এর জন্য Android environment simulation tool। মানচিত্রে জায়গা বেছে বা WGS-84 coordinate দিয়ে GPS অবস্থান, আশেপাশের Wi-Fi/cell/Bluetooth/BLE তথ্য, SIM/eSIM-এর operator ও signal, ভাষা ও timezone — সব একটা সংরক্ষিত environment-এ সাজিয়ে নির্দিষ্ট app বা globally প্রয়োগ করা যায়। Route simulation, GPS joystick, app visibility লুকানো আর virtual media-ও আছে, ফলে অন্য অঞ্চলের network/অবস্থানে app কেমন আচরণ করে তা একই শর্তে বারবার পরীক্ষা করা যায়।",
+      "desc_en": "VirtualRegion is an Android environment-simulation tool for LSPosed. Build a saved environment with a map-picked or WGS-84 GPS position, nearby Wi-Fi, cell, Bluetooth/BLE data, SIM/eSIM operator and signal details, language and timezone, then apply it per app or globally. It also offers route simulation, a GPS joystick, app-visibility hiding and virtual media, so how an app behaves in another region or network can be retested under identical conditions.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ VirtualRegion APK download করে install করো।",
+        "LSPosed manager-এ module enable করে যেসব app-এ environment প্রয়োগ করতে চাও সেগুলো scope-এ দাও।",
+        "Module app খুলে মানচিত্রে জায়গা বেছে বা coordinate দিয়ে নতুন environment বানিয়ে save করো।",
+        "দরকার হলে Wi-Fi, cell, Bluetooth, SIM, ভাষা ও timezone সেট করে environment-টি target app বা globally apply করো।",
+        "Target app force-stop করে আবার খুলে দেখো অবস্থান ও network তথ্য বদলেছে কিনা; কাজ শেষে environment বন্ধ করে আসল অবস্থায় ফিরে যাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest VirtualRegion APK from the Download Link and install it.",
+        "Enable the module in LSPosed and add the apps you want the environment applied to in its scope.",
+        "Open the module app, pick a place on the map or enter coordinates, and save a new environment.",
+        "Set Wi-Fi, cell, Bluetooth, SIM, language and timezone if needed, then apply the environment to the target app or globally.",
+        "Force-stop and reopen the target app to check the location and network details changed; turn the environment off afterwards to return to real values."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.zhou6514ctrl.virtualregion",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.zhou6514ctrl.virtualregion/releases",
+      "developer": "zhou6514ctrl",
+      "requirements": "LSPosed (root)",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.zhou6514ctrl.virtualregion",
+        "telegram": "https://t.me/VirtualRegion",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "downloadLabel": "Download Link"
+    },
+    {
+      "id": "vtgoogle",
+      "name": "VTGOOGLE",
+      "shortName": "VTGOOGLE",
+      "category": "Customization / vivo",
+      "type": "LSPosed",
+      "purpose_bn": "vivo OriginOS-এ Google system feature ফিরিয়ে আনা — power key, gesture আর Wallet shortcut",
+      "purpose_en": "Restore Google system features on vivo OriginOS — power key, gestures and Wallet shortcuts",
+      "desc_bn": "VTGOOGLE চীনা vivo OriginOS (Android 16–17, মূলত X200 Ultra / OriginOS 7)-এর জন্য Xposed module। Power key double-press-এ Wallet বা পছন্দের app, long-press-এ default assistant, gesture bar long-press-এ Circle to Search ফিরিয়ে আনে। FCM/সিস্টেম push exclusion, live update ও Atomic Island সমর্থন, flight/12306 যাত্রা Google Wallet card-এ সাজানো, আর ঐচ্ছিক Google background battery saving-ও আছে। বর্তমান release beta — developer নিজেই বলেছেন এই package আলাদাভাবে device-এ যাচাই হয়নি, তাই সাবধানে ব্যবহার করো।",
+      "desc_en": "VTGOOGLE is an Xposed module for Chinese vivo OriginOS (Android 16–17, mainly X200 Ultra / OriginOS 7). It restores double-press power key for Wallet or a chosen app, long-press for the default assistant, and long-press on the gesture bar for Circle to Search. It also supports FCM/system push exclusions, live updates with Atomic Island, turning flights and 12306 trips into Google Wallet cards, and optional Google background battery saving. The current release is a beta the developer says has not been separately device-verified, so use it carefully.",
+      "tutorial_bn": [
+        "নিশ্চিত করো ফোন vivo OriginOS (Android 16–17) আর LSPosed চালু আছে; পুরোনো io.github.vtgoogle থাকলে আগে তার setting restore করে disable করো।",
+        "Download Link থেকে সর্বশেষ VTGOOGLE APK download করে install করো।",
+        "LSPosed-এ module enable করে system framework (android), SystemUI সহ developer-এর বলা scope গুলো দাও।",
+        "সংশ্লিষ্ট process reload করো (framework-এর নির্দেশ অনুযায়ী); temp-root ফোনে পুরো reboot দিলে root চলে যেতে পারে, সাবধান।",
+        "Module setting-এ power key double/long-press, gesture bar আর push option নিজের মতো সাজিয়ে পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Make sure the phone runs vivo OriginOS (Android 16–17) with LSPosed; if the old io.github.vtgoogle build exists, restore its settings and disable it first.",
+        "Download the latest VTGOOGLE APK from the Download Link and install it.",
+        "Enable the module in LSPosed and grant the scopes the developer lists, including the system framework (android) and SystemUI.",
+        "Reload the affected processes as the framework instructs; on a temp-root phone a full reboot can lose root, so be careful.",
+        "Configure power-key double/long-press, the gesture bar and push options in the module settings and test them."
+      ],
+      "image": "https://opengraph.githubassets.com/1/xkkabishou/VTGOOGLE",
+      "downloadUrl": "https://github.com/xkkabishou/VTGOOGLE/releases",
+      "developer": "xkkabishou",
+      "requirements": "LSPosed, vivo OriginOS (Android 16–17)",
+      "social": {
+        "github": "https://github.com/xkkabishou/VTGOOGLE",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "downloadLabel": "Download Link"
+    },
+    {
+      "id": "boss-auto",
+      "name": "BOSS Auto",
+      "shortName": "BOSS Auto",
+      "category": "Per-app / BOSS Zhipin",
+      "type": "LSPosed / Zygisk",
+      "purpose_bn": "BOSS Zhipin-এ নিয়ম অনুযায়ী স্বয়ংক্রিয় job apply আর AI job-search সহকারী",
+      "purpose_en": "Rule-based automatic job applications and an AI job-search assistant for BOSS Zhipin",
+      "desc_bn": "BOSS Auto চীনা BOSS Zhipin (BOSS直聘) app-এর জন্য LSPosed / Zygisk module। Job title ও detail-এর keyword, অঞ্চল, বেতন, recruiter activity, অভিজ্ঞতা ও শিক্ষাগত যোগ্যতা দিয়ে filter করে, company blacklist ও duplicate বাদ দিয়ে, নিজের greeting সহ স্বয়ংক্রিয়ভাবে apply করে। ভাসমান control window, live log ও dashboard, resume upload করে AI analysis এবং AI chat reply-ও আছে। LSPosed APK আর Zygisk zip — দুই version-ই পাওয়া যায়, একসাথে দুটো enable করা যাবে না। Developer-এর পরামর্শ: দিনে ২০–৪০ বার, মাঝে বিরতি রেখে ব্যবহার করো।",
+      "desc_en": "BOSS Auto is an LSPosed / Zygisk module for the Chinese BOSS Zhipin job app. It filters jobs by title and detail keywords, region, salary, recruiter activity, experience and education, skips blacklisted companies and duplicates, and applies automatically with your own greeting. It includes a floating control window, live logs and a dashboard, resume upload with AI analysis, and AI chat replies. Both an LSPosed APK and a Zygisk zip are provided — never enable both at once. The developer suggests 20–40 applications a day with pauses between them.",
+      "tutorial_bn": [
+        "Download Link থেকে LSPosed APK অথবা Zygisk zip — যেকোনো একটা version download করো, দুটো একসাথে নয়।",
+        "APK হলে install করে LSPosed-এ enable করো আর scope-এ BOSS Zhipin দাও; zip হলে root manager-এর Modules tab থেকে install করে reboot করো।",
+        "BOSS Zhipin force-stop করে আবার খোলো।",
+        "BOSS Auto app-এ keyword, অঞ্চল, বেতন ও greeting নিয়ম সাজিয়ে save করো; চাইলে resume upload ও AI setting যোগ করো।",
+        "BOSS Zhipin-এর job list খুলে ভাসমান window থেকে auto-apply শুরু করো, আর দৈনিক সীমা ও বিরতি চালু রাখো।"
+      ],
+      "tutorial_en": [
+        "Download either the LSPosed APK or the Zygisk zip from the Download Link — never both at once.",
+        "For the APK, install it, enable it in LSPosed and scope BOSS Zhipin; for the zip, install it from your root manager's Modules tab and reboot.",
+        "Force-stop BOSS Zhipin and reopen it.",
+        "Set keyword, region, salary and greeting rules in the BOSS Auto app and save; optionally upload a resume and configure the AI settings.",
+        "Open the BOSS Zhipin job list and start auto-apply from the floating window, keeping the daily limit and pauses on."
+      ],
+      "image": "https://opengraph.githubassets.com/1/VAHua/BossAuto",
+      "downloadUrl": "https://github.com/VAHua/BossAuto/releases",
+      "developer": "VAHua",
+      "requirements": "LSPosed or Magisk/KernelSU + Zygisk, Android 8.0+, BOSS Zhipin app",
+      "social": {
+        "github": "https://github.com/VAHua/BossAuto",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "downloadLabel": "Download Link"
+    },
+    {
+      "id": "xiaocan-purifier",
+      "name": "Xiaocan Purifier (XcToolbox)",
+      "shortName": "XcToolbox",
+      "category": "Per-app / Xiaocan",
+      "type": "LSPosed",
+      "purpose_bn": "Xiaocan Huishenghuo app-এর বিজ্ঞাপন সরানো আর discount অনুযায়ী পণ্য filter করা",
+      "purpose_en": "Remove ads in the Xiaocan Huishenghuo app and filter products by discount",
+      "desc_bn": "Xiaocan Purifier (XcToolbox) চীনা Xiaocan Huishenghuo (小蚕惠生活) app-এর LSPosed module। Splash, feed, banner, Flutter page, interstitial ও rewarded video বিজ্ঞাপন এবং সার্ভার থেকে আসা promotional card/popup সরায়, অপ্রয়োজনীয় SDK initialization বাদ দিয়ে startup দ্রুত করে। 'X কিনলে Y ফেরত' ধরনের অফারকে সমতুল্য discount-এ বদলে নিজের পছন্দের discount range অনুযায়ী পণ্য filter-ও করা যায়।",
+      "desc_en": "Xiaocan Purifier (XcToolbox) is an LSPosed module for the Chinese Xiaocan Huishenghuo app. It removes splash, feed, banner, Flutter-page, interstitial and rewarded-video ads plus server-delivered promotional cards and popups, and speeds up startup by skipping non-essential SDK initialization. It can also convert 'spend X get Y back' offers into an equivalent discount and filter products by your chosen discount range.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ XcToolbox APK download করে install করো।",
+        "LSPosed manager-এ module enable করে scope-এ Xiaocan Huishenghuo app দাও।",
+        "Module setting page খুলে বিজ্ঞাপন ও discount filter-এর switch আর range নিজের মতো সাজাও।",
+        "'Save and apply now' চাপ দাও।",
+        "Xiaocan app পুরোপুরি বন্ধ করে আবার খুলে দেখো বিজ্ঞাপন গেছে কিনা।"
+      ],
+      "tutorial_en": [
+        "Download the latest XcToolbox APK from the Download Link and install it.",
+        "Enable the module in LSPosed and scope the Xiaocan Huishenghuo app.",
+        "Open the module settings page and adjust the ad and discount-filter switches and ranges.",
+        "Tap 'Save and apply now'.",
+        "Fully close and reopen the Xiaocan app to check the ads are gone."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.adaozi.xiaocan",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.adaozi.xiaocan/releases",
+      "developer": "adaozi",
+      "requirements": "LSPosed, Xiaocan Huishenghuo app",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.adaozi.xiaocan",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "downloadLabel": "Download Link"
     }
   ]
 }
