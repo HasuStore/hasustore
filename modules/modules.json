@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797322411,
+  "updatedAt": 1797322710,
   "modules": [
     {
       "id": "kernelsu",
@@ -42067,6 +42067,80 @@
         "Select System UI (com.android.systemui) in the scope.",
         "Restart System UI or reboot the phone.",
         "Turn on the flashlight and drag the Dynamic Island slider to test brightness."
+      ]
+    },
+    {
+      "id": "xmitools",
+      "name": "XMiTools",
+      "shortName": "XMiTools",
+      "category": "Full Customization",
+      "type": "LSPosed",
+      "purpose_bn": "MIUI স্ট্যাটাস বার ও লকস্ক্রিন ঘড়ি কাস্টমাইজ করা",
+      "purpose_en": "Customise the MIUI status bar and lockscreen clock",
+      "desc_bn": "MIUI 10 থেকে 12.5-এর SystemUI-এর জন্য Xposed module। স্ট্যাটাস বার ঘড়িতে সেকেন্ড দেখানো, ঘড়ির alignment (বাম/মাঝ/ডান), time format ও রঙ বদলানো, signal icon বামে নেওয়া, dual signal ও network type দেখানো যায়। Dropdown-এ আবহাওয়ার তথ্য এবং লকস্ক্রিনের horizontal/vertical ঘড়িতেও সেকেন্ড যোগ করা যায়।",
+      "desc_en": "An Xposed module for MIUI 10 to 12.5 SystemUI. Show seconds in the status bar clock, change clock alignment (left/centre/right), time format and colour, move signal icons left, and show dual signals and network type. It also adds weather info to the dropdown and seconds to the horizontal/vertical lockscreen clocks.",
+      "image": "https://opengraph.githubassets.com/1/tianma8023/XMiTools",
+      "downloadUrl": "https://github.com/tianma8023/XMiTools/releases",
+      "downloadLabel": "Download Link",
+      "developer": "tianma8023",
+      "requirements": "Root, LSPosed/Xposed/EdXposed/TaiChi, MIUI 10-12.5 only",
+      "social": {
+        "github": "https://github.com/tianma8023/XMiTools",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ XMiTools APK download করো।",
+        "APK install করে LSPosed Manager-এ module enable করো।",
+        "Scope-এ System UI select করো।",
+        "ফোন reboot করো।",
+        "XMiTools app খুলে স্ট্যাটাস বার ও লকস্ক্রিনের অপশন নিজের মতো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the latest XMiTools APK from the Download Link.",
+        "Install the APK and enable the module in LSPosed Manager.",
+        "Select System UI in the scope.",
+        "Reboot the phone.",
+        "Open XMiTools and set the status bar and lockscreen options your way."
+      ]
+    },
+    {
+      "id": "tipismine",
+      "name": "TipIsMine",
+      "shortName": "TipIsMine",
+      "category": "Full Customization",
+      "type": "LSPosed",
+      "purpose_bn": "SystemUI-এর VPN/মালিকানা ব্যানারের লেখা নিজের মতো বদলানো",
+      "purpose_en": "Take control of the SystemUI VPN/ownership banner text",
+      "desc_bn": "LSPosed/Xposed module যা Android SystemUI-এর 'এই ডিভাইসটি ...-এর, ... দিয়ে ইন্টারনেটে যুক্ত' ব্যানারটি পুরোপুরি তোমার নিয়ন্ত্রণে দেয়। মালিকানা ও VPN অংশ আলাদাভাবে দেখানো/লুকানো যায়, বা পুরো বাক্যটাই নিজের লেখা দিয়ে বদলানো যায় — ব্যাটারি, WiFi নাম, সময়ের মতো dynamic placeholder-সহ, live preview-সহ।",
+      "desc_en": "An LSPosed/Xposed module that gives you full control of Android SystemUI's 'This device belongs to..., connected via...' banner. Show or hide the ownership and VPN slots independently, or replace the whole sentence with your own text, with dynamic placeholders such as battery, WiFi name and time, plus a live preview.",
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.fnyoat.tipismine",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.fnyoat.tipismine/releases",
+      "downloadLabel": "Download Link",
+      "developer": "fnyoat",
+      "requirements": "Root, LSPosed (modern libxposed API 102, Android 8+; legacy build Android 7+)",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.fnyoat.tipismine",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে modern APK download করো (নতুন LSPosed-এর জন্য)।",
+        "APK install করে LSPosed-এ module enable করো।",
+        "Scope-এ System UI (com.android.systemui) select করো।",
+        "Module-এর config page খুলে নিজের লেখা সেট করো।",
+        "System UI restart করো অথবা ফোন reboot করো; পরে config বদলালে restart লাগে না।"
+      ],
+      "tutorial_en": [
+        "Download the modern APK from the Download Link (for newer LSPosed).",
+        "Install the APK and enable the module in LSPosed.",
+        "Select System UI (com.android.systemui) in the scope.",
+        "Open the module config page and set your own text.",
+        "Restart System UI or reboot; later config changes apply without a restart."
       ]
     }
   ]
