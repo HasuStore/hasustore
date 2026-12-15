@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797322710,
+  "updatedAt": 1797323310,
   "modules": [
     {
       "id": "kernelsu",
@@ -42141,6 +42141,80 @@
         "Select System UI (com.android.systemui) in the scope.",
         "Open the module config page and set your own text.",
         "Restart System UI or reboot; later config changes apply without a restart."
+      ]
+    },
+    {
+      "id": "wpctl",
+      "name": "Work Profile Controller",
+      "shortName": "wpctl",
+      "category": "System Tools",
+      "type": "KernelSU",
+      "purpose_bn": "Work profile-এর app freeze ও Quiet Mode নিয়ন্ত্রণ করা",
+      "purpose_en": "Freeze work profile apps and control Quiet Mode",
+      "desc_bn": "KernelSU root module যা main ও work profile-এর app এবং work profile নিজেই stock system call দিয়ে নিয়ন্ত্রণ করে — Material 3 WebUI, কোনো APK/LSPosed লাগে না। বেছে নেওয়া work profile app freeze করা যায় (data/account থাকে), app foreground ছাড়লে বা screen off হলে auto-freeze, চারটি stop method, unlock-এ unfreeze এবং Quiet Mode automation rule আছে।",
+      "desc_en": "A KernelSU root module that manages apps in the main and work profiles, and the work profile itself, through stock system calls — a Material 3 WebUI with no APK or LSPosed needed. Freeze selected work profile apps (data and accounts stay), auto-freeze when an app leaves the foreground or the screen turns off, four stop methods, unfreeze on unlock, and Quiet Mode automation rules.",
+      "image": "https://opengraph.githubassets.com/1/saneclacibos19/wpctl",
+      "downloadUrl": "https://github.com/saneclacibos19/wpctl/releases",
+      "downloadLabel": "Download Link",
+      "developer": "saneclacibos19",
+      "requirements": "KernelSU-compatible root (KernelSU/OriginSU/KazeSU), Android 12-16, arm64; existing work profile for Quiet Mode",
+      "social": {
+        "github": "https://github.com/saneclacibos19/wpctl",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে wpctl zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করো।",
+        "ফোন reboot করো যাতে module boot-এ apply হয়।",
+        "Manager-এ Modules → Work Profile Controller → WebUI খোলো।",
+        "Freeze করার app ও automation rule নিজের মতো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download the wpctl zip from the Download Link.",
+        "Install the zip from the Modules tab of your root manager.",
+        "Reboot so the manager applies the module at boot.",
+        "Open Modules → Work Profile Controller → WebUI in the manager.",
+        "Choose the apps to freeze and set your automation rules."
+      ]
+    },
+    {
+      "id": "certbridge",
+      "name": "CertBridge",
+      "shortName": "CertBridge",
+      "category": "System Tools",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Custom CA certificate system trust store-এ যোগ করা",
+      "purpose_en": "Add custom CA certificates to the system trust store",
+      "desc_bn": "Magisk/KernelSU/APatch module যা Reqable, ProxyPin ও custom PEM certificate Android-এর system trust store-এ merge করে, system partition না বদলেই। WebUI থেকে certificate, log ও settings নিয়ন্ত্রণ করা যায়, reboot পর্যন্ত temporary hot mount করা যায়, এবং Android 14+-এ Conscrypt APEX trust store-এও inject হয়।",
+      "desc_en": "A Magisk/KernelSU/APatch module that merges Reqable, ProxyPin and custom PEM certificates into the Android system trust store without rewriting the system partition. Manage certificates, logs and settings from the WebUI, hot-mount temporary certs until reboot, and inject into the Conscrypt APEX trust store on Android 14+.",
+      "image": "https://opengraph.githubassets.com/1/Eikeitsu/CertBridge",
+      "downloadUrl": "https://github.com/Eikeitsu/CertBridge/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Eikeitsu",
+      "requirements": "Root, Magisk/KernelSU/APatch, Android 7+ (APEX injection Android 14+)",
+      "social": {
+        "github": "https://github.com/Eikeitsu/CertBridge",
+        "telegram": "",
+        "website": "https://eikeitsu.github.io/CertBridge/en/",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে তোমার ফোনের architecture অনুযায়ী CertBridge zip download করো।",
+        "Root manager-এর Modules tab থেকে zip install করো।",
+        "ফোন reboot করো।",
+        "Module-এর WebUI খুলে যে certificate যোগ করতে চাও তা enable/import করো।",
+        "দরকার হলে reboot করে trust store-এ certificate apply করো।"
+      ],
+      "tutorial_en": [
+        "Download the CertBridge zip for your phone architecture from the Download Link.",
+        "Install the zip from the Modules tab of your root manager.",
+        "Reboot the phone.",
+        "Open the module WebUI and enable or import the certificates you want.",
+        "Reboot if needed so the certificates apply to the trust store."
       ]
     }
   ]
