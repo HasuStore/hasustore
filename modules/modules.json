@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797301022,
+ "updatedAt": 1797301309,
  "modules": [
   {
    "id": "kernelsu",
@@ -34656,6 +34656,228 @@
     "Force-stop Microsoft Edge and reopen it.",
     "Open the EdgeX app, enable the UI and feature options you want, then check the result in Edge.",
     "If anything goes wrong, disable the module in LSPosed and restart Edge to return to normal."
+   ]
+  },
+  {
+   "id": "exlink",
+   "name": "ExLink",
+   "shortName": "ExLink",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "App-এর ভেতরের link নিজের browser বা পছন্দের app-এ খোলা",
+   "purpose_en": "Open in-app links in your own browser or chosen app",
+   "desc_bn": "ExLink হলো LSPosed module (Android 8.0+, libxposed API 102) — WeChat, QQ, DingTalk-এর মতো app-এর ভেতরে click করা link ধীর built-in browser-এ না খুলে নিজের browser-এ পাঠানো যায়, domain/regex rule দিয়ে link নির্দিষ্ট app-এ redirect করা যায়, আর copy করা cloud-drive/shopping/video link এক tap-এ আসল app-এ খোলে। Official cloud rule repository থেকে rule import করা যায়।",
+   "desc_en": "ExLink is an LSPosed module (Android 8.0+, libxposed API 102) that stops links tapped inside apps like WeChat, QQ and DingTalk from opening in their slow built-in browsers — send them to your own browser instead, redirect links to specific apps by domain/regex rules, and open copied cloud-drive, shopping or video links straight in the matching app. Rules can be imported from the official cloud rule repository.",
+   "image": "https://opengraph.githubassets.com/1/SoL01St/exlinkdev",
+   "downloadUrl": "https://github.com/SoL01St/exlinkdev/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SoL01St",
+   "requirements": "Root + LSPosed (libxposed API 102); Android 8.0+",
+   "social": {
+    "github": "https://github.com/SoL01St/exlinkdev",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে যেসব app-এর link ধরতে চাও সেগুলো (module-এর নির্দেশ অনুযায়ী) select করো।",
+    "target app force-stop করে আবার খোলো (দরকার হলে phone reboot করো)।",
+    "ExLink app খুলে click-intercept আর link rule গুলো নিজের মতো সাজাও, দরকার হলে cloud repository থেকে rule import করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে app আবার চালু করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the apps whose links you want to intercept (per the module's instructions) as its scope.",
+    "Force-stop the target app and reopen it (reboot if needed).",
+    "Open ExLink and set up click interception and link rules; import rules from the cloud repository if you want.",
+    "If anything goes wrong, disable the module in LSPosed and restart the app to return to normal."
+   ]
+  },
+  {
+   "id": "xiaomi-fanultra",
+   "name": "Xiaomi FanUltra",
+   "shortName": "FanUltra",
+   "category": "Xiaomi / HyperOS",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS cooling fan-এ ultra mode ও per-app gear",
+   "purpose_en": "Ultra mode and per-app gears for the HyperOS cooling fan",
+   "desc_bn": "Xiaomi FanUltra হলো HyperOS device-এর জন্য হালকা LSPosed module — cooling fan-এ নতুন 'ultra' (狂暴) mode যোগ করে, app অনুযায়ী আলাদা fan gear বসানো যায় এবং screen বন্ধ থাকলেও fan চালু রাখার toggle দেয়। শুধু fan-ওয়ালা Xiaomi/HyperOS device-এর জন্য।",
+   "desc_en": "Xiaomi FanUltra is a lightweight LSPosed module for HyperOS devices with a cooling fan — it adds an 'ultra' fan mode, lets you set per-app fan gears, and adds a toggle to keep the fan running with the screen off. Only for Xiaomi/HyperOS devices that have a built-in fan.",
+   "image": "https://opengraph.githubassets.com/1/Yunnijian/Xiaomi_FanUltra",
+   "downloadUrl": "https://github.com/Yunnijian/Xiaomi_FanUltra/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Yunnijian",
+   "requirements": "Root + LSPosed (API 102); Xiaomi HyperOS device with cooling fan",
+   "social": {
+    "github": "https://github.com/Yunnijian/Xiaomi_FanUltra",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে module-এর নির্দেশ অনুযায়ী system scope select করো।",
+    "SystemUI / fan settings force-stop করে আবার খোলো (দরকার হলে phone reboot করো)।",
+    "Module-এর settings থেকে ultra mode চালু করে app অনুযায়ী fan gear বসাও।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে app আবার চালু করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the system scope per the module's instructions as its scope.",
+    "Force-stop SystemUI / fan settings and reopen it (reboot if needed).",
+    "Enable ultra mode in the module settings and set per-app fan gears.",
+    "If anything goes wrong, disable the module in LSPosed and restart the app to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-keyboard-fix",
+   "name": "HyperOS Keyboard Fix",
+   "shortName": "Keyboard Fix",
+   "category": "Keyboard",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS 3/4-এ physical keyboard shortcut ও macro",
+   "purpose_en": "Physical keyboard shortcuts and macros on HyperOS 3/4",
+   "desc_bn": "HyperOS Keyboard Fix হলো HyperOS 3/4-এর LSPosed module — whitelist করা app-এ physical keyboard-এর shortcut (Meta/Alt/Ctrl/Shift, F-key ইত্যাদি) সরাসরি পৌঁছে দেয় যাতে system desktop/recents trigger না করে, সঙ্গে auto IME switching আর mixed keyboard/mouse macro। Remote desktop, cloud PC আর cloud gaming-এর জন্য উপযোগী; HyperOS 3/4 দুটোতেই test করা।",
+   "desc_en": "HyperOS Keyboard Fix is an LSPosed module for HyperOS 3/4 that passes physical keyboard shortcuts (Meta/Alt/Ctrl/Shift, F-keys and more) to allowlisted apps without the system triggering desktop/recents, with automatic IME switching and mixed keyboard/mouse macros. Handy for remote desktop, cloud PC and cloud gaming; tested on both HyperOS 3 and 4.",
+   "image": "https://opengraph.githubassets.com/1/HMQYHM/HyperOSKeyboardFix",
+   "downloadUrl": "https://github.com/HMQYHM/HyperOSKeyboardFix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "HMQYHM",
+   "requirements": "Root + LSPosed; HyperOS 3/4; physical keyboard",
+   "social": {
+    "github": "https://github.com/HMQYHM/HyperOSKeyboardFix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে module-এর নির্দেশ অনুযায়ী system/whitelist app select করো।",
+    "target app force-stop করে আবার খোলো (দরকার হলে phone reboot করো)।",
+    "Module app-এ whitelist app বেছে shortcut, IME switching আর macro সাজাও।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে app আবার চালু করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the system/allowlisted apps per the module's instructions as its scope.",
+    "Force-stop the target app and reopen it (reboot if needed).",
+    "Pick allowlisted apps in the module app and set up shortcuts, IME switching and macros.",
+    "If anything goes wrong, disable the module in LSPosed and restart the app to return to normal."
+   ]
+  },
+  {
+   "id": "torikki-store",
+   "name": "Torikki-Store",
+   "shortName": "Torikki",
+   "category": "Play Integrity",
+   "type": "KernelSU",
+   "purpose_bn": "Tricky Store-এর target.txt Web UI দিয়ে ভরা",
+   "purpose_en": "Fill Tricky Store's target.txt from a Web UI",
+   "desc_bn": "Torikki-Store হলো KernelSU module — Tricky Store-এর target.txt সহজে Web UI দিয়ে ভরা যায় এবং keybox valid কিনা auto check করে। KernelSU Manager-এ Web UI support থাকতে হবে।",
+   "desc_en": "Torikki-Store is a KernelSU module that lets you fill Tricky Store's target.txt easily from a Web UI and automatically checks whether your keybox is valid. Your KernelSU Manager must support Web UI.",
+   "image": "https://opengraph.githubassets.com/1/M3351AN/Torikki-Store",
+   "downloadUrl": "https://github.com/M3351AN/Torikki-Store/releases",
+   "downloadLabel": "Download Link",
+   "developer": "M3351AN",
+   "requirements": "KernelSU with Web UI support; Tricky Store installed",
+   "social": {
+    "github": "https://github.com/M3351AN/Torikki-Store",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module ZIP download করো।",
+    "KernelSU/Magisk manager-এর Modules tab-এ গিয়ে Install from storage দিয়ে ZIP-টি select করে install করো।",
+    "Install শেষ হলে phone reboot করো।",
+    "KernelSU Manager-এ module-টির Web UI খুলে target app গুলো বেছে save করো, keybox status দেখে নাও।",
+    "সমস্যা হলে manager-এর Modules tab থেকে module-টি disable/remove করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest module ZIP from the Download Link.",
+    "In your KernelSU/Magisk manager, open the Modules tab, choose Install from storage and select the ZIP.",
+    "Reboot the phone after installation finishes.",
+    "Open the module's Web UI in KernelSU Manager, pick the target apps, save, and check the keybox status.",
+    "If anything goes wrong, disable/remove the module in the manager's Modules tab and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "integrity-helper",
+   "name": "Integrity Helper",
+   "shortName": "Integrity Helper",
+   "category": "Play Integrity",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Integrity module গুলো Web UI দিয়ে manage করা",
+   "purpose_en": "Manage integrity modules from a Web UI",
+   "desc_bn": "Integrity Helper হলো Magisk/APatch/KernelSU module যার lightweight Web UI (localhost:8585) দিয়ে integrity-related module download, install ও status track করা যায়; official GitHub repo থেকে সর্বশেষ release নিজে থেকেই আনে।",
+   "desc_en": "Integrity Helper is a Magisk/APatch/KernelSU module with a lightweight Web UI (localhost:8585) to download, install and track integrity-related modules; it always fetches the latest releases from the official GitHub repos.",
+   "image": "https://opengraph.githubassets.com/1/himanshujjp/IntegrityHelper",
+   "downloadUrl": "https://github.com/himanshujjp/IntegrityHelper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "himanshujjp",
+   "requirements": "Magisk, APatch or KernelSU",
+   "social": {
+    "github": "https://github.com/himanshujjp/IntegrityHelper",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module ZIP download করো।",
+    "KernelSU/Magisk manager-এর Modules tab-এ গিয়ে Install from storage দিয়ে ZIP-টি select করে install করো।",
+    "Install শেষ হলে phone reboot করো।",
+    "Browser-এ localhost:8585 খুলে দরকারি integrity module গুলো install/update করো।",
+    "সমস্যা হলে manager-এর Modules tab থেকে module-টি disable/remove করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest module ZIP from the Download Link.",
+    "In your KernelSU/Magisk manager, open the Modules tab, choose Install from storage and select the ZIP.",
+    "Reboot the phone after installation finishes.",
+    "Open localhost:8585 in your browser and install/update the integrity modules you need.",
+    "If anything goes wrong, disable/remove the module in the manager's Modules tab and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "looki75-product-sans",
+   "name": "Looki75 Product Sans Font",
+   "shortName": "Product Sans",
+   "category": "Fonts",
+   "type": "Magisk",
+   "purpose_bn": "Google Sans (Product Sans) system font, glitch ঠিক করা",
+   "purpose_en": "Google Sans (Product Sans) system font with glitch fixes",
+   "desc_bn": "Looki75 Product Sans Font হলো Magisk module যা Google Sans / Product Sans font systemlessly পুরো system-এ বসায় — অন্য module গুলোর digit-before-linebreak cursor glitch আর lockscreen clock-এর colon সমস্যা ঠিক করা আছে।",
+   "desc_en": "Looki75 Product Sans Font is a Magisk module that installs the Google Sans / Product Sans font systemlessly across the system — with fixes for the digit-before-linebreak cursor glitch and the lockscreen clock colon found in other modules.",
+   "image": "https://opengraph.githubassets.com/1/Looki75/looki75productsansfont",
+   "downloadUrl": "https://github.com/Looki75/looki75productsansfont/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Looki75",
+   "requirements": "Magisk (root manager with module support)",
+   "social": {
+    "github": "https://github.com/Looki75/looki75productsansfont",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module ZIP download করো।",
+    "KernelSU/Magisk manager-এর Modules tab-এ গিয়ে Install from storage দিয়ে ZIP-টি select করে install করো।",
+    "Install শেষ হলে phone reboot করো।",
+    "Reboot-এর পর system font Product Sans হয়ে যাবে — lockscreen clock আর app গুলোতে দেখে নাও।",
+    "সমস্যা হলে manager-এর Modules tab থেকে module-টি disable/remove করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest module ZIP from the Download Link.",
+    "In your KernelSU/Magisk manager, open the Modules tab, choose Install from storage and select the ZIP.",
+    "Reboot the phone after installation finishes.",
+    "After reboot the system font becomes Product Sans — check the lockscreen clock and your apps.",
+    "If anything goes wrong, disable/remove the module in the manager's Modules tab and reboot to return to normal."
    ]
   }
  ]
