@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797354663,
+  "updatedAt": 1797355087,
   "modules": [
     {
       "id": "kernelsu",
@@ -49918,6 +49918,43 @@
         "Reboot the phone, or restart SystemUI as the developer directs, to activate the module.",
         "Open the Noticon app and pick a mode — monochrome silhouette or colour launcher icon.",
         "Mode changes need no reboot; new notifications use the new icon right away."
+      ]
+    },
+    {
+      "id": "alternative-unlock-xposed",
+      "name": "AlternativeUnlockXposed",
+      "shortName": "AlternativeUnlock",
+      "category": "Lockscreen / Privacy",
+      "type": "LSPosed",
+      "purpose_bn": "আসল PIN-এর পাশাপাশি বিকল্প PIN দিয়ে ফোন unlock করা, চাইলে সেই PIN-এ নিজের command চালানো",
+      "purpose_en": "Unlock with an alternative PIN beside the real one, optionally running your own command on that PIN",
+      "desc_bn": "LSPosed module যা lockscreen-এ আসল password/PIN-এর পাশাপাশি একটা বিকল্প PIN গ্রহণ করে — বিকল্প PIN দিলে module ভেতরে আসল password বসিয়ে ফোন unlock করে, reboot-এর পরের প্রথম unlock-এও কাজ করে। বিকল্প PIN দিলে চাইলে নিজের shell command চালানো যায় (যেমন নির্দিষ্ট app disable করা), আর PAM-style mode-এ command-এর exit code দিয়েই ঠিক হয় ফোন unlock হবে কিনা। Developer নিজেই সতর্ক করেছেন: এটা targeted attack বা forensic থেকে বাঁচাতে পারবে না, শুধু বাড়তি একটা স্তর।",
+      "desc_en": "An LSPosed module that accepts an alternative PIN/password on the lockscreen beside the real one — entering the alternative PIN makes the module substitute the real credential and unlock, including the first unlock after reboot. The alternative PIN can optionally run your own shell command (for example disabling chosen apps), and in PAM-style mode the command's exit code decides whether the phone unlocks. The developer warns it cannot protect against targeted attacks or forensics; it is only an extra layer.",
+      "image": "https://opengraph.githubassets.com/1/leohearts/AlternativeUnlockXposed",
+      "downloadUrl": "https://github.com/leohearts/AlternativeUnlockXposed/releases",
+      "downloadLabel": "Download Link",
+      "developer": "leohearts",
+      "requirements": "Root (Magisk/APatch), LSPosed, SystemUI scope; some devices need mount namespace isolation disabled",
+      "social": {
+        "github": "https://github.com/leohearts/AlternativeUnlockXposed",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে AlternativeUnlockXposed APK download করে install করো।",
+        "LSPosed-এ module enable করো — scope নিজে থেকেই SystemUI-তে চালু হয়ে যায়।",
+        "AlternativeUnlockXposed app খুলে superuser permission দাও, তারপর আসল password আর বিকল্প password সেট করো।",
+        "চাইলে বিকল্প PIN দিলে কোন command চলবে সেটা সেট করো; না চাইলে এই ধাপ বাদ দাও।",
+        "App থেকে Restart SystemUI চেপে প্রথমে আসল PIN, তারপর বিকল্প PIN দিয়ে unlock পরীক্ষা করো — দুটোই কাজ করলে setup শেষ।"
+      ],
+      "tutorial_en": [
+        "Download and install the AlternativeUnlockXposed APK from the Download Link.",
+        "Enable the module in LSPosed — it activates for SystemUI automatically.",
+        "Open the AlternativeUnlockXposed app, grant superuser access, then set your primary and alternative passwords.",
+        "Optionally set a command to run when the alternative PIN is entered; skip this if you do not need it.",
+        "Tap Restart SystemUI in the app and test unlocking with the real PIN first, then the alternative PIN — if both work, setup is done."
       ]
     }
   ]
