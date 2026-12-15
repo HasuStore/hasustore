@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797310608,
+ "updatedAt": 1797310895,
  "modules": [
   {
    "id": "kernelsu",
@@ -38861,6 +38861,80 @@
     "Select The OnePlus Camera app (per the default scope) in the scope.",
     "Reboot the phone (or force-stop and reopen the target app).",
     "Open the Camera app and check the internal debug menu is available."
+   ]
+  },
+  {
+   "id": "statusbar-lyric",
+   "name": "StatusBar Lyric",
+   "shortName": "StatusBar Lyric",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "Status bar-এ গানের lyrics দেখানো",
+   "purpose_en": "Show song lyrics in the status bar",
+   "desc_bn": "গান চলার সময় status bar-এই live lyrics দেখায় — app না খুলেই কোন লাইন চলছে বোঝা যায়। LSPosed module, Xposed Modules Repo থেকে release APK পাওয়া যায়।",
+   "desc_en": "Shows live lyrics right in the status bar while music plays, so you can follow the current line without opening the player. An LSPosed module with release APKs on the Xposed Modules Repo.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/statusbar.lyric",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/statusbar.lyric/releases",
+   "downloadLabel": "Download Link",
+   "developer": "577fkj",
+   "requirements": "LSPosed / Vector",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/statusbar.lyric",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ StatusBar Lyric APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ SystemUI (default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "গান চালিয়ে status bar-এ lyrics আসছে কিনা দেখো, দরকার হলে module settings-এ style ঠিক করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest StatusBar Lyric APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select SystemUI (per the default scope) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Play a song and check the lyrics appear in the status bar; adjust the style in the module settings if needed."
+   ]
+  },
+  {
+   "id": "5g-quick-settings-tile",
+   "name": "5G Quick Settings Tile",
+   "shortName": "5G Quick Settings Tile",
+   "category": "Quick Settings",
+   "type": "LSPosed",
+   "purpose_bn": "Quick Settings tile থেকে এক tap-এ 5G on/off করা",
+   "purpose_en": "Toggle 5G on or off with one tap from a Quick Settings tile",
+   "desc_bn": "Control center / Quick Settings-এ একটি 5G tile যোগ করে — Settings-এর গভীরে না গিয়েই এক tap-এ 5G on/off। Tile-এর অবস্থা আসল 5G অবস্থা দেখায়, dual SIM সমর্থন করে (default data SIM বা নির্দিষ্ট SIM 1/2), কোনো runtime permission লাগে না। Developer Xiaomi 13, HyperOS ও LSPosed 2.2.1-এ পরীক্ষা করেছেন।",
+   "desc_en": "Adds a 5G tile to the control centre / Quick Settings so you can switch 5G on or off with one tap instead of digging through Settings. The tile reflects the real 5G state, supports dual SIM (default data SIM or a chosen SIM 1/2) and needs no runtime permissions. Tested by the developer on a Xiaomi 13 with HyperOS and LSPosed 2.2.1.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.usama6878786.fivegtile",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.usama6878786.fivegtile/releases",
+   "downloadLabel": "Download Link",
+   "developer": "USAMA6878786",
+   "requirements": "LSPosed (API 102)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.usama6878786.fivegtile",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ 5G Quick Settings Tile APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Phone (com.android.phone, static scope — নিজে থেকে ঠিক করা) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "Quick Settings panel edit করে 5G tile যোগ করো, তারপর tile চেপে 5G on/off পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest 5G Quick Settings Tile APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Phone (com.android.phone, static scope — already set) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Edit the Quick Settings panel to add the 5G tile, then tap it to test switching 5G on and off."
    ]
   }
  ]
