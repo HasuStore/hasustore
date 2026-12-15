@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797298165,
+ "updatedAt": 1797298433,
  "modules": [
   {
    "id": "kernelsu",
@@ -33844,6 +33844,117 @@
     "Open the module WebUI (KernelSU/APatch, or WebUI-X on Magisk).",
     "Add the target app's package name and choose a profile; do not put the app on a denylist or unmount list.",
     "Force-stop and reopen the app for the new GPU/device info to take effect."
+   ]
+  },
+  {
+   "id": "tiktok-antiburn",
+   "name": "TikTok AntiBurn",
+   "shortName": "TikTok AntiBurn",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "TikTok-এর স্থির UI অংশ ঢেকে/সরিয়ে screen burn-in থেকে রক্ষা করা",
+   "purpose_en": "Cover or remove static TikTok UI elements to protect the screen from burn-in",
+   "desc_bn": "TikTok AntiBurn TikTok-এর স্থির interface অংশগুলোর ওপর নিজের block বসিয়ে বা LSPosed module দিয়ে সেগুলো বদলে screen burn-out/burn-in-এর ঝুঁকি কমায়। Floating window mode-এ TikTok খুললেই rule চালু হয় আর বন্ধ করলে সরে যায়; LSPosed mode-এ app-এর ভেতরের element খুঁজে modify করে, তবে TikTok update-এর পর obfuscation বদলালে কিছু element নাও মিলতে পারে।",
+   "desc_en": "TikTok AntiBurn reduces screen burn-out/burn-in risk by placing custom blocks over TikTok's static interface elements, or by modifying those elements through its LSPosed module. In floating-window mode the rules apply when TikTok opens and disappear when it closes; in LSPosed mode it finds and modifies elements inside the app, though a TikTok update's new obfuscation may stop some elements being found.",
+   "image": "https://opengraph.githubassets.com/1/0mnr0/TikTokAntiBurn",
+   "downloadUrl": "https://github.com/0mnr0/TikTokAntiBurn/releases",
+   "downloadLabel": "Download Link",
+   "developer": "0mnr0",
+   "requirements": "LSPosed (module mode) or floating-window permissions (overlay mode); TikTok app",
+   "social": {
+    "github": "https://github.com/0mnr0/TikTokAntiBurn",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ app-release.apk download করে install করো।",
+    "সহজ mode চাইলে app খুলে চাওয়া দুটি permission (floating window ও app event) দিয়ে নিজের block/rule সাজাও।",
+    "LSPosed mode চাইলে LSPosed Manager-এ module-টি enable করে TikTok-কে scope-এ দাও।",
+    "TikTok force-stop করে আবার খোলো; block বা বদলানো UI দেখা যাচ্ছে কিনা যাচাই করো।",
+    "TikTok update-এর পর কাজ না করলে module-এর নতুন version আছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest app-release.apk from the Download Link.",
+    "For the simple mode, open the app, grant the two requested permissions (floating windows and app events) and arrange your blocks/rules.",
+    "For LSPosed mode, enable the module in LSPosed Manager and add TikTok to its scope.",
+    "Force-stop and reopen TikTok and check that the blocks or modified UI appear.",
+    "If it stops working after a TikTok update, check for a newer module version."
+   ]
+  },
+  {
+   "id": "messenger-pro",
+   "name": "Messenger Pro",
+   "shortName": "Messenger Pro",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Facebook Messenger-এ seen/typing লুকানোসহ বাড়তি feature যোগ করা",
+   "purpose_en": "Add extra features to Facebook Messenger, including hiding seen and typing indicators",
+   "desc_bn": "Messenger Pro একটি LSPosed module যা Facebook Messenger-এ seen indicator ও typing indicator আটকানো, bold/italic/underline message formatting, command, যেকোনো file format attach, fingerprint দিয়ে নির্দিষ্ট conversation lock, Messenger-এর বদলে default camera app ব্যবহার এবং Tasker plugin feature যোগ করে। Developer-এর compatibility table অনুযায়ী Android 7+ (মূলত 10–14 যাচাই করা); root ছাড়া LSPatch দিয়েও ব্যবহারের কথা বলা আছে।",
+   "desc_en": "Messenger Pro is an LSPosed module that adds seen-indicator and typing-indicator blocking, bold/italic/underline message formatting, commands, attaching any file format, fingerprint-locking specific conversations, using the default camera app instead of Messenger's, and Tasker plugin features to Facebook Messenger. Per the developer's compatibility table it targets Android 7+ (mainly verified on 10–14), with LSPatch use for non-rooted devices also described.",
+   "image": "https://opengraph.githubassets.com/1/Mino260806/MessengerPro",
+   "downloadUrl": "https://github.com/Mino260806/MessengerPro/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Mino260806",
+   "requirements": "LSPosed, Android 7+ (mainly 10–14), Facebook Messenger; root optional via LSPatch",
+   "social": {
+    "github": "https://github.com/Mino260806/MessengerPro",
+    "telegram": "https://t.me/MProSupport",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে তোমার Android version অনুযায়ী mpro.apk download করে install করো।",
+    "LSPosed Manager-এ Messenger Pro module enable করো।",
+    "Scope-এ Facebook Messenger সিলেক্ট করো।",
+    "Messenger force-stop করে আবার খোলো।",
+    "Module-এর setting থেকে seen/typing, formatting ও conversation lock-এর মতো feature নিজের মতো চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download and install mpro.apk for your Android version from the Download Link.",
+    "Enable the Messenger Pro module in LSPosed Manager.",
+    "Select Facebook Messenger in its scope.",
+    "Force-stop and reopen Messenger.",
+    "Turn on the features you want, such as seen/typing blocking, formatting and conversation lock, in the module settings."
+   ]
+  },
+  {
+   "id": "no-photo-picker-api",
+   "name": "NoPhotoPickerAPI",
+   "shortName": "NoPhotoPickerAPI",
+   "category": "File Picker / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "নতুন Photo Picker-এর বদলে পুরোনো classic file/document picker ব্যবহার করা",
+   "purpose_en": "Use the classic document/file picker instead of the new Photo Picker",
+   "desc_bn": "NoPhotoPickerAPI একটি Xposed/LSPosed module যা Android-এর নতুন Photo Picker API-র সীমাবদ্ধতা bypass করে app-গুলোকে classic document/file picker ব্যবহার করতে দেয়। Android 11–15-এ পরীক্ষা করা, custom ROM সমর্থিত নয় বলে developer জানিয়েছেন। সতর্কতা: এটি Photo Picker-এর privacy model bypass করে, ফলে app প্রত্যাশার চেয়ে বেশি media access পেতে পারে।",
+   "desc_en": "NoPhotoPickerAPI is an Xposed/LSPosed module that bypasses the limitations of Android's new Photo Picker API and lets apps use the classic document/file picker. The developer reports testing on Android 11–15, with custom ROMs not supported. Note that it bypasses the Photo Picker privacy model, so apps may gain broader media access than intended.",
+   "image": "https://opengraph.githubassets.com/1/yureitzk/NoPhotoPickerAPI",
+   "downloadUrl": "https://github.com/yureitzk/NoPhotoPickerAPI/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yureitzk",
+   "requirements": "LSPosed, Android 11–15 (custom ROMs not supported)",
+   "social": {
+    "github": "https://github.com/yureitzk/NoPhotoPickerAPI",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ app-release.apk download করে install করো।",
+    "LSPosed Manager-এ NoPhotoPickerAPI module enable করো।",
+    "Scope-এ System Framework (developer-এর সুপারিশ) অথবা নির্দিষ্ট app সিলেক্ট করো।",
+    "System Framework সিলেক্ট করলে ফোন reboot করো; per-app হলে ওই app force-stop করে খোলো।",
+    "কোনো app থেকে ছবি বাছতে গিয়ে classic file picker আসছে কিনা যাচাই করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest app-release.apk from the Download Link.",
+    "Enable the NoPhotoPickerAPI module in LSPosed Manager.",
+    "Select System Framework in the scope (the developer's recommendation) or specific apps.",
+    "Reboot if you selected System Framework; for per-app scope, force-stop and reopen that app.",
+    "Pick an image in an app and check that the classic file picker appears."
    ]
   }
  ]
