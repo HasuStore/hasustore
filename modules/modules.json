@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797352298,
+  "updatedAt": 1797352631,
   "modules": [
     {
       "id": "kernelsu",
@@ -49474,6 +49474,154 @@
         "Select at least System UI (com.android.systemui) in the scope.",
         "Reboot the phone (or restart the target app/SystemUI).",
         "Play a song and check the cover and lyrics appear correctly on the lock screen/AOD. Use only on HyperOS 4."
+      ]
+    },
+    {
+      "id": "app-icon-hider-webui",
+      "name": "App Icon Hider (WebUI)",
+      "shortName": "App Icon Hider (WebUI)",
+      "category": "Icon Customization",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Background service চালু রেখে home screen ও drawer থেকে app icon লুকানো",
+      "purpose_en": "Hide app icons from the home screen and drawer while background services keep running",
+      "desc_bn": "WebUI-সহ হালকা universal module যা শুধু app-এর launcher activity disable করে icon লুকায় — notification ও background service (Assistant, Gemini, Magisk) ঠিকমতো চলে। Reboot-এর পরও hidden থাকে, module uninstall করলে icon ফিরে আসে। Android 10–16/17, OneUI/HyperOS/Pixel/AOSP-এ চলে।",
+      "desc_en": "A lightweight universal module with a built-in WebUI that hides icons by disabling only the launcher activity, so notifications and background services (Assistant, Gemini, Magisk) keep running. Hidden state survives reboot and icons are restored when the module is uninstalled. Works on Android 10-16/17 across OneUI, HyperOS, Pixel and AOSP.",
+      "image": "https://opengraph.githubassets.com/1/pramod83/App-Icon-Hider-WebUI",
+      "downloadUrl": "https://github.com/pramod83/App-Icon-Hider-WebUI/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Pramod kumar",
+      "requirements": "Magisk / KernelSU / APatch, Android 10+",
+      "social": {
+        "github": "https://github.com/pramod83/App-Icon-Hider-WebUI",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ App Icon Hider ZIP download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে ZIP-টি install/flash করো।",
+        "ফোন reboot করো।",
+        "KernelSU/APatch WebUI বা KsuWebUI app খুলে App Icon Hider-এ গিয়ে যে app-এর icon লুকাতে চাও toggle করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest App Icon Hider ZIP from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Install/flash the ZIP with Install from storage.",
+        "Reboot the phone.",
+        "Open the KernelSU/APatch WebUI or the KsuWebUI app, open App Icon Hider and toggle the apps whose icons you want to hide."
+      ]
+    },
+    {
+      "id": "tailscale-xio",
+      "name": "Tailscale XIO",
+      "shortName": "Tailscale XIO",
+      "category": "Networking",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "VPN slot না নিয়ে rooted ফোনে Tailscale চালানো",
+      "purpose_en": "Run Tailscale on a rooted phone without using the VPN slot",
+      "desc_bn": "Rooted Android-এর জন্য Magisk/KernelSU/APatch module যা official Tailscale stable release অনুসরণ করে WebUI দেয়। Userspace mode-এ চলে বলে Android-এর VPN slot খালি থাকে; bundled binary official static build, SHA-256 যাচাই করা। Unofficial module।",
+      "desc_en": "A Magisk/KernelSU/APatch module that runs Tailscale on rooted Android, tracking official Tailscale stable releases with a WebUI. It runs in userspace mode so the Android VPN slot stays free; the bundled binaries are the official static builds verified against Tailscale's published SHA-256. Unofficial module.",
+      "image": "https://opengraph.githubassets.com/1/xioFelix/Magisk-Tailscale-XIO",
+      "downloadUrl": "https://github.com/xioFelix/Magisk-Tailscale-XIO/releases",
+      "downloadLabel": "Download Link",
+      "developer": "xioFelix",
+      "requirements": "Magisk / KernelSU / APatch, Tailscale account",
+      "social": {
+        "github": "https://github.com/xioFelix/Magisk-Tailscale-XIO",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Tailscale XIO ZIP download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে ZIP-টি install/flash করো।",
+        "ফোন reboot করো।",
+        "WebUI খুলে নিজের Tailscale account-এ login করে connection status যাচাই করো। এটি unofficial module, Tailscale Inc.-এর নয়।"
+      ],
+      "tutorial_en": [
+        "Download the latest Tailscale XIO ZIP from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Install/flash the ZIP with Install from storage.",
+        "Reboot the phone.",
+        "Open the WebUI, log in to your Tailscale account and check the connection status. This is an unofficial module, not from Tailscale Inc."
+      ]
+    },
+    {
+      "id": "miui-flat-icon-disabler",
+      "name": "MIUI Flat Icon Disabler",
+      "shortName": "MIUI Flat Icon Disabler",
+      "category": "Icon Customization",
+      "type": "Magisk",
+      "purpose_bn": "xiaomi.eu/MIUI custom ROM-এর unified icon বদলে Global ROM icon আনা",
+      "purpose_en": "Replace xiaomi.eu/MIUI custom ROM unified icons with Global ROM icons",
+      "desc_bn": "Magisk module যা xiaomi.eu ও অন্য MIUI custom ROM-এর unified icon systemlessly disable করে Global ROM-এর icon বসায়। MIUI 12-এর জন্য তৈরি; flash-এর পর theme আবার apply করতে হয়।",
+      "desc_en": "A Magisk module that systemlessly disables the unified icons in xiaomi.eu and other MIUI custom ROMs and replaces them with the Global ROM icons. Built for MIUI 12; reapply your theme after flashing.",
+      "image": "https://opengraph.githubassets.com/1/Sap1k/MIUIFlatIconDisabler",
+      "downloadUrl": "https://github.com/Sap1k/MIUIFlatIconDisabler/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Sap1k",
+      "requirements": "Magisk v19+, MIUI 12-based custom ROM (xiaomi.eu etc.)",
+      "social": {
+        "github": "https://github.com/Sap1k/MIUIFlatIconDisabler",
+        "telegram": "https://t.me/Sap1k",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ MIUI Flat Icon Disabler ZIP download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে ZIP-টি install/flash করো।",
+        "ফোন reboot করো।",
+        "Reboot-এর পর বর্তমান theme আবার apply করো, তাহলেই Global ROM-এর icon দেখা যাবে। শুধু MIUI 12-based ROM-এ (MIUI 11 support নেই)।"
+      ],
+      "tutorial_en": [
+        "Download the latest MIUI Flat Icon Disabler ZIP from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Install/flash the ZIP with Install from storage.",
+        "Reboot the phone.",
+        "Reapply your current theme after rebooting so the Global ROM icons appear. MIUI 12-based ROMs only (MIUI 11 is not supported)."
+      ]
+    },
+    {
+      "id": "touchheal-a50",
+      "name": "TouchHeal A50",
+      "shortName": "TouchHeal A50",
+      "category": "Samsung Tweaks",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "Galaxy A50 GSI ROM-এ reboot-এর পর lockscreen touch না চলা ঠিক করা",
+      "purpose_en": "Heal dead lock screen touch after reboot on Galaxy A50 GSI ROMs",
+      "desc_bn": "Samsung Galaxy A50 (SM-A505x) GSI/Treble ROM-এর জন্য KernelSU/Magisk module — Melfas touch controller reboot-এর পর heal করে, crash-loop করা traced service থামায়, আর background watchdog দিয়ে touch failure নিজে ধরে ঠিক করে।",
+      "desc_en": "A KernelSU/Magisk module for the Samsung Galaxy A50 (SM-A505x) on GSI/Treble ROMs that heals the Melfas touch controller after reboot when the lock screen does not respond, stops crash-looping traced services, and runs a watchdog that detects and heals touch failures automatically.",
+      "image": "https://opengraph.githubassets.com/1/nangningtung/a50-touch-heal",
+      "downloadUrl": "https://github.com/nangningtung/a50-touch-heal/releases",
+      "downloadLabel": "Download Link",
+      "developer": "nangningtung",
+      "requirements": "KernelSU / Magisk, Samsung Galaxy A50 (SM-A505x), GSI/Treble ROM",
+      "social": {
+        "github": "https://github.com/nangningtung/a50-touch-heal",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ TouchHeal A50 ZIP download করো।",
+        "Root manager (KernelSU/Magisk/APatch) খুলে Modules tab-এ যাও।",
+        "Install from storage দিয়ে ZIP-টি install/flash করো।",
+        "ফোন reboot করো।",
+        "Reboot-এর পর lockscreen touch কাজ করছে কিনা দেখো; watchdog নিজে থেকে touch failure ধরলে heal করবে। শুধু Galaxy A50 GSI/Treble ROM-এ ব্যবহার করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest TouchHeal A50 ZIP from the Download Link.",
+        "Open your root manager (KernelSU/Magisk/APatch) and go to the Modules tab.",
+        "Install/flash the ZIP with Install from storage.",
+        "Reboot the phone.",
+        "After rebooting, check lock screen touch works; the watchdog heals touch failures automatically. Use only on Galaxy A50 GSI/Treble ROMs."
       ]
     }
   ]
