@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797300742,
+ "updatedAt": 1797301022,
  "modules": [
   {
    "id": "kernelsu",
@@ -34619,6 +34619,43 @@
     "Reboot the phone, or force-stop and reopen the target app if the developer says so.",
     "Open the module app and run its host check to confirm your vivo Theme version matches, then open vivo Theme to import a local theme and preview it natively.",
     "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "edgex-microsoft-edge",
+   "name": "EdgeX (Microsoft Edge)",
+   "shortName": "EdgeX Edge",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Microsoft Edge ব্রাউজারের UI ও ফিচার customization",
+   "purpose_en": "UI and feature customization for the Microsoft Edge browser",
+   "desc_bn": "EdgeX হলো Android-এর Microsoft Edge-এর জন্য তৈরি LSPosed/Xposed module — status bar লুকিয়ে immersive browsing, address bar-এর নিচের ফাঁকা জায়গা সরানো, long-press-এ page-এর উপরে যাওয়া, নতুন tab-এর URL নিজের মতো বসানো, external downloader ব্যবহার, বের হওয়ার সময় browsing data মোছা আর লিংক সরাসরি আসল Edge app-এ খোলার সুবিধা দেয়। Release Edge-এর নির্দিষ্ট version অনুযায়ী আসে (সর্বশেষ release note অনুযায়ী Edge 155 support করে), তাই নিজের Edge version-এর সঙ্গে মিলিয়ে release বেছে নাও।",
+   "desc_en": "EdgeX is an LSPosed/Xposed module for Microsoft Edge on Android — hide the status bar for immersive browsing, remove the address bar's bottom padding, long-press to scroll to top, set a custom New Tab page URL, use external downloaders, clear browsing data on exit, and force links to open in the full Edge app. Releases target specific Edge versions (the latest release notes state Edge 155 support), so pick the release matching your Edge version.",
+   "image": "https://opengraph.githubassets.com/1/SoClear/EdgeX",
+   "downloadUrl": "https://github.com/SoClear/EdgeX/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SoClear",
+   "requirements": "Root + LSPosed (Xposed framework); Microsoft Edge (com.microsoft.emmx); release matched to your Edge version",
+   "social": {
+    "github": "https://github.com/SoClear/EdgeX",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে নিজের Edge version-এর সঙ্গে মেলা সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে Microsoft Edge (com.microsoft.emmx) select করো।",
+    "Microsoft Edge force-stop করে আবার খোলো।",
+    "EdgeX app খুলে পছন্দের UI ও ফিচার option গুলো চালু করো, তারপর Edge-এ গিয়ে ফলাফল দেখো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে Edge আবার চালু করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK matching your Edge version from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select Microsoft Edge (com.microsoft.emmx) as its scope.",
+    "Force-stop Microsoft Edge and reopen it.",
+    "Open the EdgeX app, enable the UI and feature options you want, then check the result in Edge.",
+    "If anything goes wrong, disable the module in LSPosed and restart Edge to return to normal."
    ]
   }
  ]
