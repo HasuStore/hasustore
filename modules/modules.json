@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797339594,
+  "updatedAt": 1797340093,
   "modules": [
     {
       "id": "kernelsu",
@@ -45035,6 +45035,80 @@
         "github": "https://github.com/FaaRamadhann/Faa-Python",
         "telegram": "",
         "website": "https://faapython.vercel.app",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "profile-tools",
+      "name": "Profile Tools",
+      "shortName": "ProfileTools",
+      "category": "System Tweaks",
+      "type": "Vector / Root",
+      "purpose_bn": "Dhizuku Device Owner থাকলেও Work Profile, Private Space ও অতিরিক্ত user তৈরি করা",
+      "purpose_en": "Create work profiles, Private Space and extra users even with Dhizuku as Device Owner",
+      "desc_bn": "Profile Tools সেই ডিভাইসের জন্য যেখানে primary user-এর Device Owner হলো Dhizuku — সাধারণত তখন work profile (Island/Shelter), Private Space ও অতিরিক্ত user তৈরিতে বাধা থাকে, এই টুল সেই বাধা তুলে দেয়। Root লাগে; কিছু ফোনে প্রস্তুতকারক firmware থেকেই Private Space বন্ধ রাখলে libxposed API 102 সাপোর্ট করা Vector-এ মডিউল enable করে scope-এ Android System যোগ করতে হয়। সতর্কতা: Private Space-এ গুরুত্বপূর্ণ ডেটা রাখবেন না — boot-এর শুরুতেই Android বাধা আবার প্রয়োগ করলে root পাওয়ার আগেই Private Space ও তার ডেটা মুছে যেতে পারে।",
+      "desc_en": "Profile Tools is for devices where Dhizuku is the Device Owner for the primary user — it lifts the restrictions on creating work profiles (Island or Shelter), Private Space, and additional users. Root is required; on some phones where the manufacturer also disables Private Space in firmware, enable the module in a Vector build supporting libxposed API 102 and add Android System to its scope. Warning: do not store important data in Private Space — if Android reapplies the restriction early during boot, it may delete Private Space and its data before root becomes available.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর signed ProfileTools APK download করে install করো।",
+        "Primary user হিসেবে অ্যাপ খুলে root access দাও।",
+        "যে 항목গুলো চালু করতে চাও সেগুলোর ‘Allow’ বোতাম চাপো।",
+        "Work profile Island/Shelter দিয়ে তৈরি করো; Private Space ও অতিরিক্ত user Android Settings থেকে তৈরি করো।",
+        "Private Space তবু বন্ধ থাকলে Vector-এ Profile Tools enable করে scope-এ Android System যোগ করো, তারপর আবার চেষ্টা করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the signed ProfileTools APK from the latest release at the Download Link.",
+        "Open the app as the primary user and grant root access.",
+        "Tap Allow for the items you want to enable.",
+        "Create a work profile in Island or Shelter, and Private Space or additional users in Android Settings.",
+        "If Private Space is still blocked, enable Profile Tools in Vector, add Android System to its scope, and try again."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Android-Mods-Tools/ProfileTools",
+      "downloadUrl": "https://github.com/Android-Mods-Tools/ProfileTools/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Android-Mods-Tools",
+      "requirements": "Android 15+ (API 35), arm64-v8a, root; Dhizuku as Device Owner; Vector (libxposed API 102) only if firmware blocks Private Space",
+      "social": {
+        "github": "https://github.com/Android-Mods-Tools/ProfileTools",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "package-installer-compat",
+      "name": "Package Installer Compatibility",
+      "shortName": "PkgInstallerCompat",
+      "category": "System Tweaks",
+      "type": "Vector",
+      "purpose_bn": "পুরনো APK, downgrade ও signature বদলানো update install করার সুইচ",
+      "purpose_en": "Switches to install old APKs, downgrades and signature-changed updates",
+      "desc_bn": "Package Installer Compatibility একটি Vector মডিউল যার অ্যাপের ভিতরেই install-সংক্রান্ত সুইচ আছে — file manager, store ও ADB, সব পথের install-এই প্রযোজ্য। সুইচগুলো: পুরনো target SDK-এর অ্যাপ install হতে দেওয়া, ভিন্ন certificate দিয়ে সই করা update (signature change) সব অ্যাপে অনুমোদন, সব অ্যাপে downgrade অনুমোদন, Play Protect prompt এড়ানো, এবং system installer-এ install error-এর নির্দিষ্ট কারণ ও code দেখানো (এটি ডিফল্টভাবে চালু)। বাকি সুইচগুলো ডিফল্টভাবে বন্ধ থাকে, দরকার অনুযায়ী চালু করতে হয়। সতর্কতা: signature change ও downgrade অনুমোদন নিরাপত্তা কমায় — শুধু বিশ্বস্ত APK-এর ক্ষেত্রেই ব্যবহার করো।",
+      "desc_en": "Package Installer Compatibility is a Vector module with in-app switches for installation compatibility, applying to installs through file managers, stores and ADB. The switches: allow low target SDK installs, allow signature changes (updates signed with a different certificate) for all apps, allow downgrades for all apps, skip the Play Protect prompt, and explain install errors with the specific reason and code in the system installer (on by default). The other switches are off by default — enable only what you need. Warning: allowing signature changes and downgrades lowers security, so use them only with APKs you trust.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর signed PackageInstallerCompat APK download করে install করো।",
+        "Vector-এ মডিউল enable করে scope-এ Android System, Package Installer, Galaxy Store ও Google Play Store বেছে নাও।",
+        "প্রথমবার setup-এর সময় framework একবার reload করো (বা ফোন reboot দাও)।",
+        "অ্যাপ খুলে দরকারি সুইচগুলো চালু করো — পরের install থেকে প্রযোজ্য হবে।",
+        "কাজ শেষ হলে ঝুঁকিপূর্ণ সুইচগুলো (signature change, downgrade) আবার বন্ধ করে দাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the signed PackageInstallerCompat APK from the latest release at the Download Link.",
+        "Enable the module in Vector for Android System, Package Installer, Galaxy Store and Google Play Store.",
+        "Reload the framework once during initial setup (or reboot the phone).",
+        "Open the app and turn on the switches you need — they apply to subsequent installations.",
+        "When finished, turn the risky switches (signature change, downgrade) back off."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Android-Mods-Tools/package-installer-compat",
+      "downloadUrl": "https://github.com/Android-Mods-Tools/package-installer-compat/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Android-Mods-Tools",
+      "requirements": "Android 15+ (API 35), arm64-v8a, root, Vector supporting libxposed API 102",
+      "social": {
+        "github": "https://github.com/Android-Mods-Tools/package-installer-compat",
+        "telegram": "",
+        "website": "",
         "x": "",
         "youtube": ""
       }
