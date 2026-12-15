@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797333536,
+  "updatedAt": 1797333972,
   "modules": [
     {
       "id": "kernelsu",
@@ -44074,6 +44074,80 @@
         "Reboot the phone.",
         "After reboot the module starts working automatically; adjust its features following the developer's guidance if you wish, and disable or remove the module and reboot to restore the previous state if anything goes wrong."
       ]
+    },
+    {
+      "id": "miui-performance-saver",
+      "name": "MIUI Performance Saver",
+      "shortName": "MIUI Perf Saver",
+      "category": "Performance",
+      "type": "LSPosed",
+      "purpose_bn": "MIUI-এর performance সীমা সরিয়ে app ও game সর্বোচ্চ frame rate-এ চালানো",
+      "purpose_en": "Remove MIUI performance limits so apps and games run at the highest frame rate",
+      "desc_bn": "MIUI Performance Saver MIUI-এর \"Battery & performance\" app-এর cloud-control সীমা সরিয়ে নির্দিষ্ট app-এর refresh rate unlock করে — যেমন game 60 fps-এ আটকে থাকলে তা ছাড়িয়ে দেওয়া যায়, এমনকি DC dimming-এর সঙ্গে high refresh rate জোর করে lock-ও করা যায়। এটি Joyose-এর cloud performance সীমা block বা বদলাতে পারে এবং তার ad ও tracking request-ও আটকায়।",
+      "desc_en": "MIUI Performance Saver removes the cloud-control limits from MIUI's Battery & performance app to unlock the refresh rate for chosen apps — for example freeing a game capped at 60 fps, or force-locking DC dimming together with a high refresh rate. It can also block or modify Joyose cloud performance limits and stop its ad and tracking requests.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর MIUIPerfSaver APK download করে install করো।",
+        "LSPosed manager-এ module টি enable করো।",
+        "প্রথমবার enable বা update-এর পর \"Battery & performance\" / \"Joyose\" app force-stop করো এবং প্রথমবার Joyose-এর সব data clear করো।",
+        "Module-এর নিজের settings-এ global refresh rate বদলাও বা নির্দিষ্ট app-এর refresh rate lock করো — পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়।",
+        "Joyose-এর জন্য cloud-rule handling বেছে নাও (default সম্পূর্ণ block); rule বদলালে Joyose data আবার clear করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the MIUIPerfSaver APK from the latest release via the Download Link.",
+        "Enable the module in the LSPosed manager.",
+        "After first enabling or updating, force-stop the Battery & performance / Joyose app once, and clear all Joyose data on first use.",
+        "In the module's own settings, change the global refresh rate or lock a specific app's refresh rate — changes take effect immediately.",
+        "Choose how Joyose cloud rules are handled (fully blocked by default); clear Joyose data again after switching rules."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.rdstory.miuiperfsaver",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.rdstory.miuiperfsaver/releases",
+      "downloadLabel": "Download Link",
+      "developer": "rdtoy",
+      "requirements": "MIUI / HyperOS; LSPosed; rooted device",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/com.rdstory.miuiperfsaver",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "process-keep-alive",
+      "name": "ProcessKeepAlive",
+      "shortName": "ProcessKeepAlive",
+      "category": "System Tools",
+      "type": "LSPosed",
+      "purpose_bn": "বেছে নেওয়া app গুলোকে system যেন background-এ kill না করে তা নিশ্চিত করা",
+      "purpose_en": "Stop the system from killing your chosen apps in the background",
+      "desc_bn": "ProcessKeepAlive LSPosed/Xposed-ভিত্তিক background keep-alive module — তুমি যে app গুলো select করবে সেগুলোকে system process kill করা থেকে রক্ষা করে, মূলত LineageOS/AOSP-ভিত্তিক ROM-এর জন্য। মনে রাখো, keep-alive app সবসময় memory ও battery ব্যবহার করে, তাই শুধু সত্যিই দরকারি app-এর জন্যই চালু করো।",
+      "desc_en": "ProcessKeepAlive is an LSPosed/Xposed background keep-alive module that prevents the system from killing the apps you select, mainly aimed at LineageOS/AOSP-based ROMs. Note that kept-alive apps continuously use memory and battery, so enable it only for apps that truly need it.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর সাধারণ PKA APK (debug নয়) download করে install করো।",
+        "LSPosed manager-এ module টি enable করে developer-এর নির্দেশনা অনুযায়ী scope সেট করো।",
+        "ফোন reboot করো — hook system framework-এ চলে, তাই reboot ছাড়া কাজ শুরু হবে না।",
+        "Module খুলে যে app গুলো background-এ বাঁচিয়ে রাখতে চাও সেগুলো select করো।",
+        "সমস্যা হলে debug package install করে diagnostic log সংগ্রহ করা যায়; সাধারণ ব্যবহারে সাধারণ package-ই যথেষ্ট।"
+      ],
+      "tutorial_en": [
+        "Download and install the regular PKA APK (not the debug one) from the latest release via the Download Link.",
+        "Enable the module in the LSPosed manager and set its scope following the developer's guidance.",
+        "Reboot the phone — the hooks run in the system framework, so it will not start working without a reboot.",
+        "Open the module and select the apps you want to keep alive in the background.",
+        "If something goes wrong, the debug package can collect diagnostic logs; for normal use the regular package is enough."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.guys222.processkeepalive",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.guys222.processkeepalive/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Guys222",
+      "requirements": "LSPosed / Xposed; mainly LineageOS / AOSP-based ROMs; rooted device; reboot required after install",
+      "social": {
+        "github": "https://github.com/Xposed-Modules-Repo/io.github.guys222.processkeepalive",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
     }
   ]
 }
