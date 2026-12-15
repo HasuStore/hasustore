@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797315289,
+ "updatedAt": 1797315599,
  "modules": [
   {
    "id": "kernelsu",
@@ -40287,6 +40287,80 @@
    "requirements": "Magisk",
    "social": {
     "github": "https://github.com/AndroSYNC/Magisk-module-font",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "oplus-card-customizer",
+   "name": "OPlus Card Customizer",
+   "shortName": "OPlus Card Customizer",
+   "category": "Wallet / Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS wallet-এর NFC card-এ নিজের পছন্দের card face ছবি বসানো",
+   "purpose_en": "Put your own custom card-face image on ColorOS wallet NFC cards",
+   "desc_bn": "ColorOS / OPlus wallet-এর NFC cardগুলোর জন্য LSPosed module — system wallet-এর সব NFC card নিজে চিনে নেয়, প্রতিটি card-এ পছন্দের ছবি card face হিসেবে বসানো যায়, ছবি edit করা যায়, আর তৈরি card face export করে share-ও করা যায়। Developer-এর test: wallet com.finshell.wallet 5.52.0, Android 16, LSPosed 2.2.1।",
+   "desc_en": "An LSPosed module for ColorOS / OPlus wallet NFC cards — it detects every NFC card in the system wallet, lets you set a favourite image as each card's face, edit the image, and export and share finished card faces. Developer-tested on wallet com.finshell.wallet 5.52.0, Android 16, LSPosed 2.2.1.",
+   "tutorial_bn": [
+    "Root করা ColorOS ফোনে LSPosed থাকতে হবে।",
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed-এ module enable করো।",
+    "Wallet app restart করে একবার card wallet-এ ঢোকো, যাতে module cardগুলো পড়তে পারে।",
+    "Module app-এ ফিরে refresh করে card বেছে ছবি বসিয়ে save করো; wallet-এর card details-এ নতুন face দেখবে।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed on a rooted ColorOS phone.",
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in LSPosed.",
+    "Restart the Wallet app and open the card wallet once so the module can read your cards.",
+    "Back in the module app, refresh, pick a card, set your image and save; the new face appears in the wallet card details."
+   ],
+   "image": "https://opengraph.githubassets.com/1/crrashh1542/oplus-card-customizer",
+   "downloadUrl": "https://github.com/crrashh1542/oplus-card-customizer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "crrashh1542",
+   "requirements": "Root; LSPosed; ColorOS wallet (com.finshell.wallet); tested Android 16 / LSPosed 2.2.1",
+   "social": {
+    "github": "https://github.com/crrashh1542/oplus-card-customizer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "disable-tg-screenshot",
+   "name": "DisableTGscreenshot",
+   "shortName": "DisableTGscreenshot",
+   "category": "Privacy / Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Telegram-এর সব window-তে screenshot বন্ধ করে chat সুরক্ষিত রাখা",
+   "purpose_en": "Block screenshots in every Telegram window to protect chats",
+   "desc_bn": "Telegram-এর সব window-তে FLAG_SECURE চালু করে screenshot নেওয়া বন্ধ রাখে, যাতে private chat-এর ছবি কেউ screenshot করে ছড়াতে না পারে। Xposed-Modules-Repo-তে প্রকাশিত LSPosed module।",
+   "desc_en": "Enables FLAG_SECURE on all Telegram windows to disable screenshots, so nobody can screenshot and spread private chats. An LSPosed module published in the Xposed-Modules-Repo.",
+   "tutorial_bn": [
+    "Root করা ফোনে LSPosed থাকতে হবে।",
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed-এ module enable করে Telegram scope দাও।",
+    "Telegram force stop করে আবার খোলো।",
+    "Screenshot নেওয়ার চেষ্টা করে দেখো — বন্ধ থাকলে module কাজ করছে।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed on a rooted phone.",
+    "Download and install the latest APK from the Download Link.",
+    "Enable the module in LSPosed with the Telegram scope.",
+    "Force stop Telegram and reopen it.",
+    "Try taking a screenshot — if it is blocked, the module is working."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.lsposed.disabletgscreenshot",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.lsposed.disabletgscreenshot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LSPosed",
+   "requirements": "Root; LSPosed; Telegram",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.lsposed.disabletgscreenshot",
     "telegram": "",
     "website": "",
     "x": "",
