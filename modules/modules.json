@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797321592,
+ "updatedAt": 1797321896,
  "modules": [
   {
    "id": "kernelsu",
@@ -41805,6 +41805,80 @@
    "social": {
     "github": "https://github.com/shekanya23/CR-Voice-Match-Fix",
     "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "multiclone",
+   "name": "MultiClone",
+   "shortName": "MultiClone",
+   "category": "App Cloning / Dual Apps",
+   "type": "LSPosed",
+   "purpose_bn": "একই app-এর unlimited আসল clone — আলাদা data, আলাদা login, home screen-এ আলাদা icon",
+   "purpose_en": "Unlimited real clones of the same app — separate data, separate logins, separate home-screen icons",
+   "desc_bn": "ColorOS/Android-এ LSPosed module (API 93+, Android 8+): প্রতিটি clone কোনো নকল shell নয়, system-এর আসল Clone Profile — স্বতন্ত্র data ও account login, desktop-এ নিজস্ব icon, tap করলেই সরাসরি ঢোকা যায়, user বদলাতে হয় না। যত খুশি clone (সীমা storage), এক partition-এ একাধিক app, icon-এর নাম/জায়গা custom, lazy install (প্রথমবার খুললেই clone-এ install হয়), batch create আর clone মুছলে data-সহ পরিষ্কার। Per app+clone virtual location-ও আছে। মূলত ColorOS-এর জন্য; basic feature free, বেশি clone-এর advanced সুবিধায় card-key licence লাগতে পারে।",
+   "desc_en": "An LSPosed module (API 93+, Android 8+) for ColorOS/Android: each clone is not a fake shell but a real system Clone Profile with independent data and account logins and its own desktop icon that opens straight in, no user switching. Unlimited clones (storage is the limit), several apps per partition, custom icon name/position, lazy install (an app installs into the clone only when first opened), batch creation, and clean removal with its data. Per app-and-clone virtual location is included. Aimed mainly at ColorOS; basic features are free, advanced multi-clone capacity may need a card-key licence.",
+   "tutorial_bn": [
+    "LSPosed (API 93+) আর Android 8+ লাগবে, মূলত ColorOS-এ ভালো চলে।",
+    "Download Link থেকে সর্বশেষ MultiClone APK download করে install করো।",
+    "LSPosed-এ module enable করো — scope-এ কোনো app tick করতে হয় না, module system_server-এ hook করে।",
+    "Phone reboot করো, তারপর MultiClone app খুলে authorization শেষ করো (ColorOS-এ shortcut permission দাও)।",
+    "মূল screen-এ + চেপে app ও clone সংখ্যা বেছে নাও; desktop icon থেকে সরাসরি clone খুলবে।"
+   ],
+   "tutorial_en": [
+    "You need LSPosed (API 93+) on Android 8+; it works best on ColorOS.",
+    "Download and install the latest MultiClone APK from the Download Link.",
+    "Enable the module in LSPosed — no scope apps need ticking, it hooks system_server.",
+    "Reboot the phone, then open MultiClone and finish authorisation (grant the shortcut permission on ColorOS).",
+    "Tap + on the main screen, pick an app and how many clones; each opens straight from its desktop icon."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.ajnb66.multiclone",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.ajnb66.multiclone/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ajnb66",
+   "requirements": "LSPosed API 93+, Android 8+, mainly ColorOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.ajnb66.multiclone",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "time-stop",
+   "name": "Time Stop",
+   "shortName": "TimeStop",
+   "category": "Screen Time / App Limits",
+   "type": "LSPosed",
+   "purpose_bn": "System screen time-এর চেয়ে সূক্ষ্ম app ব্যবহারের সীমা — দিনে কতক্ষণ, একবারে কতক্ষণ, কয়বার",
+   "purpose_en": "Finer app-use limits than system screen time — how long per day, per session, and how many opens",
+   "desc_bn": "LSPosed app-time control (Android 8.1+): প্রতি app বা group-এ daily quota, একবার খুললে সর্বোচ্চ সময়, দিনে launch-এর সংখ্যা, বেরোনোর পর cooldown আর সাপ্তাহিক allowed/blocked সময় (মাঝরাত পেরিয়েও) — যেমন short-video app গুলো মিলে দিনে ৩০ মিনিট, একবারে ১০ মিনিট। খোলার আগে slider দিয়ে এইবারের সময় ঠিক করা, Pomodoro focus timer, limit শেষে panel-এ extension বাছাই, PIN control, temporary pass, usage stats, hook status check আর encrypted WebDAV backup sync আছে। LSPosed ছাড়া accessibility protection mode-ও চলে।",
+   "desc_en": "An LSPosed app-time controller (Android 8.1+): per app or group, set a daily quota, a per-session limit, a daily launch count, a cooldown after leaving, and weekly allowed/blocked hours (even across midnight) — for example short-video apps sharing 30 minutes a day, 10 at a time. Pick this session's length with a slider before opening, a Pomodoro focus timer, choose an extension on the limit panel, PIN control, temporary passes, usage statistics, a hook status check and encrypted WebDAV backup sync. An accessibility protection mode works without LSPosed too.",
+   "tutorial_bn": [
+    "Android 8.1+ লাগবে; LSPosed mode-এর জন্য rooted phone-এ LSPosed থাকতে হবে।",
+    "Download Link থেকে সর্বশেষ Time Stop APK download করে install করো।",
+    "App-এর settings-এ LSPosed বা সাধারণ (accessibility) protection বেছে in-app guide অনুসরণ করো।",
+    "LSPosed mode হলে framework-এ module enable করে controlled app গুলো scope-এ tick করো, তারপর সেগুলো force-stop করে খোলো।",
+    "প্রতি app/group-এ daily ও session limit সেট করো; limit শেষ হলে panel থেকে extension নেওয়া যাবে।"
+   ],
+   "tutorial_en": [
+    "You need Android 8.1+; LSPosed mode needs LSPosed on a rooted phone.",
+    "Download and install the latest Time Stop APK from the Download Link.",
+    "In the app's settings choose LSPosed or ordinary (accessibility) protection and follow the in-app guide.",
+    "For LSPosed mode, enable the module and tick the controlled apps in its scope, then force-stop and reopen them.",
+    "Set daily and session limits per app or group; when a limit ends, pick an extension on the panel."
+   ],
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.liuml.apptimelimiter",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.liuml.apptimelimiter/releases",
+   "downloadLabel": "Download Link",
+   "developer": "TACPR",
+   "requirements": "Android 8.1+, LSPosed (or accessibility mode)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.liuml.apptimelimiter",
+    "telegram": "https://t.me/timestop3",
     "website": "",
     "x": "",
     "youtube": ""
