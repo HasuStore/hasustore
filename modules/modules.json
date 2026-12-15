@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797344007,
+  "updatedAt": 1797344347,
   "modules": [
     {
       "id": "kernelsu",
@@ -46402,6 +46402,228 @@
       "requirements": "Xiaomi HyperOS 2 / Android 15 (tested REDMI K80 Pro, PowerKeeper 4.2.00), root + LSPosed; experimental",
       "social": {
         "github": "https://github.com/leowood2000/mForceSleep",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "zhiyou-wechat-ai",
+      "name": "Zhiyou WeChat AI",
+      "shortName": "Zhiyou",
+      "category": "WeChat / AI",
+      "type": "LSPosed",
+      "purpose_bn": "WeChat-এ বন্ধুদের AI档案, গ্রুপ চ্যাটের সারাংশ আর 239টি enhancement সুইচ",
+      "purpose_en": "AI friend profiles, group-chat summaries and 239 enhancement switches inside WeChat",
+      "desc_bn": "Zhiyou (জিয়োউ) একটি LSPosed WeChat enhancement মডিউল: প্রতিটি বন্ধুর জন্য ট্যাগ, সময়সহ স্মৃতি, গুরুত্বপূর্ণ ঘটনা আর ব্যক্তিত্বের নোটসহ AI档案 বানায়, ব্যস্ত গ্রুপ চ্যাটকে শিরোনাম + মূল পয়েন্ট + করণীয়তে সংক্ষেপ করে, আর চ্যাট, ইন্টারফেস সাজানো, গোপনীয়তাসহ 15টি শ্রেণিতে 239টি সুইচ দেয়। সব ডেটা ও AI কনফিগারেশন ফোনেই থাকে। WeChat → Me → Settings → Zhiyou থেকে খোলে।",
+      "desc_en": "Zhiyou is an LSPosed WeChat enhancement module: it builds an AI profile per friend with tags, timestamped memories, key events and personality notes, condenses busy group chats into a headline plus key points and to-dos, and offers 239 switches across 15 categories including chat, interface customisation and privacy. All data and AI configuration stay on the phone. It opens from WeChat, Me, Settings, Zhiyou.",
+      "tutorial_bn": [
+        "Download Link থেকে নিজের ফোনের architecture অনুযায়ী Zhiyou APK (arm64-v8a সাধারণত) download করে install করো।",
+        "LSPosed Manager-এ Zhiyou enable করে scope-এ WeChat tick দাও।",
+        "WeChat force-stop করে আবার খোলো, তারপর Me → Settings → Zhiyou-তে ঢোকো।",
+        "AI ট্যাবে নিজের AI সেটিং বসিয়ে বন্ধু档案 ও গ্রুপ সারাংশ চালু করো।",
+        "দরকারি enhancement সুইচগুলো একে একে চালু করে WeChat-এ কাজ করছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Download the Zhiyou APK for your phone architecture (usually arm64-v8a) from the Download Link and install it.",
+        "Enable Zhiyou in LSPosed Manager and tick WeChat in its scope.",
+        "Force-stop and reopen WeChat, then go to Me, Settings, Zhiyou.",
+        "Set up your AI options in the AI tab and turn on friend profiles and group summaries.",
+        "Enable the enhancement switches you need one by one and check they work in WeChat."
+      ],
+      "image": "https://opengraph.githubassets.com/1/AARCNoa/zhiyou",
+      "downloadUrl": "https://github.com/AARCNoa/zhiyou/releases",
+      "downloadLabel": "Download Link",
+      "developer": "AARCNoa",
+      "requirements": "Root + LSPosed, WeChat",
+      "social": {
+        "github": "https://github.com/AARCNoa/zhiyou",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "frida-magisk",
+      "name": "Frida Magisk",
+      "shortName": "Frida Magisk",
+      "category": "Developer / Frida",
+      "type": "Magisk / KernelSU + Zygisk",
+      "purpose_bn": "Official Frida server ও Gadget একটিমাত্র flashable module ZIP-এ",
+      "purpose_en": "Official Frida server and Gadget packaged as one flashable module ZIP",
+      "desc_bn": "frida-magisk একটি standalone Magisk/KernelSU মডিউল যা official Frida Android server, Frida Gadget আর বান্ডল করা Zygisk injector একটিমাত্র flashable ZIP-এ দেয়। arm64-v8a, armeabi-v7a, x86 ও x86_64 — সব ABI-র আলাদা ও universal build আছে, KernelSU/SukiSU-তে WebUI থেকে নিয়ন্ত্রণ করা যায়। অ্যাপ debugging ও security research-এর জন্য।",
+      "desc_en": "frida-magisk is a standalone Magisk/KernelSU module packaging the official Frida Android server, Frida Gadget and a bundled Zygisk injector into one flashable ZIP. Separate and universal builds cover arm64-v8a, armeabi-v7a, x86 and x86_64, with a WebUI on KernelSU/SukiSU. Built for app debugging and security research.",
+      "tutorial_bn": [
+        "Download Link থেকে নিজের ফোনের ABI অনুযায়ী (সাধারণত arm64-v8a) ZIP download করো।",
+        "Root manager-এর Modules ট্যাব থেকে Install from storage দিয়ে ZIP-টা install করো।",
+        "ফোন reboot করো।",
+        "KernelSU/SukiSU হলে module-এর WebUI খুলে server mode ঠিক আছে কিনা দেখো।",
+        "কম্পিউটার থেকে Frida client দিয়ে connect করে কাজ করছে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download the ZIP for your phone ABI (usually arm64-v8a) from the Download Link.",
+        "Install it via Install from storage in your root manager's Modules tab.",
+        "Reboot the phone.",
+        "On KernelSU/SukiSU, open the module WebUI and check the server mode.",
+        "Connect with a Frida client from your computer to confirm it works."
+      ],
+      "image": "https://opengraph.githubassets.com/1/xjoker/frida-magisk",
+      "downloadUrl": "https://github.com/xjoker/frida-magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "xjoker",
+      "requirements": "Root (Magisk/KernelSU/APatch), Zygisk for the injector",
+      "social": {
+        "github": "https://github.com/xjoker/frida-magisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "kamifg-frame-generation",
+      "name": "KamiFG",
+      "shortName": "KamiFG",
+      "category": "Gaming / Frame Generation",
+      "type": "Zygisk",
+      "purpose_bn": "GPU+NPU মিলিয়ে গেমের frame বাড়িয়ে 120/144Hz-এর মতো মসৃণ করা",
+      "purpose_en": "GPU+NPU cooperative frame generation to smooth games up to 120/144Hz",
+      "desc_bn": "KamiFG একটি Zygisk মডিউল + settings অ্যাপ যা GPU ও NPU একসাথে কাজ করিয়ে Android গেমের (Vulkan / OpenGL ES) frame তৈরি করে: গেম যত fps-ই দিক, আউটপুট তোমার বেছে দেওয়া frame rate-এ সমান ব্যবধানে যায়, সর্বোচ্চ 144Hz পর্যন্ত। নিজস্ব KFlowNet মডেল NPU-তে frame-এর ভুল শোধরায়। Root (KernelSU/Magisk/APatch) + Zygisk লাগবে।",
+      "desc_en": "KamiFG is a Zygisk module plus settings app that runs GPU and NPU together to generate frames for Android games (Vulkan / OpenGL ES): whatever fps the game renders, output is paced evenly at your chosen frame rate, up to 144Hz. Its own KFlowNet model corrects frame errors on the NPU. Needs root (KernelSU/Magisk/APatch) with Zygisk.",
+      "tutorial_bn": [
+        "Download Link থেকে KamiFG ZIP ও APK — দুটোই download করো।",
+        "ZIP-টা root manager-এর Modules ট্যাব থেকে install করে ফোন reboot করো।",
+        "KamiFG settings APK install করে root permission দাও।",
+        "যে গেমে frame generation চাও বেছে target fps সেট করো।",
+        "গেম খুলে মসৃণতা ও তাপমাত্রা ঠিক আছে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download both the KamiFG ZIP and APK from the Download Link.",
+        "Install the ZIP from your root manager's Modules tab and reboot.",
+        "Install the KamiFG settings APK and grant root permission.",
+        "Pick the games for frame generation and set the target fps.",
+        "Open a game and check smoothness and temperature."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Goubata/KamiFG",
+      "downloadUrl": "https://github.com/Goubata/KamiFG/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Goubata",
+      "requirements": "Root (KernelSU/Magisk/APatch) + Zygisk, Vulkan/OpenGL ES games",
+      "social": {
+        "github": "https://github.com/Goubata/KamiFG",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperos4-fcm-live",
+      "name": "HyperOS4 FCM Live",
+      "shortName": "FCM Live",
+      "category": "Notifications / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS 4-এ lock screen-এর পর দেরি হওয়া Google push notification ঠিক করা",
+      "purpose_en": "Fix delayed Google push notifications after lock screen on HyperOS 4",
+      "desc_bn": "HyperOS4 FCM Live চীনা Xiaomi HyperOS 4-এর জন্য LSPosed মডিউল: standby-তে Google Play services-এর FCM সংযোগ ধরে রাখতে/ফেরাতে সাহায্য করে আর বেছে দেওয়া অ্যাপকে push এলে background থেকে জাগার সুযোগ দেয় — lock করার পর মেসেজ দেরিতে আসা বা unlock করলেই একসাথে আসার সমস্যার জন্য। Whitelist, global ও keep-alive-only — তিনটি mode আছে, diagnostics দিয়ে যাচাই করা যায়। LSPosed libxposed API 101+ (102 সুপারিশ), scope system + com.miui.powerkeeper।",
+      "desc_en": "HyperOS4 FCM Live is an LSPosed module for Chinese Xiaomi HyperOS 4: it helps Google Play services keep or restore its FCM connection in standby and lets chosen apps wake from background when a push arrives — for messages that arrive late after locking or all at once on unlock. It has whitelist, global and keep-alive-only modes plus built-in diagnostics. Needs LSPosed libxposed API 101+ (102 recommended), scope system + com.miui.powerkeeper.",
+      "tutorial_bn": [
+        "Download Link থেকে HyperFCMLive APK download করে install করো।",
+        "LSPosed-এ module enable করে scope-এ শুধু system ও com.miui.powerkeeper tick দাও।",
+        "ফোন reboot করে unlock করো, তারপর module খুলে framework সংযোগ ঠিক আছে কিনা দেখো।",
+        "Whitelist-এ যে অ্যাপগুলোর push জরুরি সেগুলো tick দাও।",
+        "Lock করে 10-15 মিনিট রেখে অন্য ফোন থেকে test message পাঠিয়ে সময় মিলিয়ে দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the HyperFCMLive APK from the Download Link.",
+        "Enable the module in LSPosed and tick only system and com.miui.powerkeeper in scope.",
+        "Reboot and unlock, then open the module and check the framework connection.",
+        "Tick the apps whose push matters in the whitelist.",
+        "Lock the phone for 10-15 minutes and send a test message from another device to compare timing."
+      ],
+      "image": "https://opengraph.githubassets.com/1/1264433803a-alt/HyperOS4_FCM_Live",
+      "downloadUrl": "https://github.com/1264433803a-alt/HyperOS4_FCM_Live/releases",
+      "downloadLabel": "Download Link",
+      "developer": "1264433803a-alt",
+      "requirements": "Xiaomi HyperOS 4 (CN), root + LSPosed libxposed API 101+",
+      "social": {
+        "github": "https://github.com/1264433803a-alt/HyperOS4_FCM_Live",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "a11y-display-guard",
+      "name": "A11y & Display Guard",
+      "shortName": "Display Guard",
+      "category": "Privacy / Per-App",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "বেছে দেওয়া অ্যাপকে accessibility ও virtual display-এর তথ্য দেখতে না দেওয়া",
+      "purpose_en": "Stop chosen apps from inspecting accessibility services and virtual displays",
+      "desc_bn": "Android A11y & Display Guard একটি হালকা LSPosed/Vector মডিউল যা scope-এ দেওয়া অ্যাপের কাছ থেকে accessibility service-এর তালিকা, secondary/virtual display আর developer/screen-sharing সেটিং-এর অবস্থা লুকিয়ে রাখে, ফলে সহায়ক টুল চলার সময় অ্যাপের ভুল সতর্কতা ও অদ্ভুত popup কমে। Android 9-15+, root + Zygisk + LSPosed/Vector (Xposed API 82+)।",
+      "desc_en": "Android A11y & Display Guard is a lightweight LSPosed/Vector module that hides accessibility service lists, secondary/virtual displays and developer/screen-sharing setting flags from scoped apps, reducing false warnings and odd popups while assistive tools run. Android 9-15+, root with Zygisk and LSPosed/Vector (Xposed API 82+).",
+      "tutorial_bn": [
+        "Download Link থেকে APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ শুধু যে অ্যাপগুলোর কাছ থেকে তথ্য লুকাতে চাও সেগুলো tick দাও।",
+        "ওই অ্যাপগুলো force-stop করে আবার খোলো।",
+        "Accessibility/virtual display নিয়ে ভুল সতর্কতা আর আসছে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Tick only the apps you want to hide this information from in scope.",
+        "Force-stop and reopen those apps.",
+        "Check the false accessibility/virtual-display warnings are gone."
+      ],
+      "image": "https://opengraph.githubassets.com/1/andyleimc-source/android-a11y-display-guard",
+      "downloadUrl": "https://github.com/andyleimc-source/android-a11y-display-guard/releases",
+      "downloadLabel": "Download Link",
+      "developer": "andyleimc-source",
+      "requirements": "Android 9-15+, root + Zygisk + LSPosed/Vector (Xposed API 82+)",
+      "social": {
+        "github": "https://github.com/andyleimc-source/android-a11y-display-guard",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "darkmode-boot",
+      "name": "DarkModeBoot",
+      "shortName": "DarkModeBoot",
+      "category": "Theme / Dark Mode",
+      "type": "Magisk",
+      "purpose_bn": "Boot হলেই Android-এর নিজস্ব dark mode নিজে থেকে চালু হয়ে যাওয়া",
+      "purpose_en": "Automatically enable Android's built-in dark mode at every boot",
+      "desc_bn": "DarkModeBoot একটি ছোট Magisk মডিউল যা boot-এর সময় Android-এর built-in dark mode (UI Night Mode) নিজে থেকে চালু করে দেয় — কোনো screen filter বা background service নেই, ব্যাটারি খরচও নেই। মূলত Android 7.x (Nougat) custom ROM-এর (LineageOS 14.1 ইত্যাদি) জন্য, যেখানে dark mode-এর সহজ toggle নেই।",
+      "desc_en": "DarkModeBoot is a small Magisk module that automatically enables Android's built-in dark mode (UI Night Mode) at boot — no screen filter, no background service, no battery drain. Aimed mainly at Android 7.x (Nougat) custom ROMs such as LineageOS 14.1 that lack an easy dark-mode toggle.",
+      "tutorial_bn": [
+        "Download Link থেকে DarkModeBoot.zip download করো।",
+        "Magisk Manager → Modules → Install from storage দিয়ে ZIP-টা install করো।",
+        "ফোন reboot করো।",
+        "Boot-এর প্রায় 20 সেকেন্ড পর পুরো system dark হয়ে গেছে কিনা দেখো।",
+        "বন্ধ করতে চাইলে Magisk থেকে module-টা disable/remove করে reboot করো।"
+      ],
+      "tutorial_en": [
+        "Download DarkModeBoot.zip from the Download Link.",
+        "Install it via Magisk Manager, Modules, Install from storage.",
+        "Reboot the phone.",
+        "Check the whole system turns dark about 20 seconds after boot.",
+        "To stop it, disable or remove the module in Magisk and reboot."
+      ],
+      "image": "https://opengraph.githubassets.com/1/anemia004/DarkModeBoot",
+      "downloadUrl": "https://github.com/anemia004/DarkModeBoot/releases",
+      "downloadLabel": "Download Link",
+      "developer": "anemia004",
+      "requirements": "Magisk, Android 7.x custom ROM with ui_night_mode (tested j3xlte)",
+      "social": {
+        "github": "https://github.com/anemia004/DarkModeBoot",
         "telegram": "",
         "website": "",
         "x": "",
