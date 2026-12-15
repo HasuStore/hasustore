@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797302536,
+ "updatedAt": 1797302937,
  "modules": [
   {
    "id": "kernelsu",
@@ -35332,6 +35332,162 @@
     "Reboot the phone after installing.",
     "Open the module WebUI in your root manager to install or update Vanadium WebView/Browser and confirm Vanadium is the active WebView.",
     "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "stop-services",
+   "name": "Stop Services",
+   "shortName": "Stop Services",
+   "category": "Privacy / Performance",
+   "type": "Magisk / KernelSU",
+   "purpose_bn": "Boot-এর সময় logging, tracing ও telemetry service বন্ধ করে দেওয়া",
+   "purpose_en": "Stop logging, tracing and telemetry services at boot",
+   "desc_bn": "Stop Services হলো Magisk/KernelSU মডিউল যা boot-এর প্রায় ৬০ সেকেন্ড পর একটি editable list-এর service-গুলো (default প্রায় ৫০টি — logd, tombstoned, statsd, traced, dumpstate, OPlus/Xiaomi telemetry ইত্যাদি) বন্ধ করে দেয়। WebUI থেকে list edit করা, তখনই service stop করা, কোনটা চলছে/বন্ধ তা check করা, active service ও RAM ব্যবহার দেখা যায়; list module folder-এর বাইরে থাকে বলে update-এও তোমার পরিবর্তন থাকে। সতর্কতা: default list-এ thermal-engine-এর মতো service থাকতে পারে যা তাপ নিয়ন্ত্রণ করে — ব্যবহারের আগে list যাচাই করে অপ্রয়োজনীয়গুলো সরিয়ে নাও।",
+   "desc_en": "Stop Services is a Magisk/KernelSU module that, about 60 seconds after boot, stops the services in an editable list (about 50 by default — logd, tombstoned, statsd, traced, dumpstate, OPlus/Xiaomi telemetry and more). From its WebUI you can edit the list, stop services on demand, check which are running or stopped, and view active services and RAM use; the list lives outside the module folder so your changes survive updates. Warning: the default list may include services such as thermal-engine that handle thermal management — review the list first and remove anything you do not want stopped.",
+   "image": "https://opengraph.githubassets.com/1/LeanxModulostk/Stop_Service",
+   "downloadUrl": "https://github.com/LeanxModulostk/Stop_Service/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LeanxModulostk",
+   "requirements": "Magisk v20.4+ or KernelSU with WebUI support",
+   "social": {
+    "github": "https://github.com/LeanxModulostk/Stop_Service",
+    "telegram": "https://t.me/modulostk",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager থেকে module-এর WebUI খুলে list যাচাই করো — thermal-এর মতো দরকারি service থাকলে সরিয়ে Save করো।",
+    "STOP SERVICES! চাপ দিয়ে তখনই apply করো, অথবা পরের boot থেকে নিজে থেকেই apply হবে।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Open the module WebUI from your root manager and review the list — remove essential services such as thermal ones, then Save.",
+    "Tap STOP SERVICES! to apply immediately, or let it apply automatically from the next boot.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "nextsusfs",
+   "name": "NextSUSFS",
+   "shortName": "NextSUSFS",
+   "category": "Root Hiding",
+   "type": "KernelSU",
+   "purpose_bn": "SuSFS দিয়ে kernel level-এ root ও module-এর চিহ্ন app থেকে লুকানো",
+   "purpose_en": "Hide root and module traces from apps at kernel level with SuSFS",
+   "desc_bn": "NextSUSFS হলো KernelSU-র জন্য kernel-level root-hiding মডিউল (NEXT stack-এর kernel layer) যা SuSFS দিয়ে app-এর কাছ থেকে path, mount, memory map ও system property লুকায়। এক WebUI-তে ৭ পৃষ্ঠায় ৫০-এর বেশি switch, নিজের hide list, status check, detection app (Native Detector ইত্যাদি) খোলার shortcut, log, backup ও reset আছে। শর্ত: kernel-এ SuSFS v2 patch থাকতে হবে — না থাকলে module install হলেও WebUI জানিয়ে দেবে kernel-এ SuSFS নেই। একসঙ্গে শুধু একটি SuSFS মডিউল চলবে; install-এর সময় এটি পরিচিত অন্য SuSFS মডিউল disable করে দেয়।",
+   "desc_en": "NextSUSFS is a kernel-level root-hiding module for KernelSU (the kernel layer of the NEXT stack) that uses SuSFS to hide paths, mounts, memory maps and system properties from apps. One WebUI holds over 50 switches across 7 pages, your own hide lists, status checks, shortcuts to detection apps such as Native Detector, plus logs, backup and reset. Your kernel must be patched with SuSFS v2 — without it the module still installs but the WebUI reports that the kernel has no SuSFS. Only one SuSFS module may run; on install it disables the other SuSFS modules it knows.",
+   "image": "https://opengraph.githubassets.com/1/ifoknr/NextSUSFS",
+   "downloadUrl": "https://github.com/ifoknr/NextSUSFS/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ifoknr",
+   "requirements": "KernelSU or a fork (Next/ReSukiSU/SukiSU Ultra); kernel patched with SuSFS v2",
+   "social": {
+    "github": "https://github.com/ifoknr/NextSUSFS",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Reboot-এর পর module-এর WebUI খুলে দেখো SuSFS কাজ করছে কিনা ও kernel-এ কোন feature আছে।",
+    "দরকারমতো switch ও নিজের hide list সাজাও; reboot লাগলে WebUI-এর bar জানিয়ে দেবে।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "After rebooting, open the module WebUI to confirm SuSFS is working and see which kernel features you have.",
+    "Adjust the switches and your own hide lists as needed; the WebUI bar tells you when a reboot is required.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "ksu-tailscale",
+   "name": "KernelSU Tailscale",
+   "shortName": "KSU Tailscale",
+   "category": "Network",
+   "type": "KernelSU / APatch / Magisk",
+   "purpose_bn": "Android-এর VPN slot ব্যবহার না করে root daemon হিসেবে Tailscale চালানো",
+   "purpose_en": "Run Tailscale as a root daemon without using Android's VPN slot",
+   "desc_bn": "KernelSU Tailscale ফোনে Tailscale-কে root daemon হিসেবে চালায়, ফলে Android-এর একমাত্র VPN slot খালি থাকে অন্য VPN-এর জন্য। MagicDNS device name Private DNS চালু থাকলেও কাজ করে, সঙ্গে exit node, Tailscale SSH ও Taildrop আছে (আসা ফাইল Download/Taildrop-এ save হয়)। KernelSU, APatch ও Magisk — তিনটিতেই চলে; arm/arm64/x86/x86_64 ডিভাইসে kernel TUN support লাগবে।",
+   "desc_en": "KernelSU Tailscale runs Tailscale as a root daemon on the phone, leaving Android's single VPN slot free for another VPN. MagicDNS device names work with Private DNS on, along with exit nodes, Tailscale SSH and Taildrop (incoming files save to Download/Taildrop). It works with KernelSU, APatch and Magisk on arm, arm64, x86 and x86_64 devices with kernel TUN support.",
+   "image": "https://opengraph.githubassets.com/1/chisewaguri/ksu-tailscale",
+   "downloadUrl": "https://github.com/chisewaguri/ksu-tailscale/releases",
+   "downloadLabel": "Download Link",
+   "developer": "chisewaguri",
+   "requirements": "KernelSU, APatch or Magisk; arm/arm64/x86/x86_64 with kernel TUN support; a Tailscale account",
+   "social": {
+    "github": "https://github.com/chisewaguri/ksu-tailscale",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager-এ module page থেকে WebUI খোলো (Magisk-এ Action চাপো)।",
+    "উপরের switch চালু করে browser দিয়ে তোমার Tailscale account-এ sign in করো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Open the WebUI from the module page in your root manager (tap Action on Magisk).",
+    "Turn on the switch at the top and sign in to your Tailscale account through the browser.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "zapret-ksu",
+   "name": "zapret KSU",
+   "shortName": "zapret KSU",
+   "category": "Network",
+   "type": "KernelSU",
+   "purpose_bn": "DPI blocking bypass করে বন্ধ site/app চালু করা (zapret engine দিয়ে)",
+   "purpose_en": "Bypass DPI blocking to reach blocked sites and apps with the zapret engines",
+   "desc_bn": "zapret KSU হলো KernelSU মডিউল ও companion app যা zapret-এর nfqws ও nfqws2 engine দিয়ে DPI blocking bypass করে। Encrypted DNS (DoH) proxy, Telegram MTProto proxy, per-app routing, host list toggle, Smart Mode (যে site reset/stall হয় নিজে থেকে list-এ যোগ করে), Blockcheck দিয়ে তোমার operator-এর জন্য working strategy খোঁজা, Quick Settings tile ও settings backup/restore আছে। শুধু KernelSU ও arm64-তে test করা; Magisk/APatch untested। নিজের দেশের নিয়ম মেনে ব্যবহার করো।",
+   "desc_en": "zapret KSU is a KernelSU module with a companion app that bypasses DPI blocking using zapret's nfqws and nfqws2 engines. It includes an encrypted DNS (DoH) proxy, a Telegram MTProto proxy, per-app routing, host-list toggles, Smart Mode (sites that reset or stall are added to the list automatically), Blockcheck to find a working strategy for your operator, Quick Settings tiles and settings backup/restore. Tested only on KernelSU and arm64; Magisk/APatch are untested. Use it within your local regulations.",
+   "image": "https://opengraph.githubassets.com/1/soufied/zapret-ksu",
+   "downloadUrl": "https://github.com/soufied/zapret-ksu/releases",
+   "downloadLabel": "Download Link",
+   "developer": "soufied",
+   "requirements": "KernelSU (arm64), root granted to the companion app; Magisk/APatch untested",
+   "social": {
+    "github": "https://github.com/soufied/zapret-ksu",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে module zip ও companion app APK দুটোই download করো।",
+    "KernelSU Manager-এর Modules tab থেকে zip install করে ফোন reboot করো।",
+    "Companion app install করে root permission দাও।",
+    "App-এ Tools → Updates থেকে Update everything চাপো।",
+    "Settings → Engine-এ engine ও strategy বেছে নাও (না বুঝলে Blockcheck চালিয়ে working strategy খুঁজে নাও)।",
+    "Home-এ orb চাপ দিয়ে চালু করো এবং বন্ধ site খুলছে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download both the module zip and the companion app APK from the Download Link.",
+    "Install the zip from the Modules tab of KernelSU Manager and reboot.",
+    "Install the companion app and grant it root.",
+    "In the app, go to Tools → Updates and tap Update everything.",
+    "Pick an engine and strategy in Settings → Engine (or run Blockcheck to find a working strategy).",
+    "Tap the orb on Home to start it and check that blocked sites open."
    ]
   }
  ]
