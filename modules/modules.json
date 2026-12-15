@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797331450,
+  "updatedAt": 1797331697,
   "modules": [
     {
       "id": "kernelsu",
@@ -43814,6 +43814,43 @@
         "Reboot the phone after installation finishes.",
         "Open the bundled AudioHQ app and grant any permission it asks for.",
         "Then set a separate volume level for each app to configure it."
+      ]
+    },
+    {
+      "id": "svchub",
+      "name": "SvcHub",
+      "shortName": "SvcHub",
+      "category": "System Tools",
+      "type": "KernelSU / Magisk / APatch",
+      "purpose_bn": "Termux ও binary service চালু, keep-alive ও update এক জায়গা থেকে manage করা",
+      "purpose_en": "Manage starting, keep-alive and updating Termux and binary services in one place",
+      "desc_bn": "SvcHub একটি root module যা Termux service ও binary service একসাথে চালু, বন্ধ, keep-alive (নিয়মিত check করে বন্ধ হয়ে গেলে আবার চালু) ও update manage করে। সময়, screen on/off বা Wi-Fi অনুযায়ী start/stop strategy সেট করা যায়, আর সবকিছু WebUI থেকে নিয়ন্ত্রণ করা যায় — প্রতিটি service-এর জন্য আলাদা module লাগে না।",
+      "desc_en": "SvcHub is a root module that manages Termux services and binary services together — starting, stopping, keep-alive checks that restart a service if it dies, and binary updates. Start/stop strategies can follow time windows, screen on/off or Wi-Fi, and everything is controlled from its WebUI, so each service does not need its own module.",
+      "image": "https://opengraph.githubassets.com/1/LimpidMo/SvcHub",
+      "downloadUrl": "https://github.com/LimpidMo/SvcHub/releases",
+      "downloadLabel": "Download Link",
+      "developer": "LimpidMo",
+      "requirements": "Root (KernelSU/Magisk/APatch); Termux app for Termux services",
+      "social": {
+        "github": "https://github.com/LimpidMo/SvcHub",
+        "telegram": "",
+        "website": "https://limpidmo.github.io/SvcHub",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ SvcHub module zip download করো।",
+        "Root manager (KernelSU/Magisk/APatch)-এর Modules tab থেকে Install from storage দিয়ে zip-টি flash করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "KernelSU/APatch manager-এ SvcHub module খুলে WebUI-তে যাও (Magisk হলে browser-এ 127.0.0.1:5555 খোলো)।",
+        "WebUI থেকে Termux বা binary service যোগ করে configure করে start করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest SvcHub module zip from the Download Link.",
+        "Flash the zip via Install from storage in the Modules tab of your root manager (KernelSU/Magisk/APatch).",
+        "Reboot the phone after installation finishes.",
+        "Open the SvcHub module in the KernelSU/APatch manager to enter its WebUI (on Magisk, open 127.0.0.1:5555 in a browser).",
+        "Add a Termux or binary service in the WebUI, configure it and start it."
       ]
     }
   ]
