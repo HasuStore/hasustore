@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797325327,
+  "updatedAt": 1797325541,
   "modules": [
     {
       "id": "kernelsu",
@@ -42770,6 +42770,117 @@
       "requirements": "Xiaomi HyperOS, LSPosed (libxposed API 102), root",
       "social": {
         "github": "https://github.com/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "samsungcn-bridge",
+      "name": "SamsungCN Bridge",
+      "shortName": "SamsungCN Bridge",
+      "category": "Samsung One UI Features",
+      "type": "LSPosed",
+      "purpose_bn": "Global Samsung ফোনে China-variant Samsung feature আনা",
+      "purpose_en": "Bring China-variant Samsung features to global Samsung phones",
+      "desc_bn": "হালকা LSPosed module যা global Samsung ফোনে (HK/TW/KR/US/EU/JP) smart drag-and-drop, smart clipboard আর Samsung Life Assistant-এর মতো China-variant feature আনে — system/CSC/Knox না বদলে, zero-permission APK। Android 14+ (One UI 6.1+)।",
+      "desc_en": "A lightweight LSPosed module that brings China-variant features such as smart drag-and-drop, smart clipboard and Samsung Life Assistant to global Samsung phones (HK/TW/KR/US/EU/JP) — without modifying the system, CSC or Knox, with a zero-permission APK. Android 14+ (One UI 6.1+).",
+      "tutorial_bn": [
+        "Download Link থেকে SamsungCN Bridge APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ শুধু যেসব app-এ feature চাও সেগুলো select করো — system_server/SystemUI/Knox কখনো নয়।",
+        "ফোন reboot করো, দরকার হলে target app force-stop করে আবার খোলো।",
+        "Target app force-stop করে আবার খুলে feature check করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the SamsungCN Bridge APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Select only the apps where you want the features — never system_server, SystemUI or Knox.",
+        "Reboot the phone, and force-stop then reopen the target app if needed.",
+        "Force-stop and reopen the target app to check the features."
+      ],
+      "image": "https://opengraph.githubassets.com/1/sloegin-debug/SamsungCN-Bridge",
+      "downloadUrl": "https://github.com/sloegin-debug/SamsungCN-Bridge/releases",
+      "downloadLabel": "Download Link",
+      "developer": "sloegin-debug",
+      "requirements": "Samsung One UI 6.1+ (Android 14+), LSPosed",
+      "social": {
+        "github": "https://github.com/sloegin-debug/SamsungCN-Bridge",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "dockhide",
+      "name": "DockHide",
+      "shortName": "DockHide",
+      "category": "Launcher / Dock / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS dock থেকে recent-task icon লুকানো",
+      "purpose_en": "Hide recent-task icons from the HyperOS dock",
+      "desc_bn": "LSPosed/Vector native module (libxposed API 102) যা MiDuo চালু থাকা অবস্থায় Xiaomi HyperOS launcher-এর dock-এ dynamic recent-task icon লুকিয়ে শুধু fixed app গুলো রাখে। Android 17 / HyperOS 4-এ verified।",
+      "desc_en": "A native LSPosed/Vector module (libxposed API 102) that hides the dynamic recent-task icons in the Xiaomi HyperOS launcher dock while MiDuo is enabled, leaving only your fixed apps. Verified on Android 17 / HyperOS 4.",
+      "tutorial_bn": [
+        "Download Link থেকে DockHide APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ com.miui.home select করো।",
+        "ফোন reboot করো, দরকার হলে target app force-stop করে আবার খোলো।",
+        "Launcher restart করে dock-এ শুধু fixed app আছে কিনা দেখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the DockHide APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Select com.miui.home in the scope.",
+        "Reboot the phone, and force-stop then reopen the target app if needed.",
+        "Restart the launcher and check the dock shows only your fixed apps."
+      ],
+      "image": "https://opengraph.githubassets.com/1/LiinterM/DockHide",
+      "downloadUrl": "https://github.com/LiinterM/DockHide/releases",
+      "downloadLabel": "Download Link",
+      "developer": "LiinterM",
+      "requirements": "Xiaomi HyperOS, MiDuo, LSPosed/Vector (libxposed API 102)",
+      "social": {
+        "github": "https://github.com/LiinterM/DockHide",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "galaxy-downmixer",
+      "name": "Galaxy Downmixer",
+      "shortName": "Galaxy Downmixer",
+      "category": "Sound / Apple Music / One UI",
+      "type": "Vector",
+      "purpose_bn": "Galaxy-তে Apple Music Dolby Atmos stereo-তে শোনা",
+      "purpose_en": "Hear Apple Music Dolby Atmos in stereo on Galaxy",
+      "desc_bn": "Vector module যা Galaxy ফোনে Apple Music-এর Dolby Atmos 12ch PCM output-কে stereo-তে downmix করে, যাতে spatial processing ছাড়াই channel গুলোর balance থাকে; সাধারণ stereo playback অপরিবর্তিত থাকে।",
+      "desc_en": "A Vector module that downmixes Apple Music's Dolby Atmos 12-channel PCM output to stereo on Galaxy phones, keeping the channel balance without spatial processing; normal stereo playback passes through unchanged.",
+      "tutorial_bn": [
+        "Download Link থেকে Galaxy Downmixer APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ Apple Music select করো।",
+        "ফোন reboot করো, দরকার হলে target app force-stop করে আবার খোলো।",
+        "Apple Music force-stop করে আবার খুলে Dolby Atmos গান চালিয়ে শোনো।"
+      ],
+      "tutorial_en": [
+        "Download and install the Galaxy Downmixer APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Select Apple Music in the scope.",
+        "Reboot the phone, and force-stop then reopen the target app if needed.",
+        "Force-stop and reopen Apple Music, then play a Dolby Atmos track."
+      ],
+      "image": "https://opengraph.githubassets.com/1/OneUI-Mods/GalaxyDownmixer",
+      "downloadUrl": "https://github.com/OneUI-Mods/GalaxyDownmixer/releases",
+      "downloadLabel": "Download Link",
+      "developer": "OneUI-Mods",
+      "requirements": "Samsung Galaxy One UI, Vector (libxposed API 102), Apple Music",
+      "social": {
+        "github": "https://github.com/OneUI-Mods/GalaxyDownmixer",
         "telegram": "",
         "website": "",
         "x": "",
