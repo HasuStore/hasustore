@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797308953,
+ "updatedAt": 1797309278,
  "modules": [
   {
    "id": "kernelsu",
@@ -37494,6 +37494,228 @@
     "Select System Framework and the Pixel Watch companion app in the scope.",
     "Reboot the phone (or force-stop the target app).",
     "Connect the watch, leave it idle for a few hours and compare the battery drain."
+   ]
+  },
+  {
+   "id": "call-recording-vvb2060",
+   "name": "Call Recording (vvb2060)",
+   "shortName": "Call Recording (vvb2060)",
+   "category": "Call",
+   "type": "LSPosed",
+   "purpose_bn": "Google Dialer-এ call recording চালু করা",
+   "purpose_en": "Enable call recording in Google Dialer",
+   "desc_bn": "পরিচিত developer vvb2060-এর ছোট্ট LSPosed module, যা Google Dialer (Phone app)-এ লুকানো call recording feature চালু করে দেয় — যেসব ফোন/region-এ recording option দেখায় না, সেখানেও call চলার সময় record বাটন পাওয়া যায়।",
+   "desc_en": "A small LSPosed module by well-known developer vvb2060 that enables the hidden call recording feature in Google Dialer, so the record button appears during calls even on phones or regions where it is normally unavailable.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.vvb2060.callrecording",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.vvb2060.callrecording/releases",
+   "downloadLabel": "Download Link",
+   "developer": "vvb2060",
+   "requirements": "LSPosed / Vector, Google Dialer",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.vvb2060.callrecording",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Call Recording (vvb2060) APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Google Phone / Dialer app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "একটি test call করে call screen-এ Record বাটন এসেছে কিনা ও recording save হচ্ছে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Call Recording (vvb2060) APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the Google Phone / Dialer app in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Make a test call and check the Record button appears and the recording is saved."
+   ]
+  },
+  {
+   "id": "unlock-miui-camera-snap",
+   "name": "UnlockMIUICameraSnap",
+   "shortName": "UnlockMIUICameraSnap",
+   "category": "Camera",
+   "type": "LSPosed",
+   "purpose_bn": "সব Xiaomi মডেলে MIUI Camera-র Street Snap mode unlock করা",
+   "purpose_en": "Unlock MIUI Camera Street Snap mode on all Xiaomi models",
+   "desc_bn": "LSPosed module, যা সব মডেল ও camera version-এর জন্য MIUI Camera-র street snap (街拍) mode খুলে দেয় এবং video mode সম্পূর্ণ করে। Xiaomi 12S Ultra, Android 13, MIUI 14-এ পরীক্ষিত। Camera 5.0.x-এ settings-এ snap mode না এলে LSPosed Manager-এর module settings থেকে চালু করা যায়।",
+   "desc_en": "An LSPosed module that opens MIUI Camera's street snap mode for all models and camera versions and completes the video mode. Tested on Xiaomi 12S Ultra, Android 13, MIUI 14. On Camera 5.0.x, if snap mode does not appear in settings, enable it from the module settings in LSPosed Manager.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.gswxxn.camerasnap",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.gswxxn.camerasnap/releases",
+   "downloadLabel": "Download Link",
+   "developer": "GSWXXN",
+   "requirements": "LSPosed / Vector, MIUI / HyperOS Camera",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.gswxxn.camerasnap",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ UnlockMIUICameraSnap APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ MIUI Camera app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Camera app force-stop করে আবার খুলে Street Snap mode এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest UnlockMIUICameraSnap APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the MIUI Camera app in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Force-stop and reopen the Camera app, then check Street Snap mode is available."
+   ]
+  },
+  {
+   "id": "melody-codec-tweaker",
+   "name": "MelodyCodecTweaker",
+   "shortName": "MelodyCodecTweaker",
+   "category": "Audio",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS wireless earphone panel-এ লুকানো sound quality option যোগ করা",
+   "purpose_en": "Add hidden sound-quality options to the ColorOS wireless earphone panel",
+   "desc_bn": "OPPO/OnePlus-এর official 'Wireless Earphones' panel-এই system Bluetooth settings-এ লুকানো audio option এনে দেয়: বর্তমান codec (AAC, LDAC, LHDC, LC3) দেখা, developer options-এ না গিয়ে playback quality বদলানো, 44.1/48/96/192 kHz sample rate বাছা, সমর্থিত ফোন-earphone-এ LE Audio on/off, আর প্রতি earphone-এর setting মনে রেখে reconnect-এ auto-restore। OneSpace quick panel-এও একই control থাকে।",
+   "desc_en": "Brings the audio options hidden in system Bluetooth settings into OPPO/OnePlus's official Wireless Earphones panel: see the current codec (AAC, LDAC, LHDC, LC3), switch playback quality without developer options, pick 44.1/48/96/192 kHz sample rates, toggle LE Audio on supported phones and earphones, and remember each earphone's settings with auto-restore on reconnect. The same controls appear in the OneSpace quick panel.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/xyz.melodylsp.codec",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/xyz.melodylsp.codec/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Andrea-lyz",
+   "requirements": "LSPosed / Vector, ColorOS (OPPO/OnePlus)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/xyz.melodylsp.codec",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MelodyCodecTweaker APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Bluetooth / Wireless Earphones সংশ্লিষ্ট system app (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Earphone connect করে official Wireless Earphones panel খুলে codec ও quality option এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest MelodyCodecTweaker APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the Bluetooth / Wireless Earphones system apps (default scope) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Connect your earphones, open the official Wireless Earphones panel and check the codec and quality options appear."
+   ]
+  },
+  {
+   "id": "samsung-keyboard-old-hangul",
+   "name": "Samsung Keyboard Tweaks (Old Hangul)",
+   "shortName": "Samsung Keyboard Tweaks (Old Hangul)",
+   "category": "Samsung One UI",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung Keyboard-এর Korean 자판ে পুরনো Hangul (옛한글) লেখার সুবিধা",
+   "purpose_en": "Old Hangul (옛한글) typing in Samsung Keyboard's Korean layout",
+   "desc_bn": "Samsung Keyboard (HoneyBoard)-এর দুই-বোতাম Korean layout-এ পুরনো Hangul অক্ষর জোড়া লাগানোর সুবিধা যোগ করে — ব্যঞ্জনবর্ণ একসাথে চাপলে 옛한글 যুক্তাক্ষর তৈরি হয়। Korean পুরনো লেখা টাইপ করেন যারা, তাদের জন্য বিশেষ module।",
+   "desc_en": "Adds old Hangul character combining to Samsung Keyboard's (HoneyBoard) two-set Korean layout, so consonants typed together form 옛한글 conjunct characters. A specialist module for typing historical Korean text.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.wnsdn517.oldhangul",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.wnsdn517.oldhangul/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wnsdn517",
+   "requirements": "LSPosed / Vector, Samsung Keyboard",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.wnsdn517.oldhangul",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Samsung Keyboard Tweaks (Old Hangul) APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Samsung Keyboard (HoneyBoard) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Samsung Keyboard-এ Korean layout বেছে 옛한글 combination চালু করে টাইপ করে পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Samsung Keyboard Tweaks (Old Hangul) APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Samsung Keyboard (HoneyBoard) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Select the Korean layout in Samsung Keyboard, enable old Hangul combining and test typing."
+   ]
+  },
+  {
+   "id": "cameracontrol",
+   "name": "CameraControl",
+   "shortName": "CameraControl",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "App অনুযায়ী সামনে/পিছনের camera আলাদা করে বন্ধ রাখা",
+   "purpose_en": "Block front or rear camera access per app",
+   "desc_bn": "কোন app ফোনের কোন দিকের camera ব্যবহার করতে পারবে, তা আলাদা করে নিয়ন্ত্রণ করা যায় — যেমন Snapchat-এ শুধু front camera বন্ধ রেখে rear camera চালু রাখা, পুরো camera বন্ধ না করেই। LineageOS 17.1-এ পরীক্ষিত, Android 8.1+ এ চলার কথা। Settings launcher-এ আসে না; LSPosed module list থেকে long-press → App Info → Advanced → Additional settings দিয়ে খুলতে হয়।",
+   "desc_en": "Control which side of the phone's cameras each app may use — for example block only the front camera in Snapchat while keeping the rear camera working, instead of disabling cameras entirely. Developed and tested on LineageOS 17.1, should work on Android 8.1+. Settings have no launcher icon: open them via long-press in the LSPosed module list → App Info → Advanced → Additional settings.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.programminghoch10.cameracontrol",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.programminghoch10.cameracontrol/releases",
+   "downloadLabel": "Download Link",
+   "developer": "programminghoch10",
+   "requirements": "LSPosed / Vector, Android 8.1+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.programminghoch10.cameracontrol",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ CameraControl APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ যেসব app-এর camera সীমিত করতে চাও select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Module settings-এ একটি app বেছে front camera বন্ধ করে সেই app-এ পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest CameraControl APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the apps whose camera access you want to limit in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "In the module settings, pick an app, block its front camera and test inside that app."
+   ]
+  },
+  {
+   "id": "silent-camera-mod",
+   "name": "Silent Camera Mod",
+   "shortName": "Silent Camera Mod",
+   "category": "Camera",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS Camera-তে JPEG quality 100, video bitrate বাড়ানো ও beauty off",
+   "purpose_en": "JPEG quality 100, higher video bitrate and beauty off in HyperOS Camera",
+   "desc_bn": "HyperOS/MIUI Camera (com.android.camera)-এর LSPosed module, Redmi 14C, HyperOS 3, Android 16-এর জন্য তৈরি: JPEG quality 100, HQ noise reduction ও edge enhancement, video bitrate 1.5 গুণ, beauty off, live on/off বাটন ও crash guard। LIVE প্রায় 2 সেকেন্ডের শব্দহীন Motion Photo copy বানায়, LOOK iPhone-ধাঁচের processed copy দেয় — আসল ছবি সবসময় অপরিবর্তিত থাকে। Sensor বদলায় না, fake resolution নয়; একটি ডিভাইসেই পরীক্ষিত।",
+   "desc_en": "An LSPosed module for the HyperOS/MIUI Camera (com.android.camera), made for Redmi 14C, HyperOS 3, Android 16: JPEG quality 100, HQ noise reduction and edge enhancement, 1.5x video bitrate, beauty off, a live on/off button and a crash guard. LIVE makes a short ~2 s silent Motion Photo copy and LOOK an iPhone-style processed copy — the stock photo is always kept untouched. The sensor is unchanged, no fake resolution; tested on one device only.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.eiad451.silentcamera",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.eiad451.silentcamera/releases",
+   "downloadLabel": "Download Link",
+   "developer": "eiad451",
+   "requirements": "LSPosed / Vector, HyperOS 3 / MIUI Camera",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.eiad451.silentcamera",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Silent Camera Mod APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ HyperOS/MIUI Camera app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Camera app force-stop করে খুলে একটি ছবি তুলে quality ও LIVE/LOOK copy পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Silent Camera Mod APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the HyperOS/MIUI Camera app in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Force-stop and reopen the Camera app, take a photo and check the quality and LIVE/LOOK copies."
    ]
   }
  ]
