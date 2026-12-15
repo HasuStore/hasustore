@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797340330,
+  "updatedAt": 1797340674,
   "modules": [
     {
       "id": "kernelsu",
@@ -45145,6 +45145,80 @@
       "social": {
         "github": "https://github.com/JunMuraKami/shotmute",
         "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "antiburn-wumisc",
+      "name": "Antiburn",
+      "shortName": "Antiburn",
+      "category": "Display / OLED",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "OLED স্ক্রিনে burn-in (স্থায়ী ছাপ) ঠেকানো",
+      "purpose_en": "Prevent OLED burn-in from static status/navigation bar elements",
+      "desc_bn": "Antiburn একটি LSPosed/Xposed মডিউল যা OLED ডিসপ্লের burn-in ঠেকায়। স্ট্যাটাস বারের ঘড়ি, সিগন্যাল, ব্যাটারি আর নেভিগেশন বারের বাটন একই জায়গায় অনেকক্ষণ জ্বলে থাকলে স্থায়ী ছাপ পড়ে — এই মডিউল সেগুলোকে পর্যায়ক্রমে স্বচ্ছ করে, ঢেকে দেয় বা ২–৩ পিক্সেল সরিয়ে দেয়, যাতে এক জায়গায় বেশি চাপ না পড়ে। স্ট্যাটাস বার ও নেভিগেশন বারের জন্য আলাদা সুইচ, সময়কাল বদলানো, whitelist/blacklist আর HyperOS/MagicOS/ColorOS/OriginOS/Flyme/AOSP-সহ নানা ROM-এর জন্য অটো-শনাক্তকরণ আছে। Root ছাড়া accessibility overlay মোডও আছে, তবে তাতে স্বচ্ছ করা বা পিক্সেল সরানো যায় না।",
+      "desc_en": "Antiburn is an LSPosed/Xposed module that prevents OLED burn-in. Static elements such as the status-bar clock, signal and battery icons and navigation-bar buttons leave permanent marks when lit in one place for long — this module periodically makes them transparent, covers them or shifts them by 2–3 pixels to spread the wear. It has separate status-bar and navigation-bar switches, adjustable intervals, whitelist/blacklist modes and auto-detection for HyperOS, MagicOS, ColorOS, OriginOS, Flyme and AOSP. A no-root accessibility overlay mode exists too, without transparency or pixel shifting.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর Antiburn APK download করে install করো (3.3.x থেকে আপডেট হলে আগে পুরোনো version uninstall করো, signature বদলেছে)।",
+        "LSPosed/Vector Manager-এ Antiburn enable করো।",
+        "Scope-এ System UI (com.android.systemui) select করো; কোনো app-এর ভিতরে লুকাতে চাইলে সেই app-ও scope-এ যোগ করো।",
+        "SystemUI restart করো অথবা ফোন reboot দাও।",
+        "Antiburn app খুলে running mode (LSPosed) বেছে anti-burn-in master switch চালু করো, তারপর স্ট্যাটাস বার/নেভিগেশন বারের সুইচ আর সময়কাল নিজের মতো সাজাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the Antiburn APK from the latest release at the Download Link (uninstall 3.3.x first if updating — the signature changed).",
+        "Enable Antiburn in the LSPosed/Vector manager.",
+        "Select System UI (com.android.systemui) in its scope; add target apps too if you want in-app hiding.",
+        "Restart SystemUI or reboot the phone.",
+        "Open Antiburn, choose the LSPosed running mode, turn on the anti-burn-in master switch, then set the status-bar/navigation-bar switches and interval."
+      ],
+      "image": "https://opengraph.githubassets.com/1/wumisc/antiburn",
+      "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.wumisc.antiburn/releases",
+      "downloadLabel": "Download Link",
+      "developer": "wumisc",
+      "requirements": "Root + LSPosed/Vector for full mode (accessibility overlay works without root); OLED display recommended",
+      "social": {
+        "github": "https://github.com/wumisc/antiburn",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "nfc-hider",
+      "name": "NFC Hider",
+      "shortName": "NFC Hider",
+      "category": "Privacy / Per-App",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "নির্দিষ্ট অ্যাপের কাছে NFC হার্ডওয়্যার লুকানো",
+      "purpose_en": "Hide the NFC hardware from selected apps",
+      "desc_bn": "NFC Hider একটি LSPosed মডিউল যা বেছে নেওয়া অ্যাপগুলোর কাছে ফোনের NFC হার্ডওয়্যার লুকিয়ে রাখে। এটি PackageManager-এর feature check, NfcAdapter আর NfcManager hook করে, ফলে scope-এ দেওয়া অ্যাপ NFC আছে কিনা বুঝতেই পারে না। Install করলেই default চালু থাকে, আর অ্যাপের ভিতরের সুইচ দিয়ে সঙ্গে সঙ্গে চালু/বন্ধ করা যায় — master Hook switch বন্ধ করলে লুকানো থেমে যায়।",
+      "desc_en": "NFC Hider is an LSPosed module that hides the phone's NFC hardware from apps you choose. It hooks PackageManager feature checks, NfcAdapter and NfcManager, so scoped apps cannot detect that NFC exists. Hiding is on by default after install, and in-app switches toggle it instantly — turning off the master Hook switch stops the hiding.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর NFC Hider APK download করে install করো।",
+        "LSPosed/Vector Manager-এ NFC Hider enable করো।",
+        "Scope-এ যেসব অ্যাপের কাছে NFC লুকাতে চাও সেগুলো select করো।",
+        "ওই অ্যাপগুলো force-stop করে আবার খোলো (দরকার হলে reboot দাও)।",
+        "NFC Hider অ্যাপ খুলে NFC Hide আর Hook master switch চালু আছে কিনা দেখে নাও।"
+      ],
+      "tutorial_en": [
+        "Download and install the NFC Hider APK from the latest release at the Download Link.",
+        "Enable NFC Hider in the LSPosed/Vector manager.",
+        "Select the apps you want to hide NFC from in its scope.",
+        "Force-stop and reopen those apps (reboot if needed).",
+        "Open NFC Hider and confirm the NFC Hide and master Hook switches are on."
+      ],
+      "image": "https://opengraph.githubassets.com/1/furina707/com.nfchider",
+      "downloadUrl": "https://github.com/furina707/com.nfchider/releases",
+      "downloadLabel": "Download Link",
+      "developer": "furina707",
+      "requirements": "Android 10+ (API 29+), LSPosed/Vector (libxposed API 101+)",
+      "social": {
+        "github": "https://github.com/furina707/com.nfchider",
+        "telegram": "https://t.me/mccrlab707",
         "website": "",
         "x": "",
         "youtube": ""
