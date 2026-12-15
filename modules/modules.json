@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797297116,
+ "updatedAt": 1797297353,
  "modules": [
   {
    "id": "kernelsu",
@@ -33474,6 +33474,43 @@
     "Enable the module in LSPosed and select Douyin in its scope.",
     "Force-stop Douyin and reopen it.",
     "Open the search page and the recommendation block will no longer appear."
+   ]
+  },
+  {
+   "id": "poco-x3-pro-iphone-boot",
+   "name": "POCO X3 Pro iPhone Boot",
+   "shortName": "iPhone Boot POCO X3 Pro",
+   "category": "Boot Animation",
+   "type": "Magisk",
+   "purpose_bn": "POCO X3 Pro-তে iPhone-স্টাইলের bootlogo ও boot animation দেওয়া",
+   "purpose_en": "Give the POCO X3 Pro an iPhone-style boot logo and boot animation",
+   "desc_bn": "POCO X3 Pro (vayu/bhima)-র জন্য সম্পূর্ণ Apple-স্টাইল boot sequence: logo_apple.img প্রথম bootloader splash বদলে হলুদ POCO লেখা, 'Powered by Android' আর unlocked padlock সরিয়ে দেয়, আর iPhone_Boot_Magisk.zip systemless Magisk module হিসেবে boot animation বদলায়। সতর্কতা: logo_apple.img শুধু POCO X3 Pro-তেই flash করা যাবে, অন্য কোনো device-এ নয়, আর flash করার আগে stock logo partition-এর backup বাধ্যতামূলক।",
+   "desc_en": "A complete Apple-style boot sequence for the POCO X3 Pro (vayu/bhima): logo_apple.img replaces the first bootloader splash, removing the yellow POCO text, 'Powered by Android' and the unlocked padlock, while iPhone_Boot_Magisk.zip is a systemless Magisk module that replaces the boot animation. Warning: flash logo_apple.img only on the POCO X3 Pro, never on any other device, and back up the stock logo partition first.",
+   "image": "https://opengraph.githubassets.com/1/Frasick/poco-x3-pro-iphone-boot",
+   "downloadUrl": "https://github.com/Frasick/poco-x3-pro-iphone-boot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Frasick",
+   "requirements": "POCO X3 Pro (vayu/bhima) only, Magisk, custom ROM",
+   "social": {
+    "github": "https://github.com/Frasick/poco-x3-pro-iphone-boot",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে iPhone_Boot_Magisk.zip আর logo_apple.img download করো (শুধু POCO X3 Pro vayu/bhima-র জন্য)।",
+    "Magisk app খুলে Modules tab-এ গিয়ে 'Install from storage' থেকে iPhone_Boot_Magisk.zip বেছে flash করো, তারপর Reboot দাও।",
+    "Bootlogo বদলাতে চাইলে আগে Termux/ADB-তে su নিয়ে stock logo partition-এর backup নাও (dd if=/dev/block/bootdevice/by-name/logo of=/sdcard/Download/logo_stock.img) এবং PC-তে রেখে দাও।",
+    "Phone বন্ধ করে Power + Volume Down ধরে Fastboot-এ যাও, PC-তে USB লাগিয়ে fastboot devices দিয়ে connection যাচাই করো।",
+    "fastboot flash logo logo_apple.img দিয়ে flash করে fastboot reboot দাও; ফিরতে চাইলে backup logo_stock.img একইভাবে flash করো।"
+   ],
+   "tutorial_en": [
+    "Download iPhone_Boot_Magisk.zip and logo_apple.img from the Download Link (POCO X3 Pro vayu/bhima only).",
+    "Open Magisk, go to the Modules tab, choose Install from storage, select iPhone_Boot_Magisk.zip, flash it and tap Reboot.",
+    "To change the boot logo, first back up the stock logo partition in Termux/ADB with su (dd if=/dev/block/bootdevice/by-name/logo of=/sdcard/Download/logo_stock.img) and keep it on your PC.",
+    "Power off, hold Power + Volume Down for Fastboot, connect to the PC by USB and verify with fastboot devices.",
+    "Flash with fastboot flash logo logo_apple.img, then fastboot reboot; to restore, flash your logo_stock.img backup the same way."
    ]
   }
  ]
