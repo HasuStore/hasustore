@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797353881,
+  "updatedAt": 1797354343,
   "modules": [
     {
       "id": "kernelsu",
@@ -49807,6 +49807,80 @@
         "Reboot the phone.",
         "Set your preferred DoT hostname in Settings → Network & Internet → Private DNS.",
         "Connect and disconnect your VPN — Private DNS will switch off and restore itself automatically."
+      ]
+    },
+    {
+      "id": "hidenavbar",
+      "name": "HideNavBar",
+      "shortName": "HideNavBar",
+      "category": "Navigation / Gestures",
+      "type": "Magisk",
+      "purpose_bn": "Android 10-13-এ gesture pill লুকানো আর immersive/fullscreen navbar সাজানো",
+      "purpose_en": "Hide the gesture pill and tune immersive/fullscreen navigation on Android 10-13",
+      "desc_bn": "Magisk module যা Android 10-13-এর gesture navigation সাজায়: fullscreen (pill একদম নেই), immersive (pill আছে কিন্তু keyboard-এর নিচের ফাঁকা জায়গা কমানো/বাদ), আর Android 11-12-এ বাম বা দুই দিকের back gesture বন্ধ করা। Install-এর সময় volume button দিয়ে option বাছতে হয়, পরে terminal-এ su -c hn দিয়ে navbar-এর মাপ বদলানো যায়। ROM অনুযায়ী কিছু option কাজ নাও করতে পারে।",
+      "desc_en": "A Magisk module that tweaks Android 10-13 gesture navigation: fullscreen (no pill), immersive (pill kept with reduced or removed keyboard spacing), and disabling the left or both back gestures on Android 11-12. Options are chosen with the volume keys during install, and navbar sizes can be adjusted later with su -c hn in a terminal. Some options may not work on every ROM.",
+      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Repo/HideNavBar",
+      "downloadUrl": "https://github.com/Magisk-Modules-Repo/HideNavBar/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Magisk-Modules-Repo",
+      "requirements": "Root, Magisk 20+, Android 10-13",
+      "social": {
+        "github": "https://github.com/Magisk-Modules-Repo/HideNavBar",
+        "telegram": "https://t.me/danmgk",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে HideNavBar module ZIP download করো।",
+        "Magisk খুলে Modules → Install from storage থেকে ZIP select করো।",
+        "Install চলার সময় volume button দিয়ে fullscreen/immersive option বেছে নাও।",
+        "Install শেষ হলে phone reboot করো।",
+        "পরে মাপ বদলাতে চাইলে terminal app-এ su -c hn চালিয়ে navbar parameter ঠিক করো।"
+      ],
+      "tutorial_en": [
+        "Download the HideNavBar module ZIP from the Download Link.",
+        "Open Magisk, go to Modules, then Install from storage and select the ZIP.",
+        "Choose the fullscreen/immersive option with the volume keys during install.",
+        "Reboot the phone when installation finishes.",
+        "To adjust sizes later, run su -c hn in a terminal app and tune the navbar parameters."
+      ]
+    },
+    {
+      "id": "nfcscreenoff",
+      "name": "NFCScreenOff",
+      "shortName": "NFCScreenOff",
+      "category": "NFC / Hardware",
+      "type": "Magisk",
+      "purpose_bn": "Screen বন্ধ থাকলেও NFC tag পড়া আর NFC শব্দ বন্ধ করা",
+      "purpose_en": "Read NFC tags with the screen off and silence the NFC tagging sound",
+      "desc_bn": "Magisk module যা screen বন্ধ থাকা অবস্থায়ও NFC tag পড়তে দেয় এবং NFC tagging-এর শব্দ বন্ধ করে। Install-এর সময় NFC service patch হয়ে boot-এ inject হয়, যাতে শুধু NFC service মনে করে screen সবসময় on ও unlocked — অন্য কোনো কাজে এর প্রভাব পড়ে না। NFC Card Emulator Pro বা Tasker-এর সঙ্গে ব্যবহারে সুবিধা হয়।",
+      "desc_en": "A Magisk module that lets the phone read NFC tags while the screen is off and disables the NFC tagging sound. The NFC service is patched at install time and injected at boot so only it thinks the screen is always on and unlocked; nothing else is affected. Useful with NFC Card Emulator Pro or Tasker.",
+      "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Repo/NfcScreenOff",
+      "downloadUrl": "https://github.com/Magisk-Modules-Repo/NfcScreenOff/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Magisk-Modules-Repo",
+      "requirements": "Root, Magisk, NFC-capable device",
+      "social": {
+        "github": "https://github.com/Magisk-Modules-Repo/NfcScreenOff",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে NFCScreenOff module ZIP download করো।",
+        "Magisk খুলে Modules → Install from storage থেকে ZIP select করে install করো।",
+        "Install শেষ হলে phone reboot করো।",
+        "Reboot-এর পর একবার phone unlock করে প্রায় ৩০ সেকেন্ড অপেক্ষা করো, যাতে module load হয়।",
+        "এবার screen বন্ধ রেখেই NFC tag ছুঁইয়ে পরীক্ষা করো; কাজ না করলে module uninstall করে reboot দিয়ে আবার clean install করো।"
+      ],
+      "tutorial_en": [
+        "Download the NFCScreenOff module ZIP from the Download Link.",
+        "Open Magisk, go to Modules, then Install from storage and install the ZIP.",
+        "Reboot the phone when installation finishes.",
+        "After reboot, unlock the phone once and wait about 30 seconds for the module to load.",
+        "Test an NFC tag with the screen off; if it fails, uninstall, reboot, then clean-install again."
       ]
     }
   ]
