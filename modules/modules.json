@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797319235,
+ "updatedAt": 1797319471,
  "modules": [
   {
    "id": "kernelsu",
@@ -40992,6 +40992,43 @@
     "github": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module",
     "telegram": "https://t.me/adsblocker",
     "website": "https://pantsufan.github.io/Magisk-Ad-Blocking-Module/",
+    "x": "",
+    "youtube": ""
+   }
+  },
+  {
+   "id": "auto-hotspot-trigger",
+   "name": "Auto Hotspot Trigger",
+   "shortName": "Auto Hotspot",
+   "category": "Network / Hotspot",
+   "type": "KernelSU",
+   "purpose_bn": "Charging, battery, তাপমাত্রা আর জায়গার শর্ত মিললেই hotspot নিজে নিজে চালু/বন্ধ করা",
+   "purpose_en": "Turn the hotspot on and off automatically when charging, battery, temperature and location conditions match",
+   "desc_bn": "KernelSU module: charging অবস্থা/battery level, তাপমাত্রা আর geofence — সব শর্ত একসঙ্গে মিললেই hotspot চালু হয়, কোনো একটা ভাঙলেই বন্ধ। নিজে হাতে খোলা hotspot-এ হাত দেয় না। Hotspot client-দের traffic/DNS VPN দিয়ে পাঠানো (IPv6 leak protectionসহ), WebUI-তে connection দেখা ও domain অনুযায়ী block/direct/VPN rule বানানো, client control আর port forwarding-ও আছে। OnePlus 15T, Android 16, KernelSU-তে tested।",
+   "desc_en": "A KernelSU module that turns the hotspot on automatically only when charging state/battery level, temperature and geofence conditions are all satisfied, and turns it off as soon as any of them fails — a hotspot you opened by hand is never touched. It can tunnel hotspot client traffic and DNS through your VPN with IPv6 leak protection, and its WebUI shows connections and lets you build per-domain block/direct/VPN rules, with client control and port forwarding. Tested on a OnePlus 15T on Android 16 with KernelSU.",
+   "tutorial_bn": [
+    "KernelSU rooted ফোন লাগবে (Android 16-এ tested)।",
+    "Download Link থেকে সর্বশেষ kioku-hotspot ZIP download করো।",
+    "KernelSU Manager-এ Modules → Install from storage থেকে ZIP select করে flash করো, তারপর reboot দাও।",
+    "KernelSU Manager → Modules → Auto Hotspot Trigger → WebUI খুলে geofence, battery আর তাপমাত্রার শর্ত নিজের মতো সাজাও (config বদলালে daemon restart লাগে)।",
+    "সঙ্গে Auto Hotspot companion app-ও install হয় — drawer থেকে icon tap করলেই WebUI খুলবে; root চাইলে Superuser-এ Auto Hotspot enable করো।"
+   ],
+   "tutorial_en": [
+    "You need a phone rooted with KernelSU (tested on Android 16).",
+    "Download the latest kioku-hotspot ZIP from the Download Link.",
+    "In KernelSU Manager go to Modules, Install from storage, select the ZIP, flash it, then reboot.",
+    "Open KernelSU Manager, Modules, Auto Hotspot Trigger, then WebUI, and set your geofence, battery and temperature conditions (restart the daemon after editing the config).",
+    "An Auto Hotspot companion app is installed too — tap its drawer icon to open the WebUI; if it asks for root, enable Auto Hotspot under Superuser."
+   ],
+   "image": "https://opengraph.githubassets.com/1/kioku-no-minamo/kioku-hotspot",
+   "downloadUrl": "https://github.com/kioku-no-minamo/kioku-hotspot/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kioku-no-minamo",
+   "requirements": "KernelSU; tested OnePlus 15T / Android 16",
+   "social": {
+    "github": "https://github.com/kioku-no-minamo/kioku-hotspot",
+    "telegram": "",
+    "website": "",
     "x": "",
     "youtube": ""
    }
