@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797311124,
+ "updatedAt": 1797311323,
  "modules": [
   {
    "id": "kernelsu",
@@ -39009,6 +39009,78 @@
     "Select Phone / dialer (per the default scope) in the scope.",
     "Reboot the phone (or force-stop and reopen the target app).",
     "Check that a call from a number not in contacts shows the name (when your carrier supports CNAP)."
+   ]
+  },
+  {
+   "id": "hyperos-scroll-wallpaper",
+   "name": "HyperOS Scroll Wallpaper Setter",
+   "shortName": "HyperOS Scroll Wallpaper Setter",
+   "category": "Wallpaper / Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS 3/4-এ scrolling wallpaper ফিরিয়ে আনা",
+   "purpose_en": "Bring back scrolling wallpaper on HyperOS 3/4",
+   "desc_bn": "HyperOS 3/4 সরকারিভাবে সরিয়ে দেওয়া scrolling wallpaper আবার চালু করে — Root ও Shizuku দুই mode, lockscreen crop bypass, home+lockscreen sync scroll, wallpaper auto-darken বন্ধ, frosted/blur effect ও light/dark আলাদা wallpaper (Root)।",
+   "desc_en": "Re-enables the scrolling wallpaper HyperOS 3/4 officially removed — Root and Shizuku modes, lockscreen-crop bypass, home and lockscreen synced scrolling, anti auto-darken, frosted/blur effects and separate light/dark wallpapers (Root).",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.blizzard225.wallpapersetter",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.blizzard225.wallpapersetter/releases",
+   "downloadLabel": "Download Link",
+   "developer": "blizzard225",
+   "requirements": "LSPosed / Vector + Root, or Shizuku; Xiaomi HyperOS 3/4",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.blizzard225.wallpapersetter",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ WallpaperSetter APK download করে install করো।",
+    "Root mode-এ LSPosed/Vector Manager-এ module enable করে সব scope tick দাও (tablet-এ SystemUI বাদ দেওয়া যায়)।",
+    "ফোন reboot করো।",
+    "App থেকে বা system-এর নিয়মে home/lockscreen wallpaper বসাও, তারপর 'Scroll' চালু করো ও wallpaper effect card-এ পছন্দের effect বেছে নাও।",
+    "Shizuku mode-এ root ছাড়াই Shizuku চালু করে permission দিয়ে gallery থেকে ছবি বেছে wallpaper বসিয়ে scrolling চালু করা যায়।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest WallpaperSetter APK from the Download Link.",
+    "For Root mode, enable the module in LSPosed/Vector Manager and tick all scopes (SystemUI can be skipped on tablets).",
+    "Reboot the phone.",
+    "Set the home/lockscreen wallpaper from the app or the system way, then turn on scrolling and pick an effect in the wallpaper effect card.",
+    "In Shizuku mode without root, start Shizuku, grant permission, pick a picture from the gallery, set it and enable scrolling."
+   ]
+  },
+  {
+   "id": "ksu-hosts",
+   "name": "KSU Hosts",
+   "shortName": "KSU Hosts",
+   "category": "Privacy / Ad Blocking",
+   "type": "KernelSU / APatch",
+   "purpose_bn": "KernelSU-তে systemless hosts — AdAway-র পরিবর্তন reboot-এও থাকবে",
+   "purpose_en": "Systemless hosts for KernelSU — AdAway changes survive reboots",
+   "desc_bn": "/data/adb/modules-এ রাখা hosts file bind-mount (fallback overlayfs) করে /system/etc/hosts-এ বসায়, system partition অক্ষত থাকে, AdAway-র লেখা reboot-এর পরও থাকে। Metamodule বা OverlayFS toggle লাগে না; সঙ্গে ~76k domain-এর StevenBlack list থাকে।",
+   "desc_en": "Bind-mounts a hosts file kept in the module directory onto /system/etc/hosts (overlayfs fallback), leaving the system partition untouched so AdAway writes persist across reboots. No metamodule or OverlayFS toggle needed; ships with a ~76k-domain StevenBlack list.",
+   "image": "https://opengraph.githubassets.com/1/bialy39/ksu-hosts",
+   "downloadUrl": "https://github.com/bialy39/ksu-hosts/releases",
+   "downloadLabel": "Download Link",
+   "developer": "bialy39",
+   "requirements": "KernelSU / KernelSU-Next / APatch",
+   "social": {
+    "github": "https://github.com/bialy39/ksu-hosts",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ KSU Hosts ZIP download করো।",
+    "Magisk/KernelSU/APatch Manager-এর Modules tab-এ গিয়ে Install from storage থেকে ZIP select করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "AdAway দিয়ে hosts update করলে পরিবর্তন reboot-এর পরও থেকে যাবে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest KSU Hosts ZIP from the Download Link.",
+    "In the Magisk/KernelSU/APatch Manager Modules tab, choose Install from storage and select the ZIP.",
+    "Reboot the phone after installation finishes.",
+    "Update hosts with AdAway and check the changes persist across a reboot."
    ]
   }
  ]
