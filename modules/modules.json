@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797343643,
+  "updatedAt": 1797344007,
   "modules": [
     {
       "id": "kernelsu",
@@ -46256,6 +46256,152 @@
       "requirements": "Root + LSPosed (API 93+), Google Play services, Pixel Watch app, Chinese ROM",
       "social": {
         "github": "https://github.com/XZto502/PixelWatchCnEnabler",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "summon-muse-hyperos",
+      "name": "SummonMuse",
+      "shortName": "SummonMuse",
+      "category": "Power Button / HyperOS",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "HyperOS-এ power button চেপে ধরে XiaoAi-এর বদলে Muse assistant ডাকা",
+      "purpose_en": "Long-press the power button on HyperOS to summon the Muse assistant instead of XiaoAi",
+      "desc_bn": "SummonMuse একটি LSPosed মডিউল যা Xiaomi HyperOS-এ power button চেপে ধরলে Super XiaoAi-এর বদলে Muse ডিজিটাল assistant-এর নিজের voice session খোলে — native power-key পথেই। এটি XiaoAi-কে power button ফিরিয়ে নেওয়া থেকে আটকায় এবং default assistant সেটিং Muse-এ ধরে রাখে। Xiaomi 15 Ultra / HyperOS 4-এ পরীক্ষিত; LSPosed API 101+ লাগবে, scope system + com.miui.voiceassist।",
+      "desc_en": "SummonMuse is an LSPosed module that makes a long-press of the power button on Xiaomi HyperOS open the Muse digital assistant's own voice session instead of Super XiaoAi, through the native power-key path. It stops XiaoAi from taking the power button back and keeps the default assistant set to Muse. Tested on a Xiaomi 15 Ultra on HyperOS 4; needs LSPosed API 101+ with scope system + com.miui.voiceassist.",
+      "tutorial_bn": [
+        "Download Link থেকে SummonMuse APK download করে install করো।",
+        "LSPosed Manager-এ SummonMuse enable করে scope-এ system ও com.miui.voiceassist tick দাও।",
+        "Settings → Accessibility → Shortcut gestures-এ 'long-press power button for Super XiaoAi' অপশন ON করো।",
+        "Muse অ্যাপকে 'background pop-up' permission দাও; চাইলে autostart ON ও battery 'unrestricted' করো।",
+        "ফোন reboot করে power button চেপে ধরে Muse খোলে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the SummonMuse APK from the Download Link.",
+        "Enable SummonMuse in LSPosed Manager and tick system and com.miui.voiceassist in its scope.",
+        "Turn on the 'long-press power button for Super XiaoAi' shortcut in Settings, Accessibility, Shortcut gestures.",
+        "Give the Muse app background pop-up permission; optionally enable autostart and set battery to unrestricted.",
+        "Reboot and long-press the power button to check Muse opens."
+      ],
+      "image": "https://opengraph.githubassets.com/1/limczhh/SummonMuse",
+      "downloadUrl": "https://github.com/limczhh/SummonMuse/releases",
+      "downloadLabel": "Download Link",
+      "developer": "limczhh",
+      "requirements": "Xiaomi HyperOS (tested HyperOS 4), root, LSPosed API 101+, Muse assistant app",
+      "social": {
+        "github": "https://github.com/limczhh/SummonMuse",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperos-power-ime-modules",
+      "name": "HyperOS Power & IME Modules",
+      "shortName": "HyperOS Modules",
+      "category": "Power Button / Keyboard",
+      "type": "KernelSU / Magisk + LSPosed",
+      "purpose_bn": "HyperOS-এ reboot-এর পরও power button-এ Gemini, আর keyboard উঠলেই input-method বদলের notification",
+      "purpose_en": "Keep Gemini on the HyperOS power button after reboot, plus an input-method switcher notification",
+      "desc_bn": "একই repo-তে HyperOS 3.0 (Android 16)-এর দুটি ছোট মডিউল: hyperos-power-gemini (KernelSU/Magisk ZIP) reboot-এর পর সিস্টেম power-button সেটিং power menu-তে ফিরিয়ে দিলেও নিজে থেকে আবার Gemini-তে সেট করে দেয় — কোনো স্থায়ী process নেই, manager থেকে Action বাটনে হাতে ঠিকও করা যায়। hyperos-ime-switcher (LSPosed APK) soft keyboard উঠলে notification-এ 'input method বেছে নাও' দেখায়, ট্যাপ করলেই system picker খোলে, keyboard নামলে notification মুছে যায়।",
+      "desc_en": "Two small modules for HyperOS 3.0 (Android 16) in one repo: hyperos-power-gemini (KernelSU/Magisk ZIP) restores the long-press power button to Gemini after every reboot even though the system resets it to the power menu — no resident process, and the manager Action button can fix it manually. hyperos-ime-switcher (LSPosed APK) shows a silent 'choose input method' notification while the soft keyboard is up; tapping it opens the system picker, and it disappears when the keyboard closes.",
+      "tutorial_bn": [
+        "Download Link থেকে দরকারি ফাইল নাও: power-gemini ZIP অথবা ime-switcher APK (দুটোই নেওয়া যায়)।",
+        "ZIP হলে KernelSU/Magisk manager-এর Modules ট্যাব থেকে install করে reboot করো।",
+        "APK হলে install করে LSPosed-এ enable করো এবং scope-এ System Framework tick দিয়ে reboot করো।",
+        "Power button চেপে ধরে Gemini খোলে কিনা, আর keyboard তুলে input-method notification আসে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download what you need from the Download Link: the power-gemini ZIP and/or the ime-switcher APK.",
+        "For the ZIP, install it from the Modules tab of KernelSU/Magisk Manager and reboot.",
+        "For the APK, install it, enable it in LSPosed, tick System Framework in scope and reboot.",
+        "Test that a power-button long-press opens Gemini and that raising the keyboard shows the input-method notification."
+      ],
+      "image": "https://opengraph.githubassets.com/1/yzxq1/hyperos-modules",
+      "downloadUrl": "https://github.com/yzxq1/hyperos-modules/releases",
+      "downloadLabel": "Download Link",
+      "developer": "yzxq1",
+      "requirements": "Xiaomi HyperOS 3.0 (Android 16), root (KernelSU/Magisk for the ZIP, LSPosed for the APK)",
+      "social": {
+        "github": "https://github.com/yzxq1/hyperos-modules",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "storage-isolation-rebuild",
+      "name": "Storage Isolation Rebuild",
+      "shortName": "Storage Isolation",
+      "category": "Privacy / Storage",
+      "type": "Zygisk + Root Daemon",
+      "purpose_bn": "প্রতিটি অ্যাপকে আলাদা storage ঘরে আটকে public folder স্ক্যান ও জঞ্জাল ঠেকানো",
+      "purpose_en": "Keep each app in its own storage space so it cannot scan or litter public folders",
+      "desc_bn": "Storage Isolation Rebuild একটি open-source পুনর্নির্মাণ: manager অ্যাপ, root daemon আর Zygisk API 5 মডিউল মিলে বেছে দেওয়া অ্যাপের জন্য আলাদা mount namespace বানায়, ফলে অ্যাপটি public storage সরাসরি স্ক্যান করতে বা যেখানে-সেখানে ফোল্ডার ফেলতে পারে না। কোন folder দেখতে/লিখতে পারবে তার whitelist, path mapping, read-only নিয়ম, নতুন অ্যাপে auto-template, shared folder আর ফাইল auto-export সাজানো যায়; সব নিয়ম ও backup লোকালেই থাকে, paid/license যাচাই নেই। Android 11+, Magisk 31+ অথবা KernelSU + NyaZygisk v2.5+।",
+      "desc_en": "Storage Isolation Rebuild is an open-source reimplementation: a manager app, root daemon and Zygisk API 5 module give chosen apps their own mount namespace, so they cannot freely scan public storage or drop folders everywhere. You control whitelisted folders, path mappings, read-only rules, auto-templates for new apps, shared folders and automatic file export; all rules and backups stay local with no paid or licence checks. Android 11+, Magisk 31+ or KernelSU with NyaZygisk v2.5+.",
+      "tutorial_bn": [
+        "Download Link থেকে manager APK আর yg-storage-isolation ZIP — দুটোই download করো।",
+        "ZIP-টা root manager-এর Modules ট্যাব থেকে install করে ফোন reboot করো।",
+        "Manager APK install করে root permission দাও।",
+        "যে অ্যাপ isolate করতে চাও বেছে তার whitelist folder ও নিয়ম সাজাও।",
+        "অ্যাপটি restart করে public folder-এ আর জঞ্জাল ফেলছে কিনা পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download both files from the Download Link: the manager APK and the yg-storage-isolation ZIP.",
+        "Install the ZIP from your root manager's Modules tab and reboot.",
+        "Install the manager APK and grant it root permission.",
+        "Pick the apps to isolate and set their whitelisted folders and rules.",
+        "Restart an isolated app and check it no longer litters public folders."
+      ],
+      "image": "https://opengraph.githubassets.com/1/wannenqingnian/storage-isolation",
+      "downloadUrl": "https://github.com/wannenqingnian/storage-isolation/releases",
+      "downloadLabel": "Download Link",
+      "developer": "wannenqingnian",
+      "requirements": "Android 11+, root (Magisk 31+ or KernelSU + NyaZygisk v2.5+), Zygisk",
+      "social": {
+        "github": "https://github.com/wannenqingnian/storage-isolation",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "mforce-sleep",
+      "name": "mForceSleep",
+      "shortName": "mForceSleep",
+      "category": "Battery / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "দিনের বেলাতেই এক ট্যাপে Xiaomi-র রাতের গভীর sleep policy চালু করা",
+      "purpose_en": "Trigger Xiaomi's nighttime deep-sleep policy on demand during the day",
+      "desc_bn": "mForceSleep Xiaomi PowerKeeper-এর রাতের sleep policy দিনের বেলায় হাতে চালু করে: এক ট্যাপে screen বন্ধ হয়ে গভীর ঘুমে যায়, screen জ্বালালেই সিস্টেম আগের অবস্থায় ফেরে। ঘুমের সময় Wi-Fi/mobile data, hotspot ও location বন্ধ থাকতে পারে, ফলে chat message ও wireless ADB দেরিতে আসতে পারে — জরুরি call/navigation-এর সময় সাবধান। শেষ ১০ বারের ঘুমের সময় ও ব্যাটারি খরচের হিসাব দেখায়। পরীক্ষামূলক: REDMI K80 Pro, HyperOS 2 (Android 15), PowerKeeper 4.2.00, KernelSU + LSPosed-এ যাচাই করা; অন্য সংস্করণে নাও চলতে পারে।",
+      "desc_en": "mForceSleep manually activates Xiaomi PowerKeeper's nighttime sleep policy during the day: one tap turns the screen off into deep sleep, and waking the screen lets the system restore normal state. Wi-Fi/mobile data, hotspot and location may stay off while asleep, so chat messages and wireless ADB can be delayed — take care when expecting calls or navigating. It shows the last 10 sleep sessions with duration and battery use. Experimental: verified on a REDMI K80 Pro, HyperOS 2 (Android 15), PowerKeeper 4.2.00, KernelSU + LSPosed; other versions may not work.",
+      "tutorial_bn": [
+        "Download Link থেকে mForceSleep APK download করে install করো।",
+        "LSPosed Manager-এ mForceSleep enable করে অ্যাপের নির্দেশমতো scope দাও।",
+        "ফোন reboot করো।",
+        "mForceSleep খুলে status ঠিক আছে কিনা দেখো।",
+        "দরকারের সময় 'enter sleep' ট্যাপ করো; জাগতে screen জ্বালালেই হবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the mForceSleep APK from the Download Link.",
+        "Enable mForceSleep in LSPosed Manager with the scope the app asks for.",
+        "Reboot the phone.",
+        "Open mForceSleep and check the status looks right.",
+        "Tap 'enter sleep' when needed; waking the screen exits sleep."
+      ],
+      "image": "https://opengraph.githubassets.com/1/leowood2000/mForceSleep",
+      "downloadUrl": "https://github.com/leowood2000/mForceSleep/releases",
+      "downloadLabel": "Download Link",
+      "developer": "leowood2000",
+      "requirements": "Xiaomi HyperOS 2 / Android 15 (tested REDMI K80 Pro, PowerKeeper 4.2.00), root + LSPosed; experimental",
+      "social": {
+        "github": "https://github.com/leowood2000/mForceSleep",
         "telegram": "",
         "website": "",
         "x": "",
