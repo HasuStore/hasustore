@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797307037,
+ "updatedAt": 1797307500,
  "modules": [
   {
    "id": "kernelsu",
@@ -36458,6 +36458,80 @@
     "In Dark App Tools, open that app's tab, turn the display change on and pick a theme.",
     "Force-stop and reopen the target app; no phone or SystemUI restart is needed.",
     "Without root, you can instead patch the target app with NPatch and add this module to it."
+   ]
+  },
+  {
+   "id": "browser-overlay-fix",
+   "name": "Browser Overlay Fix",
+   "shortName": "Browser Overlay Fix",
+   "category": "Browser",
+   "type": "LSPosed",
+   "purpose_bn": "Floating overlay থাকলেও browser-এর permission dialog-এ tap কাজ করানো",
+   "purpose_en": "Make browser permission dialogs respond to taps while a floating overlay is open",
+   "desc_bn": "Browser Overlay Fix হলো LSPosed API 102 module। Panels-এর মতো floating overlay খোলা থাকলে browser অনেক সময় 'অন্য app দিয়ে ঢাকা' সতর্কতা দিয়ে permission dialog-এর tap নেয় না — এই module বাছাই করা browser-এর ভেতরে touch-কে unobscured হিসেবে report করে, যাতে Allow/Deny নিজে চাপা যায়। এটি নিজে permission দেয় না, button চাপে না, website permission বদলায় না; network permission, analytics বা background service-ও নেই। তবে সতর্কতা: এটি ওই browser-এ tapjacking protection কমিয়ে দেয়, তাই শুধু দরকারি browser-এই চালু রাখা উচিত আর বিশ্বস্ত overlay ব্যবহার করা উচিত। Opera, Chrome, Brave, Edge, Firefox, Vivaldi আর DuckDuckGo-তে Panels দিয়ে পরীক্ষা করা হয়েছে।",
+   "desc_en": "Browser Overlay Fix is an LSPosed API 102 module. When a floating overlay such as Panels is open, browsers can refuse taps on permission dialogs with an 'obscured by another app' warning; this module reports touches as unobscured inside the browsers you select, so you can tap Allow or Deny yourself. It does not grant permissions, click buttons or change website permissions, and it has no network permission, analytics or background service. Note the trade-off: it deliberately reduces tapjacking protection in each selected browser, so enable it only where needed and use trusted overlays. Tested with Panels in Opera, Chrome, Brave, Edge, Firefox, Vivaldi and DuckDuckGo.",
+   "image": "https://opengraph.githubassets.com/1/RovianDev/BrowserOverlayFix",
+   "downloadUrl": "https://github.com/RovianDev/BrowserOverlayFix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "RovianDev",
+   "requirements": "Android 8.0+; root; LSPosed with API 102 support; a supported browser",
+   "social": {
+    "github": "https://github.com/RovianDev/BrowserOverlayFix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Browser Overlay Fix-এর release APK download করে install করো।",
+    "LSPosed খুলে Browser Overlay Fix enable করো।",
+    "Scope-এ শুধু যেসব browser-এ এই সুবিধা দরকার সেগুলোই select করো।",
+    "ওই browser-টা force-stop করে আবার খোলো।",
+    "Floating overlay খোলা রেখে browser-এর permission dialog-এ tap করে পরীক্ষা করো; সংবেদনশীল কাজের আগে দরকার হলে module বন্ধ করে browser restart করো।"
+   ],
+   "tutorial_en": [
+    "Download and install the Browser Overlay Fix release APK from the Download Link.",
+    "Open LSPosed and enable Browser Overlay Fix.",
+    "In its scope, select only the browsers where you need this fix.",
+    "Force-stop and reopen that browser.",
+    "Test a browser permission dialog with your floating overlay open; disable the module and restart the browser before sensitive tasks if you want normal protection back."
+   ]
+  },
+  {
+   "id": "hyperos-theme-import",
+   "name": "HyperOS Theme Import & Mix Restore",
+   "shortName": "Theme Import",
+   "category": "Theme",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ local MTZ theme import আর theme mix ফিরিয়ে আনা",
+   "purpose_en": "Restore local MTZ theme import and theme mixing on HyperOS",
+   "desc_bn": "এই LSPosed module HyperOS-এর Theme Manager-এ local MTZ theme import আর theme mix (মিশিয়ে সাজানো) সুবিধা ফিরিয়ে আনে, আর LSPosed থেকেই theme, wallpaper ও widget catalog-এর switch নিয়ন্ত্রণ করা যায়। এটি মূলত 18 Fold-এর জন্য তৈরি ও পরীক্ষিত; অন্য model বা app version-এ কাজের নিশ্চয়তা নেই। Module-টি system APK বদলায় না, কেনা/অনুমতির যাচাই এড়িয়ে যায় না। HyperCeiler-এও একই import-restore চালু থাকলে যেকোনো একটা বন্ধ রাখতে হয়।",
+   "desc_en": "This LSPosed module restores local MTZ theme import and theme mixing in the HyperOS Theme Manager, and lets you control theme, wallpaper and widget catalog switches from LSPosed. It is built and tested mainly for the 18 Fold; other models or app versions are not guaranteed. It does not modify system APKs or bypass purchase, authorisation, size or add checks. If HyperCeiler's import restore is also enabled, turn one of the two off.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.gkeyes.themeimport",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.gkeyes.themeimport/releases",
+   "downloadLabel": "Download Link",
+   "developer": "gkeyes",
+   "requirements": "Android 14+; root; LSPosed with libxposed API 102; HyperOS (tuned for 18 Fold)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.gkeyes.themeimport",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ release APK download করে install করো।",
+    "LSPosed-এ module-টা enable করে scope-এ Theme Manager (com.android.thememanager) select করো; widget catalog চাইলে Personal Assistant (com.miui.personalassistant)-ও যোগ করো।",
+    "ওই app-গুলো restart করো (force-stop করে আবার খোলো)।",
+    "Theme Manager-এর local theme list থেকে MTZ import করো, আর 'আমার' page থেকে theme mix ব্যবহার করো।",
+    "Catalog switch বদলাতে LSPosed → এই module → Module settings-এ যাও; বদলানোর পর সংশ্লিষ্ট app restart করলেই হবে।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest release APK from the Download Link.",
+    "Enable the module in LSPosed and select Theme Manager (com.android.thememanager) in its scope; add Personal Assistant (com.miui.personalassistant) too if you want the widget catalog switches.",
+    "Restart those apps by force-stopping and reopening them.",
+    "Import MTZ files from Theme Manager's local themes list, and use theme mixing from the My/Account page.",
+    "To change catalog switches, go to LSPosed, this module, Module settings; restart the related app after changing them."
    ]
   }
  ]
