@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797301309,
+ "updatedAt": 1797301564,
  "modules": [
   {
    "id": "kernelsu",
@@ -34878,6 +34878,80 @@
     "Reboot the phone after installation finishes.",
     "After reboot the system font becomes Product Sans — check the lockscreen clock and your apps.",
     "If anything goes wrong, disable/remove the module in the manager's Modules tab and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "qsc-stopcharging",
+   "name": "QSC StopCharging",
+   "shortName": "QSC Charging",
+   "category": "Battery",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "নির্দিষ্ট ব্যাটারি % এ পৌঁছালে চার্জিং বন্ধ, কমলে আবার চালু",
+   "purpose_en": "Stop charging at a set battery percentage and resume below another",
+   "desc_bn": "QSC StopCharging হলো Magisk/KernelSU/APatch-এর জন্য একটি হালকা, সম্পূর্ণ লোকাল (ইন্টারনেট ছাড়া) চার্জিং-থ্রেশহোল্ড মডিউল — ব্যাটারি নির্ধারিত stop % এ পৌঁছালে কার্নেলের চার্জিং সুইচে লিখে চার্জিং বন্ধ করে, resume % এর নিচে নামলে আবার চালু করে। config.conf প্রতি কয়েক সেকেন্ডে hot-reload হয়, তাই reboot ছাড়াই সেটিং বদলানো যায়; manager-এর ভেতর থেকেই update-ও সাপোর্ট করে। Android 5–17 এর জন্য মূল zip, পুরনো root-এর জন্য আলাদা legacy zip আছে।",
+   "desc_en": "QSC StopCharging is a lightweight, fully local (no network) charging-threshold module for Magisk/KernelSU/APatch — when the battery reaches your stop percentage it writes the kernel charging switch to halt charging, and resumes automatically below your resume percentage. Its config.conf hot-reloads every few seconds, so settings change without a reboot, and in-manager updates are supported. The main zip targets Android 5–17, with a separate legacy zip for old root setups.",
+   "image": "https://opengraph.githubassets.com/1/L0NE-6/QSC-StopCharging",
+   "downloadUrl": "https://github.com/L0NE-6/QSC-StopCharging/releases",
+   "downloadLabel": "Download Link",
+   "developer": "L0NE-6",
+   "requirements": "Root: Magisk 20.4+ / KernelSU / APatch; Android 5–17 (main zip)",
+   "social": {
+    "github": "https://github.com/L0NE-6/QSC-StopCharging",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Android 5–17 zip-টি (QSC-StopCharging_A5-17) download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে zip-টি install করো।",
+    "ফোন reboot করো, তারপর module folder-এর config.conf-এ stop ও resume % নিজের মতো বসাও (যেমন stop 85, resume 80)।",
+    "Config save করলেই কয়েক সেকেন্ডে hot-reload হয়ে যাবে — reboot লাগবে না। চার্জে লাগিয়ে দেখো নির্ধারিত % এ চার্জিং থামে কিনা।",
+    "বন্ধ করতে চাইলে manager থেকে module-টি disable/remove করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the Android 5–17 zip (QSC-StopCharging_A5-17) from the Download Link.",
+    "Install the zip from the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+    "Reboot, then set your stop and resume percentages in the module's config.conf (for example stop 85, resume 80).",
+    "Saving the config hot-reloads within seconds — no reboot needed. Plug in and confirm charging stops at your set percentage.",
+    "To remove it, disable/remove the module in the manager and reboot."
+   ]
+  },
+  {
+   "id": "gameunlocker",
+   "name": "GameUnlocker",
+   "shortName": "GameUnlocker",
+   "category": "Gaming",
+   "type": "Zygisk",
+   "purpose_bn": "গেমে বেশি FPS unlock করতে per-app device/GPU/CPU spoofing",
+   "purpose_en": "Per-app device/GPU/CPU spoofing to unlock higher FPS in games",
+   "desc_bn": "GameUnlocker হলো একটি Zygisk মডিউল যা নির্দিষ্ট গেম/app-এর জন্য device, GPU ও CPU তথ্য spoof করে — যাতে BGMI/PUBG-এর মতো গেমে 90 FPS বা তার বেশি option unlock হয়। Native ByteHook PLT/JNI hooking ব্যবহার করে, সঙ্গে reversible performance daemon ও WebUI আছে যেখান থেকে per-app profile বেছে নেওয়া যায়। Android 12+ দরকার; OEM ROM ও কার্নেল অনুযায়ী আচরণ আলাদা হতে পারে, আর বর্তমান release beta — সাবধানে ব্যবহার করো।",
+   "desc_en": "GameUnlocker is a Zygisk module that spoofs device, GPU and CPU identity per game/app — unlocking 90 FPS and higher options in games like BGMI and PUBG. It uses native ByteHook PLT/JNI hooking with a reversible performance daemon and a WebUI for choosing per-app profiles. Requires Android 12+; behaviour varies across OEM ROMs and kernels, and current releases are beta — use with care.",
+   "image": "https://opengraph.githubassets.com/1/yadavnikhil03/GameUnlocker",
+   "downloadUrl": "https://github.com/yadavnikhil03/GameUnlocker/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yadavnikhil03",
+   "requirements": "Root with Zygisk (Magisk/KernelSU + Zygisk); Android 12+",
+   "social": {
+    "github": "https://github.com/yadavnikhil03/GameUnlocker",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ GameUnlocker zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো (Zygisk চালু থাকতে হবে)।",
+    "ফোন reboot করো।",
+    "Module-এর WebUI খুলে যে গেমে FPS unlock চাও সেটি বেছে device/GPU profile বসাও, তারপর গেমটি force-stop করে আবার খুলো।",
+    "সমস্যা হলে WebUI থেকে profile বন্ধ করো অথবা manager থেকে module disable করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest GameUnlocker zip from the Download Link.",
+    "Install the zip from your root manager's Modules tab (Zygisk must be enabled).",
+    "Reboot the phone.",
+    "Open the module's WebUI, pick the game you want to unlock FPS in and set its device/GPU profile, then force-stop and reopen the game.",
+    "If anything misbehaves, turn the profile off in the WebUI or disable the module in the manager and reboot."
    ]
   }
  ]
