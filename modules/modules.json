@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797292834,
+ "updatedAt": 1797293198,
  "modules": [
   {
    "id": "kernelsu",
@@ -32040,6 +32040,226 @@
     "Install the ZIP from your root manager's Modules tab via Install from storage.",
     "Reboot the phone.",
     "Play a system sound to check your new audio is heard."
+   ]
+  },
+  {
+   "id": "rightarrow-gboard",
+   "name": "RightArrow",
+   "shortName": "RightArrow",
+   "category": "Keyboard / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "Gboard-এর hide-keyboard arrow বাম দিক থেকে ডান দিকে সরানো",
+   "purpose_en": "Move Gboard's hide-keyboard arrow from the left to the right",
+   "desc_bn": "ছোট LSPosed module যা Android 14 gesture-navigation layout-এ Gboard-এর hide-keyboard arrow নিচের বাম দিক থেকে ডান দিকে সরিয়ে দেয়, দুই প্রান্তের control অদলবদল করে। শুধু Gboard-এর main process hook করে; কোনো app UI, permission বা telemetry নেই। 0.1.0 এখন pilot release, stable নয়।",
+   "desc_en": "A small LSPosed module that moves Gboard's hide-keyboard arrow from the bottom left to the bottom right on a known Android 14 gesture-navigation layout, swapping the two end controls. It hooks only Gboard's main process, with no app UI, permissions or telemetry. Version 0.1.0 is a pilot, not a stable release.",
+   "image": "https://opengraph.githubassets.com/1/andresorianomx/RightArrow",
+   "downloadUrl": "https://github.com/andresorianomx/RightArrow/releases",
+   "downloadLabel": "Download Link",
+   "developer": "andresorianomx",
+   "requirements": "LSPosed (legacy Xposed support), Android 14, gesture navigation, Gboard",
+   "social": {
+    "github": "https://github.com/andresorianomx/RightArrow",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "আগে দ্বিতীয় একটি keyboard enable করে test করে রাখো, recovery-র জন্য।",
+    "Download Link থেকে RightArrow APK download করে সাধারণভাবে install করো।",
+    "LSPosed Manager-এ RightArrow enable করে scope-এ শুধু Gboard (com.google.android.inputmethod.latin) select করো।",
+    "Backup keyboard-এ switch করে শুধু Gboard force-stop করো, তারপর আবার Gboard select করো; reboot লাগবে না।",
+    "কোনো search field-এ arrow ডান দিকে আছে কি না আর tap করলে keyboard hide হয় কি না check করো।"
+   ],
+   "tutorial_en": [
+    "Enable and test a second keyboard first, and leave it enabled for recovery.",
+    "Download the RightArrow APK from the Download Link and install it normally.",
+    "In LSPosed Manager, enable RightArrow and set its scope to Gboard only (com.google.android.inputmethod.latin).",
+    "Switch to the backup keyboard, force-stop only Gboard, then select Gboard again; no reboot is needed.",
+    "In a search field, check the arrow sits on the right and tapping it hides the keyboard."
+   ]
+  },
+  {
+   "id": "privacy-display-plus",
+   "name": "Privacy Display+",
+   "shortName": "Privacy Display+",
+   "category": "Samsung One UI / Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Samsung Privacy Display floating window ও split-screen-এও চালু রাখা",
+   "purpose_en": "Extend Samsung Privacy Display to floating windows and split-screen panes",
+   "desc_bn": "Window-level Samsung Privacy Display-এর জন্য LSPosed module: বাছাই করা app floating window বা split-screen pane-এ থাকলেও protect করে, per-app rule (Default/Window only/Full screen), Notification Center, Quick Settings ও lock screen-এর জন্য আলাদা Off/On/Maximum settingসহ। শুধু Galaxy S26 Ultra (SM-S948B), Android 17 / One UI 9-এর নির্দিষ্ট firmware-এ কাজ করে; অন্য firmware-এ hook বন্ধ থাকে।",
+   "desc_en": "An LSPosed module for window-level Samsung Privacy Display: it protects selected apps inside floating windows or split-screen panes, with per-app rules (Default, Window only or Full screen) and separate Off/On/Maximum settings for Notification Center, Quick Settings and the lock screen. It works only on the Galaxy S26 Ultra (SM-S948B) with Android 17 / One UI 9 on the specified firmware; hooks are disabled on other firmware.",
+   "image": "https://opengraph.githubassets.com/1/YMGPwcca/PrivacyDisplayPlus",
+   "downloadUrl": "https://github.com/YMGPwcca/PrivacyDisplayPlus/releases",
+   "downloadLabel": "Download Link",
+   "developer": "YMGPwcca",
+   "requirements": "LSPosed, Samsung Galaxy S26 Ultra SM-S948B, Android 17 / One UI 9 (specified firmware)",
+   "social": {
+    "github": "https://github.com/YMGPwcca/PrivacyDisplayPlus",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Privacy Display+ APK download করে install করো।",
+    "LSPosed-এ Privacy Display+ enable করে scope-এ System Framework (android) ও System UI (com.android.systemui) select করো।",
+    "Supported পদ্ধতিতে soft reboot করো।",
+    "Settings → Display → Privacy display → Conditions for turning on-এ গিয়ে condition চালু করে protect করার app বেছে নাও।",
+    "Privacy Display+ খুলে Active দেখালে floating-window ও split-screen setting নিজের মতো সাজাও; পরিবর্তন সঙ্গে সঙ্গে apply হয়।"
+   ],
+   "tutorial_en": [
+    "Download and install the Privacy Display+ APK from the Download Link.",
+    "Enable Privacy Display+ in LSPosed and select System Framework (android) and System UI (com.android.systemui) in its scope.",
+    "Soft reboot using your supported method.",
+    "Open Settings → Display → Privacy display → Conditions for turning on, turn on conditions and choose the apps to protect.",
+    "Open Privacy Display+; when it shows Active, set your floating-window and split-screen options — changes apply immediately."
+   ]
+  },
+  {
+   "id": "zorken",
+   "name": "Zorken",
+   "shortName": "Zorken",
+   "category": "Privacy / Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "বারবার ভুল unlock চেষ্টা হলে বাছাই করা app লুকিয়ে ফাইল vault-এ lock করা",
+   "purpose_en": "Hide chosen apps and lock files in a vault after too many wrong unlock attempts",
+   "desc_bn": "LSPosed privacy module: তুমি ঠিক করে দেবে কতবার ভুল unlock চেষ্টা চলবে (1–10); সীমা পেরোলে বাছাই করা app লুকিয়ে যায় আর বাছাই করা folder/file encrypted vault-এ lock হয়ে যায়। ফেরত আনতে app-এর ভেতর আলাদা secret PIN লাগে; সঠিক phone unlock-এ কিছুই ফেরত আসে না। Vault password ভুলে গেলে recovery নেই।",
+   "desc_en": "An LSPosed privacy module: you choose how many wrong unlock attempts are allowed (1 to 10); past the limit, your chosen apps are hidden and chosen folders and files are locked in an encrypted vault. Bringing them back needs a separate secret PIN inside the app; a correct phone unlock restores nothing. There is no vault password recovery.",
+   "image": "https://opengraph.githubassets.com/1/SyedTahseen/Zorken",
+   "downloadUrl": "https://github.com/SyedTahseen/Zorken/releases",
+   "downloadLabel": "Download Link",
+   "developer": "SyedTahseen",
+   "requirements": "LSPosed, Android 11+",
+   "social": {
+    "github": "https://github.com/SyedTahseen/Zorken",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Zorken APK download করে install করো।",
+    "LSPosed খুলে Zorken module enable করো, scope-এ System Framework select করে ফোন reboot করো।",
+    "Zorken খুলে secret PIN তৈরি করো, তারপর কমপক্ষে 8 character-এর vault password set করো।",
+    "কোন app ও folder/file লুকাবে তা বেছে নাও এবং failed attempts-এর সীমা ঠিক করো।",
+    "চাইলে All files access ও notification permission দাও; locking যাতে মাঝপথে না থামে, battery optimization বন্ধ রাখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the Zorken APK from the Download Link.",
+    "Open LSPosed, enable the Zorken module with System Framework scope, then reboot.",
+    "Open Zorken, create your secret PIN, then set a vault password of at least 8 characters.",
+    "Choose the apps and folders or files to protect, and set your failed-attempts limit.",
+    "Allow All files access and notifications when asked, and turn off battery optimization for Zorken so locking is never interrupted."
+   ]
+  },
+  {
+   "id": "hyperpriv",
+   "name": "HyperPriv",
+   "shortName": "HyperPriv",
+   "category": "HyperOS / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ status bar, control centre, charging display ও power/volume key shortcut সাজানো",
+   "purpose_en": "Customise HyperOS status bar, control centre, charging display and power/volume key shortcuts",
+   "desc_bn": "Xiaomi HyperOS-এর জন্য LSPosed module যাতে status bar, control centre আর charging indicator-এর display tweak, Duo capsule-এর network speed/signal style/charging display, এবং configurable power key ও volume key shortcut action পাওয়া যায়। সাধারণ ও xiaomi.eu build একই APK-তে auto-detect হয়; device/ROM অনুযায়ী option আলাদা দেখাতে পারে।",
+   "desc_en": "An LSPosed module for Xiaomi HyperOS with display tweaks for the status bar, control centre and charging indicator, Duo capsule network speed, signal style and charging display options, plus configurable power key and volume key shortcut actions. One APK auto-detects regular and xiaomi.eu builds; available options vary by device and ROM.",
+   "image": "https://opengraph.githubassets.com/1/tiancaiProgramer/HyperPriv",
+   "downloadUrl": "https://github.com/tiancaiProgramer/HyperPriv/releases",
+   "downloadLabel": "Download Link",
+   "developer": "tiancaiProgramer",
+   "requirements": "LSPosed, Xiaomi HyperOS (regular or xiaomi.eu)",
+   "social": {
+    "github": "https://github.com/tiancaiProgramer/HyperPriv",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperPriv APK download করে install করো।",
+    "LSPosed খুলে HyperPriv module enable করে recommended scope select করো।",
+    "ফোন reboot করো।",
+    "HyperPriv খুলে status bar, control centre, charging display ও key shortcut option নিজের মতো সাজাও।",
+    "যে option তোমার ROM-এ নেই সেটা app নিজেই লুকিয়ে রাখবে; কোনোটা কাজ না করলে বন্ধ করে রাখো।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest HyperPriv APK from the Download Link.",
+    "Open LSPosed, enable the HyperPriv module and select the recommended scope.",
+    "Reboot the phone.",
+    "Open HyperPriv and set the status bar, control centre, charging display and key shortcut options your way.",
+    "Options missing on your ROM are hidden by the app itself; leave anything that does not work switched off."
+   ]
+  },
+  {
+   "id": "telemetry-disabler",
+   "name": "TelemetryDisabler",
+   "shortName": "TelemetryDisabler",
+   "category": "Privacy",
+   "type": "LSPosed",
+   "purpose_bn": "Carrier component-এর telemetry report-এ app list, ব্যবহারের সময় ও data usage লুকানো বা block করা",
+   "purpose_en": "Hide or block app list, usage time and data usage in carrier telemetry reports",
+   "desc_bn": "LSPosed module যা carrier component-এর (SystemHelper, RegService, Xiaomi registration service) telemetry report target অনুযায়ী সামলায়: app list, app ব্যবহারের সময় আর app data usage সরিয়ে দেওয়া, অথবা report block/ভান করে সফল দেখানো/বন্ধ রাখা — প্রতিটা target আলাদা configure করা যায়, default-এ সব বন্ধ। INTERNET permission নেয় না। Block করলে carrier registration বা VoLTE/5G-তে প্রভাব পড়তে পারে।",
+   "desc_en": "An LSPosed module that handles carrier-component telemetry reports (SystemHelper, RegService, Xiaomi registration service) per target: remove the app list, app usage time and app data usage, or block the report, block and fake success, or leave it off — each target is configured separately and everything is off by default. It takes no INTERNET permission. Blocking may affect carrier registration or VoLTE/5G.",
+   "image": "https://opengraph.githubassets.com/1/tesoro9216/TelemetryDisabler",
+   "downloadUrl": "https://github.com/tesoro9216/TelemetryDisabler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "tesoro9216",
+   "requirements": "Root, LSPosed 2.1+ (API 102+), Android 9+, at least one supported carrier component",
+   "social": {
+    "github": "https://github.com/tesoro9216/TelemetryDisabler",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে TelemetryDisabler APK download করে install করো।",
+    "LSPosed Manager-এ module enable করে যে target সামলাতে চাও তার scope select করো।",
+    "Target app force-stop করো, অথবা ফোন reboot করো।",
+    "App খুলে LSPosed connected ও scope ঠিক আছে কি না এবং Hook report দেখা যাচ্ছে কি না check করো।",
+    "প্রতিটা target-এর জন্য mode বেছে নাও: block ও fake success, block, app data লুকানো, বা বন্ধ।"
+   ],
+   "tutorial_en": [
+    "Download and install the TelemetryDisabler APK from the Download Link.",
+    "Enable the module in LSPosed Manager and select the scope of the targets you want to handle.",
+    "Force-stop the target apps, or reboot the phone.",
+    "Open the app and confirm LSPosed is connected, the scope is right and the Hook report appears.",
+    "Pick a mode per target: block and fake success, block, hide app data, or off."
+   ]
+  },
+  {
+   "id": "tikmod",
+   "name": "TikMod",
+   "shortName": "TikMod",
+   "category": "Per-App Customization",
+   "type": "LSPosed",
+   "purpose_bn": "TikTok-এ watermark ছাড়া download, LIVE record, chat privacy ও বিজ্ঞাপনমুক্ত feed",
+   "purpose_en": "TikTok watermark-free downloads, LIVE recording, chat privacy and an ad-free feed",
+   "desc_bn": "TikTok-এর জন্য LSPosed module: watermark ছাড়া video/photo download, LIVE stream record (auto-recordসহ), story download ও anonymous viewing, chat-এ read receipt/typing/online status লুকানো, আর feed/splash/comment বিজ্ঞাপন সরানো। TikTok 47.7.3-এ test করা; অন্য version-এ কিছু hook নাও মিলতে পারে।",
+   "desc_en": "An LSPosed module for TikTok: watermark-free video and photo downloads, LIVE stream recording including auto-record, story downloads and anonymous viewing, hiding read receipts, typing and online status in chat, and removing feed, splash and comment ads. Tested on TikTok 47.7.3; some hooks may not match other versions.",
+   "image": "https://opengraph.githubassets.com/1/Nerix-Labs/TikMod",
+   "downloadUrl": "https://github.com/Nerix-Labs/TikMod/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Nerix Labs",
+   "requirements": "Root, LSPosed, Android 7.0+, TikTok (tested on 47.7.3)",
+   "social": {
+    "github": "https://github.com/Nerix-Labs/TikMod",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে TikMod APK download করে install করো।",
+    "LSPosed Manager-এ TikMod enable করে scope-এ TikTok select করো।",
+    "TikTok force-stop করে আবার খোলো।",
+    "TikMod app খুলে download, LIVE, story, chat ও feed option নিজের মতো সাজাও; পরিবর্তন TikTok-এ সঙ্গে সঙ্গে পৌঁছায়।"
+   ],
+   "tutorial_en": [
+    "Download and install the TikMod APK from the Download Link.",
+    "Enable TikMod in LSPosed Manager and tick TikTok in its scope.",
+    "Force-stop TikTok and open it again.",
+    "Open the TikMod app to configure downloads, LIVE, stories, chat and feed; changes reach TikTok instantly."
    ]
   }
  ]
