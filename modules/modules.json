@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797338220,
+  "updatedAt": 1797338510,
   "modules": [
     {
       "id": "kernelsu",
@@ -44774,6 +44774,43 @@
       "requirements": "Root (KernelSU/APatch/Magisk) for the floating capsule; LSPosed with SystemUI scope for status-bar embedding; overlay permission",
       "social": {
         "github": "https://github.com/Jakliuyuy/BatteryPowerOverlay",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "bilienhance",
+      "name": "BiliEnhance",
+      "shortName": "BiliEnhance",
+      "category": "Per-App Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Bilibili app-এর ভেতরে anime সার্চ, multi-source প্লেব্যাক, danmaku ও cache নিয়ন্ত্রণ যোগ করা",
+      "purpose_en": "Add anime search, multi-source playback, danmaku and cache controls inside the Bilibili app",
+      "desc_bn": "BiliEnhance হলো Bilibili (哔哩哔哩) Android client-এর জন্য একটি LSPosed মডিউল। Bilibili-র সার্চ পেজ থেকেই তৃতীয় পক্ষের anime (番剧) খুঁজে পরিচিত detail পেজে পর্ব বেছে, source/line বদলে এবং পর্ব অনুযায়ী আগের progress থেকে দেখা যায়। এতে offline cache-এর একসঙ্গে চলা task-এর সংখ্যা ঠিক করা ও download queue সামলানো, মিলে যাওয়া পর্বের danmaku (ভাসমান মন্তব্য) ও তৃতীয় পক্ষের ছোট review পড়া, পছন্দের তালিকা ও追番 (follow) ফোনেই সংরক্ষণ করা যায়। তৃতীয় পক্ষের পুরো পর্ব offline cache করা এখনো পরীক্ষামূলক। লক্ষ্য client হলো Bilibili চীনা সংস্করণ 8.98.0 (tv.danmaku.bili); অন্য সংস্করণে কাজ নাও করতে পারে।",
+      "desc_en": "BiliEnhance is an LSPosed module for the Bilibili Android client. From Bilibili's own search page you can find third-party anime, pick episodes on a familiar detail page, switch playback source/line, and resume from your saved progress per episode. It also lets you set how many offline-cache tasks run at once and manage the download queue, read matching-episode danmaku (floating comments) and third-party short reviews, and keep favourites and follows stored locally on the phone. Third-party full-episode offline caching is still experimental. The target client is the Chinese Bilibili 8.98.0 (tv.danmaku.bili); other versions may not work.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর BiliEnhance APK download করে install করো।",
+        "LSPosed Manager-এ BiliEnhance enable করে scope-এ শুধু Bilibili (tv.danmaku.bili) tick দাও।",
+        "একবার BiliEnhance app খুলে দেখো module settings ঠিকমতো দেখাচ্ছে কিনা; চাইলে cache concurrency বা danmaku source সাজিয়ে নাও।",
+        "Bilibili force-stop করে আবার খোলো — module update বা cache সেটিং বদলালেও এই ধাপটি করতে হবে।",
+        "Bilibili-তে কোনো anime-র নাম সার্চ করে '第三方番剧' (third-party anime) ট্যাবে গিয়ে পর্ব বেছে দেখা শুরু করো; সমস্যা হলে detail পেজের '数据源' থেকে source/line বদলে দাও।"
+      ],
+      "tutorial_en": [
+        "Download the BiliEnhance APK from the latest release at the Download Link and install it.",
+        "Enable BiliEnhance in the LSPosed Manager and tick only Bilibili (tv.danmaku.bili) in its scope.",
+        "Open BiliEnhance once to confirm the module settings load; adjust cache concurrency or the danmaku source if you like.",
+        "Force-stop Bilibili and reopen it — repeat this after updating the module or changing cache settings.",
+        "Search an anime title in Bilibili, switch to the third-party anime tab and pick an episode; if playback stalls, change the source/line from the data-source option on the detail page."
+      ],
+      "image": "https://opengraph.githubassets.com/1/luckylca/BiliEnhance",
+      "downloadUrl": "https://github.com/luckylca/BiliEnhance/releases",
+      "downloadLabel": "Download Link",
+      "developer": "luckylca",
+      "requirements": "Android 8.0+; LSPosed with Xposed API 82+; Bilibili Chinese client 8.98.0 (tv.danmaku.bili) targeted; scope: Bilibili only",
+      "social": {
+        "github": "https://github.com/luckylca/BiliEnhance",
         "telegram": "",
         "website": "",
         "x": "",
