@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797299379,
+ "updatedAt": 1797299730,
  "modules": [
   {
    "id": "kernelsu",
@@ -34176,6 +34176,265 @@
     "Enable the module in the LSPosed manager and select the apps/launchers whose icons you want to change as its scope.",
     "Reboot the phone (or restart SystemUI if the developer says so).",
     "Open Global Icon Pack, choose an icon pack, then tap each Restart option in the three-dot menu.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "coloros-mod",
+   "name": "ColorOS Mod",
+   "shortName": "ColorOS Mod",
+   "category": "ColorOS / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS-এর পুরো system গভীরভাবে customize করা — desktop, control centre, status bar, lockscreen, font",
+   "purpose_en": "Deeply customise the whole ColorOS system — desktop, control centre, status bar, lockscreen and fonts",
+   "desc_bn": "ColorOS Mod ColorOS/OxygenOS/realme UI-র জন্য সর্বাঙ্গীণ LSPosed module — desktop icon-এর font size ও spacing, system-level icon pack, folder-এর row/column ও corner, control centre-এর blur/brightness ও tile-এর রঙ-আকার, notification ও status bar (monochrome icon, charging power, status bar font ও lyrics), lockscreen clock font, gesture bar-এর দৈর্ঘ্য, system font (Chinese/Western/monospace/emoji) বদলানো, app hide করা এবং system app-এর বিজ্ঞাপন পরিষ্কার করা-সহ অসংখ্য tweak। OPPO Find X8s-এ পরীক্ষিত, মূলত Android 16-ভিত্তিক ColorOS-এর জন্য; backup ছাড়া প্রধান ফোনে ব্যবহারে developer সতর্ক করেছেন।",
+   "desc_en": "ColorOS Mod is an all-round LSPosed module for ColorOS/OxygenOS/realme UI — desktop icon font size and spacing, system-level icon packs, folder rows/columns and corners, control centre blur/brightness and tile colours and shapes, notification and status bar tweaks (monochrome icons, charging power, status bar font and lyrics), lockscreen clock fonts, gesture bar length, system font replacement (Chinese/Western/monospace/emoji), hiding apps and cleaning ads from system apps. Tested on the OPPO Find X8s, mainly for Android 16-based ColorOS; the developer warns against using it on an unbacked-up main phone.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.rikumi.colorosmod",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod/releases",
+   "downloadLabel": "Download Link",
+   "developer": "rikumi",
+   "requirements": "Root + LSPosed; ColorOS/OxygenOS/realme UI, mainly Android 16",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে প্রয়োজনীয় system app/SystemUI/launcher select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Module app খুলে পছন্দের tweak গুলো একে একে on করে reboot দিয়ে ফলাফল যাচাই করো; settings export করে backup রাখো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the required system apps/SystemUI/launcher as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Open the module app, turn tweaks on one by one, reboot and check the result; export your settings as a backup.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "oplus-privacy-guard",
+   "name": "OplusPrivacyGuard",
+   "shortName": "Oplus Privacy",
+   "category": "Privacy / ColorOS",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS/realme UI-র preinstalled app-এর telemetry, বিজ্ঞাপন ও data upload আটকানো",
+   "purpose_en": "Block telemetry, ads and data uploads from ColorOS/realme UI preinstalled apps",
+   "desc_bn": "OplusPrivacyGuard ColorOS ও realme UI-র system component গুলোর গোপন data পাঠানো আটকায় — preinstalled app-এর telemetry, বিজ্ঞাপন, location/SMS/file upload এবং AI clipboard সংগ্রহ intercept করে। Module-এর home থেকে এক tap-এ recommended scope পূরণ করা যায়, আর চাইলে debug log চালু করে কোনটা আটকানো হচ্ছে দেখা যায়।",
+   "desc_en": "OplusPrivacyGuard intercepts the hidden data reporting of ColorOS and realme UI system components — telemetry and ads from preinstalled apps, location/SMS/file uploads and AI clipboard collection. The module home screen can fill in the recommended scope with one tap, and an optional debug log shows what is being blocked.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.guimc233.oplusprivacyguard",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.guimc233.oplusprivacyguard/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Guimc",
+   "requirements": "Root + LSPosed (libxposed API 101+); ColorOS/realme UI, Android 12+; Shizuku optional",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.guimc233.oplusprivacyguard",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে module-এর recommended system component গুলো select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Module app-এর home থেকে এক tap-এ recommended scope পূরণ করে reboot করো; দরকার হলে Settings থেকে debug log চালু করে যাচাই করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select the module's recommended system components as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Use the one-tap recommended scope on the module home screen, reboot, and enable the debug log in Settings if you want to verify blocking.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-app-library",
+   "name": "HyperOS App Library",
+   "shortName": "App Library",
+   "category": "HyperOS / Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS launcher-এ automatic category-সহ App Library যোগ করা",
+   "purpose_en": "Add an App Library with automatic categories to the HyperOS launcher",
+   "desc_bn": "HyperOS App Library Xiaomi-র launcher-এ iOS-ধাঁচের App Library আনে — app গুলো automatic category-তে সাজানো থাকে, A–Z search index থাকে, আর folder-এর ভেতরে drag করে app-এর ক্রম বদলানো যায়। Classic Home Screen mode-এ শেষ page-এর পর বামে swipe করলেই App Library খোলে।",
+   "desc_en": "HyperOS App Library brings an iOS-style App Library to Xiaomi's launcher — apps are sorted into automatic categories, there is an A–Z search index, and you can drag to reorder apps inside folders. In Classic Home Screen mode, swipe left past the last page to open it.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.applibrary",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.applibrary/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed; HyperOS with MIUI Home launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.applibrary",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.miui.home select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Classic Home Screen mode চালু করে launcher restart করো, তারপর শেষ page-এর পর বামে swipe করে App Library খোলো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.miui.home as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Use Classic Home Screen mode, restart the launcher, then swipe left past the last page to open the App Library.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-charge-ring",
+   "name": "HyperOS Charge Ring",
+   "shortName": "Charge Ring",
+   "category": "HyperOS / Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS lockscreen-এ compact charging ring indicator দেখানো",
+   "purpose_en": "Show a compact charging ring indicator on the HyperOS lockscreen",
+   "desc_bn": "HyperOS Charge Ring lockscreen-এ ছোট্ট একটি charging indicator যোগ করে, যেখানে সাধারণ charging আর fast charging-এর অবস্থা আলাদাভাবে বোঝা যায়। অন্য charging animation module চালু থাকলে সেগুলো বন্ধ করে পরীক্ষা করতে developer বলেছেন।",
+   "desc_en": "HyperOS Charge Ring adds a compact lockscreen charging indicator with different states for standard and fast charging. The developer advises testing with other charging animation modules disabled.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.chargering",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.chargering/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed; HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.chargering",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.android.systemui select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "অন্য charging animation module থাকলে বন্ধ করে reboot করো, তারপর charger লাগিয়ে lockscreen-এ ring-টি দেখো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.android.systemui as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Disable any other charging animation modules, reboot, then plug in the charger and check the ring on the lockscreen.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-dock-glass",
+   "name": "HyperOS Dock Glass",
+   "shortName": "Dock Glass",
+   "category": "HyperOS / Launcher",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS home screen dock-এ glass background দেওয়া",
+   "purpose_en": "Give the HyperOS home screen dock a glass background",
+   "desc_bn": "HyperOS Dock Glass home screen-এর dock-এর পেছনে সুন্দর glass background যোগ করে, যা launcher-এর নিজের setting মেনে চলে। Home Screen settings-এ Dock background চালু করে launcher restart করলেই effect দেখা যায়।",
+   "desc_en": "HyperOS Dock Glass adds a glass background behind the home screen dock that respects the launcher's own settings. Enable Dock background in Home Screen settings and restart the launcher to see the effect.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.dockglass",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.dockglass/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed; HyperOS with MIUI Home launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.dockglass",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.miui.home select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Home Screen settings-এ Dock background চালু করে launcher restart করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.miui.home as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Enable Dock background in Home Screen settings, then restart the launcher.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-home-indicator",
+   "name": "HyperOS Home Indicator",
+   "shortName": "Home Indicator",
+   "category": "HyperOS / Gestures",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এর bottom gesture bar-এর চেহারা বদলানো, gesture না বদলে",
+   "purpose_en": "Restyle the HyperOS bottom gesture bar without changing gestures",
+   "desc_bn": "HyperOS Home Indicator নিচের gesture bar-টিকে নতুন রূপ দেয় — দেখতে iOS-ধাঁচের indicator-এর মতো লাগে, কিন্তু gesture-এর কাজ একদম আগের মতোই থাকে। Gesture navigation চালু থাকা দরকার।",
+   "desc_en": "HyperOS Home Indicator restyles the bottom gesture bar into an iOS-like indicator while keeping every gesture working exactly as before. Gesture navigation must be in use.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.homeindicator",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.homeindicator/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed; HyperOS, gesture navigation",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.homeindicator",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.android.systemui select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Gesture navigation চালু আছে নিশ্চিত করে reboot করো এবং নিচের bar-এর নতুন রূপ দেখো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.android.systemui as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Make sure gesture navigation is on, reboot, and check the restyled bottom bar.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "hyperos-recents",
+   "name": "HyperOS Recents",
+   "shortName": "HyperOS Recents",
+   "category": "HyperOS / Recents",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এর recent apps screen-কে নতুন layout-এ সাজানো",
+   "purpose_en": "Give the HyperOS recent apps screen a new layout",
+   "desc_bn": "HyperOS Recents system-এর app switcher (recent apps) screen-টিকে iOS-ধাঁচের layout-এ বদলে দেয়। Module enable করে launcher restart করার পর যথারীতি Recents খুললেই নতুন চেহারা দেখা যায়।",
+   "desc_en": "HyperOS Recents gives the system app switcher an iOS-style layout. After enabling the module and restarting the launcher, open Recents as usual to see the new look.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mchipta.iosrecents",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.iosrecents/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mchipta",
+   "requirements": "Root + LSPosed; HyperOS with MIUI Home launcher",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mchipta.iosrecents",
+    "telegram": "https://t.me/hyperoslab_mods",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.miui.home select করো।",
+    "ফোন reboot করো (বা developer বললে সংশ্লিষ্ট app/SystemUI restart করো)।",
+    "Launcher restart করে Recents খুলে নতুন layout যাচাই করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.miui.home as its scope.",
+    "Reboot the phone (or restart the relevant app/SystemUI if the developer says so).",
+    "Restart the launcher, open Recents and check the new layout.",
     "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
    ]
   }
