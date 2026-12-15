@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797295790,
+ "updatedAt": 1797296047,
  "modules": [
   {
    "id": "kernelsu",
@@ -33264,6 +33264,76 @@
     "Enable the module in LSPosed/Vector and select Pixel Launcher in its scope.",
     "Force-stop Pixel Launcher and reopen it, or reboot the phone.",
     "Open Recents and the Clear all button is right there — tap it to close all apps."
+   ]
+  },
+  {
+   "id": "weeabooify",
+   "name": "Weeabooify",
+   "shortName": "Weeabooify",
+   "category": "Theme / Customization",
+   "type": "LSPosed",
+   "purpose_bn": "QS panel, lockscreen, icon pack, QS tile shape ও notification background সাজানোর aesthetic theme engine",
+   "purpose_en": "Aesthetic theme engine for the QS panel, lockscreen, icon packs, QS tile shapes and notification backgrounds",
+   "desc_bn": "Weeabooify একটি সুন্দর aesthetic theme engine যা SystemUI ও Framework runtime-এ hook করে QS panel, lockscreen interface, icon pack, QS tile-এর আকৃতি, notification background, SystemUI ও Settings app tweak বদলাতে দেয় — system file না বদলে, ভারী overlay flash ছাড়াই। মূলত Pixel ও AOSP-based custom ROM-এর জন্য; MIUI/HyperOS-এ কিছু feature চললেও নিশ্চয়তা নেই। Trial version ফ্রি (সীমিত feature), full version এককালীন কেনা। Android 15 বা তার নিচে হলে v5.6 ব্যবহার করতে developer বলেছেন।",
+   "desc_en": "Weeabooify is an aesthetic theme engine that hooks SystemUI and Framework at runtime to customise the QS panel, lockscreen interface, icon packs, QS tile shapes, notification backgrounds and SystemUI / Settings tweaks — without modifying system files or flashing heavy overlays. It is primarily designed for Pixel devices and AOSP-based custom ROMs; some features work on MIUI/HyperOS without guarantee. The trial is free with limited features and the full version is a one-time purchase. On Android 15 or below the developer says to use v5.6.",
+   "image": "https://opengraph.githubassets.com/1/KaeruShi/Weeabooify",
+   "downloadUrl": "https://github.com/KaeruShi/Weeabooify/releases",
+   "downloadLabel": "Download Link",
+   "developer": "KaeruShi",
+   "requirements": "Android 12-16, Magisk/KernelSU/SukiSU/APatch + LSPosed",
+   "social": {
+    "github": "https://github.com/KaeruShi/Weeabooify",
+    "telegram": "https://t.me/kaerushi",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Weeabooify APK download করে install করো (Android 15 বা নিচে হলে v5.6 নাও)।",
+    "LSPosed-এ Weeabooify reoptimize করে enable করো, scope-এ SystemUI ও Framework বেছে নাও। KernelSU হলে app-কে root access নিজে চালু করে দাও।",
+    "Weeabooify খুলে সব permission দাও, account-এ login করো এবং installation শেষ হওয়া পর্যন্ত অপেক্ষা করো।",
+    "ফোন reboot করো, তারপর app থেকে QS panel, lockscreen, icon ইত্যাদি নিজের মতো সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download the Weeabooify APK from the Download Link and install it (use v5.6 on Android 15 or below).",
+    "In LSPosed, reoptimize Weeabooify, enable it, and select SystemUI and Framework in its scope. On KernelSU, manually grant the app root access.",
+    "Open Weeabooify, grant all permissions, log in to your account and wait for installation to finish.",
+    "Reboot the phone, then customise the QS panel, lockscreen, icons and more from the app."
+   ]
+  },
+  {
+   "id": "ih8securelock-scrcpy",
+   "name": "ih8SecureLock (scrcpy)",
+   "shortName": "ih8SecureLock",
+   "category": "Screenshot / Privacy",
+   "type": "Zygisk / Magisk",
+   "purpose_bn": "LSPosed ছাড়াই Zygisk দিয়ে FLAG_SECURE সরিয়ে screenshot ও scrcpy-তে secure screen দেখানো",
+   "purpose_en": "Remove FLAG_SECURE via Zygisk without LSPosed so screenshots and scrcpy can show secure screens",
+   "desc_bn": "ih8SecureLock (scrcpy) একটি Zygisk module যা LSPosed ছাড়াই window-র FLAG_SECURE সরিয়ে দেয়, ফলে screenshot ও scrcpy screen-mirroring-এ আগে কালো দেখানো secure screen দেখা যায়। system_server-এ inject করে না; app process-এর ভিতরে libbinder-এর IPC hook করে IWindowSession-এ যাওয়া FLAG_SECURE ছেঁটে ফেলে, তাই wireless ADB-র মতো system service-এ ঝামেলা কম। j-hc ও ziachi-র open-source ih8SecureLock-এর উপর ভিত্তি করে তৈরি, Android 10–17 সমর্থন করে।",
+   "desc_en": "ih8SecureLock (scrcpy) is a Zygisk module that removes FLAG_SECURE from windows without LSPosed, so screenshots and scrcpy mirroring can show secure screens that would otherwise be black. It does not inject into system_server; it hooks libbinder IPC inside app processes and strips FLAG_SECURE on its way to IWindowSession, avoiding interference with system services such as wireless ADB. Built on the open-source ih8SecureLock by j-hc and ziachi, supporting Android 10-17.",
+   "image": "https://opengraph.githubassets.com/1/Ghostpanter/ih8SecureLock-scrcpy",
+   "downloadUrl": "https://github.com/Ghostpanter/ih8SecureLock-scrcpy/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Ghostpanter",
+   "requirements": "Magisk (recommended) or KernelSU with Zygisk enabled, Android 10-17, no LSPosed needed",
+   "social": {
+    "github": "https://github.com/Ghostpanter/ih8SecureLock-scrcpy",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ih8SecureLock-scrcpy zip download করো।",
+    "Magisk/KernelSU-তে Zygisk চালু আছে কিনা নিশ্চিত করো; নতুন চালু করলে একবার reboot করো।",
+    "Root manager-এর Modules tab থেকে zip flash করে ফোন reboot করো।",
+    "যে app-এর screenshot/scrcpy চাও সেটাকে DenyList/Exclude list-এ রেখো না, তারপর screenshot বা scrcpy দিয়ে secure screen দেখা যাচ্ছে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest ih8SecureLock-scrcpy zip from the Download Link.",
+    "Make sure Zygisk is enabled in Magisk/KernelSU; reboot once if you just turned it on.",
+    "Flash the zip from the Modules tab of your root manager and reboot.",
+    "Keep the apps you want to capture out of the DenyList/Exclude list, then test a screenshot or scrcpy on a secure screen."
    ]
   }
  ]
