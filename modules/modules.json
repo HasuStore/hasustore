@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797331697,
+  "updatedAt": 1797331996,
   "modules": [
     {
       "id": "kernelsu",
@@ -43851,6 +43851,43 @@
         "Reboot the phone after installation finishes.",
         "Open the SvcHub module in the KernelSU/APatch manager to enter its WebUI (on Magisk, open 127.0.0.1:5555 in a browser).",
         "Add a Termux or binary service in the WebUI, configure it and start it."
+      ]
+    },
+    {
+      "id": "mesa-turnip-builder",
+      "name": "Mesa Turnip Builder",
+      "shortName": "Turnip",
+      "category": "Performance",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Snapdragon ফোনে open-source Mesa Turnip Vulkan graphics driver ব্যবহার করা",
+      "purpose_en": "Use the open-source Mesa Turnip Vulkan graphics driver on Snapdragon phones",
+      "desc_bn": "Mesa Turnip Builder Freedreno Turnip Vulkan driver-এর তৈরি module zip দেয়, যা Magisk, KernelSU বা APatch দিয়ে flash করা যায়। Stock Adreno driver-এর বদলে open-source Mesa driver ব্যবহার করে অনেক game ও emulator-এ graphics performance ও compatibility বদলাতে পারে। শুধু Snapdragon/Adreno GPU-র ফোনের জন্য; সমস্যা হলে module disable করে reboot করলেই আগের driver ফিরে আসে।",
+      "desc_en": "Mesa Turnip Builder provides ready-made module zips of the Freedreno Turnip Vulkan driver, flashable with Magisk, KernelSU or APatch. Replacing the stock Adreno driver with the open-source Mesa driver can change graphics performance and compatibility in many games and emulators. Only for Snapdragon/Adreno GPU phones; if problems occur, disabling the module and rebooting restores the previous driver.",
+      "image": "https://opengraph.githubassets.com/1/v3kt0r-87/Mesa-Turnip-Builder",
+      "downloadUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases",
+      "downloadLabel": "Download Link",
+      "developer": "v3kt0r-87",
+      "requirements": "Root (Magisk/KernelSU/APatch); Snapdragon/Adreno GPU",
+      "social": {
+        "github": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর Turnip-*-MAGISK-KSU.zip ফাইলটি download করো (EMULATOR zip নয়)।",
+        "নিশ্চিত হও তোমার ফোনে Snapdragon/Adreno GPU আছে — অন্য GPU-তে এই driver কাজ করবে না।",
+        "Root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে Install from storage দিয়ে zip-টি flash করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Game বা benchmark চালিয়ে graphics ঠিকমতো চলছে কিনা দেখো; সমস্যা হলে module disable করে reboot করলেই আগের driver ফিরে আসবে।"
+      ],
+      "tutorial_en": [
+        "Download the Turnip-*-MAGISK-KSU.zip file from the latest release via the Download Link (not the EMULATOR zip).",
+        "Make sure your phone has a Snapdragon/Adreno GPU — this driver will not work on other GPUs.",
+        "Flash the zip via Install from storage in the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+        "Reboot the phone after installation finishes.",
+        "Test a game or benchmark to check graphics work correctly; if there are problems, disable the module and reboot to return to the previous driver."
       ]
     }
   ]
