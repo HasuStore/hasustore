@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797308463,
+ "updatedAt": 1797308953,
  "modules": [
   {
    "id": "kernelsu",
@@ -37198,6 +37198,302 @@
     "Select Google Phone (com.google.android.dialer) in the scope.",
     "Reboot the phone (or force-stop the target app).",
     "Open Google Phone and check the new features under Call Assist settings."
+   ]
+  },
+  {
+   "id": "fake-gps-mwarevn",
+   "name": "Fake GPS (mwarevn)",
+   "shortName": "Fake GPS (mwarevn)",
+   "category": "Location",
+   "type": "LSPosed",
+   "purpose_bn": "Joystickসহ বাস্তবসম্মত fake GPS location",
+   "purpose_en": "Realistic fake GPS location with a joystick",
+   "desc_bn": "Rooted Android-এর জন্য LSPosed/libxposed-ভিত্তিক fake GPS module — joystick দিয়ে হাঁটা-চলার মতো করে location সরানো যায়, যাতে GPS spoofing অনেক বেশি বাস্তবসম্মত হয়। বিভিন্ন architecture-এর (arm64, arm, x86_64, universal) APK release-এ পাওয়া যায়।",
+   "desc_en": "An LSPosed/libxposed fake GPS module for rooted Android with a joystick for moving your spoofed position naturally, making GPS spoofing far more realistic. Releases include arm64, arm, x86_64 and universal APKs.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.mwarevn.fakegps",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.mwarevn.fakegps/releases",
+   "downloadLabel": "Download Link",
+   "developer": "mwarevn",
+   "requirements": "LSPosed / Vector, rooted Android",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.mwarevn.fakegps",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Fake GPS (mwarevn) APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework ও target app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Module app খুলে map-এ location বেছে joystick চালু করে target app-এ পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Fake GPS (mwarevn) APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework and the target apps in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Open the module app, pick a location on the map, enable the joystick and test in the target app."
+   ]
+  },
+  {
+   "id": "coloros17-clock-seconds",
+   "name": "ColorOS 17 Clock Seconds",
+   "shortName": "ColorOS 17 Clock Seconds",
+   "category": "Status Bar",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS 17-এ status bar ঘড়িতে সেকেন্ড স্থায়ীভাবে দেখানো",
+   "purpose_en": "Keep seconds permanently on the ColorOS 17 status bar clock",
+   "desc_bn": "OPPO, OnePlus ও realme-র ColorOS 17-এর LSPosed module: status bar ঘড়ির সেকেন্ড দেখানো চালু থাকলে system পাঁচ মিনিট পর নিজে থেকে তা বন্ধ করে দিতে পারে না (settings বা ঘড়িতে long-press দিয়ে নিজে বন্ধ করা যায়)। পাশাপাশি Recents-এর লুকানো 'memory info' switch ফিরিয়ে আনে এবং root permission দিলে status bar network speed-এর refresh rate বদলানো যায়।",
+   "desc_en": "An LSPosed module for ColorOS 17 on OPPO, OnePlus and realme: once status bar clock seconds are on, the system can no longer turn them off automatically after five minutes (you can still switch them off in Settings or by long-pressing the clock). It also restores the hidden Recents memory-info switch and, with root granted, lets you change the status bar network-speed refresh rate.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.coolzyd9107.coloros17clockseconds",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.coolzyd9107.coloros17clockseconds/releases",
+   "downloadLabel": "Download Link",
+   "developer": "coolzyd9107",
+   "requirements": "LSPosed / Vector, ColorOS 17 (OPPO/OnePlus/realme)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.coolzyd9107.coloros17clockseconds",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ColorOS 17 Clock Seconds APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System UI (com.android.systemui), Settings ও Launcher/Recents select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Settings-এ status bar ঘড়ির সেকেন্ড চালু করে পাঁচ মিনিটের বেশি রেখে দেখো সেকেন্ড থাকছে কিনা।"
+   ],
+   "tutorial_en": [
+    "Download the latest ColorOS 17 Clock Seconds APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System UI (com.android.systemui), Settings and the Launcher/Recents in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Turn on status bar clock seconds in Settings and confirm they stay past five minutes."
+   ]
+  },
+  {
+   "id": "better-clock",
+   "name": "Better Clock",
+   "shortName": "Better Clock",
+   "category": "Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "Lockscreen-এর carrier লেখার জায়গায় সেকেন্ডসহ ঘড়ি (HH:mm:ss)",
+   "purpose_en": "Seconds clock (HH:mm:ss) in place of the lockscreen carrier text",
+   "desc_bn": "শুধু SystemUI-তে কাজ করা LSPosed module, যা lockscreen-এর বাম-উপরের carrier লেখাকে live HH:mm:ss ঘড়ি দিয়ে বদলে দেয়। Xiaomi 17 (HyperOS 3 / Android 16) ও OnePlus Ace 5 Pro (ColorOS 15 / Android 15)-এ পরীক্ষিত; ColorOS-এ desktop status bar ও control centre ঘড়িতেও সেকেন্ড আসে, লাল '1' style থাকে, আর ঘড়ির জায়গা fixed থাকায় পাশের তারিখ নড়ে না।",
+   "desc_en": "An LSPosed module that works only inside SystemUI, replacing the lockscreen's top-left carrier text with a live HH:mm:ss clock. Tested on Xiaomi 17 (HyperOS 3 / Android 16) and OnePlus Ace 5 Pro (ColorOS 15 / Android 15); on ColorOS the desktop status bar and control centre clocks also gain seconds, the red '1' style is kept, and the fixed clock width stops the date beside it from shifting.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.betterclock",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.betterclock/releases",
+   "downloadLabel": "Download Link",
+   "developer": "null993",
+   "requirements": "LSPosed / Vector, HyperOS 3 / ColorOS 15",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.betterclock",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Better Clock APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System UI (com.android.systemui) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Screen lock করে lockscreen-এর বাম-উপরে সেকেন্ডসহ ঘড়ি চলছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Better Clock APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System UI (com.android.systemui) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Lock the screen and check the seconds clock is running at the lockscreen's top-left."
+   ]
+  },
+  {
+   "id": "hyperos4-clock-ext",
+   "name": "HyperOS 4 Clock Ext",
+   "shortName": "HyperOS 4 Clock Ext",
+   "category": "System Tweaks",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS 4 Clock app-এ বাড়তি alarm repeat নিয়ম যোগ করা",
+   "purpose_en": "Extra alarm repeat rules in the HyperOS 4 Clock app",
+   "desc_bn": "Xiaomi HyperOS 4-এর নিজস্ব Clock/Alarm app-এর 'Repeat' পেজে official Custom কার্ডের ভিতরেই তিনটি বাড়তি নিয়ম যোগ করে: প্রতি মাসের নির্দিষ্ট তারিখ (29/30/31-এর month-end fallbackসহ), বড়-ছোট সপ্তাহ (শুধু রবিবার ছুটি) এবং বড়-ছোট সপ্তাহ (শনিবার-রবিবার ছুটি)। বাকি repeat option আগের মতোই থাকে, একসাথে অনেক alarm বেছে নিয়ম বদলানো যায়। Xiaomi 15 / Android 17-এ পরীক্ষিত।",
+   "desc_en": "Adds three extra repeat rules inside the official Custom card on the Repeat page of Xiaomi HyperOS 4's Clock/Alarm app: a specific day each month (with month-end fallback for 29/30/31), alternate weeks with Sunday off, and alternate weeks with Saturday-Sunday off. Other repeat options stay native, and multiple alarms can be edited at once. Tested on Xiaomi 15 / Android 17.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.clockext.hyperos4alarm",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.clockext.hyperos4alarm/releases",
+   "downloadLabel": "Download Link",
+   "developer": "clockext",
+   "requirements": "LSPosed (Xposed API 93+), HyperOS 4, Android 14+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.clockext.hyperos4alarm",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ HyperOS 4 Clock Ext APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Clock (com.android.deskclock) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Clock app-এ একটি alarm-এর Repeat পেজ খুলে নতুন custom নিয়মগুলো set করে save করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest HyperOS 4 Clock Ext APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Clock (com.android.deskclock) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Open an alarm's Repeat page in the Clock app, set one of the new custom rules and save."
+   ]
+  },
+  {
+   "id": "samsung-clockfix",
+   "name": "Samsung ClockFix",
+   "shortName": "Samsung ClockFix",
+   "category": "Samsung One UI",
+   "type": "LSPosed",
+   "purpose_bn": "Internet call চললেও Samsung alarm ঠিকমতো বাজানো",
+   "purpose_en": "Make Samsung alarms ring even during an internet call",
+   "desc_bn": "Samsung One UI Clock app alarm বাজার আগে call state পরীক্ষা করে, আর internet call (যেমন QQ/WeChat) চললে alarm বাজায় না। এই module সেই call-state check-এর result hook করে সীমাবদ্ধতাটা তুলে দেয়, যাতে call চললেও alarm ঠিক সময়ে বাজে।",
+   "desc_en": "Samsung's One UI Clock app checks the call state before an alarm rings and stays silent if an internet call (such as QQ or WeChat) is in progress. This module hooks the result of that call-state check to remove the restriction, so alarms ring on time even during a call.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/cn.yhfcn.samsung_clockfix",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/cn.yhfcn.samsung_clockfix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yhfcn",
+   "requirements": "LSPosed / Vector, Samsung One UI",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/cn.yhfcn.samsung_clockfix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Samsung ClockFix APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Samsung Clock app (default scope) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "একটি test alarm set করে internet call চলা অবস্থায় সেটা বাজে কিনা পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Samsung ClockFix APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select the Samsung Clock app (default scope) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Set a test alarm and check it rings while an internet call is in progress."
+   ]
+  },
+  {
+   "id": "bottom-swipe-navigation",
+   "name": "Bottom Swipe Navigation",
+   "shortName": "Bottom Swipe Navigation",
+   "category": "Gestures",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS-এ নিচের তিনটি mark থেকে swipe করে Recents/Home/Back",
+   "purpose_en": "Swipe from three bottom marks for Recents, Home and Back on ColorOS",
+   "desc_bn": "OnePlus/ColorOS-এর জন্য তিনটি navigation mark: portrait-এ বাম mark থেকে উপরে swipe করলে Recents, মাঝখান থেকে Home, ডানদিক থেকে Back; landscape-এ পাশ থেকে ভিতরে swipe। ছোট tap-ও কাজ করে, active mark swipe অনুসরণ করে এবং threshold পার হলে optional pulse vibration হয়। Mark-এর রং ও vibration settings থেকে বদলানো যায়।",
+   "desc_en": "Three navigation marks for OnePlus/ColorOS: in portrait, swipe up from the left mark for Recents, the centre for Home and the right for Back; in landscape, swipe inward from the side. A short tap also works, the active mark follows your swipe, and an optional pulse plays as your finger crosses the threshold. Mark colour and vibration are configurable.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.wiredroid.bottomswipenav",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.wiredroid.bottomswipenav/releases",
+   "downloadLabel": "Download Link",
+   "developer": "wiredroid",
+   "requirements": "LSPosed / Vector, ColorOS (OnePlus)",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.wiredroid.bottomswipenav",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Bottom Swipe Navigation APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System UI (com.android.systemui) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Module settings-এ mark-এর রং ও vibration সাজিয়ে তিনটি swipe-ই পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Bottom Swipe Navigation APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System UI (com.android.systemui) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Adjust the mark colour and vibration in the module settings, then test all three swipes."
+   ]
+  },
+  {
+   "id": "no-charging-animation",
+   "name": "No Charging Animation",
+   "shortName": "No Charging Animation",
+   "category": "Lockscreen",
+   "type": "LSPosed",
+   "purpose_bn": "Unihertz ফোনে charging animation বন্ধ করা",
+   "purpose_en": "Suppress the charging animation on Unihertz devices",
+   "desc_bn": "Unihertz ডিভাইসের জন্য ছোট্ট LSPosed module, যা charger লাগালে দেখানো charging animation-টা বন্ধ করে দেয় — screen-এ অযথা animation ছাড়াই শান্তভাবে charge হয়।",
+   "desc_en": "A small LSPosed module for Unihertz devices that suppresses the charging animation shown when you plug in, so the phone charges quietly without the on-screen animation.",
+   "image": "https://opengraph.githubassets.com/1/invalidsudo/NoChargingAnimation",
+   "downloadUrl": "https://github.com/invalidsudo/NoChargingAnimation/releases",
+   "downloadLabel": "Download Link",
+   "developer": "invalidsudo",
+   "requirements": "LSPosed / Vector, Unihertz devices",
+   "social": {
+    "github": "https://github.com/invalidsudo/NoChargingAnimation",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ No Charging Animation APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System UI (com.android.systemui) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Charger লাগিয়ে দেখো charging animation আর আসছে কিনা।"
+   ],
+   "tutorial_en": [
+    "Download the latest No Charging Animation APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System UI (com.android.systemui) in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Plug in the charger and confirm the charging animation no longer appears."
+   ]
+  },
+  {
+   "id": "pixel-watch-battery-drain-fix",
+   "name": "Pixel Watch Battery Drain Fix",
+   "shortName": "Pixel Watch Battery Drain Fix",
+   "category": "Battery",
+   "type": "LSPosed",
+   "purpose_bn": "Rooted ফোনের সাথে Pixel Watch-এর অস্বাভাবিক battery drain কমানো",
+   "purpose_en": "Reduce abnormal Pixel Watch battery drain with a rooted phone",
+   "desc_bn": "Rooted ফোনের সাথে connected Pixel Watch screen বন্ধ থাকলেও দ্রুত battery শেষ হলে এই LSPosed module ফোনের দিক থেকে সেই phone-watch communication loop আটকে দেয়, যা বারবার watch-কে জাগিয়ে তোলে। Watch-এ root লাগে না, module ফোনেই install হয়। Experimental ও version-specific: এটি Companion Device Manager-এর secure transport block করে, তাই permission sync-এর মতো কিছু feature বন্ধ হতে পারে; Pixel Watch 5 Wi-Fi ও companion app 5.0.0.958206140-এ পরীক্ষিত, modern Xposed API 102 লাগে।",
+   "desc_en": "If a Pixel Watch drains rapidly while connected to a rooted phone, even with the screen off, this LSPosed module blocks the phone-watch communication loop on the phone side that repeatedly wakes the watch. The watch needs no root; the module installs on the phone. Experimental and version-specific: it blocks Companion Device Manager secure transport, so features like permission sync may stop working. Tested with Pixel Watch 5 Wi-Fi and companion app 5.0.0.958206140; requires modern Xposed API 102.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.li_yifei.pixelwatchbatterydrainfix",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.li_yifei.pixelwatchbatterydrainfix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "li_yifei",
+   "requirements": "LSPosed / Vector (Xposed API 102), Pixel Watch",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.li_yifei.pixelwatchbatterydrainfix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Pixel Watch Battery Drain Fix APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ System Framework ও Pixel Watch companion app select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করো)।",
+    "Watch connect করে কয়েক ঘণ্টা idle রেখে battery drain আগের চেয়ে কমেছে কিনা মিলিয়ে দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Pixel Watch Battery Drain Fix APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select System Framework and the Pixel Watch companion app in the scope.",
+    "Reboot the phone (or force-stop the target app).",
+    "Connect the watch, leave it idle for a few hours and compare the battery drain."
    ]
   }
  ]
