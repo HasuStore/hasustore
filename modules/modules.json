@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797310260,
+ "updatedAt": 1797310608,
  "modules": [
   {
    "id": "kernelsu",
@@ -38602,6 +38602,265 @@
     "Select Settings only (com.android.settings) in the scope.",
     "Reboot the phone (or force-stop/restart the target app/SystemUI).",
     "Force-stop and reopen Settings to see the new layout and glass search pill."
+   ]
+  },
+  {
+   "id": "meego-icon-shape",
+   "name": "MeeGo Icon Shape",
+   "shortName": "MeeGo Icon Shape",
+   "category": "Icons & Themes",
+   "type": "Magisk",
+   "purpose_bn": "Adaptive icon-এর shape Nokia N9-এর MeeGo Harmattan style করা",
+   "purpose_en": "Change adaptive icon shape to the Nokia N9 MeeGo Harmattan style",
+   "desc_bn": "System-এর adaptive icon shape বদলে MeeGo Harmattan (Nokia N9) shape করে দেয়। Magisk লাগে; developer Android 12 ও 13-এ পরীক্ষা করেছেন, অন্য version নিজ দায়িত্বে। Bootloop হলে safe mode-এ ঢুকে reboot করলেই module সরে যাবে।",
+   "desc_en": "Replaces the system adaptive icon shape with the MeeGo Harmattan shape from the Nokia N9. Needs Magisk; tested by the developer on Android 12 and 13, other versions at your own risk. If it bootloops, boot into safe mode and reboot again to remove the module.",
+   "image": "https://opengraph.githubassets.com/1/yeyebbc/MeeGo-Adaptive-Icon-Shape-Magisk-Module",
+   "downloadUrl": "https://github.com/yeyebbc/MeeGo-Adaptive-Icon-Shape-Magisk-Module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yeyebbc",
+   "requirements": "Magisk, Android 12+ (tested 12–13)",
+   "social": {
+    "github": "https://github.com/yeyebbc/MeeGo-Adaptive-Icon-Shape-Magisk-Module",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ MeeGo Icon Shape module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে ZIP file select করে install শেষ হতে দাও।",
+    "ফোন reboot করো।",
+    "Home screen ও app drawer-এ icon-এর নতুন Harmattan shape দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest MeeGo Icon Shape module ZIP from the Download Link.",
+    "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the ZIP and let it finish installing.",
+    "Reboot the phone.",
+    "Check the new Harmattan icon shape on the home screen and app drawer."
+   ]
+  },
+  {
+   "id": "meow-icon-shape",
+   "name": "Meow Icon Shape",
+   "shortName": "Meow Icon Shape",
+   "category": "Icons & Themes",
+   "type": "Magisk",
+   "purpose_bn": "Icon-এ বিড়ালের কানওয়ালা (cat-ears) shape",
+   "purpose_en": "Cat-ears icon shape for your apps",
+   "desc_bn": "হালকা Runtime Resource Overlay দিয়ে system icon mask বদলে সব icon-এ বিড়ালের কানওয়ালা shape দেয়; install-এর সময় launcher-এর Wallpaper & Style shape override নিজে reset করে যাতে home screen-এও shape আসে। শুধু Android 10+ AOSP ROM-এ (LineageOS, crDroid ইত্যাদি) — MIUI/One UI-তে install কোরো না।",
+   "desc_en": "Overrides the system icon mask with a lightweight Runtime Resource Overlay so every icon gets a cat-ears shape, and resets the launcher's Wallpaper & Style shape override during install so the home screen matches. Android 10+ AOSP ROMs only (LineageOS, crDroid and similar) — do not install on MIUI or One UI.",
+   "image": "https://opengraph.githubassets.com/1/ImMALWARE/meow-icon-shape-magisk",
+   "downloadUrl": "https://github.com/ImMALWARE/meow-icon-shape-magisk/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ImMALWARE",
+   "requirements": "Magisk, Android 10+, AOSP ROM only",
+   "social": {
+    "github": "https://github.com/ImMALWARE/meow-icon-shape-magisk",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Meow Icon Shape module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch) খুলে Modules tab-এ যাও।",
+    "Install from storage চেপে ZIP file select করে install শেষ হতে দাও।",
+    "ফোন reboot করো।",
+    "Home screen, app menu ও Settings-এ cat-ears icon shape দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest Meow Icon Shape module ZIP from the Download Link.",
+    "Open your root manager (Magisk/KernelSU/APatch) and go to the Modules tab.",
+    "Tap Install from storage, select the ZIP and let it finish installing.",
+    "Reboot the phone.",
+    "Check the cat-ears icon shape on the home screen, app menu and Settings."
+   ]
+  },
+  {
+   "id": "textcascade",
+   "name": "TextCascade",
+   "shortName": "TextCascade",
+   "category": "Clipboard",
+   "type": "LSPosed",
+   "purpose_bn": "ফোন ও কম্পিউটারের মধ্যে clipboard text sync",
+   "purpose_en": "Sync clipboard text between phone and computer",
+   "desc_bn": "হালকা native Android clipboard sync client, পুরো Kotlin-এ, তৃতীয় পক্ষের runtime dependency ছাড়া। Xposed দিয়ে background clipboard পড়ার অনুমতি পায়, AES-256-GCM end-to-end encryption-সহ নিজের TextCascade server-এর সঙ্গে sync করে (2.x server লাগে)। Android 8.0+ ও LSPosed API 102+।",
+   "desc_en": "A lightweight native Android clipboard sync client written in pure Kotlin with zero third-party runtime dependencies. It uses Xposed for background clipboard reads and syncs with your own TextCascade server (2.x server required) with AES-256-GCM end-to-end encryption. Needs Android 8.0+ and LSPosed API 102+.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.textcascad.v2",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.textcascad.v2/releases",
+   "downloadLabel": "Download Link",
+   "developer": "long45343",
+   "requirements": "LSPosed API 102+, Android 8.0+, own TextCascade server",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.textcascad.v2",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ TextCascade APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ TextCascade app নিজে (default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "TextCascade খুলে নিজের server-এর ঠিকানা ও account দিয়ে login করে sync চালু করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest TextCascade APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The TextCascade app itself (per the default scope) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Open TextCascade, sign in with your server address and account, and turn on sync."
+   ]
+  },
+  {
+   "id": "aclipboardmanager",
+   "name": "AClipBoardManager",
+   "shortName": "AClipBoardManager",
+   "category": "Clipboard",
+   "type": "LSPosed",
+   "purpose_bn": "Clipboard history দেখা, বেছে নেওয়া ও manage করা",
+   "purpose_en": "Clipboard history, selection and management",
+   "desc_bn": "Clipboard history, selection ও management-এর module: আগের copy করা লেখা দেখা ও আবার ব্যবহার করা যায়। Android 15 লক্ষ্য, 13 থেকে চলার কথা, 8 থেকেও চলতে পারে; untested root fallback-ও আছে। Developer জানিয়েছেন app/hook/root module AI দিয়ে তৈরি, CC0-1.0 license।",
+   "desc_en": "A clipboard history, selection and management module: view and reuse things you copied earlier. Targets Android 15, should work from Android 13 and may work from Android 8; an untested root fallback is included. The developer notes the app, hook and root module were AI-generated, CC0-1.0 licensed.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.clipvault.app",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.clipvault.app/releases",
+   "downloadLabel": "Download Link",
+   "developer": "clipvault",
+   "requirements": "LSPosed / Vector, Android 13+ recommended",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.clipvault.app",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ AClipBoardManager APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Default scope অনুযায়ী app/System Framework select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "কিছু copy করে AClipBoardManager খুলে history-তে এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest AClipBoardManager APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The apps/System Framework in the default scope in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Copy something, then open AClipBoardManager and check it appears in the history."
+   ]
+  },
+  {
+   "id": "camerasnap",
+   "name": "CameraSnap",
+   "shortName": "CameraSnap",
+   "category": "Camera",
+   "type": "LSPosed",
+   "purpose_bn": "HyperOS-এ screen off অবস্থায় volume-down long-press-এ ছবি/ভিডিও",
+   "purpose_en": "HyperOS street-snap photos and video with a screen-off volume-down long-press",
+   "desc_bn": "HyperOS-এর জন্য street photography সুবিধা: screen off অবস্থায় volume-down long-press করে ছবি ও ভিডিও তোলা যায়। নতুন camera settings-এর 'Street' option থেকে module settings খোলে — shooting mode, camera বাছাই, save path (default DCIM/Camera/Snap) ও desktop icon লুকানোর switch আছে। libxposed API 102 লাগে; developer Xiaomi 15 Pro, Android 15, HyperOS 2-এ পরীক্ষা করেছেন।",
+   "desc_en": "Street-photography features for HyperOS: long-press volume-down with the screen off to take photos and video. The Street option in the new camera settings opens the module settings — shooting mode, camera choice, save path (DCIM/Camera/Snap by default) and a hide-desktop-icon switch. Needs libxposed API 102; tested by the developer on a Xiaomi 15 Pro with Android 15 and HyperOS 2.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.vay1314.camerasnap",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.vay1314.camerasnap/releases",
+   "downloadLabel": "Download Link",
+   "developer": "vay1314",
+   "requirements": "LSPosed (libxposed API 102), Xiaomi HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.vay1314.camerasnap",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ CameraSnap APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Camera ও System Framework (system) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "Module খুলে camera (ও ভিডিওর জন্য microphone) permission দাও, তারপর screen off করে volume-down long-press পরীক্ষা করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest CameraSnap APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Camera and System Framework (system) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Open the module, grant camera permission (and microphone for video), then screen-off and long-press volume-down to test."
+   ]
+  },
+  {
+   "id": "whatsapp-translate",
+   "name": "WhatsApp Translate",
+   "shortName": "WhatsApp Translate",
+   "category": "WhatsApp",
+   "type": "LSPosed",
+   "purpose_bn": "WhatsApp chat message নিজের ভাষায় অনুবাদ করে মূল লেখার নিচে দেখানো",
+   "purpose_en": "Translate WhatsApp chat messages under the original text",
+   "desc_bn": "WhatsApp (ও Business) chat message তোমার বেছে নেওয়া ভাষায় অনুবাদ করে মূল লেখার নিচে ছোট করে দেখায়; রং ও font size সাজানো যায়। 569টি target language, 8টি engine — Google/Bing/MyMemory key ছাড়াই, চাইলে Baidu/DeepL/Microsoft বা নিজের OpenAI-compatible AI। Account/subscription লাগে না; setting বদলালে WhatsApp restart ছাড়াই কার্যকর হয়। Root Android 10+, LSPosed 2.x (API 101+)।",
+   "desc_en": "Translates WhatsApp (and Business) chat messages into your chosen language, shown in small text under the original, with tunable colour and font size. 569 target languages and 8 engines — Google, Bing and MyMemory need no key, or bring Baidu, DeepL, Microsoft or your own OpenAI-compatible AI. No account or subscription; setting changes apply without restarting WhatsApp. Needs rooted Android 10+ and LSPosed 2.x (API 101+).",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.derekh_233.watranslate",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.derekh_233.watranslate/releases",
+   "downloadLabel": "Download Link",
+   "developer": "DerekH-233",
+   "requirements": "LSPosed 2.x (API 101+), root, Android 10+",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.derekh_233.watranslate",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ WhatsApp Translate APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ WhatsApp (com.whatsapp) বা WhatsApp Business (com.whatsapp.w4b) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "WhatsApp force-stop করে আবার খোলো, module settings-এ ভাষা ও engine বেছে chat-এ অনুবাদ দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest WhatsApp Translate APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select WhatsApp (com.whatsapp) or WhatsApp Business (com.whatsapp.w4b) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Force-stop and reopen WhatsApp, choose your language and engine in the module settings, and check translations in chat."
+   ]
+  },
+  {
+   "id": "oneplus-camera-debug",
+   "name": "OnePlus Camera Debug Mode Enabler",
+   "shortName": "OnePlus Camera Debug Mode Enabler",
+   "category": "Camera",
+   "type": "LSPosed",
+   "purpose_bn": "OnePlus camera app-এর লুকানো internal debug menu চালু করা",
+   "purpose_en": "Enable the hidden internal menu in the OnePlus camera app",
+   "desc_bn": "OnePlus camera app-এর লুকানো internal/debug menu চালু করে দেয় — কোনো configuration লাগে না, install করে reboot করলেই হয়। Developer OnePlus 9 Pro, OnePlus Camera v6.2.36-এ পরীক্ষা করেছেন।",
+   "desc_en": "Enables the hidden internal debug menu in the OnePlus camera app — no configuration needed, just install and restart the phone. Tested by the developer on a OnePlus 9 Pro with OnePlus Camera v6.2.36.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.alex193a.opcameradebug",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.alex193a.opcameradebug/releases",
+   "downloadLabel": "Download Link",
+   "developer": "alex193a",
+   "requirements": "LSPosed / Vector, OnePlus Camera",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.alex193a.opcameradebug",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ OnePlus Camera Debug Mode Enabler APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ OnePlus Camera app (default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "Camera app খুলে internal/debug menu এসেছে কিনা দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest OnePlus Camera Debug Mode Enabler APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select The OnePlus Camera app (per the default scope) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Open the Camera app and check the internal debug menu is available."
    ]
   }
  ]
