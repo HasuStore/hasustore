@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797323310,
+  "updatedAt": 1797323542,
   "modules": [
     {
       "id": "kernelsu",
@@ -42215,6 +42215,43 @@
         "Reboot the phone.",
         "Open the module WebUI and enable or import the certificates you want.",
         "Reboot if needed so the certificates apply to the trust store."
+      ]
+    },
+    {
+      "id": "hop-gps-simulator",
+      "name": "Hop GPS Simulator",
+      "shortName": "Hop",
+      "category": "Privacy / Location",
+      "type": "LSPosed",
+      "purpose_bn": "Testing-এর জন্য GPX route ও mock GPS location চালানো",
+      "purpose_en": "Run GPX routes and mock GPS locations for testing",
+      "desc_bn": "Privacy-first GPS test simulator ও GPX route player, 60/120 fps GPU vector map (MapLibre), 7টি map/UI theme ও 6টি ভাষা সহ। একই APK-তে দুটি backend আছে — Smali system mock provider এবং LSPosed scoped hook — আর এটি আসল location permission কখনো চায় না। Developer/QA testing ও privacy-preserving location test-এর জন্য তৈরি।",
+      "desc_en": "A privacy-first GPS test simulator and GPX route player with a 60/120 fps GPU vector map (MapLibre), 7 map/UI themes and 6 languages. One APK carries two backends — a Smali system mock provider and an LSPosed scoped hook — and it never requests your real location permission. Built for developer/QA testing and privacy-preserving location tests.",
+      "image": "https://opengraph.githubassets.com/1/seroxiko/Hop",
+      "downloadUrl": "https://github.com/seroxiko/Hop/releases",
+      "downloadLabel": "Download Link",
+      "developer": "seroxiko",
+      "requirements": "Android 8.0-16 (API 26+); LSPosed for the scoped-hook backend",
+      "social": {
+        "github": "https://github.com/seroxiko/Hop",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে Hop APK download করে install করো।",
+        "LSPosed backend চাইলে LSPosed-এ Hop module enable করো।",
+        "Scope-এ যে app-এ test location দিতে চাও তা বেছে নাও।",
+        "Hop খুলে map-এ point বসাও বা GPX route import করো।",
+        "Play চাপ দিলে test location চলতে শুরু করবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the Hop APK from the Download Link.",
+        "For the LSPosed backend, enable the Hop module in LSPosed.",
+        "In scope, select the apps that should receive the test location.",
+        "Open Hop, place a point on the map or import a GPX route.",
+        "Press play to start the test location."
       ]
     }
   ]
