@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797304139,
+ "updatedAt": 1797304341,
  "modules": [
   {
    "id": "kernelsu",
@@ -35679,6 +35679,117 @@
     "Reboot the headset.",
     "In the Magisk app's Superuser tab, grant root access to [SharedUID] Android System.",
     "Toggle Never Sleep from the Quick Settings panel, or hold Volume Up + Volume Down for 2 seconds."
+   ]
+  },
+  {
+   "id": "gamespace-magiskksu",
+   "name": "GameSpace for Android",
+   "shortName": "GameSpace",
+   "category": "Gaming",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "Game চলার সময় in-game panel-এ FPS, performance profile আর quick tools",
+   "purpose_en": "In-game panel with FPS meter, performance profiles and quick tools",
+   "desc_bn": "GameSpace হলো rooted Android-এর gaming panel module (Magisk/KernelSU/APatch) — game চলার সময় overlay panel থেকে live FPS/CPU/GPU/RAM/battery দেখা, performance profile বদলানো, Quick Tools (screen record, mic, FPS meter ইত্যাদি), floating dock, display filter আর crosshair ব্যবহার করা যায়। সতর্কতা: এটি binary-only release, source প্রকাশিত নয়; online game একে third-party app হিসেবে ধরতে পারে, account ban-এর ঝুঁকি আছে — competitive game-এ auto click/crosshair-এর মতো feature বন্ধ রাখো। Android 8.0+ লাগবে।",
+   "desc_en": "GameSpace is a gaming panel module for rooted Android (Magisk/KernelSU/APatch) — while a game runs, an overlay panel shows live FPS, CPU, GPU, RAM and battery stats, lets you switch performance profiles, and offers Quick Tools (screen record, mic, FPS meter and more), a floating dock, display filters and a crosshair. Warning: it is a binary-only release with no published source, and online games may detect it as a third-party app, risking account suspension — keep features like auto click and crosshair off in competitive games. It needs Android 8.0+.",
+   "image": "https://opengraph.githubassets.com/1/maveyusril/Android-GameSpace-MagiskKSU",
+   "downloadUrl": "https://github.com/maveyusril/Android-GameSpace-MagiskKSU/releases",
+   "downloadLabel": "Download Link",
+   "developer": "MaveYusril",
+   "requirements": "Android 8.0+; Magisk, KernelSU or APatch",
+   "social": {
+    "github": "https://github.com/maveyusril/Android-GameSpace-MagiskKSU",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে GameSpace module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install/flash করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Game খুললে overlay panel থেকে FPS, profile আর Quick Tools ব্যবহার করো; competitive online game-এ auto click/crosshair বন্ধ রাখো।",
+    "সমস্যা হলে root manager-এ module disable/uninstall করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the GameSpace module zip from the Download Link.",
+    "Flash the zip from the Modules tab of your root manager.",
+    "Reboot the phone after installing.",
+    "Launch a game and use the overlay panel for FPS, profiles and Quick Tools; keep auto click/crosshair off in competitive online games.",
+    "If anything misbehaves, disable/uninstall the module in your root manager and reboot."
+   ]
+  },
+  {
+   "id": "play-detach",
+   "name": "Play Detach",
+   "shortName": "Play Detach",
+   "category": "Play Store / Updates",
+   "type": "Zygisk",
+   "purpose_bn": "পছন্দের app-গুলোকে Play Store-এর auto-update থেকে আড়াল করা",
+   "purpose_en": "Stop the Play Store from updating the apps you choose",
+   "desc_bn": "Play Detach হলো Zygisk মডিউল যা তোমার বাছাই করা app-গুলোকে Play Store থেকে লুকিয়ে রাখে, ফলে Play Store সেগুলোর update দেখায়ও না, install-ও করে না — auto-update বন্ধ থাকলেও Play Store নিজে থেকে update দেওয়ার সমস্যা এতে থামে। App-গুলো নিজে বদলায় না, হাতে update করা যায়। WebUI-তে app icon, search, user/system/detached tab, sideloaded app একসাথে detach, reboot ছাড়াই পরিবর্তন, history আর backup/restore আছে। Zygisk চালু থাকা root manager লাগবে।",
+   "desc_en": "Play Detach is a Zygisk module that hides the apps you choose from the Play Store, so it never offers or installs updates for them — stopping the Play Store updating apps on its own even when auto-update is off. The apps themselves are unchanged and you can still update them by hand. Its WebUI has app icons, search, user/system/detached tabs, one-tap detach of sideloaded apps, changes without reboot, history and backup/restore. It needs a root manager with Zygisk enabled.",
+   "image": "https://opengraph.githubassets.com/1/nikakvo/play-detach",
+   "downloadUrl": "https://github.com/nikakvo/play-detach/releases",
+   "downloadLabel": "Download Link",
+   "developer": "nikakvo",
+   "requirements": "Root manager with Zygisk enabled (Magisk/KernelSU/APatch)",
+   "social": {
+    "github": "https://github.com/nikakvo/play-detach",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে play-detach module zip download করো।",
+    "Root manager-এর Modules tab থেকে zip-টি install করো এবং Zygisk চালু আছে কিনা নিশ্চিত হও।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "Root manager থেকে module-এর WebUI খুলে যেসব app-এর Play Store update থামাতে চাও সেগুলো detach করো — reboot লাগবে না।",
+    "সমস্যা হলে WebUI-তে app re-attach করো, অথবা module disable করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the play-detach module zip from the Download Link.",
+    "Install the zip from the Modules tab of your root manager and make sure Zygisk is enabled.",
+    "Reboot the phone after installing.",
+    "Open the module WebUI from your root manager and detach the apps whose Play Store updates you want to stop — no reboot needed.",
+    "If anything misbehaves, re-attach the apps in the WebUI, or disable the module and reboot."
+   ]
+  },
+  {
+   "id": "cts-enabler",
+   "name": "cts-enabler",
+   "shortName": "cts-enabler",
+   "category": "Gesture / Customization",
+   "type": "Magisk + LSPosed / Vector",
+   "purpose_bn": "AOSP ROM-এ nav handle long-press করে Circle to Search চালু করা",
+   "purpose_en": "Enable Circle to Search by long-pressing the nav handle on AOSP ROMs",
+   "desc_bn": "cts-enabler হলো Magisk module (ভেতরে ছোট Xposed অংশসহ) যা AOSP-based ROM/GSI-তে stock Launcher3 থাকলে gesture nav handle long-press করে Circle to Search চালু করে — যে feature Android 15+-এর Launcher3-তে থাকলেও flag বন্ধ থাকায় কাজ করে না। Boot script প্রতিবার flag ও settings ঠিক করে দেয়, তাই OTA বা server sync-এ বন্ধ হয় না। Android 15+, AOSP Launcher3 Quickstep, gesture navigation, Zygisk চালু Magisk, Vector/LSPosed আর Google app লাগবে।",
+   "desc_en": "cts-enabler is a Magisk module (with a small Xposed part inside) that turns on Circle to Search with a long-press on the gesture nav handle on AOSP-based ROMs and GSIs shipping stock Launcher3 — a feature already in Android 15+ Launcher3 but blocked by a disabled flag. Its boot script re-applies the flag and settings every boot, so OTAs and server syncs cannot quietly undo it. It needs Android 15+, AOSP Launcher3 Quickstep, gesture navigation, Magisk with Zygisk enabled, Vector/LSPosed and the Google app.",
+   "image": "https://opengraph.githubassets.com/1/draumaz/cts-enabler",
+   "downloadUrl": "https://github.com/draumaz/cts-enabler/releases",
+   "downloadLabel": "Download Link",
+   "developer": "draumaz",
+   "requirements": "Android 15+ with AOSP Launcher3 Quickstep and gesture navigation; Magisk with Zygisk; Vector/LSPosed; Google app",
+   "social": {
+    "github": "https://github.com/draumaz/cts-enabler",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে cts-enabler-magisk zip download করো।",
+    "Magisk-এর Modules tab থেকে zip-টি flash করো; Zygisk ও Vector/LSPosed চালু আছে কিনা নিশ্চিত হও।",
+    "ফোন reboot করো — প্রথম install-এ আরেকবার reboot করো, প্রথম boot-এ Xposed অংশ enable হয়, দ্বিতীয় boot-এ hook load হয়।",
+    "Gesture nav handle long-press করলেই Circle to Search খুলবে।",
+    "সমস্যা হলে Magisk-এ module disable করে reboot করো।"
+   ],
+   "tutorial_en": [
+    "Download the cts-enabler-magisk zip from the Download Link.",
+    "Flash the zip from the Modules tab in Magisk, and make sure Zygisk and Vector/LSPosed are enabled.",
+    "Reboot the phone — on first install reboot a second time: the first boot enables the Xposed part, the second loads its hook.",
+    "Long-press the gesture nav handle to open Circle to Search.",
+    "If anything misbehaves, disable the module in Magisk and reboot."
    ]
   }
  ]
