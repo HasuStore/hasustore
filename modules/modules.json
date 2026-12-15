@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797336343,
+  "updatedAt": 1797336758,
   "modules": [
     {
       "id": "kernelsu",
@@ -44550,6 +44550,80 @@
       "requirements": "Xiaomi HyperOS, Android 8.0+; root (KernelSU/Magisk/APatch) recommended; optional LSPosed/Vector scoped to com.miui.securitycenter",
       "social": {
         "github": "https://github.com/hinzdc/HyperBatteryInfo",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "bili-liquid-glass",
+      "name": "Bili Liquid Glass",
+      "shortName": "BiliLiquidGlass",
+      "category": "Per-App Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Bilibili অ্যাপের নিচের বারকে ভাসমান Liquid Glass ক্যাপসুল বারে বদলে দেওয়া",
+      "purpose_en": "Turn the Bilibili bottom bar into a floating Liquid Glass pill bar",
+      "desc_bn": "Bili Liquid Glass একটি LSPosed (libxposed API 102) module যা Bilibili অ্যাপের home bottom bar-কে ভাসমান Liquid Glass ক্যাপসুল বারে রূপ দেয়। পেছনের ভিডিও ফিডের উপর real-time frosted-glass blur, lens refraction, রঙের prism dispersion আর Fresnel highlight দেখা যায়, আর ক্যাপসুলটা আঙুল দিয়ে টেনে সরালে elastic damping ও squeeze animation হয়। Android 13+ এ পুরো AGSL shader effect, Android 12-তে hardware blur, আর Android 9–11-তে হালকা translucent fallback চলে। Module-এর নিজের Material 3 settings-এ blur, refraction ইত্যাদি live tune করা যায় এবং ৪টি optical preset আছে; dark/light mode নিজে থেকেই মানিয়ে নেয়।",
+      "desc_en": "Bili Liquid Glass is an LSPosed (libxposed API 102) module that reshapes the Bilibili app's home bottom bar into a floating Liquid Glass pill bar. It renders real-time frosted-glass blur over the video feed with lens refraction, prism colour dispersion and Fresnel highlights, and the pill can be dragged with elastic damping and squeeze animation. Android 13+ gets the full AGSL shader effect, Android 12 hardware blur, and Android 9–11 a lighter translucent fallback. Its Material 3 settings let you tune blur and refraction live with four optical presets, and it adapts to dark and light mode automatically.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর BiliLiquidGlass APK download করে install করো।",
+        "LSPosed/Vector manager-এ Bili Liquid Glass module enable করো (libxposed API 102 সমর্থন করে এমন framework লাগবে)।",
+        "Scope হিসেবে শুধু Bilibili অ্যাপ select করো।",
+        "Bilibili অ্যাপ force-stop করে আবার খোলো — নিচে ভাসমান Liquid Glass বার দেখা যাবে।",
+        "Module অ্যাপের settings থেকে preset বেছে বা blur/refraction tune করে নিজের মতো সাজাও; পরিবর্তন Bilibili-তে live দেখা যাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the BiliLiquidGlass APK from the latest release via the Download Link.",
+        "Enable the Bili Liquid Glass module in your LSPosed/Vector manager (a framework with libxposed API 102 support is required).",
+        "Select only the Bilibili app as the scope.",
+        "Force-stop and reopen Bilibili — the floating Liquid Glass bar appears at the bottom.",
+        "Pick a preset or tune blur and refraction in the module's settings; changes show live in Bilibili."
+      ],
+      "image": "https://opengraph.githubassets.com/1/TomoriSuki2333/BiliLiquidGlass",
+      "downloadUrl": "https://github.com/TomoriSuki2333/BiliLiquidGlass/releases",
+      "downloadLabel": "Download Link",
+      "developer": "TomoriSuki2333",
+      "requirements": "LSPosed/Vector with libxposed API 102; Android 9.0+ (Android 13+ recommended for full shader effects); Bilibili app",
+      "social": {
+        "github": "https://github.com/TomoriSuki2333/BiliLiquidGlass",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "miconnect-filter",
+      "name": "MiConnectFilter",
+      "shortName": "MiConnectFilter",
+      "category": "Popup / Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Xiaomi ইয়ারবাডের Mi Connect পপআপ শুধু নিজের whitelist-এর ইয়ারবাডের জন্য রাখা, পপআপে নিজের ছবি/ভিডিও background দেওয়া",
+      "purpose_en": "Allow Xiaomi earbuds Mi Connect popups only for whitelisted earbuds, with custom photo/video popup backgrounds",
+      "desc_bn": "MiConnectFilter একটি LSPosed module যা Xiaomi ইয়ারবাডের 'Mi Connect' fast-pair পপআপ ফিল্টার করে: whitelist-এ থাকা নিজের ইয়ারবাড ছাড়া অন্য কোনো Xiaomi ইয়ারবাডের পপআপ আসবে না। নতুন ডিভাইস pair করার জন্য ১/৩/৫ মিনিটের temporary allow আছে। পপআপ কার্ডে নিজের ছবি, GIF, dynamic photo বা ভিডিও background দেওয়া যায়, প্রতিটি background-এর জন্য আলাদা font colour-ও ঠিক করা যায়। ইয়ারবাড disconnect হওয়ার পরেও বাম/ডান/কেসের ব্যাটারি notification, device centre ও settings-এ দেখানো যায়। HyperOS 4 / Android 17-তে KernelSU + LSPosed দিয়ে পরীক্ষা করা হয়েছে।",
+      "desc_en": "MiConnectFilter is an LSPosed module that filters Xiaomi earbuds' Mi Connect fast-pair popups: only whitelisted earbuds of your own may pop up, every other Xiaomi earbud is blocked. A 1/3/5-minute temporary allow helps when pairing a new device. You can set a custom photo, GIF, dynamic photo or video background on the popup card, with a per-background font colour. After disconnect, left/right/case battery can still be shown in the notification, device centre and settings. Tested on HyperOS 4 / Android 17 with KernelSU + LSPosed.",
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ release-এর MiConnectFilter APK download করে install করো।",
+        "LSPosed/Vector manager-এ module enable করে recommended scope সবগুলো select করো।",
+        "Settings পেজ থেকে 'Restart scope apps' চাপো, অথবা ফোন reboot করো।",
+        "Module-এর settings-এ নিজের ইয়ারবাড আগে whitelist-এ যোগ করো — না হলে strict mode নিজের ইয়ারবাডের পপআপও আটকে দেবে।",
+        "চাইলে পপআপ background-এ নিজের ছবি/ভিডিও দাও এবং disconnect ব্যাটারি দেখানোর option চালু করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the MiConnectFilter APK from the latest release via the Download Link.",
+        "Enable the module in your LSPosed/Vector manager and select all recommended scopes.",
+        "Tap 'Restart scope apps' on its settings page, or reboot the phone.",
+        "Add your own earbuds to the whitelist first — otherwise strict mode blocks even your own earbuds' popups.",
+        "Optionally set a custom popup background photo/video and turn on the disconnected-battery display."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Wang2035/MiConnectFilter",
+      "downloadUrl": "https://github.com/Wang2035/MiConnectFilter/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Wang2035",
+      "requirements": "Xiaomi HyperOS 4 / Android 17 tested (HyperOS 3 untested); root (KernelSU or other) + LSPosed 2.x / Vector with libxposed API 101+; Xiaomi earbuds",
+      "social": {
+        "github": "https://github.com/Wang2035/MiConnectFilter",
         "telegram": "",
         "website": "",
         "x": "",
