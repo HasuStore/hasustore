@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797305867,
+ "updatedAt": 1797306087,
  "modules": [
   {
    "id": "kernelsu",
@@ -36086,6 +36086,117 @@
     "Select only System Framework (android) in its scope.",
     "Restart the phone — the module finishes its setup within seconds of boot.",
     "Dial *#*#426#*#* to open FCM Diagnostics and check that push events show 'Successful broadcast'."
+   ]
+  },
+  {
+   "id": "gboardemojishortcodes",
+   "name": "Gboard Emoji Shortcodes",
+   "shortName": "Emoji Shortcodes",
+   "category": "Keyboard / Emoji",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Gboard-এ Slack-স্টাইল :emoji: লিখে emoji খোঁজা",
+   "purpose_en": "Slack-style :emoji: search inside Gboard",
+   "desc_bn": "Gboard Emoji Shortcodes হলো LSPosed module যা Gboard (আর Gboard Rambler-এর মতো fork)-এ Slack-স্টাইল emoji search যোগ করে। :sm লিখলেই keyboard-এর উপরে মিলে যাওয়া emoji-র সারি আসে; tap করলে বা Enter চাপলে লেখাটা বদলে emoji বসে যায়, পুরো shortcode যেমন :tada: লিখলে নিজে নিজেই 🎉 হয়ে যায়। যেকোনো app-এ, docked/floating/one-handed সব keyboard-এই চলে। Slack-এর ১,৯৮০টি shortcode নাম আছে, বেশি ব্যবহার করা emoji আগে আসে।",
+   "desc_en": "Gboard Emoji Shortcodes is an LSPosed module that adds Slack-style emoji search to Gboard and forks such as Gboard Rambler. Type :sm and a row of matching emoji appears above the keyboard; tap one or press Enter and it replaces what you typed, while a complete shortcode like :tada: swaps in 🎉 automatically. It works in any app, with the keyboard docked, floating or one-handed. It knows Slack's 1,980 shortcode names, and emoji you pick more often come first.",
+   "image": "https://opengraph.githubassets.com/1/htryban/gboard-emoji-shortcodes",
+   "downloadUrl": "https://github.com/htryban/gboard-emoji-shortcodes/releases",
+   "downloadLabel": "Download Link",
+   "developer": "htryban",
+   "requirements": "Android 12+ rooted; LSPosed with Xposed API 102; Gboard or a Gboard fork",
+   "social": {
+    "github": "https://github.com/htryban/gboard-emoji-shortcodes",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে gboard-emoji-shortcodes-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed Manager-এ Gboard Emoji Shortcodes enable করে scope-এ তোমার keyboard (Gboard) tick করো।",
+    "Settings → Apps → Gboard → Force stop করো, অথবা ফোন restart করো।",
+    "যেকোনো লেখার জায়গায় :sm-এর মতো colon দিয়ে অন্তত ২ অক্ষর লিখো।",
+    "উপরে আসা emoji সারি থেকে tap করো, বা Enter চেপে প্রথমটা নাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest gboard-emoji-shortcodes APK from the Download Link.",
+    "Enable Gboard Emoji Shortcodes in LSPosed Manager and tick your keyboard (Gboard) in its scope.",
+    "Force-stop Gboard (Settings → Apps → Gboard → Force stop), or restart the phone.",
+    "In any text field, type a colon plus at least 2 letters, like :sm.",
+    "Tap an emoji from the row above the keyboard, or press Enter to take the first one."
+   ]
+  },
+  {
+   "id": "noclearbtn",
+   "name": "NoClearBtn",
+   "shortName": "NoClearBtn",
+   "category": "Recents / ColorOS",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "ColorOS recents-এর 'সব মুছো' (clear-all) বাটন লুকানো",
+   "purpose_en": "Hide the clear-all button in ColorOS recents",
+   "desc_bn": "NoClearBtn হলো মাত্র ৪.৮KB-এর ছোট্ট LSPosed module যা ColorOS-এর recent tasks panel থেকে 'এক ক্লিকে সব মুছো' বাটনটা সরিয়ে দেয়, যাতে ভুল করে সব app বন্ধ না হয়ে যায়। কোনো interface, সেটিং বা home screen icon নেই — enable করলেই কাজ করে, panel-এর বাকি layout আর swipe/long-press সব আগের মতোই থাকে। System version-এর whitelist নেই; ColorOS panel-এর ভেতরের class কাঠামো এক থাকলেই চলবে।",
+   "desc_en": "NoClearBtn is a tiny 4.8KB LSPosed module that removes the one-tap clear-all button from the ColorOS recent tasks panel, so you cannot accidentally close every app. There is no interface, no settings and no home screen icon — enable it and it works, while the rest of the panel layout and its swipe/long-press behaviour stay native. There is no system-version whitelist; it works as long as ColorOS keeps the panel's internal class structure.",
+   "image": "https://opengraph.githubassets.com/1/Kepsilent/noclearbtn-module",
+   "downloadUrl": "https://github.com/Kepsilent/noclearbtn-module/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Kepsilent",
+   "requirements": "ColorOS with Oplus launcher; LSPosed 2.x (libxposed API 102) or compatible framework",
+   "social": {
+    "github": "https://github.com/Kepsilent/noclearbtn-module",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে NoClearBtn-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed Manager-এ NoClearBtn module enable করো।",
+    "Scope-এ System Launcher (com.android.launcher / com.oppo.launcher) select করো।",
+    "ফোন restart করো।",
+    "Recent tasks খুলে দেখো — clear-all বাটনটা আর নেই।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest NoClearBtn APK from the Download Link.",
+    "Enable the NoClearBtn module in LSPosed Manager.",
+    "Select the System Launcher (com.android.launcher / com.oppo.launcher) in its scope.",
+    "Restart the phone.",
+    "Open recent tasks and check — the clear-all button is gone."
+   ]
+  },
+  {
+   "id": "ramrecents",
+   "name": "RAM Recents",
+   "shortName": "RAM Recents",
+   "category": "Recents / Overview",
+   "type": "LSPosed / Vector",
+   "purpose_bn": "Recents-এর প্রতিটি app card-এ RAM ব্যবহার দেখানো",
+   "purpose_en": "Show per-app RAM use on each recents card",
+   "desc_bn": "RAM Recents (AxionOS RamEnhancer) হলো LSPosed module যা Recents/Overview screen-এর প্রতিটি app card-এর উপর সেই app কতটা RAM (PSS) ব্যবহার করছে তা badge আকারে দেখায়। রঙ দিয়ে বোঝা যায় — হালকা হলে সবুজ, ভারী হলে লাল। Badge-এর জায়গা (৫টি অপশন), লেখার আকার আর background-এর স্বচ্ছতা নিজের মতো সাজানো যায়, app icon home screen থেকে লুকানোও যায়। AxionOS ও অন্যান্য AOSP-ভিত্তিক ROM-এর Pulse/Launcher3-এর জন্য বানানো, Android 12+ লাগবে।",
+   "desc_en": "RAM Recents (AxionOS RamEnhancer) is an LSPosed module that shows how much RAM (PSS) each app is using as a badge on its card in the Recents/Overview screen. Colour tells the story — green for light, red for heavy. You can customise the badge position (5 options), text size and background opacity, and hide the app icon from the home screen. Built for AxionOS and other AOSP-based ROMs using Pulse/Launcher3, on Android 12+.",
+   "image": "https://opengraph.githubassets.com/1/Rocker14427c/AxionOS-RamEnhancer",
+   "downloadUrl": "https://github.com/Rocker14427c/AxionOS-RamEnhancer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Rocker14427c",
+   "requirements": "Android 12+; rooted (Magisk/KernelSU/APatch); LSPosed (Zygisk); AOSP-based ROM with Launcher3/Pulse",
+   "social": {
+    "github": "https://github.com/Rocker14427c/AxionOS-RamEnhancer",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে RAMRecents-এর সর্বশেষ APK download করে install করো।",
+    "LSPosed Manager-এ RAM Recents module enable করো।",
+    "Scope-এ launcher (com.android.launcher3 বা তোমার launcher) select করো।",
+    "ফোন restart করো, অথবা app-এর ভেতরের restart icon চাপো।",
+    "Recents খুললেই প্রতিটি card-এ RAM badge দেখা যাবে; app-এ badge-এর জায়গা/আকার সাজাও।"
+   ],
+   "tutorial_en": [
+    "Download and install the latest RAMRecents APK from the Download Link.",
+    "Enable the RAM Recents module in LSPosed Manager.",
+    "Select the launcher (com.android.launcher3 or your launcher) in its scope.",
+    "Restart the phone, or tap the restart icon inside the app.",
+    "Open Recents to see the RAM badge on each card; customise badge position and size in the app."
    ]
   }
  ]
