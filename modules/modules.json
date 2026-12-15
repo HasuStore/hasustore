@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797338510,
+  "updatedAt": 1797338802,
   "modules": [
     {
       "id": "kernelsu",
@@ -44811,6 +44811,80 @@
       "requirements": "Android 8.0+; LSPosed with Xposed API 82+; Bilibili Chinese client 8.98.0 (tv.danmaku.bili) targeted; scope: Bilibili only",
       "social": {
         "github": "https://github.com/luckylca/BiliEnhance",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "overlayfs-rw",
+      "name": "OverlayFS RW",
+      "shortName": "OverlayFS RW",
+      "category": "System Tweaks",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "erofs পার্টিশনকে read/write করা — system, product, vendor ফাইল সরাসরি edit করা",
+      "purpose_en": "Make erofs partitions read/write — edit system, product and vendor files directly",
+      "desc_bn": "OverlayFS RW একটি Magisk/KernelSU মডিউল যা OverlayFS read/write (RW) মোডে mount করে, বিশেষ করে erofs পার্টিশন ফরম্যাট ব্যবহার করা ডিভাইসের জন্য। এতে system, product, vendor ও system_ext পার্টিশনের ফাইল সরাসরি edit করা যায়, যা সাধারণত read-only থাকে। দুটি সংস্করণ আছে: Basic সংস্করণটি সম্পূর্ণ স্বাধীন (KernelSU-তে Meta Module লাগে না), এতে built-in root hiding নেই তবে manually read-only (RO)-তে switch করে root লুকানো যায়, শুধু Mount Overlay সমর্থন করে এবং কনফিগারেশন /data/adb/modules/overlayfs থেকে edit করা যায়, storage /data পার্টিশনের ফাঁকা জায়গা অনুযায়ী বাড়ে। Hidden Root সংস্করণে built-in system hidden root আছে, default Mount Overlay ও নির্দিষ্ট 4GB storage, আর Mount Bind মোডও আছে।",
+      "desc_en": "OverlayFS RW is a Magisk/KernelSU module that mounts OverlayFS with read/write (RW) permissions, optimised for devices using the erofs partition format. It lets you directly edit files in the system, product, vendor and system_ext partitions, which are normally read-only. There are two versions: the Basic version works completely independently (no Meta Module needed on KernelSU), has no built-in root hiding but can be manually switched to read-only (RO) to hide root, supports Mount Overlay only, is configured from /data/adb/modules/overlayfs, and its storage scales with the free space on /data. The Hidden Root version adds built-in system hidden root, defaults to Mount Overlay with a fixed 4GB storage size, and also offers a Mount Bind mode.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর zip download করো — সাধারণ ব্যবহারে overlayfs zip, root লুকানো দরকার হলে hide_root zip নাও।",
+        "Magisk/KernelSU/APatch Manager-এর Modules ট্যাবে গিয়ে Install from storage থেকে zipটি বেছে install করো।",
+        "Install শেষ হলে ফোন reboot করো।",
+        "Reboot-এর পর root file manager দিয়ে system/product/vendor ফোল্ডারে ফাইল edit করে দেখো read/write হচ্ছে কিনা।",
+        "দরকার হলে /data/adb/modules/overlayfs পথে কনফিগারেশন edit করো; সমস্যা হলে Manager থেকে module disable করে reboot করলেই আগের অবস্থায় ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download the zip from the latest release at the Download Link — the plain overlayfs zip for normal use, or the hide_root zip if you need root hiding.",
+        "In the Magisk/KernelSU/APatch manager, open the Modules tab and install the zip via Install from storage.",
+        "Reboot the phone when the install finishes.",
+        "After rebooting, use a root file manager to edit a file in system/product/vendor and confirm it is read/write.",
+        "Edit the configuration at /data/adb/modules/overlayfs if needed; if anything goes wrong, disable the module in the manager and reboot to return to normal."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Kakathic/Overlayfs",
+      "downloadUrl": "https://github.com/Kakathic/Overlayfs/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Kakathic",
+      "requirements": "Root with Magisk, KernelSU or APatch; recommended for devices with erofs partitions",
+      "social": {
+        "github": "https://github.com/Kakathic/Overlayfs",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "disable-hw-overlays",
+      "name": "Disable HW Overlays",
+      "shortName": "Disable HW Overlays",
+      "category": "Performance Tweaks",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "প্রতি boot-এ নিজে থেকে hardware overlays বন্ধ করা — UI আরও smooth করার চেষ্টা",
+      "purpose_en": "Automatically disable hardware overlays on every boot for a potentially smoother UI",
+      "desc_bn": "Disable HW Overlays একটি ছোট্ট মডিউল যা প্রতি boot-এ নিজে থেকে hardware overlays (HW overlays) বন্ধ করে দেয়, যাতে Developer Options-এ গিয়ে প্রতিবার manually toggle করতে না হয়। এটি SurfaceFlinger-এর service call ব্যবহার করে এবং Magisk, KernelSU, APatch-সহ সব সাধারণ root manager-এ কাজ করার কথা। HW overlays বন্ধ থাকলে compositing-এর কাজ GPU করে, এতে কিছু ডিভাইসে UI stutter কমে, interface smooth লাগে এবং touch responsiveness ভালো হতে পারে বলে developer জানিয়েছেন। তবে ফলাফল ডিভাইসভেদে আলাদা — visual artifact, transparency glitch, rendering সমস্যা বা বেশি ব্যাটারি খরচও হতে পারে, তাই নিজের ঝুঁকিতে flash করতে বলা হয়েছে।",
+      "desc_en": "Disable HW Overlays is a small module that automatically disables hardware overlays (HW overlays) on every boot, so you no longer need to toggle it manually in Developer Options each time. It uses a SurfaceFlinger service call and should work with all common root managers, including Magisk, KernelSU and APatch. With HW overlays disabled the GPU handles compositing, which the developer says may reduce UI stutter, make the interface feel smoother and improve touch responsiveness on some devices. Results vary by device, though — it can also cause visual artifacts, transparency glitches, other rendering issues or higher power consumption, so it is flash-at-your-own-risk.",
+      "tutorial_bn": [
+        "Download Link থেকে latest release-এর disable-hw-overlays.zip download করো।",
+        "Magisk/KernelSU/APatch Manager-এর Modules ট্যাবে গিয়ে Install from storage থেকে zipটি install করো।",
+        "ফোন reboot করো — boot-এর পর HW overlays নিজে থেকেই বন্ধ হয়ে যাবে।",
+        "UI smoothness ও touch response পরীক্ষা করো; Developer Options-এ 'Disable HW overlays' toggle-এর অবস্থা দেখে নিশ্চিত হতে পারো।",
+        "Glitch, artifact বা বেশি ব্যাটারি খরচ দেখলে Manager থেকে module disable/remove করে reboot করলেই আগের অবস্থা ফিরবে।"
+      ],
+      "tutorial_en": [
+        "Download disable-hw-overlays.zip from the latest release at the Download Link.",
+        "In the Magisk/KernelSU/APatch manager, open the Modules tab and install the zip via Install from storage.",
+        "Reboot the phone — HW overlays are disabled automatically after boot.",
+        "Check UI smoothness and touch response; you can confirm the state from the 'Disable HW overlays' toggle in Developer Options.",
+        "If you see glitches, artifacts or higher battery drain, disable or remove the module in the manager and reboot to restore normal behaviour."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Veutexus/disable-hw-overlays",
+      "downloadUrl": "https://github.com/Veutexus/disable-hw-overlays/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Veutexus",
+      "requirements": "Root with Magisk, KernelSU or APatch (any common root manager)",
+      "social": {
+        "github": "https://github.com/Veutexus/disable-hw-overlays",
         "telegram": "",
         "website": "",
         "x": "",
