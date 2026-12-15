@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797330827,
+  "updatedAt": 1797331157,
   "modules": [
     {
       "id": "kernelsu",
@@ -43704,6 +43704,80 @@
         "x": "",
         "youtube": ""
       }
+    },
+    {
+      "id": "coogle",
+      "name": "Coogle",
+      "shortName": "Coogle",
+      "category": "ColorOS Customization",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "ColorOS 17-এ Google ফিচারগুলো (Hey Google, Circle to Search, Wallet) ফিরিয়ে আনা",
+      "purpose_en": "Bring back Google features (Hey Google, Circle to Search, Wallet) on ColorOS 17",
+      "desc_bn": "Coogle চীনা ColorOS 17-এ হারানো Google ফিচারগুলো ফিরিয়ে আনে: Hey Google voice wake-up, Google Lens, Circle to Search, হোম স্ক্রিনে Google search bar, double-press power key-তে Google Wallet, লক স্ক্রিন ও control center-এ Google shortcut, এমনকি Android Auto পর্যন্ত। শুধু ColorOS 17-এর জন্য।",
+      "desc_en": "Coogle restores missing Google features on Chinese ColorOS 17: Hey Google voice wake-up, Google Lens, Circle to Search, the Google search bar on the home screen, Google Wallet on double-press power, Google shortcuts on the lock screen and control centre, and even Android Auto. ColorOS 17 only.",
+      "image": "https://opengraph.githubassets.com/1/zopulus/coogle",
+      "downloadUrl": "https://github.com/zopulus/coogle/releases",
+      "downloadLabel": "Download Link",
+      "developer": "zopulus",
+      "requirements": "LSPosed / Vector, ColorOS 17 (Chinese ROM), root for companion module",
+      "social": {
+        "github": "https://github.com/zopulus/coogle",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Coogle APK download করো।",
+        "APK-টি সাধারণ অ্যাপের মতো install করো।",
+        "LSPosed/Vector manager-এ module-টি enable করো।",
+        "Scope self-check থেকে দরকারি scope গুলো enable করো; Hey Google/Android Auto চাইলে অ্যাপের ভিতর থেকে companion module-ও install করো।",
+        "তারপর ফোন reboot (বা soft reboot) করে module-এর সেটিংস থেকে পছন্দমতো configure করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Coogle APK from the Download Link.",
+        "Install the APK like a normal app.",
+        "Enable the module in your LSPosed/Vector manager.",
+        "Enable the needed scopes from the in-app scope self-check; for Hey Google/Android Auto, also install the companion module from inside the app.",
+        "Then reboot (or soft reboot) and configure it from the module settings."
+      ]
+    },
+    {
+      "id": "vector-broadcast-guard",
+      "name": "Vector Broadcast Guard",
+      "shortName": "Vector Broadcast Guard",
+      "category": "Samsung One UI Tweaks",
+      "type": "Vector (libxposed)",
+      "purpose_bn": "Vector module আপডেটের পর broadcast receiver সমস্যা ও system crash ঠেকানো",
+      "purpose_en": "Prevent broadcast-receiver leftovers and system crashes after Vector module updates",
+      "desc_bn": "Vector Broadcast Guard একটি headless libxposed module যা Vector-এর disconnected broadcast receiver রেজিস্ট্রেশন পরিষ্কার করে, যাতে অ্যাপ install/update-এর সময় system process crash না করে। ADB differential install-এর পরও module APK যাতে Vector daemon দেখতে পায়, সেটাও এটি নিশ্চিত করে। Android 17+ (API 37) ও official Vector দরকার।",
+      "desc_en": "Vector Broadcast Guard is a headless libxposed module that cleans up disconnected Vector broadcast receiver registrations so app installs/updates do not crash system processes. It also keeps module APKs visible to the Vector daemon after ADB differential installs. Requires Android 17+ (API 37) and official Vector.",
+      "image": "https://opengraph.githubassets.com/1/OneUI-Mods/VectorBroadcastGuard",
+      "downloadUrl": "https://github.com/OneUI-Mods/VectorBroadcastGuard/releases",
+      "downloadLabel": "Download Link",
+      "developer": "OneUI-Mods",
+      "requirements": "Official Vector (libxposed API 102), Android 17+ (API 37), arm64-v8a, root",
+      "social": {
+        "github": "https://github.com/OneUI-Mods/VectorBroadcastGuard",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ Vector Broadcast Guard APK download করো।",
+        "APK-টি সাধারণ অ্যাপের মতো install করো।",
+        "LSPosed/Vector manager-এ module-টি enable করো।",
+        "Scope-এ শুধু system framework (system) সিলেক্ট করো, তারপর KernelSU/Magisk থেকে অ্যাপটিকে root permission দাও।",
+        "তারপর ফোন reboot (বা soft reboot) করে module-এর সেটিংস থেকে পছন্দমতো configure করো।"
+      ],
+      "tutorial_en": [
+        "Download the latest Vector Broadcast Guard APK from the Download Link.",
+        "Install the APK like a normal app.",
+        "Enable the module in your LSPosed/Vector manager.",
+        "Select only the system framework (system) in the scope, then grant the app root permission in KernelSU/Magisk.",
+        "Then reboot (or soft reboot) and configure it from the module settings."
+      ]
     }
   ]
 }
