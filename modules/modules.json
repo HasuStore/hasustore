@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797310895,
+ "updatedAt": 1797311124,
  "modules": [
   {
    "id": "kernelsu",
@@ -38935,6 +38935,80 @@
     "Select Phone (com.android.phone, static scope — already set) in the scope.",
     "Reboot the phone (or force-stop and reopen the target app).",
     "Edit the Quick Settings panel to add the 5G tile, then tap it to test switching 5G on and off."
+   ]
+  },
+  {
+   "id": "coloros-notification-sinking",
+   "name": "ColorOS Notification Sinking",
+   "shortName": "ColorOS Notification Sinking",
+   "category": "Lockscreen / AOD",
+   "type": "LSPosed",
+   "purpose_bn": "ColorOS lockscreen/AOD notification-এর নিচের ফাঁকা জায়গা নিজের মতো ঠিক করা",
+   "purpose_en": "Adjust the bottom margin of ColorOS lockscreen/AOD notifications",
+   "desc_bn": "ColorOS-এর lockscreen ও AOD notification-এর bottom margin 24–360 dp পর্যন্ত নিজের পছন্দমতো বাড়ানো-কমানো যায় — visual UI দিয়ে মান বসালে SystemUI সেটা পড়ে নেয়। পরিবর্তন কার্যকর করতে SystemUI restart বা ফোন reboot লাগে।",
+   "desc_en": "Lets you set the bottom margin of ColorOS lockscreen and AOD notifications anywhere from 24 to 360 dp through a visual UI, which SystemUI then reads. Restart SystemUI or reboot the phone for a change to take effect.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/com.op.notification.sinking",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.op.notification.sinking/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Qjj7679",
+   "requirements": "LSPosed / Vector, ColorOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/com.op.notification.sinking",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ ColorOS Notification Sinking APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ SystemUI (default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "Module app খুলে bottom margin-এর মান ঠিক করো, তারপর SystemUI restart/reboot করে lockscreen-এ notification-এর অবস্থান দেখো।"
+   ],
+   "tutorial_en": [
+    "Download the latest ColorOS Notification Sinking APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select SystemUI (per the default scope) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Open the module app, set the bottom margin value, then restart SystemUI or reboot and check the notification position on the lockscreen."
+   ]
+  },
+  {
+   "id": "xiaomi-cnap-fix",
+   "name": "Xiaomi CNAP Fix",
+   "shortName": "Xiaomi CNAP Fix",
+   "category": "Phone / Calls",
+   "type": "LSPosed",
+   "purpose_bn": "Xiaomi dialer-এ network-এর পাঠানো caller নাম (CNAP) দেখানো",
+   "purpose_en": "Show the network-sent caller name (CNAP) in the Xiaomi dialer",
+   "desc_bn": "Contacts-এ না থাকা নম্বরের জন্য operator যে caller নাম (CNAP) পাঠায়, MIUI/HyperOS dialer সেটা পেলেও দেখায় না — এই module call screen, notification, call history ও unknown-contact পেজে সেই নাম দেখায়, Google Dialer-এর মতোই।",
+   "desc_en": "For numbers not in your contacts, the carrier sends a caller name (CNAP) that the MIUI/HyperOS dialer receives but never shows — this module displays it on the call screen, in notifications, call history and the unknown-contact page, just like Google Dialer.",
+   "image": "https://opengraph.githubassets.com/1/Xposed-Modules-Repo/io.github.dhangofa.xiaomicnapfix",
+   "downloadUrl": "https://github.com/Xposed-Modules-Repo/io.github.dhangofa.xiaomicnapfix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Dhangofa",
+   "requirements": "LSPosed / Vector, Xiaomi MIUI / HyperOS",
+   "social": {
+    "github": "https://github.com/Xposed-Modules-Repo/io.github.dhangofa.xiaomicnapfix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ Xiaomi CNAP Fix APK download করো।",
+    "APK install করে LSPosed/Vector Manager-এ module enable করো।",
+    "Scope-এ Phone / dialer (default scope অনুযায়ী) select করো।",
+    "ফোন reboot করো (বা সংশ্লিষ্ট app force-stop করে আবার খোলো)।",
+    "Contacts-এ নেই এমন নম্বর থেকে call এলে নাম দেখাচ্ছে কিনা পরীক্ষা করো (operator CNAP সমর্থন করলে)।"
+   ],
+   "tutorial_en": [
+    "Download the latest Xiaomi CNAP Fix APK from the Download Link.",
+    "Install the APK and enable the module in LSPosed/Vector Manager.",
+    "Select Phone / dialer (per the default scope) in the scope.",
+    "Reboot the phone (or force-stop and reopen the target app).",
+    "Check that a call from a number not in contacts shows the name (when your carrier supports CNAP)."
    ]
   }
  ]
