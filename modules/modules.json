@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797297353,
+ "updatedAt": 1797297563,
  "modules": [
   {
    "id": "kernelsu",
@@ -33511,6 +33511,117 @@
     "To change the boot logo, first back up the stock logo partition in Termux/ADB with su (dd if=/dev/block/bootdevice/by-name/logo of=/sdcard/Download/logo_stock.img) and keep it on your PC.",
     "Power off, hold Power + Volume Down for Fastboot, connect to the PC by USB and verify with fastboot devices.",
     "Flash with fastboot flash logo logo_apple.img, then fastboot reboot; to restore, flash your logo_stock.img backup the same way."
+   ]
+  },
+  {
+   "id": "falcon-integrity-fix",
+   "name": "Falcon Integrity Fix",
+   "shortName": "Falcon Integrity",
+   "category": "Integrity",
+   "type": "Magisk/KernelSU/APatch",
+   "purpose_bn": "Play Integrity fix করে banking ও integrity-check করা app চালাতে সাহায্য করা",
+   "purpose_en": "Fix Play Integrity so banking and integrity-checking apps work",
+   "desc_bn": "Magisk / KernelSU / KernelSU Next / APatch-এর জন্য Play Integrity fix (Android 10–17), TrickyStore OSS engine ও PlayIntegrityFork fingerprint-ভিত্তিক। Official GitHub releases থেকে zip পাওয়া যায়।",
+   "desc_en": "A Play Integrity fix for Magisk / KernelSU / KernelSU Next / APatch (Android 10–17), based on the TrickyStore OSS engine and PlayIntegrityFork fingerprints, distributed as a zip from official GitHub releases.",
+   "image": "https://opengraph.githubassets.com/1/AHMED2111X/falcon_integrity_fix",
+   "downloadUrl": "https://github.com/AHMED2111X/falcon_integrity_fix/releases",
+   "downloadLabel": "Download Link",
+   "developer": "AHMED2111X",
+   "requirements": "Magisk/KernelSU/KernelSU Next/APatch, Android 10-17",
+   "social": {
+    "github": "https://github.com/AHMED2111X/falcon_integrity_fix",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে Falcon Integrity Fix-এর সর্বশেষ release zip download করো।",
+    "Magisk/KernelSU/APatch app খুলে Modules tab-এ গিয়ে Install from storage থেকে zip ফাইলটি বেছে flash করো।",
+    "Flash শেষ হলে Reboot দাও।",
+    "Reboot-এর পর module-এর WebUI/settings থাকলে সেখান থেকে নিজের মতো configure করো।",
+    "সমস্যা হলে root manager থেকে module disable/remove করে reboot দিলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest Falcon Integrity Fix release zip from the Download Link.",
+    "Open Magisk/KernelSU/APatch, go to the Modules tab, choose Install from storage and flash the zip.",
+    "Tap Reboot when flashing finishes.",
+    "After reboot, configure it from the module WebUI/settings if it provides one.",
+    "If anything goes wrong, disable/remove the module in your root manager and reboot to revert."
+   ]
+  },
+  {
+   "id": "lmk-controller",
+   "name": "LMK Controller",
+   "shortName": "LMK Controller",
+   "category": "Performance",
+   "type": "Magisk",
+   "purpose_bn": "Android-এর Low Memory Killer নিজের মতো control করা",
+   "purpose_en": "Control Android's Low Memory Killer your way",
+   "desc_bn": "Magisk module যা Android-এর Low Memory Killer control করে — তিনটি mode ও MMRL দিয়ে খোলা যায় এমন পরিষ্কার WebUI আছে।",
+   "desc_en": "A Magisk module to control Android's Low Memory Killer, with three modes and a clean WebUI accessible via MMRL.",
+   "image": "https://opengraph.githubassets.com/1/ferrdishx/LMK-Controller",
+   "downloadUrl": "https://github.com/ferrdishx/LMK-Controller/releases",
+   "downloadLabel": "Download Link",
+   "developer": "ferrdishx",
+   "requirements": "Magisk, MMRL for WebUI",
+   "social": {
+    "github": "https://github.com/ferrdishx/LMK-Controller",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে LMK Controller-এর সর্বশেষ release zip download করো।",
+    "Magisk/KernelSU/APatch app খুলে Modules tab-এ গিয়ে Install from storage থেকে zip ফাইলটি বেছে flash করো।",
+    "Flash শেষ হলে Reboot দাও।",
+    "Reboot-এর পর module-এর WebUI/settings থাকলে সেখান থেকে নিজের মতো configure করো।",
+    "সমস্যা হলে root manager থেকে module disable/remove করে reboot দিলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest LMK Controller release zip from the Download Link.",
+    "Open Magisk/KernelSU/APatch, go to the Modules tab, choose Install from storage and flash the zip.",
+    "Tap Reboot when flashing finishes.",
+    "After reboot, configure it from the module WebUI/settings if it provides one.",
+    "If anything goes wrong, disable/remove the module in your root manager and reboot to revert."
+   ]
+  },
+  {
+   "id": "usb-mode-controller",
+   "name": "USB Mode Controller",
+   "shortName": "USB Mode",
+   "category": "Utility",
+   "type": "Magisk/KernelSU/APatch",
+   "purpose_bn": "প্রতিবার boot-এ USB mode (charging/MTP/ADB ইত্যাদি) set বা জিজ্ঞেস করা",
+   "purpose_en": "Set or ask the USB mode (charging/MTP/ADB etc.) on every boot",
+   "desc_bn": "WebUI-সহ Magisk / KernelSU / APatch module যা প্রতিবার boot-এ USB mode set করে বা জিজ্ঞেস করে — charging, MTP, PTP, MIDI, USB tethering, ADB।",
+   "desc_en": "A Magisk / KernelSU / APatch module with WebUI that sets or asks for the USB mode on every boot — charging, MTP, PTP, MIDI, USB tethering or ADB.",
+   "image": "https://opengraph.githubassets.com/1/kazaf080726/usb-mode-controller",
+   "downloadUrl": "https://github.com/kazaf080726/usb-mode-controller/releases",
+   "downloadLabel": "Download Link",
+   "developer": "kazaf080726",
+   "requirements": "Magisk/KernelSU/APatch",
+   "social": {
+    "github": "https://github.com/kazaf080726/usb-mode-controller",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে USB Mode Controller-এর সর্বশেষ release zip download করো।",
+    "Magisk/KernelSU/APatch app খুলে Modules tab-এ গিয়ে Install from storage থেকে zip ফাইলটি বেছে flash করো।",
+    "Flash শেষ হলে Reboot দাও।",
+    "Reboot-এর পর module-এর WebUI/settings থাকলে সেখান থেকে নিজের মতো configure করো।",
+    "সমস্যা হলে root manager থেকে module disable/remove করে reboot দিলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest USB Mode Controller release zip from the Download Link.",
+    "Open Magisk/KernelSU/APatch, go to the Modules tab, choose Install from storage and flash the zip.",
+    "Tap Reboot when flashing finishes.",
+    "After reboot, configure it from the module WebUI/settings if it provides one.",
+    "If anything goes wrong, disable/remove the module in your root manager and reboot to revert."
    ]
   }
  ]
