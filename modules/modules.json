@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797300003,
+ "updatedAt": 1797300742,
  "modules": [
   {
    "id": "kernelsu",
@@ -34545,6 +34545,80 @@
     "In your root manager (Magisk/KernelSU/APatch), open the Modules tab, choose Install from storage and select the zip.",
     "Reboot the phone — the module runs once and removes the properties.",
     "After rebooting, check your banking and Play Integrity dependent apps; remove the module from the Modules tab and reboot again if needed."
+   ]
+  },
+  {
+   "id": "waenhancer-x",
+   "name": "WaEnhancer X",
+   "shortName": "WaEnhancer X",
+   "category": "WhatsApp Customization",
+   "type": "LSPosed",
+   "purpose_bn": "WhatsApp ও WhatsApp Business-এর UI customization, privacy আর automation একসাথে",
+   "purpose_en": "UI customization, privacy and automation for WhatsApp and WhatsApp Business in one module",
+   "desc_bn": "WaEnhancer X একটি open-source LSPosed module, যা WhatsApp ও WhatsApp Business-এর জন্য UI customization, privacy tool, anti-delete, view-once media দেখা আর Meta AI সরানোর সুবিধা দেয়। Developer-এর নিজের নির্দেশ অনুযায়ী scope-এ module নিজে (com.waenhancer) এবং ব্যবহার করা WhatsApp client (com.whatsapp বা com.whatsapp.w4b) দুটোই রাখতে হয়; System Framework scope-এ নেই। Release এখন beta পর্যায়ে, তাই release note পড়ে সাবধানে ব্যবহার করো।",
+   "desc_en": "WaEnhancer X is an open-source LSPosed module for WhatsApp and WhatsApp Business with UI customization, privacy tools, anti-delete, view-once media viewing and Meta AI removal. Per the developer's own guide, the scope must include both the module itself (com.waenhancer) and your WhatsApp client (com.whatsapp or com.whatsapp.w4b); System Framework is not part of the scope. Releases are currently beta, so read the release notes and use it carefully.",
+   "image": "https://opengraph.githubassets.com/1/WaEnhancerX/WaEnhancer",
+   "downloadUrl": "https://github.com/WaEnhancerX/WaEnhancer/releases",
+   "downloadLabel": "Download Link",
+   "developer": "WaEnhancerX",
+   "requirements": "Root + LSPosed (Xposed framework); Android API 24+; WhatsApp or WhatsApp Business",
+   "social": {
+    "github": "https://github.com/WaEnhancerX/WaEnhancer",
+    "telegram": "https://t.me/waenhancerx",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে com.waenhancer এবং com.whatsapp (Business হলে com.whatsapp.w4b) select করো।",
+    "ফোন reboot করো, অথবা developer বললে সংশ্লিষ্ট app-টি force-stop করে আবার খোলো।",
+    "Module-এর manager app খুলে compatibility ও injection diagnostics যাচাই করো, তারপর WhatsApp-এ গিয়ে পছন্দের customization ও privacy option গুলো চালু করো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select com.waenhancer and com.whatsapp (or com.whatsapp.w4b for Business) as its scope.",
+    "Reboot the phone, or force-stop and reopen the target app if the developer says so.",
+    "Open the module manager app and check its compatibility and injection diagnostics, then enable the customization and privacy options you want inside WhatsApp.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "vivo-theme-helper",
+   "name": "vivo Theme Helper",
+   "shortName": "vivo Theme Helper",
+   "category": "Themes / vivo",
+   "type": "LSPosed",
+   "purpose_bn": "vivo Theme app-এ local theme import, native preview আর export-এর সুবিধা",
+   "purpose_en": "Local theme import, native preview and export inside the vivo Theme app",
+   "desc_bn": "vivo Theme Helper হলো আসল vivo Theme 24.2.8.0 app-এর জন্য তৈরি LSPosed module — local theme file import করা, app-এর নিজের native preview-তে দেখা, আর SAF দিয়ে export করা যায়। এটি নির্দিষ্ট host version-এর সঙ্গে শক্তভাবে বাঁধা, তাই অন্য vivo Theme version-এ কাজ নাও করতে পারে; module-এর ভেতরের host check দিয়ে আগে যাচাই করে নাও। শুধু OriginOS ডিভাইসের জন্য।",
+   "desc_en": "vivo Theme Helper is an LSPosed module built for the stock vivo Theme 24.2.8.0 app — import local theme files, preview them with the app's own native preview, and export through SAF. It is tightly bound to that exact host version, so it may not work on other vivo Theme versions; run the module's built-in host check first. For OriginOS devices only.",
+   "image": "https://opengraph.githubassets.com/1/Escosis/vivo-theme-helper",
+   "downloadUrl": "https://github.com/Escosis/vivo-theme-helper/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Escosis",
+   "requirements": "Root + LSPosed (legacy Xposed API 82); OriginOS with vivo Theme 24.2.8.0; Android 9+ (minSdk 28)",
+   "social": {
+    "github": "https://github.com/Escosis/vivo-theme-helper",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ APK download করে install করো।",
+    "LSPosed manager-এ module-টি enable করে scope হিসেবে শুধু com.bbk.theme (vivo Theme) select করো।",
+    "ফোন reboot করো, অথবা developer বললে সংশ্লিষ্ট app-টি force-stop করে আবার খোলো।",
+    "Module app খুলে 'host check' দিয়ে vivo Theme-এর version মিলছে কিনা যাচাই করো, তারপর vivo Theme খুলে local theme import করে native preview দেখো।",
+    "সমস্যা হলে LSPosed-এ module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest APK from the Download Link and install it.",
+    "Enable the module in the LSPosed manager and select only com.bbk.theme (vivo Theme) as its scope.",
+    "Reboot the phone, or force-stop and reopen the target app if the developer says so.",
+    "Open the module app and run its host check to confirm your vivo Theme version matches, then open vivo Theme to import a local theme and preview it natively.",
+    "If anything goes wrong, disable the module in LSPosed and reboot to return to normal."
    ]
   }
  ]
