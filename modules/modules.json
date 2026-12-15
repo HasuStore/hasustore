@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797298433,
+ "updatedAt": 1797298846,
  "modules": [
   {
    "id": "kernelsu",
@@ -33955,6 +33955,80 @@
     "Select System Framework in the scope (the developer's recommendation) or specific apps.",
     "Reboot if you selected System Framework; for per-app scope, force-stop and reopen that app.",
     "Pick an image in an app and check that the classic file picker appears."
+   ]
+  },
+  {
+   "id": "resampling-for-cheapies",
+   "name": "Resampling for Cheapies",
+   "shortName": "Resampling for Cheapies",
+   "category": "Sound / Audio",
+   "type": "Magisk",
+   "purpose_bn": "সস্তা LDAC Bluetooth earphone ও DAC-এর sound quality বাড়ানো",
+   "purpose_en": "Improve audio quality of cheap LDAC Bluetooth earphones and DACs",
+   "desc_bn": "Resampling for Cheapies একটি Magisk module যা AudioFlinger (system-wide mixer)-এর re-sampling parameter override করে, যাতে 30 ডলারের নিচের LDAC Bluetooth earphone ও DAC-এ sound quality উল্লেখযোগ্যভাবে ভালো হয় — বিশেষ করে 48 kHz track যখন 96 kHz বা তার বেশি ও 24/32-bit-এ up-sample হয়। Internal speaker ও 3.5 mm jack-এর 48 kHz playback-এ এর প্রভাব পড়ে না।",
+   "desc_en": "Resampling for Cheapies is a Magisk module that overrides the re-sampling parameters of AudioFlinger (the system-wide mixer) to significantly improve audio quality on LDAC Bluetooth earphones and DACs under $30, especially when 48 kHz tracks are up-sampled to 96 kHz or above at 24/32 bits. It does not affect internal speakers or 3.5 mm jack playback at 48 kHz without re-sampling.",
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/resampling-for-cheapies",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/resampling-for-cheapies/releases",
+   "downloadLabel": "Download Link",
+   "developer": "yzyhk904",
+   "requirements": "Magisk (or KernelSU/APatch with Magisk module support); LDAC Bluetooth earphones or USB DAC",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo/resampling-for-cheapies",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে ZIP-টি install করো।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "LDAC Bluetooth earphone বা USB DAC connect করে গান শুনে যাচাই করো।",
+    "সমস্যা হলে module-টি disable করে reboot করলেই আগের অবস্থায় ফিরে যাবে।"
+   ],
+   "tutorial_en": [
+    "Download the latest module ZIP from the Download Link.",
+    "Install the ZIP from the Modules tab of your root manager (Magisk/KernelSU/APatch).",
+    "Reboot the phone after installation.",
+    "Connect your LDAC Bluetooth earphones or USB DAC and listen to verify.",
+    "If anything goes wrong, disable the module and reboot to return to normal."
+   ]
+  },
+  {
+   "id": "yet-another-bootloop-protector",
+   "name": "Yet Another Bootloop Protector",
+   "shortName": "Bootloop Protector",
+   "category": "Safety / Bootloop Protection",
+   "type": "Magisk / KernelSU / APatch",
+   "purpose_bn": "খারাপ module-এর কারণে bootloop ও SystemUI failure থেকে ফোন বাঁচানো",
+   "purpose_en": "Protect the phone from bootloops and SystemUI failures caused by bad modules",
+   "desc_bn": "Yet Another Bootloop Protector Magisk/KernelSU/APatch module-এর কারণে হওয়া bootloop ও SystemUI failure থেকে device রক্ষা করে। Bootloop ধরা পড়লে এটি নিজে থেকেই সব module disable করে দেয় এবং general script-গুলোর permission 644 করে দেয়, যাতে ফোন আবার boot হতে পারে; পরে প্রতিটি module হাতে বা action button দিয়ে আবার enable করা যায়। সতর্কতা: custom recovery (TWRP) থেকে flash করলে এটি সব module disable করে দেবে — recovery থেকে শুধু প্রয়োজনে flash করো।",
+   "desc_en": "Yet Another Bootloop Protector protects the device from bootloops and SystemUI failures caused by Magisk/KernelSU/APatch modules. When a bootloop is detected it automatically disables every module and sets general scripts' permissions to 644 so the phone can boot again; modules can then be re-enabled manually or with the action button. Note: flashing it in a custom recovery (TWRP) disables all modules, so only flash from recovery when necessary.",
+   "image": "https://opengraph.githubassets.com/1/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+   "downloadUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases",
+   "downloadLabel": "Download Link",
+   "developer": "Magisk-Modules-Alt-Repo",
+   "requirements": "Magisk, KernelSU or APatch",
+   "social": {
+    "github": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+    "telegram": "",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে সর্বশেষ module ZIP download করো।",
+    "Root manager (Magisk/KernelSU/APatch)-এর Modules tab থেকে ZIP-টি flash/install করো — custom recovery থেকে নয়।",
+    "Install শেষ হলে ফোন reboot করো।",
+    "কোনো module bootloop ঘটালে এটি নিজে থেকেই সব module disable করে ফোন boot করাবে।",
+    "তারপর moduleগুলো একে একে enable করে দোষী module-টি খুঁজে বের করো।"
+   ],
+   "tutorial_en": [
+    "Download the latest module ZIP from the Download Link.",
+    "Flash/install the ZIP from the Modules tab of your root manager (Magisk/KernelSU/APatch) — not from custom recovery.",
+    "Reboot the phone after installation.",
+    "If a module causes a bootloop, it automatically disables all modules so the phone boots again.",
+    "Then re-enable modules one by one to find the faulty one."
    ]
   }
  ]
