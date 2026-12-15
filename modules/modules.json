@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797342716,
+  "updatedAt": 1797343169,
   "modules": [
     {
       "id": "kernelsu",
@@ -45701,6 +45701,265 @@
       "requirements": "Rooted device (Magisk recommended), Android 7.0+ (API 24+), AccessibilityService enabled",
       "social": {
         "github": "https://github.com/X-croot",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "pingpimp",
+      "name": "PingPimp",
+      "shortName": "PingPimp",
+      "category": "Network Tweaks",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "গেমিং আর power user-দের জন্য network tweak — TCP, DNS, IPv6, per-app boost",
+      "purpose_en": "Network tweaks for gamers and power users — TCP, DNS, IPv6 and per-app boost",
+      "desc_bn": "PingPimp একটি root network tweak অ্যাপ: ready-made tweak preset ও TCP tuning, পছন্দের provider দিয়ে DNS control, IPv6 বন্ধ বা optimize (NDP cache + router discovery), NIC/IRQ/ksoftirqd tuning আর নির্দিষ্ট অ্যাপ বেছে boost/isolate করা যায়। এটি আসল iptables ও kernel-level routing ব্যবহার করে, ভুয়া build.prop edit নয়; প্রতিটি tweak আগের vendor value backup করে রাখে, বন্ধ করলে restore করে দেয়, আর reboot ছাড়াই বদলানো যায়। Material You interface আছে। Android 8.0+ লাগবে, root দরকার।",
+      "desc_en": "PingPimp is a root network-tweak app: ready-to-use tweak presets and TCP tuning, DNS control with selectable providers, IPv6 disable or optimise (NDP cache + router discovery), NIC/IRQ/ksoftirqd tuning, and per-app targeting to boost or isolate selected apps. It uses real iptables and kernel-level routing rather than placebo build.prop edits; every tweak backs up the vendor values it changes and restores them when switched off, and changes apply without rebooting. It has a Material You interface. Needs Android 8.0+ and root.",
+      "tutorial_bn": [
+        "Download Link থেকে PingPimp APK download করে install করো।",
+        "অ্যাপ খুলে root permission grant করো।",
+        "Home/Tweaks থেকে একটা preset বেছে নাও, অথবা DNS, IPv6, TCP অপশন নিজে সাজাও।",
+        "Apps ট্যাবে কোন অ্যাপ boost/isolate হবে তা বেছে নাও।",
+        "কোনো tweak পছন্দ না হলে বন্ধ করে দাও — আগের value নিজে থেকেই restore হয়ে যাবে।"
+      ],
+      "tutorial_en": [
+        "Download and install the PingPimp APK from the Download Link.",
+        "Open the app and grant root permission.",
+        "Pick a preset on Home/Tweaks, or set the DNS, IPv6 and TCP options yourself.",
+        "Choose which apps to boost or isolate in the Apps tab.",
+        "Switch any tweak off to restore the original values automatically."
+      ],
+      "image": "https://opengraph.githubassets.com/1/fuckyoustan/PingPimp",
+      "downloadUrl": "https://github.com/fuckyoustan/PingPimp/releases",
+      "downloadLabel": "Download Link",
+      "developer": "fuckyoustan",
+      "requirements": "Android 8.0+, root (Magisk / KernelSU / APatch)",
+      "social": {
+        "github": "https://github.com/fuckyoustan/PingPimp",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "magpie-gateway",
+      "name": "Magpie Gateway",
+      "shortName": "Magpie",
+      "category": "AI / Gateway",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "ফোনকেই AI gateway বানানো — একাধিক AI provider এক জায়গা থেকে, LAN-এর ডিভাইসও ব্যবহার করতে পারে",
+      "purpose_en": "Turn the phone into an AI gateway — many AI providers behind one local endpoint for the phone and LAN devices",
+      "desc_bn": "Magpie Android মডিউল ফোনকে পকেট AI gateway বানায়: একাধিক AI provider সংযোগ করে নিজের ফোন আর একই Wi-Fi/LAN-এর অন্য ডিভাইস একটাই endpoint দিয়ে ব্যবহার করতে পারে। মডিউলটি boot-এ নিজে চালু হয়, kill হলে নিজে ফিরে আসে, এক tap-এ start/stop করা যায় আর web panel আছে; gateway本体 মডিউল ZIP-এ থাকে না, প্রথমবার আলাদা করে install করতে হয় (আকার ও SHA-256 যাচাই করে)। arm64 Android ও Magisk/KernelSU/APatch লাগবে। নিজের API key নিজের কাছেই রাখো, panel অচেনা network-এ খুলে দিও না।",
+      "desc_en": "The Magpie Android module turns the phone into a pocket AI gateway: connect several AI providers and use them through one endpoint from the phone itself and other devices on the same Wi-Fi/LAN. The module autostarts on boot, self-heals if killed, starts/stops in one tap and has a web panel; the gateway binary is not inside the module ZIP and is installed separately the first time (size and SHA-256 verified). Needs an arm64 Android phone with Magisk, KernelSU or APatch. Keep your API keys private and do not expose the panel to untrusted networks.",
+      "tutorial_bn": [
+        "Download Link থেকে magpie-v*.zip download করো (Source code zip নয়)।",
+        "Root manager-এর Modules > Install from storage থেকে ZIP টা install করে reboot করো।",
+        "মডিউলের Execute/Action বাটন চেপে প্রথমবার gateway本体 install করো (plan দেখে আবার চাপলে download শুরু)।",
+        "Execute মেনু থেকে Start বেছে service চালু করো, তারপর Open panel বেছে web panel খোলো।",
+        "Panel-এ AI provider-এর account/API key যোগ করে একটা chat model enable করো, তারপর client অ্যাপে gateway-এর ঠিকানা বসাও।"
+      ],
+      "tutorial_en": [
+        "Download magpie-v*.zip from the Download Link (not the Source code zip).",
+        "Install the ZIP from your root manager's Modules > Install from storage, then reboot.",
+        "Tap the module's Execute/Action button to install the gateway binary the first time (review the plan, tap again to download).",
+        "Choose Start in the Execute menu to run the service, then Open panel for the web panel.",
+        "Add an AI provider account/API key in the panel, enable a chat model, and point your client app at the gateway address."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Ru1n9527/magpie-magisk",
+      "downloadUrl": "https://github.com/Ru1n9527/magpie-magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Ru1n9527",
+      "requirements": "arm64 Android, root (Magisk / KernelSU / APatch)",
+      "social": {
+        "github": "https://github.com/Ru1n9527/magpie-magisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "easytier-magisk",
+      "name": "EasyTier Magisk",
+      "shortName": "EasyTier",
+      "category": "Network / VPN",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "VPN slot না খেয়ে EasyTier private network — boot-এ auto join, Wi-Fi/data বদলালে নিজে follow করে",
+      "purpose_en": "EasyTier private networking without using the VPN slot — auto-joins on boot and follows Wi-Fi/mobile switches",
+      "desc_bn": "EasyTier Magisk/KernelSU মডিউল অফিসিয়াল EasyTier core-কে root background service হিসেবে চালায়: নিজে TUN interface বানায়, শুধু target private subnet-এর route নেয়, ফলে Android-এর VPN slot খালি থাকে আর proxy মডিউলের সঙ্গে একসঙ্গে চলতে পারে। Boot-এর পর নিজে network-এ join করে (ব্যর্থ হলে retry), Wi-Fi ↔ mobile data বদলালে connection নিজে rebind করে, built-in WebUI আছে, আর network key root-only config-এ থাকে — WebUI কখনো ফিরিয়ে দেখায় না। Android 10+, arm64, Magisk/KernelSU/SukiSU লাগবে; নিজের EasyTier network/relay লাগবে।",
+      "desc_en": "The EasyTier Magisk/KernelSU module runs the official EasyTier core as a root background service: it creates its own TUN interface and routes only the target private subnet, so Android's VPN slot stays free and it can run alongside proxy modules. It joins the network automatically after boot (retrying on failure), rebinds itself when switching between Wi-Fi and mobile data, has a built-in WebUI, and keeps the network key in a root-only config that the WebUI never echoes back. Needs Android 10+, arm64 and Magisk/KernelSU/SukiSU, plus your own EasyTier network/relay.",
+      "tutorial_bn": [
+        "Download Link থেকে easytier_minis-*.zip download করো।",
+        "Root manager-এর Modules > Install from storage থেকে ZIP install করে ফোন reboot করো।",
+        "মডিউল কার্ডে tap করে WebUI খোলো।",
+        "Network name, key আর relay ঠিকানা বসিয়ে save করো (প্রথমবার config না থাকলে মডিউল নিজে থেকে বন্ধ থাকে)।",
+        "WebUI থেকে Start দাও; এরপর boot-এ নিজে join হবে।"
+      ],
+      "tutorial_en": [
+        "Download easytier_minis-*.zip from the Download Link.",
+        "Install the ZIP from your root manager's Modules > Install from storage and reboot.",
+        "Tap the module card to open the WebUI.",
+        "Enter the network name, key and relay address and save (with no config yet, the module stays disabled by default).",
+        "Press Start in the WebUI; after that it joins automatically on boot."
+      ],
+      "image": "https://opengraph.githubassets.com/1/TanCan1998/EasyTier-Magisk",
+      "downloadUrl": "https://github.com/TanCan1998/EasyTier-Magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "TanCan1998",
+      "requirements": "Android 10+, arm64, root (Magisk / KernelSU / SukiSU)",
+      "social": {
+        "github": "https://github.com/TanCan1998/EasyTier-Magisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hidesu",
+      "name": "HideSU",
+      "shortName": "HideSU",
+      "category": "Root Hiding",
+      "type": "KernelSU / Magisk",
+      "purpose_bn": "এক click-এ পুরো root-hiding stack — SUSFS, mount isolation, property scrub, integrity spoof",
+      "purpose_en": "One-click root-hiding stack — SUSFS masking, mount isolation, property scrubbing and integrity spoofing",
+      "desc_bn": "HideSU একটাই মডিউলে পুরো root-hiding stack সামলায়: SUSFS path masking, mount isolation, property scrubbing, app visibility control আর integrity spoofing, সঙ্গে dependency নিজে থেকে আনা (SHA-256 pin করে যাচাই) আর 62-item self-check। তিন থিমের WebUI console আছে, আলাদা অ্যাপ লাগে না, আর পুরো flow soft-reboot দিয়েই হয় — temporary root-এও কাজ করে বলে developer জানিয়েছে। Android 12+, KernelSU (SUSFSসহ ভালো) বা Magisk লাগবে। Root hiding কখনোই গ্যারান্টি নয়; banking অ্যাপে নিজের ঝুঁকিতে ব্যবহার করো।",
+      "desc_en": "HideSU takes over the whole root-hiding stack in one module: SUSFS path masking, mount isolation, property scrubbing, app-visibility control and integrity spoofing, with automatic dependency delivery (pinned and SHA-256 verified) and a 62-item self-check. It has a three-theme WebUI console, needs no extra app, and the whole flow uses soft reboot only — the developer reports it also works under temporary root. Needs Android 12+ with KernelSU (best with SUSFS) or Magisk. Root hiding is never guaranteed; use it with banking apps at your own risk.",
+      "tutorial_bn": [
+        "Download Link থেকে HideSU-<version>.zip download করো।",
+        "KernelSU/Magisk manager-এর Modules থেকে ZIP install করো।",
+        "মডিউলের WebUI খুলে self-check চালিয়ে বর্তমান অবস্থা দেখো।",
+        "WebUI থেকে hiding stack enable করো; চাইলে soft reboot দাও (full reboot লাগে না)।",
+        "আবার self-check চালিয়ে ফল মিলিয়ে দেখো, তারপর target অ্যাপ পরীক্ষা করো।"
+      ],
+      "tutorial_en": [
+        "Download HideSU-<version>.zip from the Download Link.",
+        "Install the ZIP from the KernelSU/Magisk manager's Modules tab.",
+        "Open the module WebUI and run the self-check to see the current state.",
+        "Enable the hiding stack from the WebUI and soft-reboot if prompted (no full reboot needed).",
+        "Run the self-check again to compare, then test your target apps."
+      ],
+      "image": "https://opengraph.githubassets.com/1/uamind/HideSU",
+      "downloadUrl": "https://github.com/uamind/HideSU/releases",
+      "downloadLabel": "Download Link",
+      "developer": "uamind",
+      "requirements": "Android 12+, root (KernelSU with SUSFS recommended, or Magisk)",
+      "social": {
+        "github": "https://github.com/uamind/HideSU",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "modules-magisk-pro228099",
+      "name": "Modules Magisk (5-in-1 Toolkit)",
+      "shortName": "Modules Magisk",
+      "category": "System Tools",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "পাঁচ টুল এক মডিউলে — Hosts editor, DND schedule, Bluetooth, task manager, debloat (WebUI)",
+      "purpose_en": "Five tools in one module — hosts editor, scheduled DND, Bluetooth control, task manager and debloat (WebUI)",
+      "desc_bn": "Modules Magisk একটাই installable মডিউলে পাঁচটি টুল দেয়, একটাই WebUI (KsuWebUI, Russian/English) দিয়ে: systemless Hosts editor (block/redirect, subscription list, import), schedule অনুযায়ী Do Not Disturb notification control, Bluetooth media-signal block, memory/process task manager, আর backupসহ system অ্যাপ debloat। Magisk auto-update আছে। Magisk/KernelSU/APatch ও Android 8+ লাগবে; কিছু feature (DND cmd, AVRCP) নতুন firmware চাইতে পারে। Debloat-এর আগে backup নিশ্চিত করো।",
+      "desc_en": "Modules Magisk packs five tools into one installable module with a single WebUI (KsuWebUI, Russian/English): a systemless Hosts editor (block/redirect, subscription lists, bulk import), scheduled Do Not Disturb notification control, Bluetooth media-signal blocking, a memory/process task manager, and system-app debloat with backup. It supports Magisk auto-update. Needs Magisk/KernelSU/APatch and Android 8+; some features (DND via cmd, AVRCP) may need newer firmware. Make sure a backup exists before debloating.",
+      "tutorial_bn": [
+        "Download Link থেকে Modules-Magisk-*.zip download করো।",
+        "Root manager-এর Modules > Install from storage থেকে install করে reboot করো।",
+        "KsuWebUI বা manager-এর WebUI থেকে মডিউলটা খোলো।",
+        "Home-এর কার্ড থেকে Hosts, Notifications, Bluetooth, Tasks বা Debloat — যেটা দরকার খোলো।",
+        "Debloat করার আগে backup অপশন চালু আছে কিনা দেখে নাও।"
+      ],
+      "tutorial_en": [
+        "Download Modules-Magisk-*.zip from the Download Link.",
+        "Install it from your root manager's Modules > Install from storage and reboot.",
+        "Open the module through KsuWebUI or your manager's WebUI.",
+        "Open Hosts, Notifications, Bluetooth, Tasks or Debloat from the home cards as needed.",
+        "Check the backup option is on before debloating anything."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Pro228099/Modules-Magisk",
+      "downloadUrl": "https://github.com/Pro228099/Modules-Magisk/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Pro228099",
+      "requirements": "Android 8+, root (Magisk / KernelSU / APatch), KsuWebUI for the interface",
+      "social": {
+        "github": "https://github.com/Pro228099/Modules-Magisk",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "modul-updater",
+      "name": "Modul-Updater",
+      "shortName": "Modul-Updater",
+      "category": "Module Manager",
+      "type": "Root App",
+      "purpose_bn": "সব installed root মডিউল এক অ্যাপ থেকে update — GitHub Releases/Actions/updateJson যেকোনো source",
+      "purpose_en": "Update all installed root modules from one app — GitHub Releases, Actions or updateJson sources",
+      "desc_bn": "Modul-Updater installed root মডিউলগুলো (Magisk, KernelSU, KernelSU Next, APatch) update করে: প্রতি মডিউলের জন্য source বেছে নেওয়া যায় — GitHub Actions, Releases, pre-release বা updateJson। মডিউল favourite করে filter করা যায়, settings backup করে অন্য ফোনে নেওয়া যায়, চাইলে installed মডিউলের তালিকা ও মডিউলগুলোসহ। Android 12+ ও root লাগবে; GitHub Actions source-এর জন্য নিজের GitHub token লাগবে। Interface অনেক ভাষায় আছে (Englishসহ)।",
+      "desc_en": "Modul-Updater updates your installed root modules (Magisk, KernelSU, KernelSU Next, APatch): for each module you choose where new builds come from — GitHub Actions, Releases, pre-releases or updateJson. Modules can be marked as favourites and filtered, and settings can be backed up and moved to another phone, optionally including the installed-module list and the modules themselves. Needs Android 12+ and root; the GitHub Actions source needs your own GitHub token. The interface is available in many languages including English.",
+      "tutorial_bn": [
+        "Download Link থেকে Modul-Updater APK download করে install করো।",
+        "অ্যাপ খুলে root permission grant করো; installed মডিউলের তালিকা আসবে।",
+        "প্রতি মডিউলের জন্য update source বেছে নাও (Releases / Actions / updateJson)।",
+        "Update থাকলে মডিউলে tap করে নতুন version install করো।",
+        "দরকার হলে Settings থেকে backup বানিয়ে রাখো।"
+      ],
+      "tutorial_en": [
+        "Download and install the Modul-Updater APK from the Download Link.",
+        "Open the app and grant root permission; your installed modules will be listed.",
+        "Choose an update source per module (Releases / Actions / updateJson).",
+        "Tap a module with an update available to install the new version.",
+        "Create a settings backup if you want one."
+      ],
+      "image": "https://opengraph.githubassets.com/1/Temkina/modul-updater-beta",
+      "downloadUrl": "https://github.com/Temkina/modul-updater-beta/releases",
+      "downloadLabel": "Download Link",
+      "developer": "Temkina",
+      "requirements": "Android 12+, root (Magisk / KernelSU / KernelSU Next / APatch)",
+      "social": {
+        "github": "https://github.com/Temkina/modul-updater-beta",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "faa-pyvim",
+      "name": "Faa PyVim",
+      "shortName": "Faa PyVim",
+      "category": "Terminal / Editor",
+      "type": "Magisk / KernelSU / APatch",
+      "purpose_bn": "Terminal-এ modal Vim-স্টাইল text editor — Pythonসহ bundled, pyvim/pynvim/pyvi কমান্ড",
+      "purpose_en": "A modal Vim-style text editor for the terminal — bundled Python, pyvim/pynvim/pyvi commands",
+      "desc_bn": "Faa PyVim একটি Magisk/KernelSU/APatch মডিউল যা terminal-এ চলা modal text editor PyVim দেয়: NORMAL/INSERT/REPLACE/VISUAL/VISUAL LINE মোড, h/j/k/l navigationসহ Vim-স্টাইল কাজ। Built-in variant-এ Python 3.14.7 (arm64) ও সব dependency bundled থাকে, আলাদা Python মডিউল লাগে না; Single variant হালকা, কিন্তু বাইরের Python মডিউল লাগে — দুটোর একটা মাত্র install করো, দুটোই একই id ব্যবহার করে। কমান্ড: pyvim, pynvim, pyvi (আসল vi/vim অক্ষত থাকে)।",
+      "desc_en": "Faa PyVim is a Magisk/KernelSU/APatch module providing PyVim, a modal terminal text editor: NORMAL/INSERT/REPLACE/VISUAL/VISUAL LINE modes with Vim-style h/j/k/l navigation. The Built-in variant bundles Python 3.14.7 (arm64) and all dependencies, so no separate Python module is needed; the Single variant is lighter but needs an external Python module — install only one of them, both share the same module id. Commands: pyvim, pynvim and pyvi (the ROM's own vi/vim stay untouched).",
+      "tutorial_bn": [
+        "Download Link থেকে faapyvim_*_Built-in.zip download করো (Pythonসহ; Single নিলে আলাদা Python মডিউল লাগবে)।",
+        "Root manager-এর Modules > Install from storage থেকে install করে reboot করো।",
+        "Terminal অ্যাপ খুলে su দাও।",
+        "pyvim <file> লিখে editor খোলো।",
+        "i চেপে INSERT মোডে লেখো, Esc দিয়ে NORMAL-এ ফিরে :wq দিয়ে save করে বের হও।"
+      ],
+      "tutorial_en": [
+        "Download faapyvim_*_Built-in.zip from the Download Link (includes Python; the Single variant needs a separate Python module).",
+        "Install it from your root manager's Modules > Install from storage and reboot.",
+        "Open a terminal app and run su.",
+        "Open the editor with pyvim <file>.",
+        "Press i for INSERT mode, Esc back to NORMAL, and :wq to save and quit."
+      ],
+      "image": "https://opengraph.githubassets.com/1/FaaRamadhann/Faa-PyVim",
+      "downloadUrl": "https://github.com/FaaRamadhann/Faa-PyVim/releases",
+      "downloadLabel": "Download Link",
+      "developer": "FaaRamadhann",
+      "requirements": "arm64 Android, root (Magisk / KernelSU / APatch); Built-in variant includes Python",
+      "social": {
+        "github": "https://github.com/FaaRamadhann/Faa-PyVim",
         "telegram": "",
         "website": "",
         "x": "",
