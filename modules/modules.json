@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797325541,
+  "updatedAt": 1797325805,
   "modules": [
     {
       "id": "kernelsu",
@@ -42881,6 +42881,80 @@
       "requirements": "Samsung Galaxy One UI, Vector (libxposed API 102), Apple Music",
       "social": {
         "github": "https://github.com/OneUI-Mods/GalaxyDownmixer",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "vivo-keyguard-notif-unlock",
+      "name": "VivoKeyguardNotifUnlock",
+      "shortName": "VivoKeyguardNotifUnlock",
+      "category": "Lockscreen / Notifications / OriginOS",
+      "type": "LSPosed",
+      "purpose_bn": "vivo lockscreen-এ সব পুরনো notification দেখানো",
+      "purpose_en": "Show all past notifications on the vivo lock screen",
+      "desc_bn": "Modern LSPosed module (libxposed API 102) যা vivo OriginOS-এর lockscreen-এ শুধু এই lock session-এর নয়, আগের সব historical notification-ও দেখায় — privacy/focus mode-সহ vivo-র বাকি filter ঠিক রেখে। Android 17 / OriginOS 7-এ tested, scope শুধু System UI।",
+      "desc_en": "A modern LSPosed module (libxposed API 102) that shows all historical notifications on the vivo OriginOS lock screen, not just ones received during the current lock session — while keeping vivo's other filters such as privacy and focus mode. Tested on Android 17 / OriginOS 7; scope is System UI only.",
+      "tutorial_bn": [
+        "Download Link থেকে VivoKeyguardNotifUnlock APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ শুধু System UI (com.android.systemui) select করো।",
+        "ফোন reboot করো, দরকার হলে target app force-stop করে আবার খোলো।",
+        "ফোন lock করে পুরনো notification গুলো lockscreen-এ দেখা যাচ্ছে কিনা check করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the VivoKeyguardNotifUnlock APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Select only System UI (com.android.systemui) in the scope.",
+        "Reboot the phone, and force-stop then reopen the target app if needed.",
+        "Lock the phone and check the older notifications appear on the lock screen."
+      ],
+      "image": "https://opengraph.githubassets.com/1/lomglong8888/VivoKeyguardNotifUnlock",
+      "downloadUrl": "https://github.com/lomglong8888/VivoKeyguardNotifUnlock/releases",
+      "downloadLabel": "Download Link",
+      "developer": "lomglong8888",
+      "requirements": "vivo OriginOS 7 (Android 17), KernelSU + Zygisk Next + LSPosed (libxposed API 102)",
+      "social": {
+        "github": "https://github.com/lomglong8888/VivoKeyguardNotifUnlock",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      }
+    },
+    {
+      "id": "hyperfcm",
+      "name": "HyperFCM",
+      "shortName": "HyperFCM",
+      "category": "Notifications / Push / HyperOS",
+      "type": "LSPosed",
+      "purpose_bn": "HyperOS China ROM-এ FCM push notification ঠিকমতো পৌঁছানো",
+      "purpose_en": "Make FCM push notifications arrive reliably on HyperOS China ROMs",
+      "desc_bn": "LSPosed module যা Xiaomi HyperOS 4 China ROM-এ Firebase Cloud Messaging (FCM) push stopped/frozen app-এও পৌঁছে দেয়, Google Play services-কে freezer থেকে বাঁচিয়ে connected রাখে, আর lockscreen-এ allowed app-এর notification দেখানোসহ আরও option দেয়। শুধু HyperOS 4 (Android 17) supported।",
+      "desc_en": "An LSPosed module that makes Firebase Cloud Messaging (FCM) push notifications arrive reliably on Xiaomi HyperOS 4 China ROMs, including for stopped or frozen apps; it keeps Google Play services connected past the freezer and adds options such as showing allowed apps on the lock screen. Only HyperOS 4 (Android 17) is supported.",
+      "tutorial_bn": [
+        "Download Link থেকে HyperFCM APK download করে install করো।",
+        "LSPosed/Vector Manager-এ module enable করো।",
+        "Scope-এ recommended scope select করো; lockscreen/alert option-এর জন্য System UI-ও লাগবে।",
+        "ফোন reboot করো, দরকার হলে target app force-stop করে আবার খোলো।",
+        "Module app খুলে যেসব app-এর push চাও সেগুলো allow করে hook status check করো।"
+      ],
+      "tutorial_en": [
+        "Download and install the HyperFCM APK from the Download Link.",
+        "Enable the module in LSPosed/Vector Manager.",
+        "Select the recommended scope; System UI is also needed for the lock-screen and alert options.",
+        "Reboot the phone, and force-stop then reopen the target app if needed.",
+        "Open the module app, allow the apps whose push you want, and check the hook status."
+      ],
+      "image": "https://opengraph.githubassets.com/1/kenanjkm/HyperFCM",
+      "downloadUrl": "https://github.com/kenanjkm/HyperFCM/releases",
+      "downloadLabel": "Download Link",
+      "developer": "kenanjkm",
+      "requirements": "Xiaomi HyperOS 4 China ROM (Android 17), LSPosed",
+      "social": {
+        "github": "https://github.com/kenanjkm/HyperFCM",
         "telegram": "",
         "website": "",
         "x": "",
