@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1797352631,
+  "updatedAt": 1797352887,
   "modules": [
     {
       "id": "kernelsu",
@@ -49622,6 +49622,43 @@
         "Install/flash the ZIP with Install from storage.",
         "Reboot the phone.",
         "After rebooting, check lock screen touch works; the watchdog heals touch failures automatically. Use only on Galaxy A50 GSI/Treble ROMs."
+      ]
+    },
+    {
+      "id": "hypergallery-maps",
+      "name": "HyperGallery Maps",
+      "shortName": "HyperGallery Maps",
+      "category": "Xiaomi / HyperOS Tweaks",
+      "type": "LSPosed / Vector",
+      "purpose_bn": "Xiaomi HyperOS Gallery-তে Baidu map বদলে Google Maps ও নিজের ভাষায় location নাম আনা",
+      "purpose_en": "Replace Baidu Maps in Xiaomi HyperOS Gallery with Google Maps and location names in your own language",
+      "desc_bn": "হালকা headless LSPosed module (libxposed API 101/102) যা HyperOS Gallery-র Baidu Maps tile ও hardcoded Chinese reverse geocoding বদলে Google Maps tile এবং ফোনের ভাষায় Android Geocoder বসায়। Map Album ও Photo Details mini-map দুটোতেই কাজ করে, China-র বাইরে photo pin-এর coordinate drift ঠিক করে, আর Google না পেলে Baidu-তে fallback করে।",
+      "desc_en": "A lightweight headless LSPosed module (libxposed API 101/102) that replaces Baidu Maps tiles and hardcoded Chinese reverse geocoding in Xiaomi HyperOS Gallery with Google Maps tiles and Android's global Geocoder in your system language. It works in both the Map Album and the Photo Details mini-map, fixes coordinate drift for photo pins outside mainland China, and falls back to Baidu if Google is unreachable.",
+      "image": "https://opengraph.githubassets.com/1/thisismartinn/hyper-gallery-maps",
+      "downloadUrl": "https://github.com/thisismartinn/hyper-gallery-maps/releases",
+      "downloadLabel": "Download Link",
+      "developer": "thisismartinn",
+      "requirements": "LSPosed / Vector (libxposed API 101/102), Xiaomi HyperOS Gallery, root",
+      "social": {
+        "github": "https://github.com/thisismartinn/hyper-gallery-maps",
+        "telegram": "",
+        "website": "",
+        "x": "",
+        "youtube": ""
+      },
+      "tutorial_bn": [
+        "Download Link থেকে সর্বশেষ HyperGallery Maps APK download করে install করো।",
+        "LSPosed/Vector Manager খুলে HyperGallery Maps module enable করো।",
+        "Scope-এ com.hyper.gallery.plugin ও com.miui.gallery দুটোই রাখো।",
+        "Gallery (com.miui.gallery) ও Gallery Components (com.hyper.gallery.plugin) force-stop করো।",
+        "Gallery খুলে Map Album-এ Google Maps ও নিজের ভাষায় location নাম দেখা যাচ্ছে কিনা যাচাই করো। পুরনো Chinese নাম বদলাতে Gallery app data clear করে re-scan হতে দাও (local photo মুছবে না)।"
+      ],
+      "tutorial_en": [
+        "Download the latest HyperGallery Maps APK from the Download Link and install it.",
+        "Open LSPosed/Vector Manager and enable the HyperGallery Maps module.",
+        "Make sure the scope includes both com.hyper.gallery.plugin and com.miui.gallery.",
+        "Force-stop Gallery (com.miui.gallery) and Gallery Components (com.hyper.gallery.plugin).",
+        "Open Gallery and check the Map Album shows Google Maps with location names in your language. To refresh old Chinese names, clear Gallery app data and let it re-scan (local photos are not deleted)."
       ]
     }
   ]
