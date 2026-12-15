@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1797294293,
+ "updatedAt": 1797294594,
  "modules": [
   {
    "id": "kernelsu",
@@ -32737,6 +32737,43 @@
     "Reboot the phone normally.",
     "Open the module management screen and configure the app list, Night Freeze and the MCS switch.",
     "Use the status check to confirm the hooks are active, test a real lock-screen notification, then keep your long-term settings."
+   ]
+  },
+  {
+   "id": "finasu",
+   "name": "FinaSU",
+   "shortName": "FinaSU",
+   "category": "Root / Customization",
+   "type": "KernelSU",
+   "purpose_bn": "KernelSU-ভিত্তিক রুট, বিল্ট-ইন Zygisk, SUSFS ও থিম/ফন্ট কাস্টমাইজেশনসহ",
+   "purpose_en": "KernelSU-based root with built-in Zygisk, SUSFS and theme/font customization",
+   "desc_bn": "FinaSU KernelSU-এর ওপর তৈরি একটি কার্নেল-ভিত্তিক রুট সলিউশন: whitelist-ভিত্তিক su ও root access management, overlayfs module system, বিল্ট-ইন FolkZygisk engine, Sui extension (Shizuku API), SUSFS support এবং kernel-level hiding। এর manager-এ আছে .fpt থিম ও online theme store, multi-page wallpaper, custom font, launcher icon switcher, module repository browsing ও one-tap install। GKI kernel 5.10+ সুপারিশ করা হয়; LKM, patched boot image বা AnyKernel3 দিয়ে install করা যায়।",
+   "desc_en": "FinaSU is a kernel-based root solution built on KernelSU: whitelist-based su and root access management, an overlayfs module system, the built-in FolkZygisk engine, the Sui extension serving the Shizuku API, SUSFS support and kernel-level hiding. Its manager offers .fpt themes with an online theme store, multi-page wallpapers, custom fonts, a launcher icon switcher, module repository browsing and one-tap installation. A GKI 5.10+ kernel is recommended; install via LKM, a patched boot image or an AnyKernel3 package.",
+   "image": "https://opengraph.githubassets.com/1/LyraVoid/FinaSU",
+   "downloadUrl": "https://github.com/LyraVoid/FinaSU/releases",
+   "downloadLabel": "Download Link",
+   "developer": "LyraVoid",
+   "requirements": "ARM64, GKI kernel 5.10+ recommended (4.14+ manual kernel build)",
+   "social": {
+    "github": "https://github.com/LyraVoid",
+    "telegram": "https://t.me/FinaSU",
+    "website": "",
+    "x": "",
+    "youtube": ""
+   },
+   "tutorial_bn": [
+    "Download Link থেকে FinaSU Manager APK আর তোমার কার্নেলের জন্য ঠিক LKM (kernelsu.ko) বা kernel bundle download করো।",
+    "আগে boot/init_boot image-এর backup রাখো — ভুল ফাইল flash করলে bootloop হতে পারে।",
+    "Manager APK install করে খোলো, তারপর নির্দেশমতো LKM load বা boot image patch করে flash করো (AnyKernel3 package থাকলে recovery দিয়েও করা যায়)।",
+    "ফোন reboot করে Manager-এ root active দেখাচ্ছে কিনা যাচাই করো।",
+    "Manager থেকে module install, FolkZygisk/Sui চালু, আর থিম, wallpaper ও font নিজের মতো সাজিয়ে নাও।"
+   ],
+   "tutorial_en": [
+    "From the Download Link, get the FinaSU Manager APK and the correct LKM (kernelsu.ko) or kernel bundle for your kernel.",
+    "Back up your boot/init_boot image first — flashing a wrong file can cause a bootloop.",
+    "Install and open the Manager APK, then load the LKM or patch and flash the boot image as instructed (an AnyKernel3 package can also be flashed in recovery).",
+    "Reboot the phone and confirm root shows as active in the Manager.",
+    "Install modules from the Manager, enable FolkZygisk/Sui, and set up themes, wallpapers and fonts your way."
    ]
   }
  ]
