@@ -1,6 +1,6 @@
 {
-  "version": 1768,
-  "updated": "2026-12-18T20:19:23+06:00",
+  "version": 1769,
+  "updated": "2026-12-18T20:24:40+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -28508,6 +28508,22 @@
           "New York"
         ]
       }
+    },
+    {
+      "id": "screen-20261218-205",
+      "name": "Hour Marks 60",
+      "layout": "analog_numerals",
+      "accent": "#78C8FF",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "steps"
+      ],
+      "params": {
+        "numerals": true
+      }
     }
   ],
   "sections": {
@@ -55211,6 +55227,24 @@
         "params": {
           "radius": 16,
           "opacity": 0.9
+        }
+      },
+      {
+        "id": "font-20261218-205",
+        "name": "Sans Light 1507",
+        "family": "sans-light",
+        "weight": 300,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#F040FB",
+        "color2": "#A855F7",
+        "shape": "pill",
+        "font": "light",
+        "glyph": "f034",
+        "style": "liquid",
+        "params": {
+          "radius": 20,
+          "opacity": 0.95
         }
       }
     ],
@@ -90494,6 +90528,28 @@
         "shape": "circle",
         "glyph": "f017",
         "style": "transparent"
+      },
+      {
+        "id": "clock-20261218-205",
+        "name": "Word Time 1504",
+        "layout": "word_clock",
+        "accent": "#5AC8FA",
+        "font": "serif",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "battery"
+        ],
+        "params": {
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "clock",
+        "color": "#5AC8FA",
+        "color2": "#A855F7",
+        "shape": "squircle",
+        "glyph": "f252",
+        "style": "glass"
       }
     ],
     "animations": [
@@ -117262,6 +117318,24 @@
         "font": "bold",
         "glyph": "f008",
         "style": "minimal"
+      },
+      {
+        "id": "anim-20261218-205",
+        "name": "Breathing Glow 1506",
+        "kind": "breathe",
+        "target": "clock",
+        "params": {
+          "period_ms": 3000,
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#FFFFFF",
+        "color2": "#78C8FF",
+        "shape": "squircle",
+        "font": "regular",
+        "glyph": "f04b",
+        "style": "bold"
       }
     ],
     "effects": [
@@ -143204,6 +143278,22 @@
         "font": "elegant",
         "glyph": "f0d0",
         "style": "liquid"
+      },
+      {
+        "id": "effect-20261218-205",
+        "name": "Frosted Glass 1507",
+        "kind": "glass",
+        "params": {
+          "radius": 24,
+          "opacity": 0.9
+        },
+        "category": "effect",
+        "color": "#5AC8FA",
+        "color2": "#A855F7",
+        "shape": "ring",
+        "font": "bold",
+        "glyph": "f005",
+        "style": "clear"
       }
     ],
     "designs": [
@@ -177814,6 +177904,28 @@
         "shape": "ring",
         "glyph": "f3c1",
         "style": "bold"
+      },
+      {
+        "id": "lock-20261218-205",
+        "name": "Minimal Night 1508",
+        "layout": "lock_minimal",
+        "accent": "#F040FB",
+        "font": "regular",
+        "time_size": "medium",
+        "elements": [
+          "date"
+        ],
+        "params": {
+          "wallpaper": "night",
+          "radius": 12,
+          "opacity": 0.95
+        },
+        "category": "lock_template",
+        "color": "#F040FB",
+        "color2": "#A855F7",
+        "shape": "diamond",
+        "glyph": "f015",
+        "style": "liquid"
       }
     ],
     "fingerprints": [
@@ -201448,6 +201560,21 @@
         "shape": "outline_circle",
         "font": "mono",
         "glyph": "f3ed"
+      },
+      {
+        "id": "fp-20261218-205",
+        "name": "White Print 1514",
+        "style": "white",
+        "params": {
+          "radius": 32,
+          "opacity": 1.0
+        },
+        "category": "fingerprint",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "glass_disc",
+        "font": "rounded",
+        "glyph": "f004"
       }
     ],
     "wallpapers": [
@@ -233478,6 +233605,28 @@
         "font": "rounded",
         "glyph": "f186",
         "style": "outline"
+      },
+      {
+        "id": "wall-20261218-205",
+        "name": "Sunset Depth 1507",
+        "kind": "sunset",
+        "colors": [
+          "#FFFFFF",
+          "#78C8FF"
+        ],
+        "depth": true,
+        "params": {
+          "subject": "person",
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "wallpaper",
+        "color": "#FFFFFF",
+        "color2": "#78C8FF",
+        "shape": "ring",
+        "font": "bold",
+        "glyph": "f1fc",
+        "style": "bold"
       }
     ],
     "face_unlock": [
@@ -263121,6 +263270,26 @@
           "radius": 12,
           "opacity": 0.95
         }
+      },
+      {
+        "id": "face-20261218-205",
+        "name": "Teal Squircle 1499",
+        "frame": "squircle",
+        "face": "two_tone",
+        "extra": "none",
+        "tick_style": "bold",
+        "tick_color": "#2EC4B6",
+        "category": "face",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "mono",
+        "glyph": "f06e",
+        "style": "gradient",
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
+        }
       }
     ],
     "symbols": [
@@ -285229,6 +285398,21 @@
         "params": {
           "radius": 16,
           "opacity": 1.0
+        }
+      },
+      {
+        "id": "symbol-20261218-205",
+        "name": "Leaf symbol 1482",
+        "glyph": "f06c",
+        "color": "#A855F7",
+        "category": "symbol",
+        "color2": "#5AC8FA",
+        "shape": "capsule",
+        "font": "elegant",
+        "style": "liquid",
+        "params": {
+          "radius": 20,
+          "opacity": 0.85
         }
       }
     ],
@@ -311782,6 +311966,24 @@
         "font": "bold",
         "glyph": "f004",
         "style": "neon"
+      },
+      {
+        "id": "live-20261218-205",
+        "name": "Butterflies fast 1482",
+        "kind": "butterflies",
+        "params": {
+          "speed": 1.4,
+          "tint": "#FFFFFF",
+          "radius": 24,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#FFFFFF",
+        "color2": "#78C8FF",
+        "shape": "blob",
+        "font": "regular",
+        "glyph": "f06c",
+        "style": "outline"
       }
     ],
     "widgets": [
@@ -335372,6 +335574,22 @@
         "shape": "diamond",
         "font": "mono",
         "glyph": "f247"
+      },
+      {
+        "id": "widget-20261218-205",
+        "name": "Steps Clear Glass 1482",
+        "kind": "steps",
+        "style": "clear",
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "widget",
+        "color": "#30D158",
+        "color2": "#FFD60A",
+        "shape": "hexagon",
+        "font": "rounded",
+        "glyph": "f009"
       }
     ],
     "buttons": [
@@ -357505,6 +357723,21 @@
         "font": "mono",
         "glyph": "f111",
         "style": "minimal"
+      },
+      {
+        "id": "button-20261218-205",
+        "name": "Teal round button 1482",
+        "color": "#30D158",
+        "params": {
+          "radius": 999,
+          "opacity": 1.0
+        },
+        "category": "button",
+        "color2": "#FFD60A",
+        "shape": "glass_disc",
+        "font": "rounded",
+        "glyph": "f192",
+        "style": "bold"
       }
     ],
     "dates": [
@@ -385418,6 +385651,25 @@
         "shape": "diamond",
         "font": "bold",
         "glyph": "f783"
+      },
+      {
+        "id": "date-20261218-205",
+        "name": "Arc Date 1470",
+        "style": "arc",
+        "params": {
+          "format": "EEE d MMM",
+          "show_weekday": true,
+          "show_year": false,
+          "align": "center",
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "date",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "regular",
+        "glyph": "f274"
       }
     ],
     "batteries": [
@@ -411862,6 +412114,24 @@
         "shape": "diamond",
         "font": "bold",
         "glyph": "f242"
+      },
+      {
+        "id": "battery-20261218-205",
+        "name": "Segmented Battery 1470",
+        "style": "segmented",
+        "params": {
+          "show_percent": false,
+          "segments": 5,
+          "show_bolt": false,
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "battery",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "regular",
+        "glyph": "f0e7"
       }
     ],
     "backgrounds": [
@@ -438306,6 +438576,24 @@
         "shape": "diamond",
         "font": "bold",
         "glyph": "f1fc"
+      },
+      {
+        "id": "background-20261218-205",
+        "name": "Fine Grid 1470",
+        "style": "grid",
+        "params": {
+          "angle": 0,
+          "stars": false,
+          "blur": 0,
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "background",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "regular",
+        "glyph": "f0c2"
       }
     ]
   }
