@@ -1,6 +1,6 @@
 {
-  "version": 2121,
-  "updated": "2026-12-20T03:29:18+06:00",
+  "version": 2122,
+  "updated": "2026-12-20T03:34:09+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -34111,6 +34111,22 @@
         "battery"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261220-43",
+      "name": "Halo 72",
+      "layout": "ring_clock",
+      "accent": "#F5A623",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "battery_ring"
+      ],
+      "params": {
+        "ring": "battery"
+      }
     }
   ],
   "sections": {
@@ -67168,6 +67184,24 @@
         "params": {
           "radius": 20,
           "opacity": 0.95
+        }
+      },
+      {
+        "id": "font-20261220-43",
+        "name": "Serif Elegant 1860",
+        "family": "serif",
+        "weight": 400,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "serif",
+        "glyph": "f035",
+        "style": "outline",
+        "params": {
+          "radius": 24,
+          "opacity": 1.0
         }
       }
     ],
@@ -110802,6 +110836,33 @@
         "shape": "arc",
         "glyph": "f017",
         "style": "transparent"
+      },
+      {
+        "id": "clock-20261220-43",
+        "name": "Ring Steps 1857",
+        "layout": "analog_rings",
+        "accent": "#78C8FF",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "steps",
+          "battery_ring"
+        ],
+        "params": {
+          "rings": [
+            "battery",
+            "steps"
+          ],
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "clock",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "ring",
+        "glyph": "f252",
+        "style": "glass"
       }
     ],
     "animations": [
@@ -143924,6 +143985,24 @@
         "font": "regular",
         "glyph": "f04b",
         "style": "glass"
+      },
+      {
+        "id": "anim-20261220-43",
+        "name": "Pulse Rings 1859",
+        "kind": "pulse",
+        "target": "fingerprint",
+        "params": {
+          "rings": 3,
+          "radius": 20,
+          "opacity": 0.95
+        },
+        "category": "animation",
+        "color": "#50F0B4",
+        "color2": "#2EC4B6",
+        "shape": "pill",
+        "font": "light",
+        "glyph": "f021",
+        "style": "neon"
       }
     ],
     "effects": [
@@ -176019,6 +176098,22 @@
         "font": "mono",
         "glyph": "f185",
         "style": "glass"
+      },
+      {
+        "id": "effect-20261220-43",
+        "name": "Soft Shadow 1860",
+        "kind": "shadow",
+        "params": {
+          "radius": 16,
+          "opacity": 0.85
+        },
+        "category": "effect",
+        "color": "#FFAA50",
+        "color2": "#FFD60A",
+        "shape": "circle",
+        "font": "rounded",
+        "glyph": "f0d0",
+        "style": "neon"
       }
     ],
     "designs": [
@@ -218807,6 +218902,29 @@
         "shape": "capsule",
         "glyph": "f023",
         "style": "soft"
+      },
+      {
+        "id": "lock-20261220-43",
+        "name": "Top Clock Sunset 1861",
+        "layout": "lock_top_clock",
+        "accent": "#50F0B4",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {
+          "wallpaper": "sunset",
+          "radius": 28,
+          "opacity": 0.95
+        },
+        "category": "lock_template",
+        "color": "#50F0B4",
+        "color2": "#2EC4B6",
+        "shape": "outline_circle",
+        "glyph": "f015",
+        "style": "liquid"
       }
     ],
     "fingerprints": [
@@ -248044,6 +248162,21 @@
         "shape": "squircle",
         "font": "regular",
         "glyph": "f023"
+      },
+      {
+        "id": "fp-20261220-43",
+        "name": "Blue Print 1867",
+        "style": "blue",
+        "params": {
+          "radius": 20,
+          "opacity": 0.95
+        },
+        "category": "fingerprint",
+        "color": "#F040FB",
+        "color2": "#A855F7",
+        "shape": "pill",
+        "font": "light",
+        "glyph": "f3ed"
       }
     ],
     "wallpapers": [
@@ -287664,6 +287797,27 @@
         "font": "mono",
         "glyph": "f186",
         "style": "outline"
+      },
+      {
+        "id": "wall-20261220-43",
+        "name": "Minimal Dark 1860",
+        "kind": "minimal",
+        "colors": [
+          "#FF6B35",
+          "#FF5A8C"
+        ],
+        "depth": false,
+        "params": {
+          "radius": 20,
+          "opacity": 0.85
+        },
+        "category": "wallpaper",
+        "color": "#FF6B35",
+        "color2": "#FF5A8C",
+        "shape": "capsule",
+        "font": "rounded",
+        "glyph": "f03e",
+        "style": "soft"
       }
     ],
     "face_unlock": [
@@ -324367,6 +324521,26 @@
           "radius": 24,
           "opacity": 0.9
         }
+      },
+      {
+        "id": "face-20261220-43",
+        "name": "Magenta Scan 1852",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "scan",
+        "tick_style": "bold",
+        "tick_color": "#F040FB",
+        "category": "face",
+        "color": "#F040FB",
+        "color2": "#A855F7",
+        "shape": "outline_circle",
+        "font": "regular",
+        "glyph": "f11a",
+        "style": "soft",
+        "params": {
+          "radius": 28,
+          "opacity": 0.95
+        }
       }
     ],
     "symbols": [
@@ -351770,6 +351944,21 @@
         "params": {
           "radius": 32,
           "opacity": 0.9
+        }
+      },
+      {
+        "id": "symbol-20261220-43",
+        "name": "Shield symbol 1835",
+        "glyph": "f3ed",
+        "color": "#34C77B",
+        "category": "symbol",
+        "color2": "#50FF8C",
+        "shape": "diamond",
+        "font": "light",
+        "style": "liquid",
+        "params": {
+          "radius": 12,
+          "opacity": 0.95
         }
       }
     ],
@@ -384677,6 +384866,24 @@
         "font": "elegant",
         "glyph": "f004",
         "style": "transparent"
+      },
+      {
+        "id": "live-20261220-43",
+        "name": "Couple moon soft 1835",
+        "kind": "couple_moon",
+        "params": {
+          "speed": 0.9,
+          "tint": "#F5A623",
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "squircle",
+        "font": "bold",
+        "glyph": "f06c",
+        "style": "glass"
       }
     ],
     "widgets": [
@@ -413915,6 +414122,22 @@
         "shape": "hexagon",
         "font": "rounded",
         "glyph": "f009"
+      },
+      {
+        "id": "widget-20261220-43",
+        "name": "Alarm transparent 1835",
+        "kind": "alarm",
+        "style": "transparent",
+        "params": {
+          "radius": 20,
+          "opacity": 0.85
+        },
+        "category": "widget",
+        "color": "#0A84FF",
+        "color2": "#5AC8FA",
+        "shape": "capsule",
+        "font": "condensed",
+        "glyph": "f00a"
       }
     ],
     "buttons": [
@@ -441343,6 +441566,21 @@
         "font": "serif",
         "glyph": "f111",
         "style": "minimal"
+      },
+      {
+        "id": "button-20261220-43",
+        "name": "Orange squircle button 1835",
+        "color": "#BE8CFF",
+        "params": {
+          "radius": 18,
+          "opacity": 1.0
+        },
+        "category": "button",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "mono",
+        "glyph": "f192",
+        "style": "bold"
       }
     ],
     "dates": [
@@ -475963,6 +476201,25 @@
         "shape": "arc",
         "font": "serif",
         "glyph": "f073"
+      },
+      {
+        "id": "date-20261220-43",
+        "name": "Big Day Number 1823",
+        "style": "big_day",
+        "params": {
+          "format": "d",
+          "show_weekday": true,
+          "show_year": false,
+          "align": "center",
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "date",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "ring",
+        "font": "mono",
+        "glyph": "f133"
       }
     ],
     "batteries": [
@@ -508761,6 +509018,24 @@
         "shape": "arc",
         "font": "serif",
         "glyph": "f240"
+      },
+      {
+        "id": "battery-20261220-43",
+        "name": "Wave Battery 1823",
+        "style": "wave",
+        "params": {
+          "show_percent": true,
+          "ring_width": 0,
+          "show_bolt": true,
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "battery",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "ring",
+        "font": "mono",
+        "glyph": "f241"
       }
     ],
     "backgrounds": [
@@ -541559,6 +541834,24 @@
         "shape": "arc",
         "font": "serif",
         "glyph": "f03e"
+      },
+      {
+        "id": "background-20261220-43",
+        "name": "Nebula Cloud 1823",
+        "style": "nebula",
+        "params": {
+          "angle": 60,
+          "stars": true,
+          "blur": 36,
+          "radius": 32,
+          "opacity": 0.9
+        },
+        "category": "background",
+        "color": "#78C8FF",
+        "color2": "#0A84FF",
+        "shape": "ring",
+        "font": "mono",
+        "glyph": "f53f"
       }
     ]
   }
