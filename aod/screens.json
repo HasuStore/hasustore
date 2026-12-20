@@ -1,6 +1,6 @@
 {
-  "version": 2274,
-  "updated": "2026-12-20T16:29:06+06:00",
+  "version": 2275,
+  "updated": "2026-12-20T16:34:15+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -36536,6 +36536,20 @@
         "dots"
       ],
       "params": {}
+    },
+    {
+      "id": "screen-20261220-196",
+      "name": "Stacked Hours 77",
+      "layout": "stacked_time",
+      "accent": "#50FF8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "weather",
+        "battery"
+      ],
+      "params": {}
     }
   ],
   "sections": {
@@ -72347,6 +72361,24 @@
         "params": {
           "radius": 12,
           "opacity": 0.95
+        }
+      },
+      {
+        "id": "font-20261220-196",
+        "name": "Mono Terminal 2013",
+        "family": "mono",
+        "weight": 400,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f035",
+        "style": "outline",
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
         }
       }
     ],
@@ -119603,6 +119635,29 @@
         "shape": "pill",
         "glyph": "f254",
         "style": "liquid"
+      },
+      {
+        "id": "clock-20261220-196",
+        "name": "Moon Night 2010",
+        "layout": "moon_phase",
+        "accent": "#2EC4B6",
+        "font": "serif",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "moon",
+          "battery"
+        ],
+        "params": {
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "clock",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "rounded_rect",
+        "glyph": "f2f2",
+        "style": "clear"
       }
     ],
     "animations": [
@@ -155479,6 +155534,24 @@
         "font": "bold",
         "glyph": "f04b",
         "style": "glass"
+      },
+      {
+        "id": "anim-20261220-196",
+        "name": "Scan Beam 2012",
+        "kind": "scan",
+        "target": "fingerprint",
+        "params": {
+          "speed": "slow",
+          "radius": 12,
+          "opacity": 0.95
+        },
+        "category": "animation",
+        "color": "#FFD60A",
+        "color2": "#FFAA3C",
+        "shape": "diamond",
+        "font": "regular",
+        "glyph": "f021",
+        "style": "neon"
       }
     ],
     "effects": [
@@ -190242,6 +190315,22 @@
         "font": "regular",
         "glyph": "f186",
         "style": "transparent"
+      },
+      {
+        "id": "effect-20261220-196",
+        "name": "Neon Outline 2013",
+        "kind": "neon",
+        "params": {
+          "radius": 2,
+          "opacity": 1.0
+        },
+        "category": "effect",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f185",
+        "style": "glass"
       }
     ],
     "designs": [
@@ -236574,6 +236663,29 @@
         "shape": "hexagon",
         "glyph": "f03e",
         "style": "gradient"
+      },
+      {
+        "id": "lock-20261220-196",
+        "name": "Bottom Clock Forest 2014",
+        "layout": "lock_bottom_clock",
+        "accent": "#FFAA50",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather"
+        ],
+        "params": {
+          "wallpaper": "forest",
+          "radius": 20,
+          "opacity": 0.85
+        },
+        "category": "lock_template",
+        "color": "#FFAA50",
+        "color2": "#FFD60A",
+        "shape": "capsule",
+        "glyph": "f023",
+        "style": "minimal"
       }
     ],
     "fingerprints": [
@@ -268243,6 +268355,22 @@
         "shape": "capsule",
         "font": "condensed",
         "glyph": "f577"
+      },
+      {
+        "id": "fp-20261220-196",
+        "name": "Fluid Halo 2020",
+        "style": "fluid_halo",
+        "params": {
+          "glow": true,
+          "radius": 24,
+          "opacity": 0.9
+        },
+        "category": "fingerprint",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "blob",
+        "font": "elegant",
+        "glyph": "f023"
       }
     ],
     "wallpapers": [
@@ -311154,6 +311282,27 @@
         "font": "regular",
         "glyph": "f53f",
         "style": "soft"
+      },
+      {
+        "id": "wall-20261220-196",
+        "name": "Ocean Glass 2013",
+        "kind": "ocean",
+        "colors": [
+          "#BE8CFF",
+          "#FF8CC8"
+        ],
+        "depth": false,
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "wallpaper",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f186",
+        "style": "gradient"
       }
     ],
     "face_unlock": [
@@ -350917,6 +351066,26 @@
           "radius": 28,
           "opacity": 0.85
         }
+      },
+      {
+        "id": "face-20261220-196",
+        "name": "Orbit Face 2005",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "orbit",
+        "tick_style": "normal",
+        "tick_color": "#F5A623",
+        "category": "face",
+        "color": "#F5A623",
+        "color2": "#FF6B35",
+        "shape": "ring",
+        "font": "condensed",
+        "glyph": "f007",
+        "style": "bold",
+        "params": {
+          "radius": 32,
+          "opacity": 0.9
+        }
       }
     ],
     "symbols": [
@@ -380615,6 +380784,21 @@
         "params": {
           "radius": 24,
           "opacity": 1.0
+        }
+      },
+      {
+        "id": "symbol-20261220-196",
+        "name": "Fire symbol 1988",
+        "glyph": "f06d",
+        "color": "#FF6B35",
+        "category": "symbol",
+        "color2": "#FF5A8C",
+        "shape": "arc",
+        "font": "rounded",
+        "style": "transparent",
+        "params": {
+          "radius": 28,
+          "opacity": 0.85
         }
       }
     ],
@@ -416276,6 +416460,24 @@
         "font": "condensed",
         "glyph": "f004",
         "style": "liquid"
+      },
+      {
+        "id": "live-20261220-196",
+        "name": "Cat playful 1988",
+        "kind": "cat",
+        "params": {
+          "speed": 1.3,
+          "tint": "#5AC8FA",
+          "radius": 16,
+          "opacity": 0.9
+        },
+        "category": "animation",
+        "color": "#5AC8FA",
+        "color2": "#A855F7",
+        "shape": "squircle",
+        "font": "elegant",
+        "glyph": "f06c",
+        "style": "clear"
       }
     ],
     "widgets": [
@@ -447962,6 +448164,22 @@
         "shape": "diamond",
         "font": "light",
         "glyph": "f247"
+      },
+      {
+        "id": "widget-20261220-196",
+        "name": "Steps Clear Glass 1988",
+        "kind": "steps",
+        "style": "clear",
+        "params": {
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "widget",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "hexagon",
+        "font": "serif",
+        "glyph": "f009"
       }
     ],
     "buttons": [
@@ -477685,6 +477903,21 @@
         "font": "bold",
         "glyph": "f058",
         "style": "bold"
+      },
+      {
+        "id": "button-20261220-196",
+        "name": "Green round button 1988",
+        "color": "#F040FB",
+        "params": {
+          "radius": 999,
+          "opacity": 0.95
+        },
+        "category": "button",
+        "color2": "#A855F7",
+        "shape": "pill",
+        "font": "regular",
+        "glyph": "f111",
+        "style": "liquid"
       }
     ],
     "dates": [
@@ -515212,6 +515445,25 @@
         "shape": "pill",
         "font": "condensed",
         "glyph": "f783"
+      },
+      {
+        "id": "date-20261220-196",
+        "name": "Outline Date 1976",
+        "style": "outline",
+        "params": {
+          "format": "EEE, d MMM",
+          "show_weekday": true,
+          "show_year": false,
+          "align": "center",
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "date",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "elegant",
+        "glyph": "f274"
       }
     ],
     "batteries": [
@@ -550764,6 +551016,24 @@
         "shape": "pill",
         "font": "condensed",
         "glyph": "f242"
+      },
+      {
+        "id": "battery-20261220-196",
+        "name": "Outline Battery 1976",
+        "style": "outline",
+        "params": {
+          "show_percent": true,
+          "ring_width": 2,
+          "show_bolt": false,
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "battery",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "elegant",
+        "glyph": "f0e7"
       }
     ],
     "backgrounds": [
@@ -586316,6 +586586,24 @@
         "shape": "pill",
         "font": "condensed",
         "glyph": "f1fc"
+      },
+      {
+        "id": "background-20261220-196",
+        "name": "Sunset Wash 1976",
+        "style": "sunset",
+        "params": {
+          "angle": 270,
+          "stars": false,
+          "blur": 20,
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "background",
+        "color": "#BE8CFF",
+        "color2": "#FF8CC8",
+        "shape": "rounded_rect",
+        "font": "elegant",
+        "glyph": "f0c2"
       }
     ]
   }
