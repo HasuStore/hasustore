@@ -1,6 +1,6 @@
 {
-  "version": 2887,
-  "updated": "2026-12-22T19:39:33+06:00",
+  "version": 2888,
+  "updated": "2026-12-22T19:44:34+06:00",
   "screens": [
     {
       "id": "neon-blue",
@@ -46271,6 +46271,20 @@
         "date",
         "battery",
         "dots"
+      ],
+      "params": {}
+    },
+    {
+      "id": "screen-20261222-236",
+      "name": "Ground Time 98",
+      "layout": "digital_bottom",
+      "accent": "#FF5A8C",
+      "font": "bold",
+      "time_size": "big",
+      "elements": [
+        "date",
+        "dots",
+        "battery"
       ],
       "params": {}
     }
@@ -93118,6 +93132,24 @@
         "params": {
           "radius": 12,
           "opacity": 0.85
+        }
+      },
+      {
+        "id": "font-20261222-236",
+        "name": "Sans Regular 2626",
+        "family": "sans-regular",
+        "weight": 400,
+        "sample": "08:01",
+        "category": "font",
+        "color": "#5AC8FA",
+        "color2": "#A855F7",
+        "shape": "squircle",
+        "font": "regular",
+        "glyph": "f1dc",
+        "style": "bold",
+        "params": {
+          "radius": 16,
+          "opacity": 0.9
         }
       }
     ],
@@ -154881,6 +154913,31 @@
         "shape": "blob",
         "glyph": "f252",
         "style": "bold"
+      },
+      {
+        "id": "clock-20261222-236",
+        "name": "Aurora Digital 2623",
+        "layout": "digital_glow",
+        "accent": "#FF5A8C",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "weather",
+          "battery",
+          "dots"
+        ],
+        "params": {
+          "glow": true,
+          "radius": 32,
+          "opacity": 1.0
+        },
+        "category": "clock",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "glass_disc",
+        "glyph": "f2f2",
+        "style": "glass"
       }
     ],
     "animations": [
@@ -201791,6 +201848,24 @@
         "font": "rounded",
         "glyph": "f021",
         "style": "neon"
+      },
+      {
+        "id": "anim-20261222-236",
+        "name": "Sweeping Second 2625",
+        "kind": "sweep",
+        "target": "second_hand",
+        "params": {
+          "period_ms": 1000,
+          "radius": 12,
+          "opacity": 0.85
+        },
+        "category": "animation",
+        "color": "#FF6B35",
+        "color2": "#FF5A8C",
+        "shape": "circle",
+        "font": "bold",
+        "glyph": "f008",
+        "style": "minimal"
       }
     ],
     "effects": [
@@ -247237,6 +247312,22 @@
         "font": "mono",
         "glyph": "f186",
         "style": "soft"
+      },
+      {
+        "id": "effect-20261222-236",
+        "name": "Soft Glow 2626",
+        "kind": "glow",
+        "params": {
+          "radius": 24,
+          "opacity": 0.85
+        },
+        "category": "effect",
+        "color": "#FF6B35",
+        "color2": "#FF5A8C",
+        "shape": "circle",
+        "font": "elegant",
+        "glyph": "f0d0",
+        "style": "liquid"
       }
     ],
     "designs": [
@@ -307770,6 +307861,29 @@
         "shape": "pill",
         "glyph": "f015",
         "style": "soft"
+      },
+      {
+        "id": "lock-20261222-236",
+        "name": "Split Abstract 2627",
+        "layout": "lock_split",
+        "accent": "#2EC4B6",
+        "font": "bold",
+        "time_size": "big",
+        "elements": [
+          "date",
+          "dots"
+        ],
+        "params": {
+          "wallpaper": "abstract",
+          "radius": 24,
+          "opacity": 1.0
+        },
+        "category": "lock_template",
+        "color": "#2EC4B6",
+        "color2": "#34C77B",
+        "shape": "rounded_rect",
+        "glyph": "f03e",
+        "style": "gradient"
       }
     ],
     "fingerprints": [
@@ -349169,6 +349283,21 @@
         "shape": "glass_disc",
         "font": "elegant",
         "glyph": "f004"
+      },
+      {
+        "id": "fp-20261222-236",
+        "name": "Squircle Print 2633",
+        "style": "squircle",
+        "params": {
+          "radius": 12,
+          "opacity": 0.85
+        },
+        "category": "fingerprint",
+        "color": "#FFAA50",
+        "color2": "#FFD60A",
+        "shape": "circle",
+        "font": "bold",
+        "glyph": "f577"
       }
     ],
     "wallpapers": [
@@ -405259,6 +405388,27 @@
         "font": "light",
         "glyph": "f1fc",
         "style": "outline"
+      },
+      {
+        "id": "wall-20261222-236",
+        "name": "Forest Calm 2626",
+        "kind": "forest",
+        "colors": [
+          "#FFD60A",
+          "#FFAA3C"
+        ],
+        "depth": false,
+        "params": {
+          "radius": 20,
+          "opacity": 0.95
+        },
+        "category": "wallpaper",
+        "color": "#FFD60A",
+        "color2": "#FFAA3C",
+        "shape": "pill",
+        "font": "serif",
+        "glyph": "f53f",
+        "style": "soft"
       }
     ],
     "face_unlock": [
@@ -457282,6 +457432,26 @@
           "radius": 16,
           "opacity": 1.0
         }
+      },
+      {
+        "id": "face-20261222-236",
+        "name": "Arc Ring 2618",
+        "frame": "disc",
+        "face": "normal",
+        "extra": "arc",
+        "tick_style": "normal",
+        "tick_color": "#FFAA50",
+        "category": "face",
+        "color": "#FFAA50",
+        "color2": "#FFD60A",
+        "shape": "capsule",
+        "font": "elegant",
+        "glyph": "f118",
+        "style": "soft",
+        "params": {
+          "radius": 20,
+          "opacity": 0.85
+        }
       }
     ],
     "symbols": [
@@ -496175,6 +496345,21 @@
         "params": {
           "radius": 16,
           "opacity": 1.0
+        }
+      },
+      {
+        "id": "symbol-20261222-236",
+        "name": "Music symbol 2601",
+        "glyph": "f001",
+        "color": "#0A84FF",
+        "category": "symbol",
+        "color2": "#5AC8FA",
+        "shape": "capsule",
+        "font": "bold",
+        "style": "minimal",
+        "params": {
+          "radius": 20,
+          "opacity": 0.85
         }
       }
     ],
@@ -542870,6 +543055,24 @@
         "font": "rounded",
         "glyph": "f005",
         "style": "soft"
+      },
+      {
+        "id": "live-20261222-236",
+        "name": "Hearts slow pink 2601",
+        "kind": "hearts",
+        "params": {
+          "speed": 0.7,
+          "tint": "#FFAA50",
+          "radius": 28,
+          "opacity": 0.85
+        },
+        "category": "animation",
+        "color": "#FFAA50",
+        "color2": "#FFD60A",
+        "shape": "arc",
+        "font": "bold",
+        "glyph": "f004",
+        "style": "liquid"
       }
     ],
     "widgets": [
@@ -584364,6 +584567,22 @@
         "shape": "rounded_rect",
         "font": "elegant",
         "glyph": "f009"
+      },
+      {
+        "id": "widget-20261222-236",
+        "name": "Weather Liquid Glass 2601",
+        "kind": "weather",
+        "style": "liquid",
+        "params": {
+          "radius": 28,
+          "opacity": 0.85
+        },
+        "category": "widget",
+        "color": "#A855F7",
+        "color2": "#5AC8FA",
+        "shape": "arc",
+        "font": "bold",
+        "glyph": "f00a"
       }
     ],
     "buttons": [
@@ -623282,6 +623501,21 @@
         "font": "regular",
         "glyph": "f055",
         "style": "minimal"
+      },
+      {
+        "id": "button-20261222-236",
+        "name": "Purple squircle button 2601",
+        "color": "#5AC8FA",
+        "params": {
+          "radius": 18,
+          "opacity": 0.9
+        },
+        "category": "button",
+        "color2": "#A855F7",
+        "shape": "blob",
+        "font": "light",
+        "glyph": "f058",
+        "style": "bold"
       }
     ],
     "dates": [
@@ -672456,6 +672690,25 @@
         "shape": "diamond",
         "font": "regular",
         "glyph": "f783"
+      },
+      {
+        "id": "date-20261222-236",
+        "name": "Gradient Date 2589",
+        "style": "gradient_text",
+        "params": {
+          "format": "EEEE d MMM",
+          "show_weekday": true,
+          "show_year": false,
+          "align": "center",
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "date",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f274"
       }
     ],
     "batteries": [
@@ -719042,6 +719295,24 @@
         "shape": "diamond",
         "font": "regular",
         "glyph": "f242"
+      },
+      {
+        "id": "battery-20261222-236",
+        "name": "Percent Hero 2589",
+        "style": "percent_hero",
+        "params": {
+          "show_percent": true,
+          "ring_width": 0,
+          "show_bolt": false,
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "battery",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f0e7"
       }
     ],
     "backgrounds": [
@@ -765628,6 +765899,24 @@
         "shape": "diamond",
         "font": "regular",
         "glyph": "f1fc"
+      },
+      {
+        "id": "background-20261222-236",
+        "name": "Ocean Deep 2589",
+        "style": "ocean",
+        "params": {
+          "angle": 225,
+          "stars": false,
+          "blur": 16,
+          "radius": 16,
+          "opacity": 1.0
+        },
+        "category": "background",
+        "color": "#FF5A8C",
+        "color2": "#FFAA3C",
+        "shape": "hexagon",
+        "font": "light",
+        "glyph": "f0c2"
       }
     ]
   }
